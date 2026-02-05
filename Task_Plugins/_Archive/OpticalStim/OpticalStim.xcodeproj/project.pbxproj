@@ -1,0 +1,834 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 42;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		6937821F07BED26F008E1849 /* 200Hz100msSq.aiff in Resources */ = {isa = PBXBuildFile; fileRef = 6937821507BED26E008E1849 /* 200Hz100msSq.aiff */; };
+		6937822007BED26F008E1849 /* 200Hz200msSq.aiff in Resources */ = {isa = PBXBuildFile; fileRef = 6937821707BED26E008E1849 /* 200Hz200msSq.aiff */; };
+		6937822107BED26F008E1849 /* 200Hz300msSq.aiff in Resources */ = {isa = PBXBuildFile; fileRef = 6937821907BED26E008E1849 /* 200Hz300msSq.aiff */; };
+		6937822207BED26F008E1849 /* 200Hz400msSq.aiff in Resources */ = {isa = PBXBuildFile; fileRef = 6937821B07BED26E008E1849 /* 200Hz400msSq.aiff */; };
+		6937822307BED26F008E1849 /* 200Hz500msSq.aiff in Resources */ = {isa = PBXBuildFile; fileRef = 6937821D07BED26E008E1849 /* 200Hz500msSq.aiff */; };
+		6942C9890BCEFD4C008F5F0F /* Lablib.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 6942C9880BCEFD4C008F5F0F /* Lablib.framework */; };
+		695982D1080209EB0090B9A6 /* OSFixGraceState.h in Resources */ = {isa = PBXBuildFile; fileRef = 695982CF080209EB0090B9A6 /* OSFixGraceState.h */; };
+		695982D2080209EB0090B9A6 /* OSFixGraceState.m in Sources */ = {isa = PBXBuildFile; fileRef = 695982D0080209EB0090B9A6 /* OSFixGraceState.m */; };
+		69BDCE44098BD2CA00578E91 /* OSSpikeController.m in Sources */ = {isa = PBXBuildFile; fileRef = 69F13A6004716CF400F95509 /* OSSpikeController.m */; };
+		69C637AE0B079F01001FA1D0 /* ITC.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 69C637AD0B079F01001FA1D0 /* ITC.framework */; };
+		69E24E1B07A5C25A00DDC096 /* OpticalStim.h in Resources */ = {isa = PBXBuildFile; fileRef = 69E247C907A5562500DDC096 /* OpticalStim.h */; };
+		69E24E1C07A5C25B00DDC096 /* OpticalStim.m in Sources */ = {isa = PBXBuildFile; fileRef = 69E247CA07A5562500DDC096 /* OpticalStim.m */; };
+		69E24E1E07A5C25E00DDC096 /* OSStimuli.h in Resources */ = {isa = PBXBuildFile; fileRef = 69EAD86F04352E4F00F95509 /* OSStimuli.h */; };
+		69E24E1F07A5C25F00DDC096 /* OSStimuli.m in Sources */ = {isa = PBXBuildFile; fileRef = 69EAD87004352E4F00F95509 /* OSStimuli.m */; };
+		69E24E2107A5C27000DDC096 /* OSBehaviorController.h in Resources */ = {isa = PBXBuildFile; fileRef = 690B798D047ADA9F00A80164 /* OSBehaviorController.h */; };
+		69E24E2207A5C27100DDC096 /* OSBehaviorController.m in Sources */ = {isa = PBXBuildFile; fileRef = 690B798E047ADA9F00A80164 /* OSBehaviorController.m */; };
+		69E24E2307A5C27200DDC096 /* OSEyeXYController.h in Resources */ = {isa = PBXBuildFile; fileRef = 69E96F8D0472CC5C00F95509 /* OSEyeXYController.h */; };
+		69E24E2407A5C27200DDC096 /* OSEyeXYController.m in Sources */ = {isa = PBXBuildFile; fileRef = 69E96F8E0472CC5C00F95509 /* OSEyeXYController.m */; };
+		69E24E2507A5C27300DDC096 /* OSSpikeController.h in Resources */ = {isa = PBXBuildFile; fileRef = 69F13A5F04716CF400F95509 /* OSSpikeController.h */; };
+		69E24E2707A5C27400DDC096 /* OSSummaryController.h in Resources */ = {isa = PBXBuildFile; fileRef = 69B9AE720482FBDD00F95509 /* OSSummaryController.h */; };
+		69E24E2807A5C27600DDC096 /* OSSummaryController.m in Sources */ = {isa = PBXBuildFile; fileRef = 69B9AE730482FBDD00F95509 /* OSSummaryController.m */; };
+		69E24E2907A5C27700DDC096 /* OSXTController.h in Resources */ = {isa = PBXBuildFile; fileRef = 69B5A7CA0471DBA300F95509 /* OSXTController.h */; };
+		69E24E2A07A5C27800DDC096 /* OSXTController.m in Sources */ = {isa = PBXBuildFile; fileRef = 69B5A7CB0471DBA300F95509 /* OSXTController.m */; };
+		69E24E2D07A5C29700DDC096 /* OSStateSystem.h in Resources */ = {isa = PBXBuildFile; fileRef = 694879F10486AA2000FE06D7 /* OSStateSystem.h */; };
+		69E24E2E07A5C29800DDC096 /* OSStateSystem.m in Sources */ = {isa = PBXBuildFile; fileRef = 694879F20486AA2000FE06D7 /* OSStateSystem.m */; };
+		69E24E2F07A5C29900DDC096 /* OSBlockedState.h in Resources */ = {isa = PBXBuildFile; fileRef = 69E8A0480486D97300FE06D7 /* OSBlockedState.h */; };
+		69E24E3007A5C29A00DDC096 /* OSBlockedState.m in Sources */ = {isa = PBXBuildFile; fileRef = 69E8A0490486D97300FE06D7 /* OSBlockedState.m */; };
+		69E24E3107A5C29B00DDC096 /* OSEndtrialState.h in Resources */ = {isa = PBXBuildFile; fileRef = 69E8A0400486D3B700FE06D7 /* OSEndtrialState.h */; };
+		69E24E3207A5C29B00DDC096 /* OSEndtrialState.m in Sources */ = {isa = PBXBuildFile; fileRef = 69E8A0410486D3B700FE06D7 /* OSEndtrialState.m */; };
+		69E24E3307A5C29C00DDC096 /* OSFixonState.h in Resources */ = {isa = PBXBuildFile; fileRef = 69E8A04C0486DB1300FE06D7 /* OSFixonState.h */; };
+		69E24E3407A5C29D00DDC096 /* OSFixonState.m in Sources */ = {isa = PBXBuildFile; fileRef = 69E8A04D0486DB1300FE06D7 /* OSFixonState.m */; };
+		69E24E3507A5C29D00DDC096 /* OSGapState.h in Resources */ = {isa = PBXBuildFile; fileRef = 69881C08059D0510008E90BB /* OSGapState.h */; };
+		69E24E3607A5C29E00DDC096 /* OSGapState.m in Sources */ = {isa = PBXBuildFile; fileRef = 69881C09059D0510008E90BB /* OSGapState.m */; };
+		69E24E3707A5C29F00DDC096 /* OSIdleState.h in Resources */ = {isa = PBXBuildFile; fileRef = 694879FD0486B06A00FE06D7 /* OSIdleState.h */; };
+		69E24E3807A5C2A000DDC096 /* OSIdleState.m in Sources */ = {isa = PBXBuildFile; fileRef = 694879FE0486B06A00FE06D7 /* OSIdleState.m */; };
+		69E24E3907A5C2A000DDC096 /* OSIntertrialState.h in Resources */ = {isa = PBXBuildFile; fileRef = 6983253D0486BE9600FE06D7 /* OSIntertrialState.h */; };
+		69E24E3A07A5C2A100DDC096 /* OSIntertrialState.m in Sources */ = {isa = PBXBuildFile; fileRef = 6983253E0486BE9600FE06D7 /* OSIntertrialState.m */; };
+		69E24E3B07A5C2A200DDC096 /* OSIntervalOneState.h in Resources */ = {isa = PBXBuildFile; fileRef = 69E8A05C0486F0A700FE06D7 /* OSIntervalOneState.h */; };
+		69E24E3C07A5C2A300DDC096 /* OSIntervalOneState.m in Sources */ = {isa = PBXBuildFile; fileRef = 69E8A05D0486F0A700FE06D7 /* OSIntervalOneState.m */; };
+		69E24E3D07A5C2A400DDC096 /* OSIntervalTwoState.h in Resources */ = {isa = PBXBuildFile; fileRef = 69881BFC059D0391008E90BB /* OSIntervalTwoState.h */; };
+		69E24E3E07A5C2A400DDC096 /* OSIntervalTwoState.m in Sources */ = {isa = PBXBuildFile; fileRef = 69881BFD059D0391008E90BB /* OSIntervalTwoState.m */; };
+		69E24E3F07A5C2A500DDC096 /* OSPoststimState.h in Resources */ = {isa = PBXBuildFile; fileRef = 69E8A0600486F17800FE06D7 /* OSPoststimState.h */; };
+		69E24E4007A5C2A600DDC096 /* OSPoststimState.m in Sources */ = {isa = PBXBuildFile; fileRef = 69E8A0610486F17800FE06D7 /* OSPoststimState.m */; };
+		69E24E4107A5C2AA00DDC096 /* OSPrestimState.h in Resources */ = {isa = PBXBuildFile; fileRef = 69E8A0580486E0EC00FE06D7 /* OSPrestimState.h */; };
+		69E24E4207A5C2AB00DDC096 /* OSPrestimState.m in Sources */ = {isa = PBXBuildFile; fileRef = 69E8A0590486E0EC00FE06D7 /* OSPrestimState.m */; };
+		69E24E4307A5C2AC00DDC096 /* OSReactState.h in Resources */ = {isa = PBXBuildFile; fileRef = 69E8A0640486F23700FE06D7 /* OSReactState.h */; };
+		69E24E4407A5C2AC00DDC096 /* OSReactState.m in Sources */ = {isa = PBXBuildFile; fileRef = 69E8A0650486F23700FE06D7 /* OSReactState.m */; };
+		69E24E4507A5C2AD00DDC096 /* OSSaccadeState.h in Resources */ = {isa = PBXBuildFile; fileRef = 69F443A305DEE56D000705E2 /* OSSaccadeState.h */; };
+		69E24E4607A5C2AE00DDC096 /* OSSaccadeState.m in Sources */ = {isa = PBXBuildFile; fileRef = 69F443A405DEE56D000705E2 /* OSSaccadeState.m */; };
+		69E24E4707A5C2AE00DDC096 /* OSStartState.h in Resources */ = {isa = PBXBuildFile; fileRef = 694879F50486AAC100FE06D7 /* OSStartState.h */; };
+		69E24E4807A5C2AF00DDC096 /* OSStartState.m in Sources */ = {isa = PBXBuildFile; fileRef = 694879F60486AAC100FE06D7 /* OSStartState.m */; };
+		69E24E4907A5C2B000DDC096 /* OSStarttrialState.h in Resources */ = {isa = PBXBuildFile; fileRef = 69E8A0440486D59800FE06D7 /* OSStarttrialState.h */; };
+		69E24E4A07A5C2B000DDC096 /* OSStarttrialState.m in Sources */ = {isa = PBXBuildFile; fileRef = 69E8A0450486D59800FE06D7 /* OSStarttrialState.m */; };
+		69E24E4B07A5C2B100DDC096 /* OSStopState.h in Resources */ = {isa = PBXBuildFile; fileRef = 694879F90486AF9300FE06D7 /* OSStopState.h */; };
+		69E24E4C07A5C2B200DDC096 /* OSStopState.m in Sources */ = {isa = PBXBuildFile; fileRef = 694879FA0486AF9300FE06D7 /* OSStopState.m */; };
+		69E24E4D07A5C2B300DDC096 /* OSTargetsOnState.h in Resources */ = {isa = PBXBuildFile; fileRef = 692683F705DD4717004EA4A6 /* OSTargetsOnState.h */; };
+		69E24E4E07A5C2B400DDC096 /* OSTargetsOnState.m in Sources */ = {isa = PBXBuildFile; fileRef = 692683F805DD4717004EA4A6 /* OSTargetsOnState.m */; };
+		69E24E4F07A5C2BB00DDC096 /* OpticalStim_Prefix.h in Resources */ = {isa = PBXBuildFile; fileRef = 69E247A107A5527C00DDC096 /* OpticalStim_Prefix.h */; };
+		69E24E5007A5C2BC00DDC096 /* OS.h in Resources */ = {isa = PBXBuildFile; fileRef = 69E247A207A5527C00DDC096 /* OS.h */; };
+		69E24E5107A5C2BD00DDC096 /* main.m in Sources */ = {isa = PBXBuildFile; fileRef = 29B97316FDCFA39411CA2CEA /* main.m */; };
+		69E24E5207A5C2BD00DDC096 /* UtilityFunctions.h in Resources */ = {isa = PBXBuildFile; fileRef = 69E7FC6E04DBE6EF00F95507 /* UtilityFunctions.h */; };
+		69E24E5307A5C2BE00DDC096 /* UtilityFunctions.m in Sources */ = {isa = PBXBuildFile; fileRef = 69975550043E645C00F95509 /* UtilityFunctions.m */; };
+		69E24E5407A5C2C300DDC096 /* InfoPlist.strings in Resources */ = {isa = PBXBuildFile; fileRef = 089C165CFE840E0CC02AAC07 /* InfoPlist.strings */; };
+		69E24E5507A5C2C400DDC096 /* OpticalStim.nib in Resources */ = {isa = PBXBuildFile; fileRef = 29B97318FDCFA39411CA2CEA /* OpticalStim.nib */; };
+		69E24E5607A5C2C500DDC096 /* OSBehaviorController.nib in Resources */ = {isa = PBXBuildFile; fileRef = 69B5A7C70471D9E400F95509 /* OSBehaviorController.nib */; };
+		69E24E5707A5C2C500DDC096 /* OSEyeXYController.nib in Resources */ = {isa = PBXBuildFile; fileRef = 69E96F950472CCC300F95509 /* OSEyeXYController.nib */; };
+		69E24E5807A5C2C700DDC096 /* OSSpikeController.nib in Resources */ = {isa = PBXBuildFile; fileRef = 69F13A6304716D0D00F95509 /* OSSpikeController.nib */; };
+		69E24E5A07A5C2C900DDC096 /* OSSummaryController.nib in Resources */ = {isa = PBXBuildFile; fileRef = 69B9AE6F0482FB9F00F95509 /* OSSummaryController.nib */; };
+		69E24E5B07A5C2C900DDC096 /* OSXTController.nib in Resources */ = {isa = PBXBuildFile; fileRef = 690B7991047ADABA00A80164 /* OSXTController.nib */; };
+		69E24E5C07A5C2D100DDC096 /* UserDefaults.plist in Resources */ = {isa = PBXBuildFile; fileRef = 696D8C8A075D683B0057453A /* UserDefaults.plist */; };
+		69E24E5E07A5C2E100DDC096 /* Cocoa.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 1058C7A1FEA54F0111CA2CBB /* Cocoa.framework */; };
+		69E24E6207A5C2E200DDC096 /* OpenGL.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = E7A443DD0132ED6B0ACA2124 /* OpenGL.framework */; };
+		69E24E7407A5C34300DDC096 /* AppKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 29B97324FDCFA39411CA2CEA /* AppKit.framework */; };
+		69E24F0907A5C34400DDC096 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 29B97325FDCFA39411CA2CEA /* Foundation.framework */; };
+		69EF11240E68AD6F00BF48C7 /* LLITC18PulseTrainDevice.m in Sources */ = {isa = PBXBuildFile; fileRef = 69EF11220E68AD6F00BF48C7 /* LLITC18PulseTrainDevice.m */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		089C165DFE840E0CC02AAC07 /* English */ = {isa = PBXFileReference; fileEncoding = 10; lastKnownFileType = text.plist.strings; name = English; path = English.lproj/InfoPlist.strings; sourceTree = "<group>"; };
+		1058C7A1FEA54F0111CA2CBB /* Cocoa.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Cocoa.framework; path = /System/Library/Frameworks/Cocoa.framework; sourceTree = "<absolute>"; };
+		29B97316FDCFA39411CA2CEA /* main.m */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.objc; path = main.m; sourceTree = "<group>"; };
+		29B97319FDCFA39411CA2CEA /* English */ = {isa = PBXFileReference; lastKnownFileType = wrapper.nib; name = English; path = English.lproj/OpticalStim.nib; sourceTree = "<group>"; };
+		29B97324FDCFA39411CA2CEA /* AppKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = AppKit.framework; path = /System/Library/Frameworks/AppKit.framework; sourceTree = "<absolute>"; };
+		29B97325FDCFA39411CA2CEA /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = /System/Library/Frameworks/Foundation.framework; sourceTree = "<absolute>"; };
+		690B798D047ADA9F00A80164 /* OSBehaviorController.h */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.h; path = OSBehaviorController.h; sourceTree = "<group>"; };
+		690B798E047ADA9F00A80164 /* OSBehaviorController.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = OSBehaviorController.m; sourceTree = "<group>"; };
+		690B7992047ADABA00A80164 /* English */ = {isa = PBXFileReference; lastKnownFileType = wrapper.nib; name = English; path = English.lproj/OSXTController.nib; sourceTree = "<group>"; };
+		692683F705DD4717004EA4A6 /* OSTargetsOnState.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = OSTargetsOnState.h; sourceTree = "<group>"; };
+		692683F805DD4717004EA4A6 /* OSTargetsOnState.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = OSTargetsOnState.m; sourceTree = "<group>"; };
+		6937821607BED26E008E1849 /* English */ = {isa = PBXFileReference; lastKnownFileType = audio.aiff; name = English; path = English.lproj/200Hz100msSq.aiff; sourceTree = "<group>"; };
+		6937821807BED26E008E1849 /* English */ = {isa = PBXFileReference; lastKnownFileType = audio.aiff; name = English; path = English.lproj/200Hz200msSq.aiff; sourceTree = "<group>"; };
+		6937821A07BED26E008E1849 /* English */ = {isa = PBXFileReference; lastKnownFileType = audio.aiff; name = English; path = English.lproj/200Hz300msSq.aiff; sourceTree = "<group>"; };
+		6937821C07BED26E008E1849 /* English */ = {isa = PBXFileReference; lastKnownFileType = audio.aiff; name = English; path = English.lproj/200Hz400msSq.aiff; sourceTree = "<group>"; };
+		6937821E07BED26F008E1849 /* English */ = {isa = PBXFileReference; lastKnownFileType = audio.aiff; name = English; path = English.lproj/200Hz500msSq.aiff; sourceTree = "<group>"; };
+		6942C9880BCEFD4C008F5F0F /* Lablib.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Lablib.framework; path = /Documents/Lablib/Frameworks/Lablib/build/Development/Lablib.framework; sourceTree = "<absolute>"; };
+		694879F10486AA2000FE06D7 /* OSStateSystem.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = OSStateSystem.h; sourceTree = "<group>"; };
+		694879F20486AA2000FE06D7 /* OSStateSystem.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = OSStateSystem.m; sourceTree = "<group>"; };
+		694879F50486AAC100FE06D7 /* OSStartState.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = OSStartState.h; sourceTree = "<group>"; };
+		694879F60486AAC100FE06D7 /* OSStartState.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = OSStartState.m; sourceTree = "<group>"; };
+		694879F90486AF9300FE06D7 /* OSStopState.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = OSStopState.h; sourceTree = "<group>"; };
+		694879FA0486AF9300FE06D7 /* OSStopState.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = OSStopState.m; sourceTree = "<group>"; };
+		694879FD0486B06A00FE06D7 /* OSIdleState.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = OSIdleState.h; sourceTree = "<group>"; };
+		694879FE0486B06A00FE06D7 /* OSIdleState.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = OSIdleState.m; sourceTree = "<group>"; };
+		695982CF080209EB0090B9A6 /* OSFixGraceState.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = OSFixGraceState.h; sourceTree = "<group>"; };
+		695982D0080209EB0090B9A6 /* OSFixGraceState.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = OSFixGraceState.m; sourceTree = "<group>"; };
+		6968EA58059DDD1900E33065 /* Notes.txt */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text; path = Notes.txt; sourceTree = "<group>"; };
+		696D8C8A075D683B0057453A /* UserDefaults.plist */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = text.plist.xml; path = UserDefaults.plist; sourceTree = "<group>"; };
+		6983253D0486BE9600FE06D7 /* OSIntertrialState.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = OSIntertrialState.h; sourceTree = "<group>"; };
+		6983253E0486BE9600FE06D7 /* OSIntertrialState.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = OSIntertrialState.m; sourceTree = "<group>"; };
+		69881BFC059D0391008E90BB /* OSIntervalTwoState.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = OSIntervalTwoState.h; sourceTree = "<group>"; };
+		69881BFD059D0391008E90BB /* OSIntervalTwoState.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = OSIntervalTwoState.m; sourceTree = "<group>"; };
+		69881C08059D0510008E90BB /* OSGapState.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = OSGapState.h; sourceTree = "<group>"; };
+		69881C09059D0510008E90BB /* OSGapState.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = OSGapState.m; sourceTree = "<group>"; };
+		69975550043E645C00F95509 /* UtilityFunctions.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = UtilityFunctions.m; sourceTree = "<group>"; };
+		69B5A7C80471D9E400F95509 /* English */ = {isa = PBXFileReference; lastKnownFileType = wrapper.nib; name = English; path = English.lproj/OSBehaviorController.nib; sourceTree = "<group>"; };
+		69B5A7CA0471DBA300F95509 /* OSXTController.h */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.h; path = OSXTController.h; sourceTree = "<group>"; };
+		69B5A7CB0471DBA300F95509 /* OSXTController.m */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.objc; path = OSXTController.m; sourceTree = "<group>"; };
+		69B9AE700482FB9F00F95509 /* English */ = {isa = PBXFileReference; lastKnownFileType = wrapper.nib; name = English; path = English.lproj/OSSummaryController.nib; sourceTree = "<group>"; };
+		69B9AE720482FBDD00F95509 /* OSSummaryController.h */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.h; path = OSSummaryController.h; sourceTree = "<group>"; };
+		69B9AE730482FBDD00F95509 /* OSSummaryController.m */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.objc; path = OSSummaryController.m; sourceTree = "<group>"; };
+		69C637AD0B079F01001FA1D0 /* ITC.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = ITC.framework; path = /Library/Frameworks/ITC.framework; sourceTree = "<absolute>"; };
+		69E247A107A5527C00DDC096 /* OpticalStim_Prefix.h */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.h; path = OpticalStim_Prefix.h; sourceTree = "<group>"; };
+		69E247A207A5527C00DDC096 /* OS.h */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.h; path = OS.h; sourceTree = "<group>"; };
+		69E247A907A5529700DDC096 /* Info.plist */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		69E247C907A5562500DDC096 /* OpticalStim.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = OpticalStim.h; sourceTree = "<group>"; };
+		69E247CA07A5562500DDC096 /* OpticalStim.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = OpticalStim.m; sourceTree = "<group>"; };
+		69E24E1607A5C21F00DDC096 /* OpticalStim.plugin */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = OpticalStim.plugin; sourceTree = BUILT_PRODUCTS_DIR; };
+		69E7FC6E04DBE6EF00F95507 /* UtilityFunctions.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = UtilityFunctions.h; sourceTree = "<group>"; };
+		69E8A0400486D3B700FE06D7 /* OSEndtrialState.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = OSEndtrialState.h; sourceTree = "<group>"; };
+		69E8A0410486D3B700FE06D7 /* OSEndtrialState.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = OSEndtrialState.m; sourceTree = "<group>"; };
+		69E8A0440486D59800FE06D7 /* OSStarttrialState.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = OSStarttrialState.h; sourceTree = "<group>"; };
+		69E8A0450486D59800FE06D7 /* OSStarttrialState.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = OSStarttrialState.m; sourceTree = "<group>"; };
+		69E8A0480486D97300FE06D7 /* OSBlockedState.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = OSBlockedState.h; sourceTree = "<group>"; };
+		69E8A0490486D97300FE06D7 /* OSBlockedState.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = OSBlockedState.m; sourceTree = "<group>"; };
+		69E8A04C0486DB1300FE06D7 /* OSFixonState.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = OSFixonState.h; sourceTree = "<group>"; };
+		69E8A04D0486DB1300FE06D7 /* OSFixonState.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = OSFixonState.m; sourceTree = "<group>"; };
+		69E8A0580486E0EC00FE06D7 /* OSPrestimState.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = OSPrestimState.h; sourceTree = "<group>"; };
+		69E8A0590486E0EC00FE06D7 /* OSPrestimState.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = OSPrestimState.m; sourceTree = "<group>"; };
+		69E8A05C0486F0A700FE06D7 /* OSIntervalOneState.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = OSIntervalOneState.h; sourceTree = "<group>"; };
+		69E8A05D0486F0A700FE06D7 /* OSIntervalOneState.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = OSIntervalOneState.m; sourceTree = "<group>"; };
+		69E8A0600486F17800FE06D7 /* OSPoststimState.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = OSPoststimState.h; sourceTree = "<group>"; };
+		69E8A0610486F17800FE06D7 /* OSPoststimState.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = OSPoststimState.m; sourceTree = "<group>"; };
+		69E8A0640486F23700FE06D7 /* OSReactState.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = OSReactState.h; sourceTree = "<group>"; };
+		69E8A0650486F23700FE06D7 /* OSReactState.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = OSReactState.m; sourceTree = "<group>"; };
+		69E96F8D0472CC5C00F95509 /* OSEyeXYController.h */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.h; path = OSEyeXYController.h; sourceTree = "<group>"; };
+		69E96F8E0472CC5C00F95509 /* OSEyeXYController.m */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.objc; path = OSEyeXYController.m; sourceTree = "<group>"; };
+		69E96F960472CCC300F95509 /* English */ = {isa = PBXFileReference; lastKnownFileType = wrapper.nib; name = English; path = English.lproj/OSEyeXYController.nib; sourceTree = "<group>"; };
+		69EAD86F04352E4F00F95509 /* OSStimuli.h */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.h; path = OSStimuli.h; sourceTree = "<group>"; };
+		69EAD87004352E4F00F95509 /* OSStimuli.m */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.objc; path = OSStimuli.m; sourceTree = "<group>"; };
+		69EF11220E68AD6F00BF48C7 /* LLITC18PulseTrainDevice.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; name = LLITC18PulseTrainDevice.m; path = /Documents/Lablib/Frameworks/LablibITC18/LLITC18PulseTrainDevice.m; sourceTree = "<absolute>"; };
+		69EF11230E68AD6F00BF48C7 /* LLITC18PulseTrainDevice.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; name = LLITC18PulseTrainDevice.h; path = /Documents/Lablib/Frameworks/LablibITC18/LLITC18PulseTrainDevice.h; sourceTree = "<absolute>"; };
+		69F13A5F04716CF400F95509 /* OSSpikeController.h */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.h; path = OSSpikeController.h; sourceTree = "<group>"; };
+		69F13A6004716CF400F95509 /* OSSpikeController.m */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.objc; path = OSSpikeController.m; sourceTree = "<group>"; };
+		69F13A6404716D0D00F95509 /* English */ = {isa = PBXFileReference; lastKnownFileType = wrapper.nib; name = English; path = English.lproj/OSSpikeController.nib; sourceTree = "<group>"; };
+		69F443A305DEE56D000705E2 /* OSSaccadeState.h */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.h; path = OSSaccadeState.h; sourceTree = "<group>"; };
+		69F443A405DEE56D000705E2 /* OSSaccadeState.m */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.objc; path = OSSaccadeState.m; sourceTree = "<group>"; };
+		E7A443DD0132ED6B0ACA2124 /* OpenGL.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = OpenGL.framework; path = /System/Library/Frameworks/OpenGL.framework; sourceTree = "<absolute>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		69E24E1407A5C21F00DDC096 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				69E24E5E07A5C2E100DDC096 /* Cocoa.framework in Frameworks */,
+				69E24E6207A5C2E200DDC096 /* OpenGL.framework in Frameworks */,
+				69E24E7407A5C34300DDC096 /* AppKit.framework in Frameworks */,
+				69E24F0907A5C34400DDC096 /* Foundation.framework in Frameworks */,
+				69C637AE0B079F01001FA1D0 /* ITC.framework in Frameworks */,
+				6942C9890BCEFD4C008F5F0F /* Lablib.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		080E96DDFE201D6D7F000001 /* Classes */ = {
+			isa = PBXGroup;
+			children = (
+				696D3833059E19DE0018E5D5 /* Controllers */,
+				694879ED0486A83B00FE06D7 /* On-line Display */,
+				694879EE0486A85E00FE06D7 /* State System */,
+			);
+			name = Classes;
+			sourceTree = "<group>";
+		};
+		1058C7A0FEA54F0111CA2CBB /* Linked Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				1058C7A1FEA54F0111CA2CBB /* Cocoa.framework */,
+			);
+			name = "Linked Frameworks";
+			sourceTree = "<group>";
+		};
+		1058C7A2FEA54F0111CA2CBB /* Other Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				6942C9880BCEFD4C008F5F0F /* Lablib.framework */,
+				69C637AD0B079F01001FA1D0 /* ITC.framework */,
+				29B97324FDCFA39411CA2CEA /* AppKit.framework */,
+				29B97325FDCFA39411CA2CEA /* Foundation.framework */,
+				E7A443DD0132ED6B0ACA2124 /* OpenGL.framework */,
+			);
+			name = "Other Frameworks";
+			sourceTree = "<group>";
+		};
+		19C28FACFE9D520D11CA2CBB /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				69E24E1607A5C21F00DDC096 /* OpticalStim.plugin */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		29B97314FDCFA39411CA2CEA /* terstes */ = {
+			isa = PBXGroup;
+			children = (
+				6968EA58059DDD1900E33065 /* Notes.txt */,
+				080E96DDFE201D6D7F000001 /* Classes */,
+				29B97315FDCFA39411CA2CEA /* Other Sources */,
+				29B97317FDCFA39411CA2CEA /* Resources */,
+				69C1CC640827E43C00A71FDE /* Plists */,
+				29B97323FDCFA39411CA2CEA /* Frameworks */,
+				19C28FACFE9D520D11CA2CBB /* Products */,
+			);
+			name = terstes;
+			sourceTree = "<group>";
+		};
+		29B97315FDCFA39411CA2CEA /* Other Sources */ = {
+			isa = PBXGroup;
+			children = (
+				69EF11230E68AD6F00BF48C7 /* LLITC18PulseTrainDevice.h */,
+				69EF11220E68AD6F00BF48C7 /* LLITC18PulseTrainDevice.m */,
+				69E247A107A5527C00DDC096 /* OpticalStim_Prefix.h */,
+				69E247A207A5527C00DDC096 /* OS.h */,
+				29B97316FDCFA39411CA2CEA /* main.m */,
+				69E7FC6E04DBE6EF00F95507 /* UtilityFunctions.h */,
+				69975550043E645C00F95509 /* UtilityFunctions.m */,
+			);
+			name = "Other Sources";
+			sourceTree = "<group>";
+		};
+		29B97317FDCFA39411CA2CEA /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				6937821507BED26E008E1849 /* 200Hz100msSq.aiff */,
+				6937821707BED26E008E1849 /* 200Hz200msSq.aiff */,
+				6937821907BED26E008E1849 /* 200Hz300msSq.aiff */,
+				6937821B07BED26E008E1849 /* 200Hz400msSq.aiff */,
+				6937821D07BED26E008E1849 /* 200Hz500msSq.aiff */,
+				089C165CFE840E0CC02AAC07 /* InfoPlist.strings */,
+				29B97318FDCFA39411CA2CEA /* OpticalStim.nib */,
+				69B5A7C70471D9E400F95509 /* OSBehaviorController.nib */,
+				69E96F950472CCC300F95509 /* OSEyeXYController.nib */,
+				69F13A6304716D0D00F95509 /* OSSpikeController.nib */,
+				69B9AE6F0482FB9F00F95509 /* OSSummaryController.nib */,
+				690B7991047ADABA00A80164 /* OSXTController.nib */,
+			);
+			name = Resources;
+			sourceTree = "<group>";
+		};
+		29B97323FDCFA39411CA2CEA /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				1058C7A0FEA54F0111CA2CBB /* Linked Frameworks */,
+				1058C7A2FEA54F0111CA2CBB /* Other Frameworks */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		694879ED0486A83B00FE06D7 /* On-line Display */ = {
+			isa = PBXGroup;
+			children = (
+				690B798D047ADA9F00A80164 /* OSBehaviorController.h */,
+				690B798E047ADA9F00A80164 /* OSBehaviorController.m */,
+				69E96F8D0472CC5C00F95509 /* OSEyeXYController.h */,
+				69E96F8E0472CC5C00F95509 /* OSEyeXYController.m */,
+				69F13A5F04716CF400F95509 /* OSSpikeController.h */,
+				69F13A6004716CF400F95509 /* OSSpikeController.m */,
+				69B9AE720482FBDD00F95509 /* OSSummaryController.h */,
+				69B9AE730482FBDD00F95509 /* OSSummaryController.m */,
+				69B5A7CA0471DBA300F95509 /* OSXTController.h */,
+				69B5A7CB0471DBA300F95509 /* OSXTController.m */,
+			);
+			name = "On-line Display";
+			sourceTree = "<group>";
+		};
+		694879EE0486A85E00FE06D7 /* State System */ = {
+			isa = PBXGroup;
+			children = (
+				694879F10486AA2000FE06D7 /* OSStateSystem.h */,
+				694879F20486AA2000FE06D7 /* OSStateSystem.m */,
+				69E8A0480486D97300FE06D7 /* OSBlockedState.h */,
+				69E8A0490486D97300FE06D7 /* OSBlockedState.m */,
+				69E8A0400486D3B700FE06D7 /* OSEndtrialState.h */,
+				69E8A0410486D3B700FE06D7 /* OSEndtrialState.m */,
+				695982CF080209EB0090B9A6 /* OSFixGraceState.h */,
+				695982D0080209EB0090B9A6 /* OSFixGraceState.m */,
+				69E8A04C0486DB1300FE06D7 /* OSFixonState.h */,
+				69E8A04D0486DB1300FE06D7 /* OSFixonState.m */,
+				69881C08059D0510008E90BB /* OSGapState.h */,
+				69881C09059D0510008E90BB /* OSGapState.m */,
+				694879FD0486B06A00FE06D7 /* OSIdleState.h */,
+				694879FE0486B06A00FE06D7 /* OSIdleState.m */,
+				6983253D0486BE9600FE06D7 /* OSIntertrialState.h */,
+				6983253E0486BE9600FE06D7 /* OSIntertrialState.m */,
+				69E8A05C0486F0A700FE06D7 /* OSIntervalOneState.h */,
+				69E8A05D0486F0A700FE06D7 /* OSIntervalOneState.m */,
+				69881BFC059D0391008E90BB /* OSIntervalTwoState.h */,
+				69881BFD059D0391008E90BB /* OSIntervalTwoState.m */,
+				69E8A0600486F17800FE06D7 /* OSPoststimState.h */,
+				69E8A0610486F17800FE06D7 /* OSPoststimState.m */,
+				69E8A0580486E0EC00FE06D7 /* OSPrestimState.h */,
+				69E8A0590486E0EC00FE06D7 /* OSPrestimState.m */,
+				69E8A0640486F23700FE06D7 /* OSReactState.h */,
+				69E8A0650486F23700FE06D7 /* OSReactState.m */,
+				69F443A305DEE56D000705E2 /* OSSaccadeState.h */,
+				69F443A405DEE56D000705E2 /* OSSaccadeState.m */,
+				694879F50486AAC100FE06D7 /* OSStartState.h */,
+				694879F60486AAC100FE06D7 /* OSStartState.m */,
+				69E8A0440486D59800FE06D7 /* OSStarttrialState.h */,
+				69E8A0450486D59800FE06D7 /* OSStarttrialState.m */,
+				694879F90486AF9300FE06D7 /* OSStopState.h */,
+				694879FA0486AF9300FE06D7 /* OSStopState.m */,
+				692683F705DD4717004EA4A6 /* OSTargetsOnState.h */,
+				692683F805DD4717004EA4A6 /* OSTargetsOnState.m */,
+			);
+			name = "State System";
+			sourceTree = "<group>";
+		};
+		696D3833059E19DE0018E5D5 /* Controllers */ = {
+			isa = PBXGroup;
+			children = (
+				69E247C907A5562500DDC096 /* OpticalStim.h */,
+				69E247CA07A5562500DDC096 /* OpticalStim.m */,
+				69EAD86F04352E4F00F95509 /* OSStimuli.h */,
+				69EAD87004352E4F00F95509 /* OSStimuli.m */,
+			);
+			name = Controllers;
+			sourceTree = "<group>";
+		};
+		69C1CC640827E43C00A71FDE /* Plists */ = {
+			isa = PBXGroup;
+			children = (
+				696D8C8A075D683B0057453A /* UserDefaults.plist */,
+				69E247A907A5529700DDC096 /* Info.plist */,
+			);
+			name = Plists;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		69E24E1507A5C21F00DDC096 /* OpticalStim */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 69B8D0E9088DAADA002FCFD4 /* Build configuration list for PBXNativeTarget "OpticalStim" */;
+			buildPhases = (
+				69E24E1207A5C21F00DDC096 /* Resources */,
+				69E24E1307A5C21F00DDC096 /* Sources */,
+				69E24E1407A5C21F00DDC096 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = OpticalStim;
+			productName = OpticalStim;
+			productReference = 69E24E1607A5C21F00DDC096 /* OpticalStim.plugin */;
+			productType = "com.apple.product-type.bundle";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		29B97313FDCFA39411CA2CEA /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastUpgradeCheck = 0900;
+			};
+			buildConfigurationList = 69B8D0ED088DAADA002FCFD4 /* Build configuration list for PBXProject "OpticalStim" */;
+			compatibilityVersion = "Xcode 2.4";
+			developmentRegion = en;
+			hasScannedForEncodings = 1;
+			knownRegions = (
+				en,
+				English,
+			);
+			mainGroup = 29B97314FDCFA39411CA2CEA /* terstes */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				69E24E1507A5C21F00DDC096 /* OpticalStim */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		69E24E1207A5C21F00DDC096 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				69E24E1B07A5C25A00DDC096 /* OpticalStim.h in Resources */,
+				69E24E1E07A5C25E00DDC096 /* OSStimuli.h in Resources */,
+				69E24E2107A5C27000DDC096 /* OSBehaviorController.h in Resources */,
+				69E24E2307A5C27200DDC096 /* OSEyeXYController.h in Resources */,
+				69E24E2507A5C27300DDC096 /* OSSpikeController.h in Resources */,
+				69E24E2707A5C27400DDC096 /* OSSummaryController.h in Resources */,
+				69E24E2907A5C27700DDC096 /* OSXTController.h in Resources */,
+				69E24E2D07A5C29700DDC096 /* OSStateSystem.h in Resources */,
+				69E24E2F07A5C29900DDC096 /* OSBlockedState.h in Resources */,
+				69E24E3107A5C29B00DDC096 /* OSEndtrialState.h in Resources */,
+				69E24E3307A5C29C00DDC096 /* OSFixonState.h in Resources */,
+				69E24E3507A5C29D00DDC096 /* OSGapState.h in Resources */,
+				69E24E3707A5C29F00DDC096 /* OSIdleState.h in Resources */,
+				69E24E3907A5C2A000DDC096 /* OSIntertrialState.h in Resources */,
+				69E24E3B07A5C2A200DDC096 /* OSIntervalOneState.h in Resources */,
+				69E24E3D07A5C2A400DDC096 /* OSIntervalTwoState.h in Resources */,
+				69E24E3F07A5C2A500DDC096 /* OSPoststimState.h in Resources */,
+				69E24E4107A5C2AA00DDC096 /* OSPrestimState.h in Resources */,
+				69E24E4307A5C2AC00DDC096 /* OSReactState.h in Resources */,
+				69E24E4507A5C2AD00DDC096 /* OSSaccadeState.h in Resources */,
+				69E24E4707A5C2AE00DDC096 /* OSStartState.h in Resources */,
+				69E24E4907A5C2B000DDC096 /* OSStarttrialState.h in Resources */,
+				69E24E4B07A5C2B100DDC096 /* OSStopState.h in Resources */,
+				69E24E4D07A5C2B300DDC096 /* OSTargetsOnState.h in Resources */,
+				69E24E4F07A5C2BB00DDC096 /* OpticalStim_Prefix.h in Resources */,
+				69E24E5007A5C2BC00DDC096 /* OS.h in Resources */,
+				69E24E5207A5C2BD00DDC096 /* UtilityFunctions.h in Resources */,
+				69E24E5407A5C2C300DDC096 /* InfoPlist.strings in Resources */,
+				69E24E5507A5C2C400DDC096 /* OpticalStim.nib in Resources */,
+				69E24E5607A5C2C500DDC096 /* OSBehaviorController.nib in Resources */,
+				69E24E5707A5C2C500DDC096 /* OSEyeXYController.nib in Resources */,
+				69E24E5807A5C2C700DDC096 /* OSSpikeController.nib in Resources */,
+				69E24E5A07A5C2C900DDC096 /* OSSummaryController.nib in Resources */,
+				69E24E5B07A5C2C900DDC096 /* OSXTController.nib in Resources */,
+				69E24E5C07A5C2D100DDC096 /* UserDefaults.plist in Resources */,
+				6937821F07BED26F008E1849 /* 200Hz100msSq.aiff in Resources */,
+				6937822007BED26F008E1849 /* 200Hz200msSq.aiff in Resources */,
+				6937822107BED26F008E1849 /* 200Hz300msSq.aiff in Resources */,
+				6937822207BED26F008E1849 /* 200Hz400msSq.aiff in Resources */,
+				6937822307BED26F008E1849 /* 200Hz500msSq.aiff in Resources */,
+				695982D1080209EB0090B9A6 /* OSFixGraceState.h in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		69E24E1307A5C21F00DDC096 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				69E24E1C07A5C25B00DDC096 /* OpticalStim.m in Sources */,
+				69E24E1F07A5C25F00DDC096 /* OSStimuli.m in Sources */,
+				69E24E2207A5C27100DDC096 /* OSBehaviorController.m in Sources */,
+				69E24E2407A5C27200DDC096 /* OSEyeXYController.m in Sources */,
+				69E24E2807A5C27600DDC096 /* OSSummaryController.m in Sources */,
+				69E24E2A07A5C27800DDC096 /* OSXTController.m in Sources */,
+				69E24E2E07A5C29800DDC096 /* OSStateSystem.m in Sources */,
+				69E24E3007A5C29A00DDC096 /* OSBlockedState.m in Sources */,
+				69E24E3207A5C29B00DDC096 /* OSEndtrialState.m in Sources */,
+				69E24E3407A5C29D00DDC096 /* OSFixonState.m in Sources */,
+				69E24E3607A5C29E00DDC096 /* OSGapState.m in Sources */,
+				69E24E3807A5C2A000DDC096 /* OSIdleState.m in Sources */,
+				69E24E3A07A5C2A100DDC096 /* OSIntertrialState.m in Sources */,
+				69E24E3C07A5C2A300DDC096 /* OSIntervalOneState.m in Sources */,
+				69E24E3E07A5C2A400DDC096 /* OSIntervalTwoState.m in Sources */,
+				69E24E4007A5C2A600DDC096 /* OSPoststimState.m in Sources */,
+				69E24E4207A5C2AB00DDC096 /* OSPrestimState.m in Sources */,
+				69E24E4407A5C2AC00DDC096 /* OSReactState.m in Sources */,
+				69E24E4607A5C2AE00DDC096 /* OSSaccadeState.m in Sources */,
+				69E24E4807A5C2AF00DDC096 /* OSStartState.m in Sources */,
+				69E24E4A07A5C2B000DDC096 /* OSStarttrialState.m in Sources */,
+				69E24E4C07A5C2B200DDC096 /* OSStopState.m in Sources */,
+				69E24E4E07A5C2B400DDC096 /* OSTargetsOnState.m in Sources */,
+				69E24E5107A5C2BD00DDC096 /* main.m in Sources */,
+				69E24E5307A5C2BE00DDC096 /* UtilityFunctions.m in Sources */,
+				695982D2080209EB0090B9A6 /* OSFixGraceState.m in Sources */,
+				69BDCE44098BD2CA00578E91 /* OSSpikeController.m in Sources */,
+				69EF11240E68AD6F00BF48C7 /* LLITC18PulseTrainDevice.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXVariantGroup section */
+		089C165CFE840E0CC02AAC07 /* InfoPlist.strings */ = {
+			isa = PBXVariantGroup;
+			children = (
+				089C165DFE840E0CC02AAC07 /* English */,
+			);
+			name = InfoPlist.strings;
+			sourceTree = "<group>";
+		};
+		29B97318FDCFA39411CA2CEA /* OpticalStim.nib */ = {
+			isa = PBXVariantGroup;
+			children = (
+				29B97319FDCFA39411CA2CEA /* English */,
+			);
+			name = OpticalStim.nib;
+			sourceTree = "<group>";
+		};
+		690B7991047ADABA00A80164 /* OSXTController.nib */ = {
+			isa = PBXVariantGroup;
+			children = (
+				690B7992047ADABA00A80164 /* English */,
+			);
+			name = OSXTController.nib;
+			sourceTree = "<group>";
+		};
+		6937821507BED26E008E1849 /* 200Hz100msSq.aiff */ = {
+			isa = PBXVariantGroup;
+			children = (
+				6937821607BED26E008E1849 /* English */,
+			);
+			name = 200Hz100msSq.aiff;
+			sourceTree = "<group>";
+		};
+		6937821707BED26E008E1849 /* 200Hz200msSq.aiff */ = {
+			isa = PBXVariantGroup;
+			children = (
+				6937821807BED26E008E1849 /* English */,
+			);
+			name = 200Hz200msSq.aiff;
+			sourceTree = "<group>";
+		};
+		6937821907BED26E008E1849 /* 200Hz300msSq.aiff */ = {
+			isa = PBXVariantGroup;
+			children = (
+				6937821A07BED26E008E1849 /* English */,
+			);
+			name = 200Hz300msSq.aiff;
+			sourceTree = "<group>";
+		};
+		6937821B07BED26E008E1849 /* 200Hz400msSq.aiff */ = {
+			isa = PBXVariantGroup;
+			children = (
+				6937821C07BED26E008E1849 /* English */,
+			);
+			name = 200Hz400msSq.aiff;
+			sourceTree = "<group>";
+		};
+		6937821D07BED26E008E1849 /* 200Hz500msSq.aiff */ = {
+			isa = PBXVariantGroup;
+			children = (
+				6937821E07BED26F008E1849 /* English */,
+			);
+			name = 200Hz500msSq.aiff;
+			sourceTree = "<group>";
+		};
+		69B5A7C70471D9E400F95509 /* OSBehaviorController.nib */ = {
+			isa = PBXVariantGroup;
+			children = (
+				69B5A7C80471D9E400F95509 /* English */,
+			);
+			name = OSBehaviorController.nib;
+			sourceTree = "<group>";
+		};
+		69B9AE6F0482FB9F00F95509 /* OSSummaryController.nib */ = {
+			isa = PBXVariantGroup;
+			children = (
+				69B9AE700482FB9F00F95509 /* English */,
+			);
+			name = OSSummaryController.nib;
+			sourceTree = "<group>";
+		};
+		69E96F950472CCC300F95509 /* OSEyeXYController.nib */ = {
+			isa = PBXVariantGroup;
+			children = (
+				69E96F960472CCC300F95509 /* English */,
+			);
+			name = OSEyeXYController.nib;
+			sourceTree = "<group>";
+		};
+		69F13A6304716D0D00F95509 /* OSSpikeController.nib */ = {
+			isa = PBXVariantGroup;
+			children = (
+				69F13A6404716D0D00F95509 /* English */,
+			);
+			name = OSSpikeController.nib;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		69B8D0EA088DAADA002FCFD4 /* Development */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				COPY_PHASE_STRIP = NO;
+				FRAMEWORK_SEARCH_PATHS = (
+					"$(inherited)",
+					/Documents/Lablib/Frameworks/Lablib/build/Development,
+				);
+				FRAMEWORK_SEARCH_PATHS_QUOTED_1 = "\"$(SRCROOT)/../../Frameworks/LablibITC18/build/Development\"";
+				FRAMEWORK_SEARCH_PATHS_QUOTED_2 = "\"$(SRCROOT)/../../Frameworks/Lablib/build/Development\"";
+				FRAMEWORK_SEARCH_PATHS_QUOTED_3 = "\"$(SRCROOT)/../Lablib/Frameworks/Lablib/build/Development\"";
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_ENABLE_FIX_AND_CONTINUE = YES;
+				GCC_GENERATE_DEBUGGING_SYMBOLS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PRECOMPILE_PREFIX_HEADER = YES;
+				GCC_PREFIX_HEADER = OpticalStim_Prefix.h;
+				GCC_TREAT_WARNINGS_AS_ERRORS = YES;
+				GCC_WARN_ABOUT_MISSING_PROTOTYPES = YES;
+				GCC_WARN_CHECK_SWITCH_STATEMENTS = YES;
+				GCC_WARN_TYPECHECK_CALLS_TO_PRINTF = YES;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_LABEL = YES;
+				GCC_WARN_UNUSED_VALUE = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				INFOPLIST_FILE = Info.plist;
+				INSTALL_PATH = "$(USER_LIBRARY_DIR)/Bundles";
+				OTHER_CFLAGS = "";
+				OTHER_LDFLAGS = (
+					"-framework",
+					Foundation,
+					"-framework",
+					AppKit,
+				);
+				OTHER_REZFLAGS = "";
+				PRODUCT_BUNDLE_IDENTIFIER = lablib.OpticalStim;
+				PRODUCT_NAME = OpticalStim;
+				SECTORDER_FLAGS = "";
+				SKIP_INSTALL = NO;
+				UNSTRIPPED_PRODUCT = YES;
+				WARNING_CFLAGS = (
+					"-Wmost",
+					"-Wno-four-char-constants",
+					"-Wno-unknown-pragmas",
+				);
+				WRAPPER_EXTENSION = plugin;
+				ZERO_LINK = NO;
+			};
+			name = Development;
+		};
+		69B8D0EB088DAADA002FCFD4 /* Deployment */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				FRAMEWORK_SEARCH_PATHS = (
+					/Documents/Lablib/Frameworks/Lablib/build,
+					/Documents/Lablib/Frameworks/LablibITC18/build,
+					"$(SRCROOT)/../../Frameworks/Lablib/build/Development",
+					"$(SRCROOT)/../../Frameworks/LablibITC18/build/Development",
+					"$(FRAMEWORK_SEARCH_PATHS_QUOTED_1)",
+					/Documents/Lablib/Frameworks/Lablib/build/Development,
+				);
+				FRAMEWORK_SEARCH_PATHS_QUOTED_1 = "\"$(SRCROOT)/../Lablib/Frameworks/Lablib/build/Development\"";
+				GCC_GENERATE_DEBUGGING_SYMBOLS = NO;
+				GCC_PRECOMPILE_PREFIX_HEADER = YES;
+				GCC_PREFIX_HEADER = OpticalStim_Prefix.h;
+				INFOPLIST_FILE = Info.plist;
+				INSTALL_PATH = "$(USER_LIBRARY_DIR)/Bundles";
+				OTHER_CFLAGS = "";
+				OTHER_LDFLAGS = (
+					"-framework",
+					Foundation,
+					"-framework",
+					AppKit,
+				);
+				OTHER_REZFLAGS = "";
+				PRODUCT_BUNDLE_IDENTIFIER = lablib.OpticalStim;
+				PRODUCT_NAME = OpticalStim;
+				SECTORDER_FLAGS = "";
+				WARNING_CFLAGS = (
+					"-Wmost",
+					"-Wno-four-char-constants",
+					"-Wno-unknown-pragmas",
+				);
+				WRAPPER_EXTENSION = plugin;
+			};
+			name = Deployment;
+		};
+		69B8D0EC088DAADA002FCFD4 /* Default */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				FRAMEWORK_SEARCH_PATHS = (
+					/Documents/Lablib/Frameworks/Lablib/build,
+					/Documents/Lablib/Frameworks/LablibITC18/build,
+					"$(SRCROOT)/../../Frameworks/Lablib/build/Development",
+					"$(SRCROOT)/../../Frameworks/LablibITC18/build/Development",
+					"$(FRAMEWORK_SEARCH_PATHS_QUOTED_1)",
+					/Documents/Lablib/Frameworks/Lablib/build/Development,
+				);
+				FRAMEWORK_SEARCH_PATHS_QUOTED_1 = "\"$(SRCROOT)/../Lablib/Frameworks/Lablib/build/Development\"";
+				GCC_PRECOMPILE_PREFIX_HEADER = YES;
+				GCC_PREFIX_HEADER = OpticalStim_Prefix.h;
+				INFOPLIST_FILE = Info.plist;
+				INSTALL_PATH = "$(USER_LIBRARY_DIR)/Bundles";
+				OTHER_CFLAGS = "";
+				OTHER_LDFLAGS = (
+					"-framework",
+					Foundation,
+					"-framework",
+					AppKit,
+				);
+				OTHER_REZFLAGS = "";
+				PRODUCT_BUNDLE_IDENTIFIER = lablib.OpticalStim;
+				PRODUCT_NAME = OpticalStim;
+				SECTORDER_FLAGS = "";
+				WARNING_CFLAGS = (
+					"-Wmost",
+					"-Wno-four-char-constants",
+					"-Wno-unknown-pragmas",
+				);
+				WRAPPER_EXTENSION = plugin;
+			};
+			name = Default;
+		};
+		69B8D0EE088DAADA002FCFD4 /* Development */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				FRAMEWORK_SEARCH_PATHS = "";
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				OBJROOT = /Users/maunsell/Documents/Development/OpticalStim/build;
+				ONLY_ACTIVE_ARCH = YES;
+			};
+			name = Development;
+		};
+		69B8D0EF088DAADA002FCFD4 /* Deployment */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+			};
+			name = Deployment;
+		};
+		69B8D0F0088DAADA002FCFD4 /* Default */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+			};
+			name = Default;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		69B8D0E9088DAADA002FCFD4 /* Build configuration list for PBXNativeTarget "OpticalStim" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				69B8D0EA088DAADA002FCFD4 /* Development */,
+				69B8D0EB088DAADA002FCFD4 /* Deployment */,
+				69B8D0EC088DAADA002FCFD4 /* Default */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Default;
+		};
+		69B8D0ED088DAADA002FCFD4 /* Build configuration list for PBXProject "OpticalStim" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				69B8D0EE088DAADA002FCFD4 /* Development */,
+				69B8D0EF088DAADA002FCFD4 /* Deployment */,
+				69B8D0F0088DAADA002FCFD4 /* Default */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Default;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 29B97313FDCFA39411CA2CEA /* Project object */;
+}

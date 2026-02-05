@@ -1,0 +1,765 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 46;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		35628D35163204A200D290DA /* CPTooFastState.m in Sources */ = {isa = PBXBuildFile; fileRef = 35628D34163204A100D290DA /* CPTooFastState.m */; };
+		6910CE411596279000E0A375 /* CPUtilities.m in Sources */ = {isa = PBXBuildFile; fileRef = 6910CE401596279000E0A375 /* CPUtilities.m */; };
+		69413FD81121F736001C358C /* CPDigitalOut.m in Sources */ = {isa = PBXBuildFile; fileRef = 69413FD71121F736001C358C /* CPDigitalOut.m */; };
+		6947F7D816A5FCDE003C9811 /* Lablib.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 6947F7D716A5FCDE003C9811 /* Lablib.framework */; };
+		6957295C168BBC7500512631 /* CPPostTest.m in Sources */ = {isa = PBXBuildFile; fileRef = 6957295B168BBC7400512631 /* CPPostTest.m */; };
+		695982D1080209EB0090B9A6 /* CPFixGraceState.h in Resources */ = {isa = PBXBuildFile; fileRef = 695982CF080209EB0090B9A6 /* CPFixGraceState.h */; };
+		695982D2080209EB0090B9A6 /* CPFixGraceState.m in Sources */ = {isa = PBXBuildFile; fileRef = 695982D0080209EB0090B9A6 /* CPFixGraceState.m */; };
+		695C12F709B108880021A27D /* CPPreCueState.m in Sources */ = {isa = PBXBuildFile; fileRef = 695C12F609B108880021A27D /* CPPreCueState.m */; };
+		695C12FC09B108970021A27D /* CPCueState.m in Sources */ = {isa = PBXBuildFile; fileRef = 695C12FB09B108970021A27D /* CPCueState.m */; };
+		69AF5A2415BC61E9006087F9 /* ChangeProbability.xib in Resources */ = {isa = PBXBuildFile; fileRef = 69AF5A2215BC61E9006087F9 /* ChangeProbability.xib */; };
+		69AF5A3115BC62D4006087F9 /* CPBehaviorController.xib in Resources */ = {isa = PBXBuildFile; fileRef = 69AF5A2515BC62D4006087F9 /* CPBehaviorController.xib */; };
+		69AF5A3315BC62D4006087F9 /* CPEyeXYController.xib in Resources */ = {isa = PBXBuildFile; fileRef = 69AF5A2915BC62D4006087F9 /* CPEyeXYController.xib */; };
+		69AF5A3415BC62D4006087F9 /* CPSpikeController.xib in Resources */ = {isa = PBXBuildFile; fileRef = 69AF5A2B15BC62D4006087F9 /* CPSpikeController.xib */; };
+		69AF5A3515BC62D4006087F9 /* CPSummaryController.xib in Resources */ = {isa = PBXBuildFile; fileRef = 69AF5A2D15BC62D4006087F9 /* CPSummaryController.xib */; };
+		69AF5A3615BC62D4006087F9 /* CPXTController.xib in Resources */ = {isa = PBXBuildFile; fileRef = 69AF5A2F15BC62D4006087F9 /* CPXTController.xib */; };
+		69E24E1B07A5C25A00DDC096 /* ChangeProbability.h in Resources */ = {isa = PBXBuildFile; fileRef = 69E247C907A5562500DDC096 /* ChangeProbability.h */; };
+		69E24E1E07A5C25E00DDC096 /* CPStimuli.h in Resources */ = {isa = PBXBuildFile; fileRef = 69EAD86F04352E4F00F95509 /* CPStimuli.h */; };
+		69E24E1F07A5C25F00DDC096 /* CPStimuli.m in Sources */ = {isa = PBXBuildFile; fileRef = 69EAD87004352E4F00F95509 /* CPStimuli.m */; };
+		69E24E2107A5C27000DDC096 /* CPBehaviorController.h in Resources */ = {isa = PBXBuildFile; fileRef = 690B798D047ADA9F00A80164 /* CPBehaviorController.h */; };
+		69E24E2207A5C27100DDC096 /* CPBehaviorController.m in Sources */ = {isa = PBXBuildFile; fileRef = 690B798E047ADA9F00A80164 /* CPBehaviorController.m */; };
+		69E24E2307A5C27200DDC096 /* CPEyeXYController.h in Resources */ = {isa = PBXBuildFile; fileRef = 69E96F8D0472CC5C00F95509 /* CPEyeXYController.h */; };
+		69E24E2407A5C27200DDC096 /* CPEyeXYController.m in Sources */ = {isa = PBXBuildFile; fileRef = 69E96F8E0472CC5C00F95509 /* CPEyeXYController.m */; };
+		69E24E2507A5C27300DDC096 /* CPSpikeController.h in Resources */ = {isa = PBXBuildFile; fileRef = 69F13A5F04716CF400F95509 /* CPSpikeController.h */; };
+		69E24E2707A5C27400DDC096 /* CPSummaryController.h in Resources */ = {isa = PBXBuildFile; fileRef = 69B9AE720482FBDD00F95509 /* CPSummaryController.h */; };
+		69E24E2807A5C27600DDC096 /* CPSummaryController.m in Sources */ = {isa = PBXBuildFile; fileRef = 69B9AE730482FBDD00F95509 /* CPSummaryController.m */; };
+		69E24E2907A5C27700DDC096 /* CPXTController.h in Resources */ = {isa = PBXBuildFile; fileRef = 69B5A7CA0471DBA300F95509 /* CPXTController.h */; };
+		69E24E2A07A5C27800DDC096 /* CPXTController.m in Sources */ = {isa = PBXBuildFile; fileRef = 69B5A7CB0471DBA300F95509 /* CPXTController.m */; };
+		69E24E2D07A5C29700DDC096 /* CPStateSystem.h in Resources */ = {isa = PBXBuildFile; fileRef = 694879F10486AA2000FE06D7 /* CPStateSystem.h */; };
+		69E24E2E07A5C29800DDC096 /* CPStateSystem.m in Sources */ = {isa = PBXBuildFile; fileRef = 694879F20486AA2000FE06D7 /* CPStateSystem.m */; };
+		69E24E2F07A5C29900DDC096 /* CPBlockedState.h in Resources */ = {isa = PBXBuildFile; fileRef = 69E8A0480486D97300FE06D7 /* CPBlockedState.h */; };
+		69E24E3007A5C29A00DDC096 /* CPBlockedState.m in Sources */ = {isa = PBXBuildFile; fileRef = 69E8A0490486D97300FE06D7 /* CPBlockedState.m */; };
+		69E24E3107A5C29B00DDC096 /* CPEndtrialState.h in Resources */ = {isa = PBXBuildFile; fileRef = 69E8A0400486D3B700FE06D7 /* CPEndtrialState.h */; };
+		69E24E3207A5C29B00DDC096 /* CPEndtrialState.m in Sources */ = {isa = PBXBuildFile; fileRef = 69E8A0410486D3B700FE06D7 /* CPEndtrialState.m */; };
+		69E24E3307A5C29C00DDC096 /* CPFixonState.h in Resources */ = {isa = PBXBuildFile; fileRef = 69E8A04C0486DB1300FE06D7 /* CPFixonState.h */; };
+		69E24E3407A5C29D00DDC096 /* CPFixonState.m in Sources */ = {isa = PBXBuildFile; fileRef = 69E8A04D0486DB1300FE06D7 /* CPFixonState.m */; };
+		69E24E3707A5C29F00DDC096 /* CPIdleState.h in Resources */ = {isa = PBXBuildFile; fileRef = 694879FD0486B06A00FE06D7 /* CPIdleState.h */; };
+		69E24E3807A5C2A000DDC096 /* CPIdleState.m in Sources */ = {isa = PBXBuildFile; fileRef = 694879FE0486B06A00FE06D7 /* CPIdleState.m */; };
+		69E24E3907A5C2A000DDC096 /* CPIntertrialState.h in Resources */ = {isa = PBXBuildFile; fileRef = 6983253D0486BE9600FE06D7 /* CPIntertrialState.h */; };
+		69E24E3A07A5C2A100DDC096 /* CPIntertrialState.m in Sources */ = {isa = PBXBuildFile; fileRef = 6983253E0486BE9600FE06D7 /* CPIntertrialState.m */; };
+		69E24E3B07A5C2A200DDC096 /* CPSampleState.h in Resources */ = {isa = PBXBuildFile; fileRef = 69E8A05C0486F0A700FE06D7 /* CPSampleState.h */; };
+		69E24E3C07A5C2A300DDC096 /* CPSampleState.m in Sources */ = {isa = PBXBuildFile; fileRef = 69E8A05D0486F0A700FE06D7 /* CPSampleState.m */; };
+		69E24E4107A5C2AA00DDC096 /* CPPreSampleState.h in Resources */ = {isa = PBXBuildFile; fileRef = 69E8A0580486E0EC00FE06D7 /* CPPreSampleState.h */; };
+		69E24E4207A5C2AB00DDC096 /* CPPreSampleState.m in Sources */ = {isa = PBXBuildFile; fileRef = 69E8A0590486E0EC00FE06D7 /* CPPreSampleState.m */; };
+		69E24E4307A5C2AC00DDC096 /* CPReactState.h in Resources */ = {isa = PBXBuildFile; fileRef = 69E8A0640486F23700FE06D7 /* CPReactState.h */; };
+		69E24E4407A5C2AC00DDC096 /* CPReactState.m in Sources */ = {isa = PBXBuildFile; fileRef = 69E8A0650486F23700FE06D7 /* CPReactState.m */; };
+		69E24E4507A5C2AD00DDC096 /* CPSaccadeState.h in Resources */ = {isa = PBXBuildFile; fileRef = 69F443A305DEE56D000705E2 /* CPSaccadeState.h */; };
+		69E24E4607A5C2AE00DDC096 /* CPSaccadeState.m in Sources */ = {isa = PBXBuildFile; fileRef = 69F443A405DEE56D000705E2 /* CPSaccadeState.m */; };
+		69E24E4907A5C2B000DDC096 /* CPStarttrialState.h in Resources */ = {isa = PBXBuildFile; fileRef = 69E8A0440486D59800FE06D7 /* CPStarttrialState.h */; };
+		69E24E4A07A5C2B000DDC096 /* CPStarttrialState.m in Sources */ = {isa = PBXBuildFile; fileRef = 69E8A0450486D59800FE06D7 /* CPStarttrialState.m */; };
+		69E24E4B07A5C2B100DDC096 /* CPStopState.h in Resources */ = {isa = PBXBuildFile; fileRef = 694879F90486AF9300FE06D7 /* CPStopState.h */; };
+		69E24E4C07A5C2B200DDC096 /* CPStopState.m in Sources */ = {isa = PBXBuildFile; fileRef = 694879FA0486AF9300FE06D7 /* CPStopState.m */; };
+		69E24E4F07A5C2BB00DDC096 /* ChangeProbability_Prefix.h in Resources */ = {isa = PBXBuildFile; fileRef = 69E247A107A5527C00DDC096 /* ChangeProbability_Prefix.h */; };
+		69E24E5007A5C2BC00DDC096 /* CP.h in Resources */ = {isa = PBXBuildFile; fileRef = 69E247A207A5527C00DDC096 /* CP.h */; };
+		69E24E5107A5C2BD00DDC096 /* main.m in Sources */ = {isa = PBXBuildFile; fileRef = 29B97316FDCFA39411CA2CEA /* main.m */; };
+		69E24E5407A5C2C300DDC096 /* InfoPlist.strings in Resources */ = {isa = PBXBuildFile; fileRef = 089C165CFE840E0CC02AAC07 /* InfoPlist.strings */; };
+		69E24E5C07A5C2D100DDC096 /* UserDefaults.plist in Resources */ = {isa = PBXBuildFile; fileRef = 696D8C8A075D683B0057453A /* UserDefaults.plist */; };
+		69E24E5E07A5C2E100DDC096 /* Cocoa.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 1058C7A1FEA54F0111CA2CBB /* Cocoa.framework */; };
+		69E24E6207A5C2E200DDC096 /* OpenGL.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = E7A443DD0132ED6B0ACA2124 /* OpenGL.framework */; };
+		69E24E7407A5C34300DDC096 /* AppKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 29B97324FDCFA39411CA2CEA /* AppKit.framework */; };
+		69E24F0907A5C34400DDC096 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 29B97325FDCFA39411CA2CEA /* Foundation.framework */; };
+		69EE219116A22815006D89B7 /* CPStimuli.xib in Resources */ = {isa = PBXBuildFile; fileRef = 69EE219016A22815006D89B7 /* CPStimuli.xib */; };
+		69EE66B116A7923000E53DEC /* ChangeProbability.m in Sources */ = {isa = PBXBuildFile; fileRef = 69E247CA07A5562500DDC096 /* ChangeProbability.m */; };
+		69FE89F4168392D900230781 /* CPDelayState.m in Sources */ = {isa = PBXBuildFile; fileRef = 69FE89F3168392D900230781 /* CPDelayState.m */; };
+		69FE89F71683932000230781 /* CPTestState.m in Sources */ = {isa = PBXBuildFile; fileRef = 69FE89F61683931F00230781 /* CPTestState.m */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		089C165DFE840E0CC02AAC07 /* English */ = {isa = PBXFileReference; fileEncoding = 10; lastKnownFileType = text.plist.strings; name = English; path = English.lproj/InfoPlist.strings; sourceTree = "<group>"; };
+		1058C7A1FEA54F0111CA2CBB /* Cocoa.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Cocoa.framework; path = /System/Library/Frameworks/Cocoa.framework; sourceTree = "<absolute>"; };
+		29B97316FDCFA39411CA2CEA /* main.m */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.objc; path = main.m; sourceTree = "<group>"; };
+		29B97324FDCFA39411CA2CEA /* AppKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = AppKit.framework; path = /System/Library/Frameworks/AppKit.framework; sourceTree = "<absolute>"; };
+		29B97325FDCFA39411CA2CEA /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = /System/Library/Frameworks/Foundation.framework; sourceTree = "<absolute>"; };
+		35628D33163204A100D290DA /* CPTooFastState.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = CPTooFastState.h; sourceTree = "<group>"; };
+		35628D34163204A100D290DA /* CPTooFastState.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = CPTooFastState.m; sourceTree = "<group>"; };
+		690B798D047ADA9F00A80164 /* CPBehaviorController.h */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.h; path = CPBehaviorController.h; sourceTree = "<group>"; };
+		690B798E047ADA9F00A80164 /* CPBehaviorController.m */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.objc; path = CPBehaviorController.m; sourceTree = "<group>"; };
+		6910CE3F1596279000E0A375 /* CPUtilities.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = CPUtilities.h; sourceTree = "<group>"; };
+		6910CE401596279000E0A375 /* CPUtilities.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = CPUtilities.m; sourceTree = "<group>"; };
+		69413FD61121F736001C358C /* CPDigitalOut.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = CPDigitalOut.h; sourceTree = "<group>"; };
+		69413FD71121F736001C358C /* CPDigitalOut.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = CPDigitalOut.m; sourceTree = "<group>"; };
+		6947F7D716A5FCDE003C9811 /* Lablib.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Lablib.framework; path = ../../../../Documents/Lablib/Frameworks/Lablib/build/Development/Lablib.framework; sourceTree = "<group>"; };
+		694879F10486AA2000FE06D7 /* CPStateSystem.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = CPStateSystem.h; sourceTree = "<group>"; };
+		694879F20486AA2000FE06D7 /* CPStateSystem.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = CPStateSystem.m; sourceTree = "<group>"; };
+		694879F90486AF9300FE06D7 /* CPStopState.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = CPStopState.h; sourceTree = "<group>"; };
+		694879FA0486AF9300FE06D7 /* CPStopState.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = CPStopState.m; sourceTree = "<group>"; };
+		694879FD0486B06A00FE06D7 /* CPIdleState.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = CPIdleState.h; sourceTree = "<group>"; };
+		694879FE0486B06A00FE06D7 /* CPIdleState.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = CPIdleState.m; sourceTree = "<group>"; };
+		6957295A168BBC7400512631 /* CPPostTest.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = CPPostTest.h; sourceTree = "<group>"; };
+		6957295B168BBC7400512631 /* CPPostTest.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = CPPostTest.m; sourceTree = "<group>"; };
+		695982CF080209EB0090B9A6 /* CPFixGraceState.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = CPFixGraceState.h; sourceTree = "<group>"; };
+		695982D0080209EB0090B9A6 /* CPFixGraceState.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = CPFixGraceState.m; sourceTree = "<group>"; };
+		695C12F509B108880021A27D /* CPPreCueState.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = CPPreCueState.h; sourceTree = "<group>"; };
+		695C12F609B108880021A27D /* CPPreCueState.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = CPPreCueState.m; sourceTree = "<group>"; };
+		695C12FA09B108970021A27D /* CPCueState.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = CPCueState.h; sourceTree = "<group>"; };
+		695C12FB09B108970021A27D /* CPCueState.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = CPCueState.m; sourceTree = "<group>"; };
+		6968EA58059DDD1900E33065 /* Notes.txt */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text; path = Notes.txt; sourceTree = "<group>"; };
+		696D8C8A075D683B0057453A /* UserDefaults.plist */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = text.plist.xml; path = UserDefaults.plist; sourceTree = "<group>"; };
+		6983253D0486BE9600FE06D7 /* CPIntertrialState.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = CPIntertrialState.h; sourceTree = "<group>"; };
+		6983253E0486BE9600FE06D7 /* CPIntertrialState.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = CPIntertrialState.m; sourceTree = "<group>"; };
+		69AF5A2315BC61E9006087F9 /* English */ = {isa = PBXFileReference; lastKnownFileType = file.xib; name = English; path = English.lproj/ChangeProbability.xib; sourceTree = "<group>"; };
+		69AF5A2615BC62D4006087F9 /* English */ = {isa = PBXFileReference; lastKnownFileType = file.xib; name = English; path = English.lproj/CPBehaviorController.xib; sourceTree = "<group>"; };
+		69AF5A2A15BC62D4006087F9 /* English */ = {isa = PBXFileReference; lastKnownFileType = file.xib; name = English; path = English.lproj/CPEyeXYController.xib; sourceTree = "<group>"; };
+		69AF5A2C15BC62D4006087F9 /* English */ = {isa = PBXFileReference; lastKnownFileType = file.xib; name = English; path = English.lproj/CPSpikeController.xib; sourceTree = "<group>"; };
+		69AF5A2E15BC62D4006087F9 /* English */ = {isa = PBXFileReference; lastKnownFileType = file.xib; name = English; path = English.lproj/CPSummaryController.xib; sourceTree = "<group>"; };
+		69AF5A3015BC62D4006087F9 /* English */ = {isa = PBXFileReference; lastKnownFileType = file.xib; name = English; path = English.lproj/CPXTController.xib; sourceTree = "<group>"; };
+		69B5A7CA0471DBA300F95509 /* CPXTController.h */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.h; path = CPXTController.h; sourceTree = "<group>"; };
+		69B5A7CB0471DBA300F95509 /* CPXTController.m */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.objc; path = CPXTController.m; sourceTree = "<group>"; };
+		69B9AE720482FBDD00F95509 /* CPSummaryController.h */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.h; path = CPSummaryController.h; sourceTree = "<group>"; };
+		69B9AE730482FBDD00F95509 /* CPSummaryController.m */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.objc; path = CPSummaryController.m; sourceTree = "<group>"; };
+		69E247A107A5527C00DDC096 /* ChangeProbability_Prefix.h */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.h; path = ChangeProbability_Prefix.h; sourceTree = "<group>"; };
+		69E247A207A5527C00DDC096 /* CP.h */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.h; path = CP.h; sourceTree = "<group>"; };
+		69E247A907A5529700DDC096 /* Info.plist */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		69E247C907A5562500DDC096 /* ChangeProbability.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ChangeProbability.h; sourceTree = "<group>"; };
+		69E247CA07A5562500DDC096 /* ChangeProbability.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; lineEnding = 0; path = ChangeProbability.m; sourceTree = "<group>"; xcLanguageSpecificationIdentifier = xcode.lang.objc; };
+		69E24E1607A5C21F00DDC096 /* ChangeProbability.plugin */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = ChangeProbability.plugin; sourceTree = BUILT_PRODUCTS_DIR; };
+		69E8A0400486D3B700FE06D7 /* CPEndtrialState.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = CPEndtrialState.h; sourceTree = "<group>"; };
+		69E8A0410486D3B700FE06D7 /* CPEndtrialState.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = CPEndtrialState.m; sourceTree = "<group>"; };
+		69E8A0440486D59800FE06D7 /* CPStarttrialState.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = CPStarttrialState.h; sourceTree = "<group>"; };
+		69E8A0450486D59800FE06D7 /* CPStarttrialState.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = CPStarttrialState.m; sourceTree = "<group>"; };
+		69E8A0480486D97300FE06D7 /* CPBlockedState.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = CPBlockedState.h; sourceTree = "<group>"; };
+		69E8A0490486D97300FE06D7 /* CPBlockedState.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = CPBlockedState.m; sourceTree = "<group>"; };
+		69E8A04C0486DB1300FE06D7 /* CPFixonState.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = CPFixonState.h; sourceTree = "<group>"; };
+		69E8A04D0486DB1300FE06D7 /* CPFixonState.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = CPFixonState.m; sourceTree = "<group>"; };
+		69E8A0580486E0EC00FE06D7 /* CPPreSampleState.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = CPPreSampleState.h; sourceTree = "<group>"; };
+		69E8A0590486E0EC00FE06D7 /* CPPreSampleState.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = CPPreSampleState.m; sourceTree = "<group>"; };
+		69E8A05C0486F0A700FE06D7 /* CPSampleState.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = CPSampleState.h; sourceTree = "<group>"; };
+		69E8A05D0486F0A700FE06D7 /* CPSampleState.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = CPSampleState.m; sourceTree = "<group>"; };
+		69E8A0640486F23700FE06D7 /* CPReactState.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = CPReactState.h; sourceTree = "<group>"; };
+		69E8A0650486F23700FE06D7 /* CPReactState.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = CPReactState.m; sourceTree = "<group>"; };
+		69E96F8D0472CC5C00F95509 /* CPEyeXYController.h */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.h; path = CPEyeXYController.h; sourceTree = "<group>"; };
+		69E96F8E0472CC5C00F95509 /* CPEyeXYController.m */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.objc; path = CPEyeXYController.m; sourceTree = "<group>"; };
+		69EAD86F04352E4F00F95509 /* CPStimuli.h */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.h; path = CPStimuli.h; sourceTree = "<group>"; };
+		69EAD87004352E4F00F95509 /* CPStimuli.m */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.objc; path = CPStimuli.m; sourceTree = "<group>"; };
+		69EE219016A22815006D89B7 /* CPStimuli.xib */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.xib; path = CPStimuli.xib; sourceTree = "<group>"; };
+		69F13A5F04716CF400F95509 /* CPSpikeController.h */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.h; lineEnding = 0; path = CPSpikeController.h; sourceTree = "<group>"; xcLanguageSpecificationIdentifier = xcode.lang.objcpp; };
+		69F13A6004716CF400F95509 /* CPSpikeController.m */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.objc; lineEnding = 0; path = CPSpikeController.m; sourceTree = "<group>"; xcLanguageSpecificationIdentifier = xcode.lang.objc; };
+		69F443A305DEE56D000705E2 /* CPSaccadeState.h */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.h; path = CPSaccadeState.h; sourceTree = "<group>"; };
+		69F443A405DEE56D000705E2 /* CPSaccadeState.m */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.objc; path = CPSaccadeState.m; sourceTree = "<group>"; };
+		69FE89F2168392D900230781 /* CPDelayState.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = CPDelayState.h; sourceTree = "<group>"; };
+		69FE89F3168392D900230781 /* CPDelayState.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = CPDelayState.m; sourceTree = "<group>"; };
+		69FE89F51683931F00230781 /* CPTestState.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = CPTestState.h; sourceTree = "<group>"; };
+		69FE89F61683931F00230781 /* CPTestState.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = CPTestState.m; sourceTree = "<group>"; };
+		E7A443DD0132ED6B0ACA2124 /* OpenGL.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = OpenGL.framework; path = /System/Library/Frameworks/OpenGL.framework; sourceTree = "<absolute>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		69E24E1407A5C21F00DDC096 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				69E24E5E07A5C2E100DDC096 /* Cocoa.framework in Frameworks */,
+				69E24E6207A5C2E200DDC096 /* OpenGL.framework in Frameworks */,
+				69E24E7407A5C34300DDC096 /* AppKit.framework in Frameworks */,
+				69E24F0907A5C34400DDC096 /* Foundation.framework in Frameworks */,
+				6947F7D816A5FCDE003C9811 /* Lablib.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		080E96DDFE201D6D7F000001 /* Classes */ = {
+			isa = PBXGroup;
+			children = (
+				696D3833059E19DE0018E5D5 /* Controllers */,
+				694879ED0486A83B00FE06D7 /* On-line Display */,
+				694879EE0486A85E00FE06D7 /* State System */,
+			);
+			name = Classes;
+			sourceTree = "<group>";
+		};
+		1058C7A0FEA54F0111CA2CBB /* Linked Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				1058C7A1FEA54F0111CA2CBB /* Cocoa.framework */,
+			);
+			name = "Linked Frameworks";
+			sourceTree = "<group>";
+		};
+		1058C7A2FEA54F0111CA2CBB /* Other Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				6947F7D716A5FCDE003C9811 /* Lablib.framework */,
+				29B97324FDCFA39411CA2CEA /* AppKit.framework */,
+				29B97325FDCFA39411CA2CEA /* Foundation.framework */,
+				E7A443DD0132ED6B0ACA2124 /* OpenGL.framework */,
+			);
+			name = "Other Frameworks";
+			sourceTree = "<group>";
+		};
+		19C28FACFE9D520D11CA2CBB /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				69E24E1607A5C21F00DDC096 /* ChangeProbability.plugin */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		29B97314FDCFA39411CA2CEA /* terstes */ = {
+			isa = PBXGroup;
+			children = (
+				6968EA58059DDD1900E33065 /* Notes.txt */,
+				080E96DDFE201D6D7F000001 /* Classes */,
+				29B97315FDCFA39411CA2CEA /* Other Sources */,
+				29B97317FDCFA39411CA2CEA /* Resources */,
+				69C1CC640827E43C00A71FDE /* Plists */,
+				29B97323FDCFA39411CA2CEA /* Frameworks */,
+				19C28FACFE9D520D11CA2CBB /* Products */,
+			);
+			name = terstes;
+			sourceTree = "<group>";
+		};
+		29B97315FDCFA39411CA2CEA /* Other Sources */ = {
+			isa = PBXGroup;
+			children = (
+				69E247A107A5527C00DDC096 /* ChangeProbability_Prefix.h */,
+				69E247A207A5527C00DDC096 /* CP.h */,
+				29B97316FDCFA39411CA2CEA /* main.m */,
+				6910CE3F1596279000E0A375 /* CPUtilities.h */,
+				6910CE401596279000E0A375 /* CPUtilities.m */,
+			);
+			name = "Other Sources";
+			sourceTree = "<group>";
+		};
+		29B97317FDCFA39411CA2CEA /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				089C165CFE840E0CC02AAC07 /* InfoPlist.strings */,
+				69AF5A2215BC61E9006087F9 /* ChangeProbability.xib */,
+				69AF5A2515BC62D4006087F9 /* CPBehaviorController.xib */,
+				69AF5A2915BC62D4006087F9 /* CPEyeXYController.xib */,
+				69AF5A2B15BC62D4006087F9 /* CPSpikeController.xib */,
+				69EE219016A22815006D89B7 /* CPStimuli.xib */,
+				69AF5A2D15BC62D4006087F9 /* CPSummaryController.xib */,
+				69AF5A2F15BC62D4006087F9 /* CPXTController.xib */,
+			);
+			name = Resources;
+			sourceTree = "<group>";
+		};
+		29B97323FDCFA39411CA2CEA /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				1058C7A0FEA54F0111CA2CBB /* Linked Frameworks */,
+				1058C7A2FEA54F0111CA2CBB /* Other Frameworks */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		694879ED0486A83B00FE06D7 /* On-line Display */ = {
+			isa = PBXGroup;
+			children = (
+				690B798D047ADA9F00A80164 /* CPBehaviorController.h */,
+				690B798E047ADA9F00A80164 /* CPBehaviorController.m */,
+				69E96F8D0472CC5C00F95509 /* CPEyeXYController.h */,
+				69E96F8E0472CC5C00F95509 /* CPEyeXYController.m */,
+				69F13A5F04716CF400F95509 /* CPSpikeController.h */,
+				69F13A6004716CF400F95509 /* CPSpikeController.m */,
+				69B9AE720482FBDD00F95509 /* CPSummaryController.h */,
+				69B9AE730482FBDD00F95509 /* CPSummaryController.m */,
+				69B5A7CA0471DBA300F95509 /* CPXTController.h */,
+				69B5A7CB0471DBA300F95509 /* CPXTController.m */,
+			);
+			name = "On-line Display";
+			sourceTree = "<group>";
+		};
+		694879EE0486A85E00FE06D7 /* State System */ = {
+			isa = PBXGroup;
+			children = (
+				694879F10486AA2000FE06D7 /* CPStateSystem.h */,
+				694879F20486AA2000FE06D7 /* CPStateSystem.m */,
+				69E8A0480486D97300FE06D7 /* CPBlockedState.h */,
+				69E8A0490486D97300FE06D7 /* CPBlockedState.m */,
+				695C12FA09B108970021A27D /* CPCueState.h */,
+				695C12FB09B108970021A27D /* CPCueState.m */,
+				69FE89F2168392D900230781 /* CPDelayState.h */,
+				69FE89F3168392D900230781 /* CPDelayState.m */,
+				69E8A0400486D3B700FE06D7 /* CPEndtrialState.h */,
+				69E8A0410486D3B700FE06D7 /* CPEndtrialState.m */,
+				695982CF080209EB0090B9A6 /* CPFixGraceState.h */,
+				695982D0080209EB0090B9A6 /* CPFixGraceState.m */,
+				69E8A04C0486DB1300FE06D7 /* CPFixonState.h */,
+				69E8A04D0486DB1300FE06D7 /* CPFixonState.m */,
+				694879FD0486B06A00FE06D7 /* CPIdleState.h */,
+				694879FE0486B06A00FE06D7 /* CPIdleState.m */,
+				6983253D0486BE9600FE06D7 /* CPIntertrialState.h */,
+				6983253E0486BE9600FE06D7 /* CPIntertrialState.m */,
+				6957295A168BBC7400512631 /* CPPostTest.h */,
+				6957295B168BBC7400512631 /* CPPostTest.m */,
+				695C12F509B108880021A27D /* CPPreCueState.h */,
+				695C12F609B108880021A27D /* CPPreCueState.m */,
+				69E8A0580486E0EC00FE06D7 /* CPPreSampleState.h */,
+				69E8A0590486E0EC00FE06D7 /* CPPreSampleState.m */,
+				69E8A0640486F23700FE06D7 /* CPReactState.h */,
+				69E8A0650486F23700FE06D7 /* CPReactState.m */,
+				69F443A305DEE56D000705E2 /* CPSaccadeState.h */,
+				69F443A405DEE56D000705E2 /* CPSaccadeState.m */,
+				69E8A05C0486F0A700FE06D7 /* CPSampleState.h */,
+				69E8A05D0486F0A700FE06D7 /* CPSampleState.m */,
+				69E8A0440486D59800FE06D7 /* CPStarttrialState.h */,
+				69E8A0450486D59800FE06D7 /* CPStarttrialState.m */,
+				694879F90486AF9300FE06D7 /* CPStopState.h */,
+				694879FA0486AF9300FE06D7 /* CPStopState.m */,
+				69FE89F51683931F00230781 /* CPTestState.h */,
+				69FE89F61683931F00230781 /* CPTestState.m */,
+				35628D33163204A100D290DA /* CPTooFastState.h */,
+				35628D34163204A100D290DA /* CPTooFastState.m */,
+			);
+			name = "State System";
+			sourceTree = "<group>";
+		};
+		696D3833059E19DE0018E5D5 /* Controllers */ = {
+			isa = PBXGroup;
+			children = (
+				69E247C907A5562500DDC096 /* ChangeProbability.h */,
+				69E247CA07A5562500DDC096 /* ChangeProbability.m */,
+				69EAD86F04352E4F00F95509 /* CPStimuli.h */,
+				69EAD87004352E4F00F95509 /* CPStimuli.m */,
+				69413FD61121F736001C358C /* CPDigitalOut.h */,
+				69413FD71121F736001C358C /* CPDigitalOut.m */,
+			);
+			name = Controllers;
+			sourceTree = "<group>";
+		};
+		69C1CC640827E43C00A71FDE /* Plists */ = {
+			isa = PBXGroup;
+			children = (
+				696D8C8A075D683B0057453A /* UserDefaults.plist */,
+				69E247A907A5529700DDC096 /* Info.plist */,
+			);
+			name = Plists;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		69E24E1507A5C21F00DDC096 /* ChangeProbability */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 69B8D0E9088DAADA002FCFD4 /* Build configuration list for PBXNativeTarget "ChangeProbability" */;
+			buildPhases = (
+				69E24E1207A5C21F00DDC096 /* Resources */,
+				69E24E1307A5C21F00DDC096 /* Sources */,
+				69E24E1407A5C21F00DDC096 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = ChangeProbability;
+			productName = ChangeProbability;
+			productReference = 69E24E1607A5C21F00DDC096 /* ChangeProbability.plugin */;
+			productType = "com.apple.product-type.bundle";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		29B97313FDCFA39411CA2CEA /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastUpgradeCheck = 0640;
+			};
+			buildConfigurationList = 69B8D0ED088DAADA002FCFD4 /* Build configuration list for PBXProject "ChangeProbability" */;
+			compatibilityVersion = "Xcode 3.2";
+			developmentRegion = English;
+			hasScannedForEncodings = 1;
+			knownRegions = (
+				en,
+				English,
+			);
+			mainGroup = 29B97314FDCFA39411CA2CEA /* terstes */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				69E24E1507A5C21F00DDC096 /* ChangeProbability */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		69E24E1207A5C21F00DDC096 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				69E24E1B07A5C25A00DDC096 /* ChangeProbability.h in Resources */,
+				69E24E1E07A5C25E00DDC096 /* CPStimuli.h in Resources */,
+				69E24E2107A5C27000DDC096 /* CPBehaviorController.h in Resources */,
+				69E24E2307A5C27200DDC096 /* CPEyeXYController.h in Resources */,
+				69E24E2507A5C27300DDC096 /* CPSpikeController.h in Resources */,
+				69E24E2707A5C27400DDC096 /* CPSummaryController.h in Resources */,
+				69E24E2907A5C27700DDC096 /* CPXTController.h in Resources */,
+				69E24E2D07A5C29700DDC096 /* CPStateSystem.h in Resources */,
+				69E24E2F07A5C29900DDC096 /* CPBlockedState.h in Resources */,
+				69E24E3107A5C29B00DDC096 /* CPEndtrialState.h in Resources */,
+				69E24E3307A5C29C00DDC096 /* CPFixonState.h in Resources */,
+				69E24E3707A5C29F00DDC096 /* CPIdleState.h in Resources */,
+				69E24E3907A5C2A000DDC096 /* CPIntertrialState.h in Resources */,
+				69E24E3B07A5C2A200DDC096 /* CPSampleState.h in Resources */,
+				69E24E4107A5C2AA00DDC096 /* CPPreSampleState.h in Resources */,
+				69E24E4307A5C2AC00DDC096 /* CPReactState.h in Resources */,
+				69E24E4507A5C2AD00DDC096 /* CPSaccadeState.h in Resources */,
+				69E24E4907A5C2B000DDC096 /* CPStarttrialState.h in Resources */,
+				69E24E4B07A5C2B100DDC096 /* CPStopState.h in Resources */,
+				69E24E4F07A5C2BB00DDC096 /* ChangeProbability_Prefix.h in Resources */,
+				69E24E5007A5C2BC00DDC096 /* CP.h in Resources */,
+				69E24E5407A5C2C300DDC096 /* InfoPlist.strings in Resources */,
+				69E24E5C07A5C2D100DDC096 /* UserDefaults.plist in Resources */,
+				695982D1080209EB0090B9A6 /* CPFixGraceState.h in Resources */,
+				69AF5A2415BC61E9006087F9 /* ChangeProbability.xib in Resources */,
+				69AF5A3115BC62D4006087F9 /* CPBehaviorController.xib in Resources */,
+				69AF5A3315BC62D4006087F9 /* CPEyeXYController.xib in Resources */,
+				69AF5A3415BC62D4006087F9 /* CPSpikeController.xib in Resources */,
+				69AF5A3515BC62D4006087F9 /* CPSummaryController.xib in Resources */,
+				69AF5A3615BC62D4006087F9 /* CPXTController.xib in Resources */,
+				69EE219116A22815006D89B7 /* CPStimuli.xib in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		69E24E1307A5C21F00DDC096 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				69E24E1F07A5C25F00DDC096 /* CPStimuli.m in Sources */,
+				69E24E2207A5C27100DDC096 /* CPBehaviorController.m in Sources */,
+				69E24E2407A5C27200DDC096 /* CPEyeXYController.m in Sources */,
+				69E24E2807A5C27600DDC096 /* CPSummaryController.m in Sources */,
+				69E24E2A07A5C27800DDC096 /* CPXTController.m in Sources */,
+				69E24E2E07A5C29800DDC096 /* CPStateSystem.m in Sources */,
+				69E24E3007A5C29A00DDC096 /* CPBlockedState.m in Sources */,
+				69E24E3207A5C29B00DDC096 /* CPEndtrialState.m in Sources */,
+				69E24E3407A5C29D00DDC096 /* CPFixonState.m in Sources */,
+				69E24E3807A5C2A000DDC096 /* CPIdleState.m in Sources */,
+				69E24E3A07A5C2A100DDC096 /* CPIntertrialState.m in Sources */,
+				69E24E3C07A5C2A300DDC096 /* CPSampleState.m in Sources */,
+				69E24E4207A5C2AB00DDC096 /* CPPreSampleState.m in Sources */,
+				69E24E4407A5C2AC00DDC096 /* CPReactState.m in Sources */,
+				69E24E4607A5C2AE00DDC096 /* CPSaccadeState.m in Sources */,
+				69E24E4A07A5C2B000DDC096 /* CPStarttrialState.m in Sources */,
+				69E24E4C07A5C2B200DDC096 /* CPStopState.m in Sources */,
+				69E24E5107A5C2BD00DDC096 /* main.m in Sources */,
+				695982D2080209EB0090B9A6 /* CPFixGraceState.m in Sources */,
+				695C12F709B108880021A27D /* CPPreCueState.m in Sources */,
+				695C12FC09B108970021A27D /* CPCueState.m in Sources */,
+				69413FD81121F736001C358C /* CPDigitalOut.m in Sources */,
+				6910CE411596279000E0A375 /* CPUtilities.m in Sources */,
+				35628D35163204A200D290DA /* CPTooFastState.m in Sources */,
+				69FE89F4168392D900230781 /* CPDelayState.m in Sources */,
+				69FE89F71683932000230781 /* CPTestState.m in Sources */,
+				6957295C168BBC7500512631 /* CPPostTest.m in Sources */,
+				69EE66B116A7923000E53DEC /* ChangeProbability.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXVariantGroup section */
+		089C165CFE840E0CC02AAC07 /* InfoPlist.strings */ = {
+			isa = PBXVariantGroup;
+			children = (
+				089C165DFE840E0CC02AAC07 /* English */,
+			);
+			name = InfoPlist.strings;
+			sourceTree = "<group>";
+		};
+		69AF5A2215BC61E9006087F9 /* ChangeProbability.xib */ = {
+			isa = PBXVariantGroup;
+			children = (
+				69AF5A2315BC61E9006087F9 /* English */,
+			);
+			name = ChangeProbability.xib;
+			sourceTree = "<group>";
+		};
+		69AF5A2515BC62D4006087F9 /* CPBehaviorController.xib */ = {
+			isa = PBXVariantGroup;
+			children = (
+				69AF5A2615BC62D4006087F9 /* English */,
+			);
+			name = CPBehaviorController.xib;
+			sourceTree = "<group>";
+		};
+		69AF5A2915BC62D4006087F9 /* CPEyeXYController.xib */ = {
+			isa = PBXVariantGroup;
+			children = (
+				69AF5A2A15BC62D4006087F9 /* English */,
+			);
+			name = CPEyeXYController.xib;
+			sourceTree = "<group>";
+		};
+		69AF5A2B15BC62D4006087F9 /* CPSpikeController.xib */ = {
+			isa = PBXVariantGroup;
+			children = (
+				69AF5A2C15BC62D4006087F9 /* English */,
+			);
+			name = CPSpikeController.xib;
+			sourceTree = "<group>";
+		};
+		69AF5A2D15BC62D4006087F9 /* CPSummaryController.xib */ = {
+			isa = PBXVariantGroup;
+			children = (
+				69AF5A2E15BC62D4006087F9 /* English */,
+			);
+			name = CPSummaryController.xib;
+			sourceTree = "<group>";
+		};
+		69AF5A2F15BC62D4006087F9 /* CPXTController.xib */ = {
+			isa = PBXVariantGroup;
+			children = (
+				69AF5A3015BC62D4006087F9 /* English */,
+			);
+			name = CPXTController.xib;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		69B8D0EA088DAADA002FCFD4 /* Development */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				COMBINE_HIDPI_IMAGES = YES;
+				CONFIGURATION_TEMP_DIR = "$(PROJECT_DIR)/$(BUILD_DIR)";
+				COPY_PHASE_STRIP = NO;
+				FRAMEWORK_SEARCH_PATHS = (
+					/Documents/Lablib/Frameworks/Lablib/build/Development,
+					/Documents/Lablib/Frameworks/Lablib/build/Development,
+				);
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_GENERATE_DEBUGGING_SYMBOLS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PRECOMPILE_PREFIX_HEADER = YES;
+				GCC_PREFIX_HEADER = ChangeProbability_Prefix.h;
+				GCC_TREAT_WARNINGS_AS_ERRORS = YES;
+				GCC_VERSION = com.apple.compilers.llvm.clang.1_0;
+				GCC_WARN_ABOUT_MISSING_PROTOTYPES = YES;
+				GCC_WARN_CHECK_SWITCH_STATEMENTS = YES;
+				GCC_WARN_TYPECHECK_CALLS_TO_PRINTF = YES;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_LABEL = YES;
+				GCC_WARN_UNUSED_VALUE = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				INFOPLIST_FILE = Info.plist;
+				INSTALL_PATH = "";
+				MACOSX_DEPLOYMENT_TARGET = 10.10;
+				OBJROOT = "/Users/Shared/Lablib-Plugins/ChangeProbability";
+				OTHER_CFLAGS = "";
+				OTHER_LDFLAGS = (
+					"-framework",
+					Foundation,
+					"-framework",
+					AppKit,
+				);
+				PRODUCT_NAME = ChangeProbability;
+				SECTORDER_FLAGS = "";
+				SKIP_INSTALL = NO;
+				UNSTRIPPED_PRODUCT = YES;
+				WARNING_CFLAGS = (
+					"-Wmost",
+					"-Wno-four-char-constants",
+					"-Wno-unknown-pragmas",
+				);
+				WRAPPER_EXTENSION = plugin;
+				ZERO_LINK = NO;
+			};
+			name = Development;
+		};
+		69B8D0EB088DAADA002FCFD4 /* Deployment */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				COMBINE_HIDPI_IMAGES = YES;
+				CONFIGURATION_TEMP_DIR = "$(PROJECT_DIR)/$(BUILD_DIR)";
+				FRAMEWORK_SEARCH_PATHS = (
+					/Documents/Lablib/Frameworks/Lablib/build/Development,
+					/Documents/Lablib/Frameworks/Lablib/build/Development,
+				);
+				GCC_GENERATE_DEBUGGING_SYMBOLS = NO;
+				GCC_PRECOMPILE_PREFIX_HEADER = YES;
+				GCC_PREFIX_HEADER = ChangeProbability_Prefix.h;
+				GCC_VERSION = com.apple.compilers.llvm.clang.1_0;
+				INFOPLIST_FILE = Info.plist;
+				INSTALL_PATH = "";
+				MACOSX_DEPLOYMENT_TARGET = 10.10;
+				OBJROOT = "/Users/Shared/Lablib-Plugins/ChangeProbability";
+				OTHER_CFLAGS = "";
+				OTHER_LDFLAGS = (
+					"-framework",
+					Foundation,
+					"-framework",
+					AppKit,
+				);
+				PRODUCT_NAME = ChangeProbability;
+				SECTORDER_FLAGS = "";
+				SKIP_INSTALL = NO;
+				WARNING_CFLAGS = (
+					"-Wmost",
+					"-Wno-four-char-constants",
+					"-Wno-unknown-pragmas",
+				);
+				WRAPPER_EXTENSION = plugin;
+			};
+			name = Deployment;
+		};
+		69B8D0EC088DAADA002FCFD4 /* Default */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				COMBINE_HIDPI_IMAGES = YES;
+				CONFIGURATION_TEMP_DIR = "$(PROJECT_DIR)/$(BUILD_DIR)";
+				FRAMEWORK_SEARCH_PATHS = (
+					/Documents/Lablib/Frameworks/Lablib/build/Development,
+					/Documents/Lablib/Frameworks/Lablib/build/Development,
+				);
+				GCC_PRECOMPILE_PREFIX_HEADER = YES;
+				GCC_PREFIX_HEADER = ChangeProbability_Prefix.h;
+				GCC_VERSION = com.apple.compilers.llvm.clang.1_0;
+				INFOPLIST_FILE = Info.plist;
+				INSTALL_PATH = "";
+				MACOSX_DEPLOYMENT_TARGET = 10.10;
+				OBJROOT = "/Users/Shared/Lablib-Plugins/ChangeProbability";
+				OTHER_CFLAGS = "";
+				OTHER_LDFLAGS = (
+					"-framework",
+					Foundation,
+					"-framework",
+					AppKit,
+				);
+				PRODUCT_NAME = ChangeProbability;
+				SECTORDER_FLAGS = "";
+				SKIP_INSTALL = NO;
+				WARNING_CFLAGS = (
+					"-Wmost",
+					"-Wno-four-char-constants",
+					"-Wno-unknown-pragmas",
+				);
+				WRAPPER_EXTENSION = plugin;
+			};
+			name = Default;
+		};
+		69B8D0EE088DAADA002FCFD4 /* Development */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_WARN_IMPLICIT_SIGN_CONVERSION = NO;
+				CLANG_WARN_SUSPICIOUS_IMPLICIT_CONVERSION = NO;
+				CONFIGURATION_BUILD_DIR = "/Library/Application Support/Knot/Plugins/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)";
+				CONFIGURATION_TEMP_DIR = "$(PROJECT_DIR)/$(BUILD_DIR)";
+				FRAMEWORK_SEARCH_PATHS = "";
+				GCC_TREAT_IMPLICIT_FUNCTION_DECLARATIONS_AS_ERRORS = YES;
+				GCC_TREAT_INCOMPATIBLE_POINTER_TYPE_WARNINGS_AS_ERRORS = YES;
+				GCC_TREAT_WARNINGS_AS_ERRORS = YES;
+				GCC_WARN_ABOUT_MISSING_FIELD_INITIALIZERS = NO;
+				GCC_WARN_ABOUT_MISSING_PROTOTYPES = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES;
+				GCC_WARN_INHIBIT_ALL_WARNINGS = NO;
+				GCC_WARN_INITIALIZER_NOT_FULLY_BRACKETED = YES;
+				GCC_WARN_SHADOW = NO;
+				GCC_WARN_UNDECLARED_SELECTOR = NO;
+				GCC_WARN_UNKNOWN_PRAGMAS = YES;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_LABEL = YES;
+				GCC_WARN_UNUSED_PARAMETER = NO;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 10.10;
+				OBJROOT = "$(PROJECT_DIR)/$(BUILD_DIR)";
+				PRECOMPS_INCLUDE_HEADERS_FROM_BUILT_PRODUCTS_DIR = YES;
+				SDKROOT = macosx;
+				SYMROOT = "$(PROJECT_DIR)/$(BUILD_DIR)";
+			};
+			name = Development;
+		};
+		69B8D0EF088DAADA002FCFD4 /* Deployment */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_WARN_IMPLICIT_SIGN_CONVERSION = NO;
+				CLANG_WARN_SUSPICIOUS_IMPLICIT_CONVERSION = NO;
+				CONFIGURATION_BUILD_DIR = "/Library/Application Support/Knot/Plugins/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)";
+				CONFIGURATION_TEMP_DIR = "$(PROJECT_DIR)/$(BUILD_DIR)";
+				FRAMEWORK_SEARCH_PATHS = "";
+				GCC_TREAT_IMPLICIT_FUNCTION_DECLARATIONS_AS_ERRORS = YES;
+				GCC_TREAT_INCOMPATIBLE_POINTER_TYPE_WARNINGS_AS_ERRORS = YES;
+				GCC_TREAT_WARNINGS_AS_ERRORS = YES;
+				GCC_WARN_ABOUT_MISSING_FIELD_INITIALIZERS = NO;
+				GCC_WARN_ABOUT_MISSING_PROTOTYPES = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES;
+				GCC_WARN_INHIBIT_ALL_WARNINGS = NO;
+				GCC_WARN_INITIALIZER_NOT_FULLY_BRACKETED = YES;
+				GCC_WARN_SHADOW = NO;
+				GCC_WARN_UNDECLARED_SELECTOR = NO;
+				GCC_WARN_UNKNOWN_PRAGMAS = YES;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_LABEL = YES;
+				GCC_WARN_UNUSED_PARAMETER = NO;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 10.10;
+				OBJROOT = "$(PROJECT_DIR)/$(BUILD_DIR)";
+				PRECOMPS_INCLUDE_HEADERS_FROM_BUILT_PRODUCTS_DIR = YES;
+				SDKROOT = macosx;
+				SYMROOT = "$(PROJECT_DIR)/$(BUILD_DIR)";
+			};
+			name = Deployment;
+		};
+		69B8D0F0088DAADA002FCFD4 /* Default */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_WARN_IMPLICIT_SIGN_CONVERSION = NO;
+				CLANG_WARN_SUSPICIOUS_IMPLICIT_CONVERSION = NO;
+				CONFIGURATION_BUILD_DIR = "/Library/Application Support/Knot/Plugins/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)";
+				CONFIGURATION_TEMP_DIR = "$(PROJECT_DIR)/$(BUILD_DIR)";
+				FRAMEWORK_SEARCH_PATHS = "";
+				GCC_TREAT_IMPLICIT_FUNCTION_DECLARATIONS_AS_ERRORS = YES;
+				GCC_TREAT_INCOMPATIBLE_POINTER_TYPE_WARNINGS_AS_ERRORS = YES;
+				GCC_TREAT_WARNINGS_AS_ERRORS = YES;
+				GCC_WARN_ABOUT_MISSING_FIELD_INITIALIZERS = NO;
+				GCC_WARN_ABOUT_MISSING_PROTOTYPES = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES;
+				GCC_WARN_INHIBIT_ALL_WARNINGS = NO;
+				GCC_WARN_INITIALIZER_NOT_FULLY_BRACKETED = YES;
+				GCC_WARN_SHADOW = NO;
+				GCC_WARN_UNDECLARED_SELECTOR = NO;
+				GCC_WARN_UNKNOWN_PRAGMAS = YES;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_LABEL = YES;
+				GCC_WARN_UNUSED_PARAMETER = NO;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 10.10;
+				OBJROOT = "$(PROJECT_DIR)/$(BUILD_DIR)";
+				PRECOMPS_INCLUDE_HEADERS_FROM_BUILT_PRODUCTS_DIR = YES;
+				SDKROOT = macosx;
+				SYMROOT = "$(PROJECT_DIR)/$(BUILD_DIR)";
+			};
+			name = Default;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		69B8D0E9088DAADA002FCFD4 /* Build configuration list for PBXNativeTarget "ChangeProbability" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				69B8D0EA088DAADA002FCFD4 /* Development */,
+				69B8D0EB088DAADA002FCFD4 /* Deployment */,
+				69B8D0EC088DAADA002FCFD4 /* Default */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Default;
+		};
+		69B8D0ED088DAADA002FCFD4 /* Build configuration list for PBXProject "ChangeProbability" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				69B8D0EE088DAADA002FCFD4 /* Development */,
+				69B8D0EF088DAADA002FCFD4 /* Deployment */,
+				69B8D0F0088DAADA002FCFD4 /* Default */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Default;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 29B97313FDCFA39411CA2CEA /* Project object */;
+}

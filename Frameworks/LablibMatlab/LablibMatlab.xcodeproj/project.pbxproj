@@ -1,0 +1,344 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 54;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		3FA9CA572ABF91AC004E4BD8 /* libengUniversal.dylib in Frameworks */ = {isa = PBXBuildFile; fileRef = 3FA9CA562ABF91AC004E4BD8 /* libengUniversal.dylib */; };
+		6974A2A12CA3980600C19496 /* LablibMatlab.h in Headers */ = {isa = PBXBuildFile; fileRef = 6974A29F2CA3980600C19496 /* LablibMatlab.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		6974A2A22CA3980600C19496 /* LLMatlabEngine.h in Headers */ = {isa = PBXBuildFile; fileRef = 6974A2A02CA3980600C19496 /* LLMatlabEngine.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		699DE0541F9930E1000FD3C9 /* LLMatlabEngine.m in Sources */ = {isa = PBXBuildFile; fileRef = 699DE0521F9930E1000FD3C9 /* LLMatlabEngine.m */; };
+		699DE07E1F995EB6000FD3C9 /* Cocoa.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 699DE07A1F995E79000FD3C9 /* Cocoa.framework */; };
+		69CD50B828A57EF700C4108F /* LLMatlabEngine.xib in Resources */ = {isa = PBXBuildFile; fileRef = 69CD50B728A57EF600C4108F /* LLMatlabEngine.xib */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		3FA9CA562ABF91AC004E4BD8 /* libengUniversal.dylib */ = {isa = PBXFileReference; lastKnownFileType = "compiled.mach-o.dylib"; path = libengUniversal.dylib; sourceTree = "<group>"; };
+		6974A2932CA37EB100C19496 /* Common Intel.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; name = "Common Intel.xcconfig"; path = "../../Configurations/Common Intel.xcconfig"; sourceTree = SOURCE_ROOT; };
+		6974A2942CA37EB100C19496 /* Common Native.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; name = "Common Native.xcconfig"; path = "../../Configurations/Common Native.xcconfig"; sourceTree = SOURCE_ROOT; };
+		6974A2952CA37EB100C19496 /* Common Universal.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; name = "Common Universal.xcconfig"; path = "../../Configurations/Common Universal.xcconfig"; sourceTree = SOURCE_ROOT; };
+		6974A2962CA37EB100C19496 /* Matlab Intel.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; name = "Matlab Intel.xcconfig"; path = "../../Configurations/Matlab Intel.xcconfig"; sourceTree = SOURCE_ROOT; };
+		6974A2972CA37EB100C19496 /* Matlab Native.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; name = "Matlab Native.xcconfig"; path = "../../Configurations/Matlab Native.xcconfig"; sourceTree = SOURCE_ROOT; };
+		6974A2982CA37EB100C19496 /* Matlab Universal.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; name = "Matlab Universal.xcconfig"; path = "../../Configurations/Matlab Universal.xcconfig"; sourceTree = SOURCE_ROOT; };
+		6974A29F2CA3980600C19496 /* LablibMatlab.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = LablibMatlab.h; sourceTree = SOURCE_ROOT; };
+		6974A2A02CA3980600C19496 /* LLMatlabEngine.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = LLMatlabEngine.h; sourceTree = SOURCE_ROOT; };
+		697B75C11F9A5D2C00E22AF5 /* Info.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = SOURCE_ROOT; };
+		699DE0211F990052000FD3C9 /* .framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = .framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		699DE0521F9930E1000FD3C9 /* LLMatlabEngine.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = LLMatlabEngine.m; sourceTree = SOURCE_ROOT; };
+		699DE07A1F995E79000FD3C9 /* Cocoa.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Cocoa.framework; path = System/Library/Frameworks/Cocoa.framework; sourceTree = SDKROOT; };
+		69CD50B728A57EF600C4108F /* LLMatlabEngine.xib */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.xib; name = LLMatlabEngine.xib; path = Resources/LLMatlabEngine.xib; sourceTree = SOURCE_ROOT; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		699DE01D1F990052000FD3C9 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				699DE07E1F995EB6000FD3C9 /* Cocoa.framework in Frameworks */,
+				3FA9CA572ABF91AC004E4BD8 /* libengUniversal.dylib in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		699DE0171F990052000FD3C9 = {
+			isa = PBXGroup;
+			children = (
+				699DE05A1F9931A7000FD3C9 /* External Configurations */,
+				6974A29F2CA3980600C19496 /* LablibMatlab.h */,
+				6974A2A02CA3980600C19496 /* LLMatlabEngine.h */,
+				699DE0521F9930E1000FD3C9 /* LLMatlabEngine.m */,
+				697B75C11F9A5D2C00E22AF5 /* Info.plist */,
+				699DE0551F99311F000FD3C9 /* Frameworks */,
+				699DE0221F990052000FD3C9 /* Products */,
+				69CD50B728A57EF600C4108F /* LLMatlabEngine.xib */,
+			);
+			sourceTree = "<group>";
+		};
+		699DE0221F990052000FD3C9 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				699DE0211F990052000FD3C9 /* .framework */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		699DE0551F99311F000FD3C9 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				3FA9CA562ABF91AC004E4BD8 /* libengUniversal.dylib */,
+				699DE07A1F995E79000FD3C9 /* Cocoa.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		699DE05A1F9931A7000FD3C9 /* External Configurations */ = {
+			isa = PBXGroup;
+			children = (
+				6974A2932CA37EB100C19496 /* Common Intel.xcconfig */,
+				6974A2942CA37EB100C19496 /* Common Native.xcconfig */,
+				6974A2952CA37EB100C19496 /* Common Universal.xcconfig */,
+				6974A2962CA37EB100C19496 /* Matlab Intel.xcconfig */,
+				6974A2972CA37EB100C19496 /* Matlab Native.xcconfig */,
+				6974A2982CA37EB100C19496 /* Matlab Universal.xcconfig */,
+			);
+			name = "External Configurations";
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXHeadersBuildPhase section */
+		699DE01E1F990052000FD3C9 /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				6974A2A12CA3980600C19496 /* LablibMatlab.h in Headers */,
+				6974A2A22CA3980600C19496 /* LLMatlabEngine.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXHeadersBuildPhase section */
+
+/* Begin PBXNativeTarget section */
+		699DE0201F990052000FD3C9 /* LablibMatlab */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 699DE0351F990053000FD3C9 /* Build configuration list for PBXNativeTarget "LablibMatlab" */;
+			buildPhases = (
+				699DE01C1F990052000FD3C9 /* Sources */,
+				699DE01D1F990052000FD3C9 /* Frameworks */,
+				699DE01E1F990052000FD3C9 /* Headers */,
+				699DE01F1F990052000FD3C9 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = LablibMatlab;
+			productName = LablibMatlab;
+			productReference = 699DE0211F990052000FD3C9 /* .framework */;
+			productType = "com.apple.product-type.framework";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		699DE0181F990052000FD3C9 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1630;
+				ORGANIZATIONNAME = "";
+				TargetAttributes = {
+					699DE0201F990052000FD3C9 = {
+						CreatedOnToolsVersion = 9.0.1;
+						ProvisioningStyle = AUTOMATIC;
+					};
+				};
+			};
+			buildConfigurationList = 699DE01B1F990052000FD3C9 /* Build configuration list for PBXProject "LablibMatlab" */;
+			compatibilityVersion = "Xcode 10.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 699DE0171F990052000FD3C9;
+			productRefGroup = 699DE0221F990052000FD3C9 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				699DE0201F990052000FD3C9 /* LablibMatlab */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		699DE01F1F990052000FD3C9 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				69CD50B828A57EF700C4108F /* LLMatlabEngine.xib in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		699DE01C1F990052000FD3C9 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				699DE0541F9930E1000FD3C9 /* LLMatlabEngine.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		3FA9CA602ABF9CB5004E4BD8 /* Release Native */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 6974A2942CA37EB100C19496 /* Common Native.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = NO;
+				DEAD_CODE_STRIPPING = YES;
+				DEVELOPMENT_TEAM = E54G4AFC7H;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				MTL_ENABLE_DEBUG_INFO = YES;
+			};
+			name = "Release Native";
+		};
+		3FA9CA612ABF9CB5004E4BD8 /* Release Native */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 6974A2972CA37EB100C19496 /* Matlab Native.xcconfig */;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CODE_SIGN_IDENTITY = "";
+				DEAD_CODE_STRIPPING = YES;
+				DEVELOPMENT_TEAM = E54G4AFC7H;
+				ENABLE_MODULE_VERIFIER = YES;
+				INFOPLIST_FILE = "$(SRCROOT)/Info.plist";
+				LIBRARY_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(PROJECT_DIR)",
+				);
+				MARKETING_VERSION = "";
+				MODULE_VERIFIER_SUPPORTED_LANGUAGE_STANDARDS = "gnu17 gnu++14";
+				PRODUCT_BUNDLE_IDENTIFIER = org.lablib.lablibMatlab;
+			};
+			name = "Release Native";
+		};
+		6920D7FF2A943D87004DCB16 /* Release Universal */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 6974A2952CA37EB100C19496 /* Common Universal.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = NO;
+				DEAD_CODE_STRIPPING = YES;
+				DEVELOPMENT_TEAM = E54G4AFC7H;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				MTL_ENABLE_DEBUG_INFO = YES;
+			};
+			name = "Release Universal";
+		};
+		6920D8002A943D87004DCB16 /* Release Universal */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 6974A2982CA37EB100C19496 /* Matlab Universal.xcconfig */;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CODE_SIGN_IDENTITY = "";
+				DEAD_CODE_STRIPPING = YES;
+				DEVELOPMENT_TEAM = E54G4AFC7H;
+				ENABLE_MODULE_VERIFIER = YES;
+				INFOPLIST_FILE = "$(SRCROOT)/Info.plist";
+				LIBRARY_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(PROJECT_DIR)",
+				);
+				MARKETING_VERSION = "";
+				MODULE_VERIFIER_SUPPORTED_LANGUAGE_STANDARDS = "gnu17 gnu++14";
+				PRODUCT_BUNDLE_IDENTIFIER = org.lablib.lablibMatlab;
+			};
+			name = "Release Universal";
+		};
+		692D45012563708A007D48F1 /* Release Intel */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 6974A2932CA37EB100C19496 /* Common Intel.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = NO;
+				DEAD_CODE_STRIPPING = YES;
+				DEVELOPMENT_TEAM = E54G4AFC7H;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				MTL_ENABLE_DEBUG_INFO = YES;
+			};
+			name = "Release Intel";
+		};
+		692D45022563708A007D48F1 /* Release Intel */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 6974A2962CA37EB100C19496 /* Matlab Intel.xcconfig */;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CODE_SIGN_IDENTITY = "";
+				DEAD_CODE_STRIPPING = YES;
+				DEVELOPMENT_TEAM = E54G4AFC7H;
+				ENABLE_MODULE_VERIFIER = YES;
+				INFOPLIST_FILE = "$(SRCROOT)/Info.plist";
+				LIBRARY_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(PROJECT_DIR)",
+				);
+				MARKETING_VERSION = "";
+				MODULE_VERIFIER_SUPPORTED_LANGUAGE_STANDARDS = "gnu17 gnu++14";
+				PRODUCT_BUNDLE_IDENTIFIER = org.lablib.lablibMatlab;
+			};
+			name = "Release Intel";
+		};
+		699DE0331F990053000FD3C9 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 6974A2942CA37EB100C19496 /* Common Native.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = NO;
+				DEAD_CODE_STRIPPING = YES;
+				DEVELOPMENT_TEAM = E54G4AFC7H;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				MTL_ENABLE_DEBUG_INFO = YES;
+				ONLY_ACTIVE_ARCH = YES;
+			};
+			name = Debug;
+		};
+		699DE0361F990053000FD3C9 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 6974A2972CA37EB100C19496 /* Matlab Native.xcconfig */;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CODE_SIGN_IDENTITY = "";
+				DEAD_CODE_STRIPPING = YES;
+				DEVELOPMENT_TEAM = E54G4AFC7H;
+				ENABLE_MODULE_VERIFIER = YES;
+				INFOPLIST_FILE = "$(SRCROOT)/Info.plist";
+				LIBRARY_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(PROJECT_DIR)",
+				);
+				MARKETING_VERSION = "";
+				MODULE_VERIFIER_SUPPORTED_LANGUAGE_STANDARDS = "gnu17 gnu++14";
+				PRODUCT_BUNDLE_IDENTIFIER = org.lablib.lablibMatlab;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		699DE01B1F990052000FD3C9 /* Build configuration list for PBXProject "LablibMatlab" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				699DE0331F990053000FD3C9 /* Debug */,
+				692D45012563708A007D48F1 /* Release Intel */,
+				3FA9CA602ABF9CB5004E4BD8 /* Release Native */,
+				6920D7FF2A943D87004DCB16 /* Release Universal */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = "Release Native";
+		};
+		699DE0351F990053000FD3C9 /* Build configuration list for PBXNativeTarget "LablibMatlab" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				699DE0361F990053000FD3C9 /* Debug */,
+				692D45022563708A007D48F1 /* Release Intel */,
+				3FA9CA612ABF9CB5004E4BD8 /* Release Native */,
+				6920D8002A943D87004DCB16 /* Release Universal */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = "Release Native";
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 699DE0181F990052000FD3C9 /* Project object */;
+}

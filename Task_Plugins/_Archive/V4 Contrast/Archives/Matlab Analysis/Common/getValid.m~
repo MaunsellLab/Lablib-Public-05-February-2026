@@ -1,0 +1,123 @@
+function [validSummary] = getValid(summary)
+
+global allowedOris;
+global allowedConts;
+global allowedContrastFactor;
+global allowedOverContrasts;
+global firstFileName;
+global lastFileName;
+global requiredN;
+global requiredOris;
+global requiredConts;
+global requiredStimulusMS;
+global requiredMaxResponse;
+global requiredMinResponse;
+global maxPAttend;
+global requiredMaxC50;
+global requiredMinC50;
+global requiredCountStartMS;
+global requiredCountStopMS;
+
+validSummary = [];
+
+if (requiredMaxC50 > 0 | requiredMinC50 > 0) 
+    load([getDataFilePath 'Summary Data/FitSummary.mat'], 'fitSummary');
+end
+for (index = 1:length(summary))
+    valid = 0;
+    entry = summary(index);
+    for (i = 1:length(allowedConts))
+        if (allowedConts(i) == entry.conts & ...
+            allowedOris(i) == entry.oris & ...
+            allowedOverContrasts(i) == entry.overContrast & ...
+            min(min(min(entry.n))) >= requiredN(i) & ...
+            (abs(allowedContrastFactor(i) - entry.contrastFactor) / ...
+                                entry.contrastFactor) < 0.01);
+            valid = 1;
+        end
+    end
+    if (value == 0)
+        continue;
+    end
+    if (length(firstFileName) > 0)
+        testChars = entry.name(1:length(firstFileName));
+        index = min(find(testChars ~= firstFileName));
+        if (~isempty(index))
+            if (testChars(index) < firstFileName(index))
+                valid = 0;
+            end
+            
+        end
+    end    
+    if (length(lastFileName) > 0)
+        testChars = entry.name(1:length(lastFileName));
+        index = min(find(testChars ~= lastFileName));
+        if (~isempty(index))
+            if (testChars(index) > lastFileName(index))
+                valid = 0;
+            end
+        end
+    end
+    if (~isempty(find(isnan(entry.n) == 1)))
+        valid = 0;
+    end
+    if (requiredStimulusMS > 0 & entry.stimulusMS ~= requiredStimulusMS)
+        valid = 0;
+    end
+    if (requiredMaxResponse > 0 & max(max(max(entry.meanRates))) > requiredMaxResponse)
+        valid = 0;
+    end
+    if (requiredMinResponse > 0 & max(max(max(entry.meanRates))) < requiredMinResponse)
+        valid = 0;
+    end
+    if (requiredCountStartMS ~= entry.countStartMS)
+        valid = 0;
+    end
+    if (requiredCountStopMS ~= entry.countStopMS)
+        valid = 0;
+    end
+    
+% Check statistical significance of the attention effect
+
+ 	if (maxPAttend > 0)
+        if (isempty(entry.anova))
+            valid = 0;
+        else
+            pAttend = min([entry.anova.attMain ...
+                    entry.anova.attOri entry.anova.attCon]);
+            if (pAttend > maxPAttend) 
+                valid = 0;
+            end
+        end
+    end
+
+% Check C50 limits
+
+   if (requiredMinC50 > 0 & valid == 1) 
+        disp(entry.name);
+        for f = 1:length(fitSummary)
+		    if (strcmp(fitSummary(f).name, entry.name) == 1)
+                disp(f)
+                if (fitSummary(f).BestOri.Attend(4) < requiredMinC50)
+                    valid = 0;
+                end
+			    break;
+            end
+        end
+	end
+    if (requiredMaxC50 > 0 & valid == 1)
+        for f = 1:length(fitSummary)
+		    if (strcmp(fitSummary(f).name, entry.name) == 1)
+                if (fitSummary(f).BestOri.Attend(4) > requiredMaxC50)
+                    valid = 0;
+                end
+			    break;
+            end
+        end
+	end
+
+    if (valid == 1)
+        validSummary = [validSummary entry];
+        sprintf('%s', entry.name)
+	end
+end

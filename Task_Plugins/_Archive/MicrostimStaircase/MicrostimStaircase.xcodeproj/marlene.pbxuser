@@ -1,0 +1,109 @@
+// !$*UTF8*$!
+{
+	29B97313FDCFA39411CA2CEA /* Project object */ = {
+		activeBuildConfigurationName = Development;
+		activeTarget = 69E24E1507A5C21F00DDC096 /* MicrostimStaircase */;
+		codeSenseManager = 967B8C1F0D07601900219A02 /* Code sense */;
+		perUserDictionary = {
+			PBXConfiguration.PBXFileTableDataSource3.PBXFileTableDataSource = {
+				PBXFileTableDataSourceColumnSortingDirectionKey = "-1";
+				PBXFileTableDataSourceColumnSortingKey = PBXFileDataSource_Filename_ColumnID;
+				PBXFileTableDataSourceColumnWidthsKey = (
+					20,
+					587,
+					20,
+					48.1626,
+					43,
+					43,
+					20,
+				);
+				PBXFileTableDataSourceColumnsKey = (
+					PBXFileDataSource_FiletypeID,
+					PBXFileDataSource_Filename_ColumnID,
+					PBXFileDataSource_Built_ColumnID,
+					PBXFileDataSource_ObjectSize_ColumnID,
+					PBXFileDataSource_Errors_ColumnID,
+					PBXFileDataSource_Warnings_ColumnID,
+					PBXFileDataSource_Target_ColumnID,
+				);
+			};
+			PBXPerProjectTemplateStateSaveDate = 218587131;
+			PBXWorkspaceStateSaveDate = 218587131;
+		};
+		perUserProjectItems = {
+			967B8C200D07609400219A02 /* PBXTextBookmark */ = 967B8C200D07609400219A02 /* PBXTextBookmark */;
+			967B8C2D0D0760EF00219A02 /* PBXTextBookmark */ = 967B8C2D0D0760EF00219A02 /* PBXTextBookmark */;
+			967B8C2E0D0760EF00219A02 /* PBXTextBookmark */ = 967B8C2E0D0760EF00219A02 /* PBXTextBookmark */;
+			967B8C2F0D0760EF00219A02 /* PBXTextBookmark */ = 967B8C2F0D0760EF00219A02 /* PBXTextBookmark */;
+		};
+		sourceControlManager = 967B8C1E0D07601900219A02 /* Source Control */;
+		userBuildSettings = {
+		};
+	};
+	69C637A60B079E98001FA1D0 /* LLITC18StimTrainDevice.m */ = {
+		uiCtxt = {
+			sepNavIntBoundsRect = "{{0, 0}, {785, 5684}}";
+			sepNavSelRange = "{155, 22}";
+			sepNavVisRect = "{{0, 0}, {785, 740}}";
+		};
+	};
+	69E247CA07A5562500DDC096 /* MicrostimStaircase.m */ = {
+		uiCtxt = {
+			sepNavIntBoundsRect = "{{0, 0}, {842, 8848}}";
+			sepNavSelRange = "{7664, 22}";
+			sepNavVisRect = "{{0, 2381}, {785, 740}}";
+		};
+	};
+	69E24E1507A5C21F00DDC096 /* MicrostimStaircase */ = {
+		activeExec = 0;
+	};
+	967B8C1E0D07601900219A02 /* Source Control */ = {
+		isa = PBXSourceControlManager;
+		fallbackIsa = XCSourceControlManager;
+		isSCMEnabled = 0;
+		scmConfiguration = {
+		};
+		scmType = "";
+	};
+	967B8C1F0D07601900219A02 /* Code sense */ = {
+		isa = PBXCodeSenseManager;
+		indexTemplatePath = "";
+	};
+	967B8C200D07609400219A02 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 69E247CA07A5562500DDC096 /* MicrostimStaircase.m */;
+		rLen = 22;
+		rLoc = 7664;
+		rType = 0;
+	};
+	967B8C2D0D0760EF00219A02 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 69C637A60B079E98001FA1D0 /* LLITC18StimTrainDevice.m */;
+		name = LLITC18StimTrainDevice;
+		rLen = 22;
+		rLoc = 155;
+		rType = 0;
+		vrLen = 1080;
+		vrLoc = 0;
+	};
+	967B8C2E0D0760EF00219A02 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 69C637A60B079E98001FA1D0 /* LLITC18StimTrainDevice.m */;
+		name = LLITC18StimTrainDevice;
+		rLen = 22;
+		rLoc = 155;
+		rType = 0;
+		vrLen = 1080;
+		vrLoc = 0;
+	};
+	967B8C2F0D0760EF00219A02 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 69E247CA07A5562500DDC096 /* MicrostimStaircase.m */;
+		name = LLITC18StimTrainDevice;
+		rLen = 22;
+		rLoc = 7664;
+		rType = 0;
+		vrLen = 1594;
+		vrLoc = 7097;
+	};
+}

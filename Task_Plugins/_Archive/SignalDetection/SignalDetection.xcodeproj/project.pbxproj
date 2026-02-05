@@ -1,0 +1,877 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 48;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		695982D1080209EB0090B9A6 /* SDFixGraceState.h in Resources */ = {isa = PBXBuildFile; fileRef = 695982CF080209EB0090B9A6 /* SDFixGraceState.h */; };
+		695982D2080209EB0090B9A6 /* SDFixGraceState.m in Sources */ = {isa = PBXBuildFile; fileRef = 695982D0080209EB0090B9A6 /* SDFixGraceState.m */; };
+		695C12F709B108880021A27D /* SDFixateState.m in Sources */ = {isa = PBXBuildFile; fileRef = 695C12F609B108880021A27D /* SDFixateState.m */; };
+		696C8A5A16FA5FCC00347F11 /* SDBehaviorController.xib in Resources */ = {isa = PBXBuildFile; fileRef = 696C8A4E16FA5FCC00347F11 /* SDBehaviorController.xib */; };
+		696C8A5B16FA5FCC00347F11 /* SDEyeXYController.xib in Resources */ = {isa = PBXBuildFile; fileRef = 696C8A5016FA5FCC00347F11 /* SDEyeXYController.xib */; };
+		696C8A5C16FA5FCC00347F11 /* SignalDetection.xib in Resources */ = {isa = PBXBuildFile; fileRef = 696C8A5216FA5FCC00347F11 /* SignalDetection.xib */; };
+		696C8A5D16FA5FCC00347F11 /* SDSpikeController.xib in Resources */ = {isa = PBXBuildFile; fileRef = 696C8A5416FA5FCC00347F11 /* SDSpikeController.xib */; };
+		696C8A5E16FA5FCC00347F11 /* SDSummaryController.xib in Resources */ = {isa = PBXBuildFile; fileRef = 696C8A5616FA5FCC00347F11 /* SDSummaryController.xib */; };
+		696C8A5F16FA5FCC00347F11 /* SDXTController.xib in Resources */ = {isa = PBXBuildFile; fileRef = 696C8A5816FA5FCC00347F11 /* SDXTController.xib */; };
+		69A8D53117DF8F0D0043DCF4 /* SDTest1State.m in Sources */ = {isa = PBXBuildFile; fileRef = 69A8D53017DF8F0D0043DCF4 /* SDTest1State.m */; };
+		69A8D53417DF8F2D0043DCF4 /* SDTest2State.m in Sources */ = {isa = PBXBuildFile; fileRef = 69A8D53317DF8F2D0043DCF4 /* SDTest2State.m */; };
+		69A8D53717DF901C0043DCF4 /* SDPostTestState.m in Sources */ = {isa = PBXBuildFile; fileRef = 69A8D53617DF901C0043DCF4 /* SDPostTestState.m */; };
+		69BDCE44098BD2CA00578E91 /* SDSpikeController.m in Sources */ = {isa = PBXBuildFile; fileRef = 69F13A6004716CF400F95509 /* SDSpikeController.m */; };
+		69CDC4FA1702066E003C3C9E /* SDSignalController.m in Sources */ = {isa = PBXBuildFile; fileRef = 69CDC4F91702066E003C3C9E /* SDSignalController.m */; };
+		69CDC4FD17020A1B003C3C9E /* SDSignalController.xib in Resources */ = {isa = PBXBuildFile; fileRef = 69CDC4FB17020A1B003C3C9E /* SDSignalController.xib */; };
+		69E24E1B07A5C25A00DDC096 /* SignalDetection.h in Resources */ = {isa = PBXBuildFile; fileRef = 69E247C907A5562500DDC096 /* SignalDetection.h */; };
+		69E24E1C07A5C25B00DDC096 /* SignalDetection.m in Sources */ = {isa = PBXBuildFile; fileRef = 69E247CA07A5562500DDC096 /* SignalDetection.m */; };
+		69E24E1E07A5C25E00DDC096 /* SDStimuli.h in Resources */ = {isa = PBXBuildFile; fileRef = 69EAD86F04352E4F00F95509 /* SDStimuli.h */; };
+		69E24E1F07A5C25F00DDC096 /* SDStimuli.m in Sources */ = {isa = PBXBuildFile; fileRef = 69EAD87004352E4F00F95509 /* SDStimuli.m */; };
+		69E24E2307A5C27200DDC096 /* SDEyeXYController.h in Resources */ = {isa = PBXBuildFile; fileRef = 69E96F8D0472CC5C00F95509 /* SDEyeXYController.h */; };
+		69E24E2407A5C27200DDC096 /* SDEyeXYController.m in Sources */ = {isa = PBXBuildFile; fileRef = 69E96F8E0472CC5C00F95509 /* SDEyeXYController.m */; };
+		69E24E2507A5C27300DDC096 /* SDSpikeController.h in Resources */ = {isa = PBXBuildFile; fileRef = 69F13A5F04716CF400F95509 /* SDSpikeController.h */; };
+		69E24E2707A5C27400DDC096 /* SDSummaryController.h in Resources */ = {isa = PBXBuildFile; fileRef = 69B9AE720482FBDD00F95509 /* SDSummaryController.h */; };
+		69E24E2807A5C27600DDC096 /* SDSummaryController.m in Sources */ = {isa = PBXBuildFile; fileRef = 69B9AE730482FBDD00F95509 /* SDSummaryController.m */; };
+		69E24E2907A5C27700DDC096 /* SDXTController.h in Resources */ = {isa = PBXBuildFile; fileRef = 69B5A7CA0471DBA300F95509 /* SDXTController.h */; };
+		69E24E2A07A5C27800DDC096 /* SDXTController.m in Sources */ = {isa = PBXBuildFile; fileRef = 69B5A7CB0471DBA300F95509 /* SDXTController.m */; };
+		69E24E2D07A5C29700DDC096 /* SDStateSystem.h in Resources */ = {isa = PBXBuildFile; fileRef = 694879F10486AA2000FE06D7 /* SDStateSystem.h */; };
+		69E24E2E07A5C29800DDC096 /* SDStateSystem.m in Sources */ = {isa = PBXBuildFile; fileRef = 694879F20486AA2000FE06D7 /* SDStateSystem.m */; };
+		69E24E2F07A5C29900DDC096 /* SDBlockedState.h in Resources */ = {isa = PBXBuildFile; fileRef = 69E8A0480486D97300FE06D7 /* SDBlockedState.h */; };
+		69E24E3007A5C29A00DDC096 /* SDBlockedState.m in Sources */ = {isa = PBXBuildFile; fileRef = 69E8A0490486D97300FE06D7 /* SDBlockedState.m */; };
+		69E24E3107A5C29B00DDC096 /* SDEndtrialState.h in Resources */ = {isa = PBXBuildFile; fileRef = 69E8A0400486D3B700FE06D7 /* SDEndtrialState.h */; };
+		69E24E3207A5C29B00DDC096 /* SDEndtrialState.m in Sources */ = {isa = PBXBuildFile; fileRef = 69E8A0410486D3B700FE06D7 /* SDEndtrialState.m */; };
+		69E24E3307A5C29C00DDC096 /* SDFixonState.h in Resources */ = {isa = PBXBuildFile; fileRef = 69E8A04C0486DB1300FE06D7 /* SDFixonState.h */; };
+		69E24E3407A5C29D00DDC096 /* SDFixonState.m in Sources */ = {isa = PBXBuildFile; fileRef = 69E8A04D0486DB1300FE06D7 /* SDFixonState.m */; };
+		69E24E3707A5C29F00DDC096 /* SDIdleState.h in Resources */ = {isa = PBXBuildFile; fileRef = 694879FD0486B06A00FE06D7 /* SDIdleState.h */; };
+		69E24E3807A5C2A000DDC096 /* SDIdleState.m in Sources */ = {isa = PBXBuildFile; fileRef = 694879FE0486B06A00FE06D7 /* SDIdleState.m */; };
+		69E24E3907A5C2A000DDC096 /* SDIntertrialState.h in Resources */ = {isa = PBXBuildFile; fileRef = 6983253D0486BE9600FE06D7 /* SDIntertrialState.h */; };
+		69E24E3A07A5C2A100DDC096 /* SDIntertrialState.m in Sources */ = {isa = PBXBuildFile; fileRef = 6983253E0486BE9600FE06D7 /* SDIntertrialState.m */; };
+		69E24E3B07A5C2A200DDC096 /* SDSampleState.h in Resources */ = {isa = PBXBuildFile; fileRef = 69E8A05C0486F0A700FE06D7 /* SDSampleState.h */; };
+		69E24E3C07A5C2A300DDC096 /* SDSampleState.m in Sources */ = {isa = PBXBuildFile; fileRef = 69E8A05D0486F0A700FE06D7 /* SDSampleState.m */; };
+		69E24E4307A5C2AC00DDC096 /* SDReactState.h in Resources */ = {isa = PBXBuildFile; fileRef = 69E8A0640486F23700FE06D7 /* SDReactState.h */; };
+		69E24E4407A5C2AC00DDC096 /* SDReactState.m in Sources */ = {isa = PBXBuildFile; fileRef = 69E8A0650486F23700FE06D7 /* SDReactState.m */; };
+		69E24E4507A5C2AD00DDC096 /* SDSaccadeState.h in Resources */ = {isa = PBXBuildFile; fileRef = 69F443A305DEE56D000705E2 /* SDSaccadeState.h */; };
+		69E24E4607A5C2AE00DDC096 /* SDSaccadeState.m in Sources */ = {isa = PBXBuildFile; fileRef = 69F443A405DEE56D000705E2 /* SDSaccadeState.m */; };
+		69E24E4907A5C2B000DDC096 /* SDStarttrialState.h in Resources */ = {isa = PBXBuildFile; fileRef = 69E8A0440486D59800FE06D7 /* SDStarttrialState.h */; };
+		69E24E4A07A5C2B000DDC096 /* SDStarttrialState.m in Sources */ = {isa = PBXBuildFile; fileRef = 69E8A0450486D59800FE06D7 /* SDStarttrialState.m */; };
+		69E24E4B07A5C2B100DDC096 /* SDStopState.h in Resources */ = {isa = PBXBuildFile; fileRef = 694879F90486AF9300FE06D7 /* SDStopState.h */; };
+		69E24E4C07A5C2B200DDC096 /* SDStopState.m in Sources */ = {isa = PBXBuildFile; fileRef = 694879FA0486AF9300FE06D7 /* SDStopState.m */; };
+		69E24E4F07A5C2BB00DDC096 /* SignalDetection_Prefix.h in Resources */ = {isa = PBXBuildFile; fileRef = 69E247A107A5527C00DDC096 /* SignalDetection_Prefix.h */; };
+		69E24E5007A5C2BC00DDC096 /* SD.h in Resources */ = {isa = PBXBuildFile; fileRef = 69E247A207A5527C00DDC096 /* SD.h */; };
+		69E24E5107A5C2BD00DDC096 /* main.m in Sources */ = {isa = PBXBuildFile; fileRef = 29B97316FDCFA39411CA2CEA /* main.m */; };
+		69E24E5207A5C2BD00DDC096 /* SDUtilities.h in Resources */ = {isa = PBXBuildFile; fileRef = 69E7FC6E04DBE6EF00F95507 /* SDUtilities.h */; };
+		69E24E5307A5C2BE00DDC096 /* SDUtilities.m in Sources */ = {isa = PBXBuildFile; fileRef = 69975550043E645C00F95509 /* SDUtilities.m */; };
+		69E24E5407A5C2C300DDC096 /* InfoPlist.strings in Resources */ = {isa = PBXBuildFile; fileRef = 089C165CFE840E0CC02AAC07 /* InfoPlist.strings */; };
+		69E24E5C07A5C2D100DDC096 /* UserDefaults.plist in Resources */ = {isa = PBXBuildFile; fileRef = 696D8C8A075D683B0057453A /* UserDefaults.plist */; };
+		69E24E5E07A5C2E100DDC096 /* Cocoa.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 1058C7A1FEA54F0111CA2CBB /* Cocoa.framework */; };
+		69E24E6207A5C2E200DDC096 /* OpenGL.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = E7A443DD0132ED6B0ACA2124 /* OpenGL.framework */; };
+		69E24E7407A5C34300DDC096 /* AppKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 29B97324FDCFA39411CA2CEA /* AppKit.framework */; };
+		69E24F0907A5C34400DDC096 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 29B97325FDCFA39411CA2CEA /* Foundation.framework */; };
+		69E9545017DF424B00F3789A /* SDPostSampleState.m in Sources */ = {isa = PBXBuildFile; fileRef = 69E9544E17DF424B00F3789A /* SDPostSampleState.m */; };
+		7C2B578C17870765000AA622 /* Lablib.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 7C2B578B17870765000AA622 /* Lablib.framework */; };
+		967B8E5E0D08481200219A02 /* SDDigitalOut.m in Sources */ = {isa = PBXBuildFile; fileRef = 967B8E5D0D08481200219A02 /* SDDigitalOut.m */; };
+		AF0220F80B37000B0029778E /* SDTooFastState.m in Sources */ = {isa = PBXBuildFile; fileRef = AF0220F70B37000B0029778E /* SDTooFastState.m */; };
+		E9571B7D1AFA6973008A82E7 /* 4G.aiff in Resources */ = {isa = PBXBuildFile; fileRef = E9571B6C1AFA6973008A82E7 /* 4G.aiff */; };
+		E9571B7E1AFA6973008A82E7 /* 5C.aiff in Resources */ = {isa = PBXBuildFile; fileRef = E9571B6D1AFA6973008A82E7 /* 5C.aiff */; };
+		E9571B7F1AFA6973008A82E7 /* 5G.aiff in Resources */ = {isa = PBXBuildFile; fileRef = E9571B6E1AFA6973008A82E7 /* 5G.aiff */; };
+		E9571B801AFA6973008A82E7 /* 6C.aiff in Resources */ = {isa = PBXBuildFile; fileRef = E9571B6F1AFA6973008A82E7 /* 6C.aiff */; };
+		E9571B811AFA6973008A82E7 /* 6G.aiff in Resources */ = {isa = PBXBuildFile; fileRef = E9571B701AFA6973008A82E7 /* 6G.aiff */; };
+		E9571B821AFA6973008A82E7 /* 7C.aiff in Resources */ = {isa = PBXBuildFile; fileRef = E9571B711AFA6973008A82E7 /* 7C.aiff */; };
+		E9571B831AFA6973008A82E7 /* 7G.aiff in Resources */ = {isa = PBXBuildFile; fileRef = E9571B721AFA6973008A82E7 /* 7G.aiff */; };
+		E9571B841AFA6973008A82E7 /* 200Hz100msSq.aiff in Resources */ = {isa = PBXBuildFile; fileRef = E9571B731AFA6973008A82E7 /* 200Hz100msSq.aiff */; };
+		E9571B851AFA6973008A82E7 /* 200Hz200msSq.aiff in Resources */ = {isa = PBXBuildFile; fileRef = E9571B741AFA6973008A82E7 /* 200Hz200msSq.aiff */; };
+		E9571B861AFA6973008A82E7 /* 200Hz300msSq.aiff in Resources */ = {isa = PBXBuildFile; fileRef = E9571B751AFA6973008A82E7 /* 200Hz300msSq.aiff */; };
+		E9571B871AFA6973008A82E7 /* 200Hz400msSq.aiff in Resources */ = {isa = PBXBuildFile; fileRef = E9571B761AFA6973008A82E7 /* 200Hz400msSq.aiff */; };
+		E9571B881AFA6973008A82E7 /* 200Hz500msSq.aiff in Resources */ = {isa = PBXBuildFile; fileRef = E9571B771AFA6973008A82E7 /* 200Hz500msSq.aiff */; };
+		E9571B891AFA6973008A82E7 /* Correct.aiff in Resources */ = {isa = PBXBuildFile; fileRef = E9571B781AFA6973008A82E7 /* Correct.aiff */; };
+		E9571B8A1AFA6973008A82E7 /* loud200Hz200msSq.aiff in Resources */ = {isa = PBXBuildFile; fileRef = E9571B791AFA6973008A82E7 /* loud200Hz200msSq.aiff */; };
+		E9571B8B1AFA6973008A82E7 /* NotCorrect.aiff in Resources */ = {isa = PBXBuildFile; fileRef = E9571B7A1AFA6973008A82E7 /* NotCorrect.aiff */; };
+		E9571B8C1AFA6973008A82E7 /* ShortCorrect.aiff in Resources */ = {isa = PBXBuildFile; fileRef = E9571B7B1AFA6973008A82E7 /* ShortCorrect.aiff */; };
+		E9571B8D1AFA6973008A82E7 /* shortNotCorrect.aiff in Resources */ = {isa = PBXBuildFile; fileRef = E9571B7C1AFA6973008A82E7 /* shortNotCorrect.aiff */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		089C165DFE840E0CC02AAC07 /* English */ = {isa = PBXFileReference; fileEncoding = 10; lastKnownFileType = text.plist.strings; name = English; path = English.lproj/InfoPlist.strings; sourceTree = "<group>"; };
+		1058C7A1FEA54F0111CA2CBB /* Cocoa.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Cocoa.framework; path = /System/Library/Frameworks/Cocoa.framework; sourceTree = "<absolute>"; };
+		29B97316FDCFA39411CA2CEA /* main.m */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.objc; path = main.m; sourceTree = "<group>"; };
+		29B97324FDCFA39411CA2CEA /* AppKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = AppKit.framework; path = /System/Library/Frameworks/AppKit.framework; sourceTree = "<absolute>"; };
+		29B97325FDCFA39411CA2CEA /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = /System/Library/Frameworks/Foundation.framework; sourceTree = "<absolute>"; };
+		694879F10486AA2000FE06D7 /* SDStateSystem.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = SDStateSystem.h; sourceTree = "<group>"; };
+		694879F20486AA2000FE06D7 /* SDStateSystem.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = SDStateSystem.m; sourceTree = "<group>"; };
+		694879F90486AF9300FE06D7 /* SDStopState.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = SDStopState.h; sourceTree = "<group>"; };
+		694879FA0486AF9300FE06D7 /* SDStopState.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = SDStopState.m; sourceTree = "<group>"; };
+		694879FD0486B06A00FE06D7 /* SDIdleState.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = SDIdleState.h; sourceTree = "<group>"; };
+		694879FE0486B06A00FE06D7 /* SDIdleState.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = SDIdleState.m; sourceTree = "<group>"; };
+		695982CF080209EB0090B9A6 /* SDFixGraceState.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = SDFixGraceState.h; sourceTree = "<group>"; };
+		695982D0080209EB0090B9A6 /* SDFixGraceState.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = SDFixGraceState.m; sourceTree = "<group>"; };
+		695C12F509B108880021A27D /* SDFixateState.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = SDFixateState.h; sourceTree = "<group>"; };
+		695C12F609B108880021A27D /* SDFixateState.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = SDFixateState.m; sourceTree = "<group>"; };
+		6968EA58059DDD1900E33065 /* Notes.txt */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text; path = Notes.txt; sourceTree = "<group>"; };
+		696C8A4F16FA5FCC00347F11 /* English */ = {isa = PBXFileReference; lastKnownFileType = file.xib; name = English; path = English.lproj/SDBehaviorController.xib; sourceTree = "<group>"; };
+		696C8A5116FA5FCC00347F11 /* English */ = {isa = PBXFileReference; lastKnownFileType = file.xib; name = English; path = English.lproj/SDEyeXYController.xib; sourceTree = "<group>"; };
+		696C8A5316FA5FCC00347F11 /* English */ = {isa = PBXFileReference; lastKnownFileType = file.xib; name = English; path = English.lproj/SignalDetection.xib; sourceTree = "<group>"; };
+		696C8A5516FA5FCC00347F11 /* English */ = {isa = PBXFileReference; lastKnownFileType = file.xib; name = English; path = English.lproj/SDSpikeController.xib; sourceTree = "<group>"; };
+		696C8A5716FA5FCC00347F11 /* English */ = {isa = PBXFileReference; lastKnownFileType = file.xib; name = English; path = English.lproj/SDSummaryController.xib; sourceTree = "<group>"; };
+		696C8A5916FA5FCC00347F11 /* English */ = {isa = PBXFileReference; lastKnownFileType = file.xib; name = English; path = English.lproj/SDXTController.xib; sourceTree = "<group>"; };
+		696D8C8A075D683B0057453A /* UserDefaults.plist */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = text.plist.xml; path = UserDefaults.plist; sourceTree = "<group>"; };
+		6983253D0486BE9600FE06D7 /* SDIntertrialState.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = SDIntertrialState.h; sourceTree = "<group>"; };
+		6983253E0486BE9600FE06D7 /* SDIntertrialState.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = SDIntertrialState.m; sourceTree = "<group>"; };
+		69975550043E645C00F95509 /* SDUtilities.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = SDUtilities.m; sourceTree = "<group>"; };
+		69A8D52F17DF8EF70043DCF4 /* SDTest1State.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = SDTest1State.h; sourceTree = "<group>"; };
+		69A8D53017DF8F0D0043DCF4 /* SDTest1State.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = SDTest1State.m; sourceTree = "<group>"; };
+		69A8D53217DF8F1F0043DCF4 /* SDTest2State.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = SDTest2State.h; sourceTree = "<group>"; };
+		69A8D53317DF8F2D0043DCF4 /* SDTest2State.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = SDTest2State.m; sourceTree = "<group>"; };
+		69A8D53517DF90060043DCF4 /* SDPostTestState.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = SDPostTestState.h; sourceTree = "<group>"; };
+		69A8D53617DF901C0043DCF4 /* SDPostTestState.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = SDPostTestState.m; sourceTree = "<group>"; };
+		69B5A7CA0471DBA300F95509 /* SDXTController.h */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.h; path = SDXTController.h; sourceTree = "<group>"; };
+		69B5A7CB0471DBA300F95509 /* SDXTController.m */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.objc; path = SDXTController.m; sourceTree = "<group>"; };
+		69B9AE720482FBDD00F95509 /* SDSummaryController.h */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.h; path = SDSummaryController.h; sourceTree = "<group>"; };
+		69B9AE730482FBDD00F95509 /* SDSummaryController.m */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.objc; path = SDSummaryController.m; sourceTree = "<group>"; };
+		69CDC4F81702066E003C3C9E /* SDSignalController.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = SDSignalController.h; sourceTree = "<group>"; };
+		69CDC4F91702066E003C3C9E /* SDSignalController.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = SDSignalController.m; sourceTree = "<group>"; };
+		69CDC4FC17020A1B003C3C9E /* English */ = {isa = PBXFileReference; lastKnownFileType = file.xib; name = English; path = English.lproj/SDSignalController.xib; sourceTree = "<group>"; };
+		69E247A107A5527C00DDC096 /* SignalDetection_Prefix.h */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.h; path = SignalDetection_Prefix.h; sourceTree = "<group>"; };
+		69E247A207A5527C00DDC096 /* SD.h */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.h; path = SD.h; sourceTree = "<group>"; };
+		69E247A907A5529700DDC096 /* Info.plist */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		69E247C907A5562500DDC096 /* SignalDetection.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = SignalDetection.h; sourceTree = "<group>"; };
+		69E247CA07A5562500DDC096 /* SignalDetection.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = SignalDetection.m; sourceTree = "<group>"; };
+		69E24E1607A5C21F00DDC096 /* SignalDetection.plugin */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = SignalDetection.plugin; sourceTree = BUILT_PRODUCTS_DIR; };
+		69E7FC6E04DBE6EF00F95507 /* SDUtilities.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = SDUtilities.h; sourceTree = "<group>"; };
+		69E8A0400486D3B700FE06D7 /* SDEndtrialState.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = SDEndtrialState.h; sourceTree = "<group>"; };
+		69E8A0410486D3B700FE06D7 /* SDEndtrialState.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = SDEndtrialState.m; sourceTree = "<group>"; };
+		69E8A0440486D59800FE06D7 /* SDStarttrialState.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = SDStarttrialState.h; sourceTree = "<group>"; };
+		69E8A0450486D59800FE06D7 /* SDStarttrialState.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = SDStarttrialState.m; sourceTree = "<group>"; };
+		69E8A0480486D97300FE06D7 /* SDBlockedState.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = SDBlockedState.h; sourceTree = "<group>"; };
+		69E8A0490486D97300FE06D7 /* SDBlockedState.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = SDBlockedState.m; sourceTree = "<group>"; };
+		69E8A04C0486DB1300FE06D7 /* SDFixonState.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = SDFixonState.h; sourceTree = "<group>"; };
+		69E8A04D0486DB1300FE06D7 /* SDFixonState.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = SDFixonState.m; sourceTree = "<group>"; };
+		69E8A05C0486F0A700FE06D7 /* SDSampleState.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = SDSampleState.h; sourceTree = "<group>"; };
+		69E8A05D0486F0A700FE06D7 /* SDSampleState.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = SDSampleState.m; sourceTree = "<group>"; };
+		69E8A0640486F23700FE06D7 /* SDReactState.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = SDReactState.h; sourceTree = "<group>"; };
+		69E8A0650486F23700FE06D7 /* SDReactState.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = SDReactState.m; sourceTree = "<group>"; };
+		69E9544E17DF424B00F3789A /* SDPostSampleState.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = SDPostSampleState.m; sourceTree = "<group>"; };
+		69E9544F17DF424B00F3789A /* SDPostSampleState.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = SDPostSampleState.h; sourceTree = "<group>"; };
+		69E96F8D0472CC5C00F95509 /* SDEyeXYController.h */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.h; path = SDEyeXYController.h; sourceTree = "<group>"; };
+		69E96F8E0472CC5C00F95509 /* SDEyeXYController.m */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.objc; path = SDEyeXYController.m; sourceTree = "<group>"; };
+		69EAD86F04352E4F00F95509 /* SDStimuli.h */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.h; path = SDStimuli.h; sourceTree = "<group>"; };
+		69EAD87004352E4F00F95509 /* SDStimuli.m */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.objc; path = SDStimuli.m; sourceTree = "<group>"; };
+		69F13A5F04716CF400F95509 /* SDSpikeController.h */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.h; path = SDSpikeController.h; sourceTree = "<group>"; };
+		69F13A6004716CF400F95509 /* SDSpikeController.m */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.objc; path = SDSpikeController.m; sourceTree = "<group>"; };
+		69F443A305DEE56D000705E2 /* SDSaccadeState.h */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.h; path = SDSaccadeState.h; sourceTree = "<group>"; };
+		69F443A405DEE56D000705E2 /* SDSaccadeState.m */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.objc; path = SDSaccadeState.m; sourceTree = "<group>"; };
+		7C2B578B17870765000AA622 /* Lablib.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Lablib.framework; path = ../../../../../../Documents/Lablib/Frameworks/Lablib/build/Development/Lablib.framework; sourceTree = "<group>"; };
+		967B8E230D08468400219A02 /* LablibITC18.h */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.h; name = LablibITC18.h; path = /Documents/Lablib/Frameworks/LablibITC18/build/Development/LablibITC18.framework/Headers/LablibITC18.h; sourceTree = "<absolute>"; };
+		967B8E5C0D08481200219A02 /* SDDigitalOut.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = SDDigitalOut.h; sourceTree = "<group>"; };
+		967B8E5D0D08481200219A02 /* SDDigitalOut.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = SDDigitalOut.m; sourceTree = "<group>"; };
+		AF0220F60B36FFEA0029778E /* SDTooFastState.h */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.h; path = SDTooFastState.h; sourceTree = "<group>"; };
+		AF0220F70B37000B0029778E /* SDTooFastState.m */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.objc; path = SDTooFastState.m; sourceTree = "<group>"; };
+		E7A443DD0132ED6B0ACA2124 /* OpenGL.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = OpenGL.framework; path = /System/Library/Frameworks/OpenGL.framework; sourceTree = "<absolute>"; };
+		E9571B6C1AFA6973008A82E7 /* 4G.aiff */ = {isa = PBXFileReference; lastKnownFileType = audio.aiff; path = 4G.aiff; sourceTree = "<group>"; };
+		E9571B6D1AFA6973008A82E7 /* 5C.aiff */ = {isa = PBXFileReference; lastKnownFileType = audio.aiff; path = 5C.aiff; sourceTree = "<group>"; };
+		E9571B6E1AFA6973008A82E7 /* 5G.aiff */ = {isa = PBXFileReference; lastKnownFileType = audio.aiff; path = 5G.aiff; sourceTree = "<group>"; };
+		E9571B6F1AFA6973008A82E7 /* 6C.aiff */ = {isa = PBXFileReference; lastKnownFileType = audio.aiff; path = 6C.aiff; sourceTree = "<group>"; };
+		E9571B701AFA6973008A82E7 /* 6G.aiff */ = {isa = PBXFileReference; lastKnownFileType = audio.aiff; path = 6G.aiff; sourceTree = "<group>"; };
+		E9571B711AFA6973008A82E7 /* 7C.aiff */ = {isa = PBXFileReference; lastKnownFileType = audio.aiff; path = 7C.aiff; sourceTree = "<group>"; };
+		E9571B721AFA6973008A82E7 /* 7G.aiff */ = {isa = PBXFileReference; lastKnownFileType = audio.aiff; path = 7G.aiff; sourceTree = "<group>"; };
+		E9571B731AFA6973008A82E7 /* 200Hz100msSq.aiff */ = {isa = PBXFileReference; lastKnownFileType = audio.aiff; path = 200Hz100msSq.aiff; sourceTree = "<group>"; };
+		E9571B741AFA6973008A82E7 /* 200Hz200msSq.aiff */ = {isa = PBXFileReference; lastKnownFileType = audio.aiff; path = 200Hz200msSq.aiff; sourceTree = "<group>"; };
+		E9571B751AFA6973008A82E7 /* 200Hz300msSq.aiff */ = {isa = PBXFileReference; lastKnownFileType = audio.aiff; path = 200Hz300msSq.aiff; sourceTree = "<group>"; };
+		E9571B761AFA6973008A82E7 /* 200Hz400msSq.aiff */ = {isa = PBXFileReference; lastKnownFileType = audio.aiff; path = 200Hz400msSq.aiff; sourceTree = "<group>"; };
+		E9571B771AFA6973008A82E7 /* 200Hz500msSq.aiff */ = {isa = PBXFileReference; lastKnownFileType = audio.aiff; path = 200Hz500msSq.aiff; sourceTree = "<group>"; };
+		E9571B781AFA6973008A82E7 /* Correct.aiff */ = {isa = PBXFileReference; lastKnownFileType = audio.aiff; path = Correct.aiff; sourceTree = "<group>"; };
+		E9571B791AFA6973008A82E7 /* loud200Hz200msSq.aiff */ = {isa = PBXFileReference; lastKnownFileType = audio.aiff; path = loud200Hz200msSq.aiff; sourceTree = "<group>"; };
+		E9571B7A1AFA6973008A82E7 /* NotCorrect.aiff */ = {isa = PBXFileReference; lastKnownFileType = audio.aiff; path = NotCorrect.aiff; sourceTree = "<group>"; };
+		E9571B7B1AFA6973008A82E7 /* ShortCorrect.aiff */ = {isa = PBXFileReference; lastKnownFileType = audio.aiff; path = ShortCorrect.aiff; sourceTree = "<group>"; };
+		E9571B7C1AFA6973008A82E7 /* shortNotCorrect.aiff */ = {isa = PBXFileReference; lastKnownFileType = audio.aiff; path = shortNotCorrect.aiff; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		69E24E1407A5C21F00DDC096 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				69E24E5E07A5C2E100DDC096 /* Cocoa.framework in Frameworks */,
+				69E24E6207A5C2E200DDC096 /* OpenGL.framework in Frameworks */,
+				69E24E7407A5C34300DDC096 /* AppKit.framework in Frameworks */,
+				69E24F0907A5C34400DDC096 /* Foundation.framework in Frameworks */,
+				7C2B578C17870765000AA622 /* Lablib.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		080E96DDFE201D6D7F000001 /* Classes */ = {
+			isa = PBXGroup;
+			children = (
+				696D3833059E19DE0018E5D5 /* Controllers */,
+				694879ED0486A83B00FE06D7 /* On-line Display */,
+				694879EE0486A85E00FE06D7 /* State System */,
+			);
+			name = Classes;
+			sourceTree = "<group>";
+		};
+		1058C7A0FEA54F0111CA2CBB /* Linked Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				1058C7A1FEA54F0111CA2CBB /* Cocoa.framework */,
+			);
+			name = "Linked Frameworks";
+			sourceTree = "<group>";
+		};
+		1058C7A2FEA54F0111CA2CBB /* Other Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				7C2B578B17870765000AA622 /* Lablib.framework */,
+				29B97324FDCFA39411CA2CEA /* AppKit.framework */,
+				29B97325FDCFA39411CA2CEA /* Foundation.framework */,
+				E7A443DD0132ED6B0ACA2124 /* OpenGL.framework */,
+			);
+			name = "Other Frameworks";
+			sourceTree = "<group>";
+		};
+		19C28FACFE9D520D11CA2CBB /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				69E24E1607A5C21F00DDC096 /* SignalDetection.plugin */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		29B97314FDCFA39411CA2CEA /* terstes */ = {
+			isa = PBXGroup;
+			children = (
+				6968EA58059DDD1900E33065 /* Notes.txt */,
+				080E96DDFE201D6D7F000001 /* Classes */,
+				29B97315FDCFA39411CA2CEA /* Other Sources */,
+				29B97317FDCFA39411CA2CEA /* Resources */,
+				69C1CC640827E43C00A71FDE /* Plists */,
+				29B97323FDCFA39411CA2CEA /* Frameworks */,
+				19C28FACFE9D520D11CA2CBB /* Products */,
+			);
+			name = terstes;
+			sourceTree = "<group>";
+		};
+		29B97315FDCFA39411CA2CEA /* Other Sources */ = {
+			isa = PBXGroup;
+			children = (
+				69E247A107A5527C00DDC096 /* SignalDetection_Prefix.h */,
+				69E247A207A5527C00DDC096 /* SD.h */,
+				967B8E230D08468400219A02 /* LablibITC18.h */,
+				29B97316FDCFA39411CA2CEA /* main.m */,
+				69E7FC6E04DBE6EF00F95507 /* SDUtilities.h */,
+				69975550043E645C00F95509 /* SDUtilities.m */,
+			);
+			name = "Other Sources";
+			sourceTree = "<group>";
+		};
+		29B97317FDCFA39411CA2CEA /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				696C8A5216FA5FCC00347F11 /* SignalDetection.xib */,
+				696C8A4E16FA5FCC00347F11 /* SDBehaviorController.xib */,
+				696C8A5016FA5FCC00347F11 /* SDEyeXYController.xib */,
+				69CDC4FB17020A1B003C3C9E /* SDSignalController.xib */,
+				696C8A5416FA5FCC00347F11 /* SDSpikeController.xib */,
+				696C8A5616FA5FCC00347F11 /* SDSummaryController.xib */,
+				696C8A5816FA5FCC00347F11 /* SDXTController.xib */,
+				089C165CFE840E0CC02AAC07 /* InfoPlist.strings */,
+				E9571B6B1AFA6934008A82E7 /* Sounds */,
+			);
+			name = Resources;
+			sourceTree = "<group>";
+		};
+		29B97323FDCFA39411CA2CEA /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				1058C7A0FEA54F0111CA2CBB /* Linked Frameworks */,
+				1058C7A2FEA54F0111CA2CBB /* Other Frameworks */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		694879ED0486A83B00FE06D7 /* On-line Display */ = {
+			isa = PBXGroup;
+			children = (
+				69E96F8D0472CC5C00F95509 /* SDEyeXYController.h */,
+				69E96F8E0472CC5C00F95509 /* SDEyeXYController.m */,
+				69CDC4F81702066E003C3C9E /* SDSignalController.h */,
+				69CDC4F91702066E003C3C9E /* SDSignalController.m */,
+				69F13A5F04716CF400F95509 /* SDSpikeController.h */,
+				69F13A6004716CF400F95509 /* SDSpikeController.m */,
+				69B9AE720482FBDD00F95509 /* SDSummaryController.h */,
+				69B9AE730482FBDD00F95509 /* SDSummaryController.m */,
+				69B5A7CA0471DBA300F95509 /* SDXTController.h */,
+				69B5A7CB0471DBA300F95509 /* SDXTController.m */,
+			);
+			name = "On-line Display";
+			sourceTree = "<group>";
+		};
+		694879EE0486A85E00FE06D7 /* State System */ = {
+			isa = PBXGroup;
+			children = (
+				694879F10486AA2000FE06D7 /* SDStateSystem.h */,
+				694879F20486AA2000FE06D7 /* SDStateSystem.m */,
+				69E8A0480486D97300FE06D7 /* SDBlockedState.h */,
+				69E8A0490486D97300FE06D7 /* SDBlockedState.m */,
+				69E8A0400486D3B700FE06D7 /* SDEndtrialState.h */,
+				69E8A0410486D3B700FE06D7 /* SDEndtrialState.m */,
+				695C12F509B108880021A27D /* SDFixateState.h */,
+				695C12F609B108880021A27D /* SDFixateState.m */,
+				695982CF080209EB0090B9A6 /* SDFixGraceState.h */,
+				695982D0080209EB0090B9A6 /* SDFixGraceState.m */,
+				69E8A04C0486DB1300FE06D7 /* SDFixonState.h */,
+				69E8A04D0486DB1300FE06D7 /* SDFixonState.m */,
+				694879FD0486B06A00FE06D7 /* SDIdleState.h */,
+				694879FE0486B06A00FE06D7 /* SDIdleState.m */,
+				6983253D0486BE9600FE06D7 /* SDIntertrialState.h */,
+				6983253E0486BE9600FE06D7 /* SDIntertrialState.m */,
+				69E9544F17DF424B00F3789A /* SDPostSampleState.h */,
+				69E9544E17DF424B00F3789A /* SDPostSampleState.m */,
+				69A8D53517DF90060043DCF4 /* SDPostTestState.h */,
+				69A8D53617DF901C0043DCF4 /* SDPostTestState.m */,
+				69E8A0640486F23700FE06D7 /* SDReactState.h */,
+				69E8A0650486F23700FE06D7 /* SDReactState.m */,
+				69F443A305DEE56D000705E2 /* SDSaccadeState.h */,
+				69F443A405DEE56D000705E2 /* SDSaccadeState.m */,
+				69E8A05C0486F0A700FE06D7 /* SDSampleState.h */,
+				69E8A05D0486F0A700FE06D7 /* SDSampleState.m */,
+				69E8A0440486D59800FE06D7 /* SDStarttrialState.h */,
+				69E8A0450486D59800FE06D7 /* SDStarttrialState.m */,
+				694879F90486AF9300FE06D7 /* SDStopState.h */,
+				694879FA0486AF9300FE06D7 /* SDStopState.m */,
+				69A8D52F17DF8EF70043DCF4 /* SDTest1State.h */,
+				69A8D53017DF8F0D0043DCF4 /* SDTest1State.m */,
+				69A8D53217DF8F1F0043DCF4 /* SDTest2State.h */,
+				69A8D53317DF8F2D0043DCF4 /* SDTest2State.m */,
+				AF0220F60B36FFEA0029778E /* SDTooFastState.h */,
+				AF0220F70B37000B0029778E /* SDTooFastState.m */,
+			);
+			name = "State System";
+			sourceTree = "<group>";
+		};
+		696D3833059E19DE0018E5D5 /* Controllers */ = {
+			isa = PBXGroup;
+			children = (
+				69E247C907A5562500DDC096 /* SignalDetection.h */,
+				69E247CA07A5562500DDC096 /* SignalDetection.m */,
+				69EAD86F04352E4F00F95509 /* SDStimuli.h */,
+				69EAD87004352E4F00F95509 /* SDStimuli.m */,
+				967B8E5C0D08481200219A02 /* SDDigitalOut.h */,
+				967B8E5D0D08481200219A02 /* SDDigitalOut.m */,
+			);
+			name = Controllers;
+			sourceTree = "<group>";
+		};
+		69C1CC640827E43C00A71FDE /* Plists */ = {
+			isa = PBXGroup;
+			children = (
+				696D8C8A075D683B0057453A /* UserDefaults.plist */,
+				69E247A907A5529700DDC096 /* Info.plist */,
+			);
+			name = Plists;
+			sourceTree = "<group>";
+		};
+		E9571B6B1AFA6934008A82E7 /* Sounds */ = {
+			isa = PBXGroup;
+			children = (
+				E9571B6C1AFA6973008A82E7 /* 4G.aiff */,
+				E9571B6D1AFA6973008A82E7 /* 5C.aiff */,
+				E9571B6E1AFA6973008A82E7 /* 5G.aiff */,
+				E9571B6F1AFA6973008A82E7 /* 6C.aiff */,
+				E9571B701AFA6973008A82E7 /* 6G.aiff */,
+				E9571B711AFA6973008A82E7 /* 7C.aiff */,
+				E9571B721AFA6973008A82E7 /* 7G.aiff */,
+				E9571B731AFA6973008A82E7 /* 200Hz100msSq.aiff */,
+				E9571B741AFA6973008A82E7 /* 200Hz200msSq.aiff */,
+				E9571B751AFA6973008A82E7 /* 200Hz300msSq.aiff */,
+				E9571B761AFA6973008A82E7 /* 200Hz400msSq.aiff */,
+				E9571B771AFA6973008A82E7 /* 200Hz500msSq.aiff */,
+				E9571B781AFA6973008A82E7 /* Correct.aiff */,
+				E9571B791AFA6973008A82E7 /* loud200Hz200msSq.aiff */,
+				E9571B7A1AFA6973008A82E7 /* NotCorrect.aiff */,
+				E9571B7B1AFA6973008A82E7 /* ShortCorrect.aiff */,
+				E9571B7C1AFA6973008A82E7 /* shortNotCorrect.aiff */,
+			);
+			name = Sounds;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		69E24E1507A5C21F00DDC096 /* SignalDetection */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 69B8D0E9088DAADA002FCFD4 /* Build configuration list for PBXNativeTarget "SignalDetection" */;
+			buildPhases = (
+				69E24E1207A5C21F00DDC096 /* Resources */,
+				69E24E1307A5C21F00DDC096 /* Sources */,
+				69E24E1407A5C21F00DDC096 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = SignalDetection;
+			productName = OrientationChange;
+			productReference = 69E24E1607A5C21F00DDC096 /* SignalDetection.plugin */;
+			productType = "com.apple.product-type.bundle";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		29B97313FDCFA39411CA2CEA /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastUpgradeCheck = 0800;
+			};
+			buildConfigurationList = 69B8D0ED088DAADA002FCFD4 /* Build configuration list for PBXProject "SignalDetection" */;
+			compatibilityVersion = "Xcode 8.0";
+			developmentRegion = English;
+			hasScannedForEncodings = 1;
+			knownRegions = (
+				en,
+				English,
+			);
+			mainGroup = 29B97314FDCFA39411CA2CEA /* terstes */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				69E24E1507A5C21F00DDC096 /* SignalDetection */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		69E24E1207A5C21F00DDC096 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E9571B7F1AFA6973008A82E7 /* 5G.aiff in Resources */,
+				69E24E1B07A5C25A00DDC096 /* SignalDetection.h in Resources */,
+				E9571B851AFA6973008A82E7 /* 200Hz200msSq.aiff in Resources */,
+				69E24E1E07A5C25E00DDC096 /* SDStimuli.h in Resources */,
+				69E24E2307A5C27200DDC096 /* SDEyeXYController.h in Resources */,
+				E9571B8C1AFA6973008A82E7 /* ShortCorrect.aiff in Resources */,
+				E9571B811AFA6973008A82E7 /* 6G.aiff in Resources */,
+				E9571B7E1AFA6973008A82E7 /* 5C.aiff in Resources */,
+				69E24E2507A5C27300DDC096 /* SDSpikeController.h in Resources */,
+				E9571B831AFA6973008A82E7 /* 7G.aiff in Resources */,
+				69E24E2707A5C27400DDC096 /* SDSummaryController.h in Resources */,
+				69E24E2907A5C27700DDC096 /* SDXTController.h in Resources */,
+				E9571B8A1AFA6973008A82E7 /* loud200Hz200msSq.aiff in Resources */,
+				E9571B821AFA6973008A82E7 /* 7C.aiff in Resources */,
+				69E24E2D07A5C29700DDC096 /* SDStateSystem.h in Resources */,
+				69E24E2F07A5C29900DDC096 /* SDBlockedState.h in Resources */,
+				69E24E3107A5C29B00DDC096 /* SDEndtrialState.h in Resources */,
+				69E24E3307A5C29C00DDC096 /* SDFixonState.h in Resources */,
+				E9571B861AFA6973008A82E7 /* 200Hz300msSq.aiff in Resources */,
+				E9571B801AFA6973008A82E7 /* 6C.aiff in Resources */,
+				E9571B841AFA6973008A82E7 /* 200Hz100msSq.aiff in Resources */,
+				E9571B871AFA6973008A82E7 /* 200Hz400msSq.aiff in Resources */,
+				69E24E3707A5C29F00DDC096 /* SDIdleState.h in Resources */,
+				69E24E3907A5C2A000DDC096 /* SDIntertrialState.h in Resources */,
+				69E24E3B07A5C2A200DDC096 /* SDSampleState.h in Resources */,
+				E9571B7D1AFA6973008A82E7 /* 4G.aiff in Resources */,
+				69E24E4307A5C2AC00DDC096 /* SDReactState.h in Resources */,
+				69E24E4507A5C2AD00DDC096 /* SDSaccadeState.h in Resources */,
+				E9571B891AFA6973008A82E7 /* Correct.aiff in Resources */,
+				69E24E4907A5C2B000DDC096 /* SDStarttrialState.h in Resources */,
+				69E24E4B07A5C2B100DDC096 /* SDStopState.h in Resources */,
+				69E24E4F07A5C2BB00DDC096 /* SignalDetection_Prefix.h in Resources */,
+				69E24E5007A5C2BC00DDC096 /* SD.h in Resources */,
+				69E24E5207A5C2BD00DDC096 /* SDUtilities.h in Resources */,
+				69E24E5407A5C2C300DDC096 /* InfoPlist.strings in Resources */,
+				E9571B8B1AFA6973008A82E7 /* NotCorrect.aiff in Resources */,
+				69E24E5C07A5C2D100DDC096 /* UserDefaults.plist in Resources */,
+				695982D1080209EB0090B9A6 /* SDFixGraceState.h in Resources */,
+				696C8A5A16FA5FCC00347F11 /* SDBehaviorController.xib in Resources */,
+				E9571B8D1AFA6973008A82E7 /* shortNotCorrect.aiff in Resources */,
+				696C8A5B16FA5FCC00347F11 /* SDEyeXYController.xib in Resources */,
+				696C8A5C16FA5FCC00347F11 /* SignalDetection.xib in Resources */,
+				696C8A5D16FA5FCC00347F11 /* SDSpikeController.xib in Resources */,
+				696C8A5E16FA5FCC00347F11 /* SDSummaryController.xib in Resources */,
+				696C8A5F16FA5FCC00347F11 /* SDXTController.xib in Resources */,
+				E9571B881AFA6973008A82E7 /* 200Hz500msSq.aiff in Resources */,
+				69CDC4FD17020A1B003C3C9E /* SDSignalController.xib in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		69E24E1307A5C21F00DDC096 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				69E24E1C07A5C25B00DDC096 /* SignalDetection.m in Sources */,
+				69E24E1F07A5C25F00DDC096 /* SDStimuli.m in Sources */,
+				69E24E2407A5C27200DDC096 /* SDEyeXYController.m in Sources */,
+				69E24E2807A5C27600DDC096 /* SDSummaryController.m in Sources */,
+				69E24E2A07A5C27800DDC096 /* SDXTController.m in Sources */,
+				69E24E2E07A5C29800DDC096 /* SDStateSystem.m in Sources */,
+				69E24E3007A5C29A00DDC096 /* SDBlockedState.m in Sources */,
+				69E24E3207A5C29B00DDC096 /* SDEndtrialState.m in Sources */,
+				69E24E3407A5C29D00DDC096 /* SDFixonState.m in Sources */,
+				69E24E3807A5C2A000DDC096 /* SDIdleState.m in Sources */,
+				69E24E3A07A5C2A100DDC096 /* SDIntertrialState.m in Sources */,
+				69E24E3C07A5C2A300DDC096 /* SDSampleState.m in Sources */,
+				69E24E4407A5C2AC00DDC096 /* SDReactState.m in Sources */,
+				69E24E4607A5C2AE00DDC096 /* SDSaccadeState.m in Sources */,
+				69E24E4A07A5C2B000DDC096 /* SDStarttrialState.m in Sources */,
+				69E24E4C07A5C2B200DDC096 /* SDStopState.m in Sources */,
+				69E24E5107A5C2BD00DDC096 /* main.m in Sources */,
+				69E24E5307A5C2BE00DDC096 /* SDUtilities.m in Sources */,
+				695982D2080209EB0090B9A6 /* SDFixGraceState.m in Sources */,
+				69BDCE44098BD2CA00578E91 /* SDSpikeController.m in Sources */,
+				695C12F709B108880021A27D /* SDFixateState.m in Sources */,
+				AF0220F80B37000B0029778E /* SDTooFastState.m in Sources */,
+				967B8E5E0D08481200219A02 /* SDDigitalOut.m in Sources */,
+				69CDC4FA1702066E003C3C9E /* SDSignalController.m in Sources */,
+				69E9545017DF424B00F3789A /* SDPostSampleState.m in Sources */,
+				69A8D53117DF8F0D0043DCF4 /* SDTest1State.m in Sources */,
+				69A8D53417DF8F2D0043DCF4 /* SDTest2State.m in Sources */,
+				69A8D53717DF901C0043DCF4 /* SDPostTestState.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXVariantGroup section */
+		089C165CFE840E0CC02AAC07 /* InfoPlist.strings */ = {
+			isa = PBXVariantGroup;
+			children = (
+				089C165DFE840E0CC02AAC07 /* English */,
+			);
+			name = InfoPlist.strings;
+			sourceTree = "<group>";
+		};
+		696C8A4E16FA5FCC00347F11 /* SDBehaviorController.xib */ = {
+			isa = PBXVariantGroup;
+			children = (
+				696C8A4F16FA5FCC00347F11 /* English */,
+			);
+			name = SDBehaviorController.xib;
+			sourceTree = "<group>";
+		};
+		696C8A5016FA5FCC00347F11 /* SDEyeXYController.xib */ = {
+			isa = PBXVariantGroup;
+			children = (
+				696C8A5116FA5FCC00347F11 /* English */,
+			);
+			name = SDEyeXYController.xib;
+			sourceTree = "<group>";
+		};
+		696C8A5216FA5FCC00347F11 /* SignalDetection.xib */ = {
+			isa = PBXVariantGroup;
+			children = (
+				696C8A5316FA5FCC00347F11 /* English */,
+			);
+			name = SignalDetection.xib;
+			sourceTree = "<group>";
+		};
+		696C8A5416FA5FCC00347F11 /* SDSpikeController.xib */ = {
+			isa = PBXVariantGroup;
+			children = (
+				696C8A5516FA5FCC00347F11 /* English */,
+			);
+			name = SDSpikeController.xib;
+			sourceTree = "<group>";
+		};
+		696C8A5616FA5FCC00347F11 /* SDSummaryController.xib */ = {
+			isa = PBXVariantGroup;
+			children = (
+				696C8A5716FA5FCC00347F11 /* English */,
+			);
+			name = SDSummaryController.xib;
+			sourceTree = "<group>";
+		};
+		696C8A5816FA5FCC00347F11 /* SDXTController.xib */ = {
+			isa = PBXVariantGroup;
+			children = (
+				696C8A5916FA5FCC00347F11 /* English */,
+			);
+			name = SDXTController.xib;
+			sourceTree = "<group>";
+		};
+		69CDC4FB17020A1B003C3C9E /* SDSignalController.xib */ = {
+			isa = PBXVariantGroup;
+			children = (
+				69CDC4FC17020A1B003C3C9E /* English */,
+			);
+			name = SDSignalController.xib;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		69B8D0EA088DAADA002FCFD4 /* Development */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				COMBINE_HIDPI_IMAGES = YES;
+				COPY_PHASE_STRIP = NO;
+				FRAMEWORK_SEARCH_PATHS = (
+					"$(inherited)",
+					/Documents/Lablib/Frameworks/LablibITC18/build/Development,
+					/Documents/Lablib/Frameworks/Lablib/build/Development,
+				);
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_GENERATE_DEBUGGING_SYMBOLS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PRECOMPILE_PREFIX_HEADER = YES;
+				GCC_PREFIX_HEADER = SignalDetection_Prefix.h;
+				GCC_TREAT_WARNINGS_AS_ERRORS = YES;
+				GCC_WARN_ABOUT_MISSING_PROTOTYPES = YES;
+				GCC_WARN_CHECK_SWITCH_STATEMENTS = YES;
+				GCC_WARN_TYPECHECK_CALLS_TO_PRINTF = YES;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_LABEL = YES;
+				GCC_WARN_UNUSED_VALUE = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				INFOPLIST_FILE = Info.plist;
+				INSTALL_PATH = "$(USER_LIBRARY_DIR)/Bundles";
+				OBJROOT = build;
+				OTHER_CFLAGS = "";
+				OTHER_LDFLAGS = (
+					"-framework",
+					Foundation,
+					"-framework",
+					AppKit,
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = lablib.SignalDetection;
+				PRODUCT_NAME = SignalDetection;
+				SECTORDER_FLAGS = "";
+				SKIP_INSTALL = NO;
+				SYMROOT = "$(BUILD_DIR)";
+				WARNING_CFLAGS = (
+					"-Wmost",
+					"-Wno-four-char-constants",
+					"-Wno-unknown-pragmas",
+				);
+				WRAPPER_EXTENSION = plugin;
+			};
+			name = Development;
+		};
+		69B8D0EB088DAADA002FCFD4 /* Deployment */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				COMBINE_HIDPI_IMAGES = YES;
+				FRAMEWORK_SEARCH_PATHS = (
+					/Documents/Lablib/Frameworks/Lablib/build,
+					/Documents/Lablib/Frameworks/LablibITC18/build,
+					"$(SRCROOT)/../../Frameworks/Lablib/build/Development",
+					"$(SRCROOT)/../../Frameworks/LablibITC18/build/Development",
+					/Documents/Lablib/Frameworks/LablibITC18/build/Development,
+					/Documents/Lablib/Frameworks/Lablib/build/Development,
+				);
+				GCC_GENERATE_DEBUGGING_SYMBOLS = NO;
+				GCC_PRECOMPILE_PREFIX_HEADER = YES;
+				GCC_PREFIX_HEADER = SignalDetection_Prefix.h;
+				INFOPLIST_FILE = Info.plist;
+				INSTALL_PATH = "$(USER_LIBRARY_DIR)/Bundles";
+				OBJROOT = build;
+				OTHER_CFLAGS = "";
+				OTHER_LDFLAGS = (
+					"-framework",
+					Foundation,
+					"-framework",
+					AppKit,
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = lablib.SignalDetection;
+				PRODUCT_NAME = SignalDetection;
+				SECTORDER_FLAGS = "";
+				SYMROOT = "$(BUILD_DIR)";
+				WARNING_CFLAGS = (
+					"-Wmost",
+					"-Wno-four-char-constants",
+					"-Wno-unknown-pragmas",
+				);
+				WRAPPER_EXTENSION = plugin;
+			};
+			name = Deployment;
+		};
+		69B8D0EC088DAADA002FCFD4 /* Default */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				COMBINE_HIDPI_IMAGES = YES;
+				FRAMEWORK_SEARCH_PATHS = (
+					/Documents/Lablib/Frameworks/Lablib/build,
+					/Documents/Lablib/Frameworks/LablibITC18/build,
+					"$(SRCROOT)/../../Frameworks/Lablib/build/Development",
+					"$(SRCROOT)/../../Frameworks/LablibITC18/build/Development",
+					/Documents/Lablib/Frameworks/LablibITC18/build/Development,
+					/Documents/Lablib/Frameworks/Lablib/build/Development,
+				);
+				GCC_PRECOMPILE_PREFIX_HEADER = YES;
+				GCC_PREFIX_HEADER = SignalDetection_Prefix.h;
+				INFOPLIST_FILE = Info.plist;
+				INSTALL_PATH = "$(USER_LIBRARY_DIR)/Bundles";
+				OBJROOT = build;
+				OTHER_CFLAGS = "";
+				OTHER_LDFLAGS = (
+					"-framework",
+					Foundation,
+					"-framework",
+					AppKit,
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = lablib.SignalDetection;
+				PRODUCT_NAME = SignalDetection;
+				SECTORDER_FLAGS = "";
+				SYMROOT = "$(BUILD_DIR)";
+				WARNING_CFLAGS = (
+					"-Wmost",
+					"-Wno-four-char-constants",
+					"-Wno-unknown-pragmas",
+				);
+				WRAPPER_EXTENSION = plugin;
+			};
+			name = Default;
+		};
+		69B8D0EE088DAADA002FCFD4 /* Development */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CONFIGURATION_BUILD_DIR = "/Library/Application Support/Knot/Plugins/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)";
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				FRAMEWORK_SEARCH_PATHS = (
+					/Documents/Lablib/Frameworks/Lablib/build/Development,
+					/Documents/Lablib/Frameworks/LablibITC18/build/Development,
+				);
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_TREAT_WARNINGS_AS_ERRORS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_MISSING_PROTOTYPES = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES;
+				GCC_WARN_CHECK_SWITCH_STATEMENTS = YES;
+				GCC_WARN_INITIALIZER_NOT_FULLY_BRACKETED = YES;
+				GCC_WARN_MISSING_PARENTHESES = YES;
+				GCC_WARN_SHADOW = NO;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = NO;
+				GCC_WARN_UNKNOWN_PRAGMAS = YES;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_LABEL = YES;
+				GCC_WARN_UNUSED_PARAMETER = NO;
+				GCC_WARN_UNUSED_VALUE = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 10.10;
+				OBJROOT = "";
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				SYMROOT = "$(BUILD_DIR)";
+			};
+			name = Development;
+		};
+		69B8D0EF088DAADA002FCFD4 /* Deployment */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CONFIGURATION_BUILD_DIR = "/Library/Application Support/Knot/Plugins/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)";
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_TREAT_WARNINGS_AS_ERRORS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_MISSING_PROTOTYPES = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES;
+				GCC_WARN_CHECK_SWITCH_STATEMENTS = YES;
+				GCC_WARN_INITIALIZER_NOT_FULLY_BRACKETED = YES;
+				GCC_WARN_MISSING_PARENTHESES = YES;
+				GCC_WARN_SHADOW = NO;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = NO;
+				GCC_WARN_UNKNOWN_PRAGMAS = YES;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_LABEL = YES;
+				GCC_WARN_UNUSED_PARAMETER = NO;
+				GCC_WARN_UNUSED_VALUE = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 10.10;
+				OBJROOT = "";
+				SDKROOT = macosx;
+				SYMROOT = "$(BUILD_DIR)";
+			};
+			name = Deployment;
+		};
+		69B8D0F0088DAADA002FCFD4 /* Default */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CONFIGURATION_BUILD_DIR = "/Library/Application Support/Knot/Plugins/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)";
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_TREAT_WARNINGS_AS_ERRORS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_MISSING_PROTOTYPES = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES;
+				GCC_WARN_CHECK_SWITCH_STATEMENTS = YES;
+				GCC_WARN_INITIALIZER_NOT_FULLY_BRACKETED = YES;
+				GCC_WARN_MISSING_PARENTHESES = YES;
+				GCC_WARN_SHADOW = NO;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = NO;
+				GCC_WARN_UNKNOWN_PRAGMAS = YES;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_LABEL = YES;
+				GCC_WARN_UNUSED_PARAMETER = NO;
+				GCC_WARN_UNUSED_VALUE = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 10.10;
+				OBJROOT = "";
+				SDKROOT = macosx;
+				SYMROOT = "$(BUILD_DIR)";
+			};
+			name = Default;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		69B8D0E9088DAADA002FCFD4 /* Build configuration list for PBXNativeTarget "SignalDetection" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				69B8D0EA088DAADA002FCFD4 /* Development */,
+				69B8D0EB088DAADA002FCFD4 /* Deployment */,
+				69B8D0EC088DAADA002FCFD4 /* Default */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Default;
+		};
+		69B8D0ED088DAADA002FCFD4 /* Build configuration list for PBXProject "SignalDetection" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				69B8D0EE088DAADA002FCFD4 /* Development */,
+				69B8D0EF088DAADA002FCFD4 /* Deployment */,
+				69B8D0F0088DAADA002FCFD4 /* Default */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Default;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 29B97313FDCFA39411CA2CEA /* Project object */;
+}

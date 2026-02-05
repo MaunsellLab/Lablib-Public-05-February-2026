@@ -1,0 +1,484 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 53;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		3FA9CADA2ABFA9E6004E4BD8 /* TaskPlugins Intel.xcconfig in Resources */ = {isa = PBXBuildFile; fileRef = 3FA9CAD82ABFA9E6004E4BD8 /* TaskPlugins Intel.xcconfig */; };
+		3FA9CADB2ABFA9E6004E4BD8 /* TaskPlugins Native.xcconfig in Resources */ = {isa = PBXBuildFile; fileRef = 3FA9CAD92ABFA9E6004E4BD8 /* TaskPlugins Native.xcconfig */; };
+		692B2B071FB2AFCB00B01E30 /* VFMap.xib in Resources */ = {isa = PBXBuildFile; fileRef = 692B2AFA1FB2AFCA00B01E30 /* VFMap.xib */; };
+		692B2B081FB2AFCB00B01E30 /* VFSummaryController.xib in Resources */ = {isa = PBXBuildFile; fileRef = 692B2AFC1FB2AFCA00B01E30 /* VFSummaryController.xib */; };
+		692E5AAF0CDBECE300E0BCB8 /* VFMapStimTable.m in Sources */ = {isa = PBXBuildFile; fileRef = 692E5AAE0CDBECE300E0BCB8 /* VFMapStimTable.m */; };
+		699A24ED1F964137008E0FC9 /* Lablib.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 699A24EC1F964137008E0FC9 /* Lablib.framework */; };
+		699A24EF1F964198008E0FC9 /* Cocoa.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 699A24EE1F964198008E0FC9 /* Cocoa.framework */; };
+		69DC9F3822629EB20084AB1B /* InfoPlist.strings in Resources */ = {isa = PBXBuildFile; fileRef = 69DC9F3622629EB10084AB1B /* InfoPlist.strings */; };
+		69E24E1B07A5C25A00DDC096 /* VFMap.h in Resources */ = {isa = PBXBuildFile; fileRef = 69E247C907A5562500DDC096 /* VFMap.h */; };
+		69E24E1C07A5C25B00DDC096 /* VFMap.m in Sources */ = {isa = PBXBuildFile; fileRef = 69E247CA07A5562500DDC096 /* VFMap.m */; };
+		69E24E1E07A5C25E00DDC096 /* VFStimuli.h in Resources */ = {isa = PBXBuildFile; fileRef = 69EAD86F04352E4F00F95509 /* VFStimuli.h */; };
+		69E24E1F07A5C25F00DDC096 /* VFStimuli.m in Sources */ = {isa = PBXBuildFile; fileRef = 69EAD87004352E4F00F95509 /* VFStimuli.m */; };
+		69E24E2707A5C27400DDC096 /* VFSummaryController.h in Resources */ = {isa = PBXBuildFile; fileRef = 69B9AE720482FBDD00F95509 /* VFSummaryController.h */; };
+		69E24E2807A5C27600DDC096 /* VFSummaryController.m in Sources */ = {isa = PBXBuildFile; fileRef = 69B9AE730482FBDD00F95509 /* VFSummaryController.m */; };
+		69E24E2D07A5C29700DDC096 /* VFStateSystem.h in Resources */ = {isa = PBXBuildFile; fileRef = 694879F10486AA2000FE06D7 /* VFStateSystem.h */; };
+		69E24E2E07A5C29800DDC096 /* VFStateSystem.m in Sources */ = {isa = PBXBuildFile; fileRef = 694879F20486AA2000FE06D7 /* VFStateSystem.m */; };
+		69E24E3107A5C29B00DDC096 /* VFEndtrialState.h in Resources */ = {isa = PBXBuildFile; fileRef = 69E8A0400486D3B700FE06D7 /* VFEndtrialState.h */; };
+		69E24E3207A5C29B00DDC096 /* VFEndtrialState.m in Sources */ = {isa = PBXBuildFile; fileRef = 69E8A0410486D3B700FE06D7 /* VFEndtrialState.m */; };
+		69E24E3707A5C29F00DDC096 /* VFIdleState.h in Resources */ = {isa = PBXBuildFile; fileRef = 694879FD0486B06A00FE06D7 /* VFIdleState.h */; };
+		69E24E3807A5C2A000DDC096 /* VFIdleState.m in Sources */ = {isa = PBXBuildFile; fileRef = 694879FE0486B06A00FE06D7 /* VFIdleState.m */; };
+		69E24E3907A5C2A000DDC096 /* VFIntertrialState.h in Resources */ = {isa = PBXBuildFile; fileRef = 6983253D0486BE9600FE06D7 /* VFIntertrialState.h */; };
+		69E24E3A07A5C2A100DDC096 /* VFIntertrialState.m in Sources */ = {isa = PBXBuildFile; fileRef = 6983253E0486BE9600FE06D7 /* VFIntertrialState.m */; };
+		69E24E3B07A5C2A200DDC096 /* VFStimulate.h in Resources */ = {isa = PBXBuildFile; fileRef = 69E8A05C0486F0A700FE06D7 /* VFStimulate.h */; };
+		69E24E3C07A5C2A300DDC096 /* VFStimulate.m in Sources */ = {isa = PBXBuildFile; fileRef = 69E8A05D0486F0A700FE06D7 /* VFStimulate.m */; };
+		69E24E4907A5C2B000DDC096 /* VFStarttrialState.h in Resources */ = {isa = PBXBuildFile; fileRef = 69E8A0440486D59800FE06D7 /* VFStarttrialState.h */; };
+		69E24E4A07A5C2B000DDC096 /* VFStarttrialState.m in Sources */ = {isa = PBXBuildFile; fileRef = 69E8A0450486D59800FE06D7 /* VFStarttrialState.m */; };
+		69E24E4B07A5C2B100DDC096 /* VFStopState.h in Resources */ = {isa = PBXBuildFile; fileRef = 694879F90486AF9300FE06D7 /* VFStopState.h */; };
+		69E24E4C07A5C2B200DDC096 /* VFStopState.m in Sources */ = {isa = PBXBuildFile; fileRef = 694879FA0486AF9300FE06D7 /* VFStopState.m */; };
+		69E24E5007A5C2BC00DDC096 /* VF.h in Resources */ = {isa = PBXBuildFile; fileRef = 69E247A207A5527C00DDC096 /* VF.h */; };
+		69E24E5107A5C2BD00DDC096 /* main.m in Sources */ = {isa = PBXBuildFile; fileRef = 29B97316FDCFA39411CA2CEA /* main.m */; };
+		69E24E5207A5C2BD00DDC096 /* VFUtilities.h in Resources */ = {isa = PBXBuildFile; fileRef = 69E7FC6E04DBE6EF00F95507 /* VFUtilities.h */; };
+		69E24E5307A5C2BE00DDC096 /* VFUtilities.m in Sources */ = {isa = PBXBuildFile; fileRef = 69975550043E645C00F95509 /* VFUtilities.m */; };
+		69E24E5C07A5C2D100DDC096 /* UserDefaults.plist in Resources */ = {isa = PBXBuildFile; fileRef = 696D8C8A075D683B0057453A /* UserDefaults.plist */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		29B97316FDCFA39411CA2CEA /* main.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = main.m; sourceTree = "<group>"; };
+		3FA9CAD82ABFA9E6004E4BD8 /* TaskPlugins Intel.xcconfig */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.xcconfig; name = "TaskPlugins Intel.xcconfig"; path = "../../Configurations/TaskPlugins Intel.xcconfig"; sourceTree = "<group>"; };
+		3FA9CAD92ABFA9E6004E4BD8 /* TaskPlugins Native.xcconfig */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.xcconfig; name = "TaskPlugins Native.xcconfig"; path = "../../Configurations/TaskPlugins Native.xcconfig"; sourceTree = "<group>"; };
+		6920D8572A9449B4004DCB16 /* TaskPlugins Universal.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; name = "TaskPlugins Universal.xcconfig"; path = "../../Configurations/TaskPlugins Universal.xcconfig"; sourceTree = "<group>"; };
+		692B2B0D1FB2AFD200B01E30 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.xib; name = Base; path = Base.lproj/VFMap.xib; sourceTree = "<group>"; };
+		692B2B121FB2AFD200B01E30 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.xib; name = Base; path = Base.lproj/VFSummaryController.xib; sourceTree = "<group>"; };
+		692E5AAD0CDBECE300E0BCB8 /* VFMapStimTable.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = VFMapStimTable.h; sourceTree = "<group>"; };
+		692E5AAE0CDBECE300E0BCB8 /* VFMapStimTable.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = VFMapStimTable.m; sourceTree = "<group>"; };
+		694879F10486AA2000FE06D7 /* VFStateSystem.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = VFStateSystem.h; sourceTree = "<group>"; };
+		694879F20486AA2000FE06D7 /* VFStateSystem.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = VFStateSystem.m; sourceTree = "<group>"; };
+		694879F90486AF9300FE06D7 /* VFStopState.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = VFStopState.h; sourceTree = "<group>"; };
+		694879FA0486AF9300FE06D7 /* VFStopState.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = VFStopState.m; sourceTree = "<group>"; };
+		694879FD0486B06A00FE06D7 /* VFIdleState.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = VFIdleState.h; sourceTree = "<group>"; };
+		694879FE0486B06A00FE06D7 /* VFIdleState.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = VFIdleState.m; sourceTree = "<group>"; };
+		696D8C8A075D683B0057453A /* UserDefaults.plist */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = text.plist.xml; path = UserDefaults.plist; sourceTree = "<group>"; };
+		6983253D0486BE9600FE06D7 /* VFIntertrialState.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = VFIntertrialState.h; sourceTree = "<group>"; };
+		6983253E0486BE9600FE06D7 /* VFIntertrialState.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = VFIntertrialState.m; sourceTree = "<group>"; };
+		69975550043E645C00F95509 /* VFUtilities.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = VFUtilities.m; sourceTree = "<group>"; };
+		699A24EC1F964137008E0FC9 /* Lablib.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Lablib.framework; path = ../../../../Documents/Lablib/Frameworks/Lablib/build/Development/Lablib.framework; sourceTree = "<group>"; };
+		699A24EE1F964198008E0FC9 /* Cocoa.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Cocoa.framework; path = System/Library/Frameworks/Cocoa.framework; sourceTree = SDKROOT; };
+		69B9AE720482FBDD00F95509 /* VFSummaryController.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = VFSummaryController.h; sourceTree = "<group>"; };
+		69B9AE730482FBDD00F95509 /* VFSummaryController.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = VFSummaryController.m; sourceTree = "<group>"; };
+		69DC9F3722629EB10084AB1B /* Base */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = Base; path = Base.lproj/InfoPlist.strings; sourceTree = "<group>"; };
+		69E247A207A5527C00DDC096 /* VF.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = VF.h; sourceTree = "<group>"; };
+		69E247A907A5529700DDC096 /* Info.plist */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		69E247C907A5562500DDC096 /* VFMap.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = VFMap.h; sourceTree = "<group>"; };
+		69E247CA07A5562500DDC096 /* VFMap.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = VFMap.m; sourceTree = "<group>"; };
+		69E24E1607A5C21F00DDC096 /* VFMap.bundle */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = VFMap.bundle; sourceTree = BUILT_PRODUCTS_DIR; };
+		69E7FC6E04DBE6EF00F95507 /* VFUtilities.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = VFUtilities.h; sourceTree = "<group>"; };
+		69E8A0400486D3B700FE06D7 /* VFEndtrialState.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = VFEndtrialState.h; sourceTree = "<group>"; };
+		69E8A0410486D3B700FE06D7 /* VFEndtrialState.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = VFEndtrialState.m; sourceTree = "<group>"; };
+		69E8A0440486D59800FE06D7 /* VFStarttrialState.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = VFStarttrialState.h; sourceTree = "<group>"; };
+		69E8A0450486D59800FE06D7 /* VFStarttrialState.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = VFStarttrialState.m; sourceTree = "<group>"; };
+		69E8A05C0486F0A700FE06D7 /* VFStimulate.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = VFStimulate.h; sourceTree = "<group>"; };
+		69E8A05D0486F0A700FE06D7 /* VFStimulate.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = VFStimulate.m; sourceTree = "<group>"; };
+		69EAD86F04352E4F00F95509 /* VFStimuli.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = VFStimuli.h; sourceTree = "<group>"; };
+		69EAD87004352E4F00F95509 /* VFStimuli.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = VFStimuli.m; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		69E24E1407A5C21F00DDC096 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				699A24EF1F964198008E0FC9 /* Cocoa.framework in Frameworks */,
+				699A24ED1F964137008E0FC9 /* Lablib.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		080E96DDFE201D6D7F000001 /* Classes */ = {
+			isa = PBXGroup;
+			children = (
+				696D3833059E19DE0018E5D5 /* Controllers */,
+				694879ED0486A83B00FE06D7 /* On-line Display */,
+				694879EE0486A85E00FE06D7 /* State System */,
+			);
+			name = Classes;
+			sourceTree = "<group>";
+		};
+		19C28FACFE9D520D11CA2CBB /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				69E24E1607A5C21F00DDC096 /* VFMap.bundle */,
+			);
+			name = Products;
+			path = "/Library/Application Support/Knot/Plugins";
+			sourceTree = "<absolute>";
+		};
+		29B97314FDCFA39411CA2CEA /* terstes */ = {
+			isa = PBXGroup;
+			children = (
+				699A24E21F963EA7008E0FC9 /* xcconfig */,
+				080E96DDFE201D6D7F000001 /* Classes */,
+				29B97315FDCFA39411CA2CEA /* Other Sources */,
+				29B97317FDCFA39411CA2CEA /* Resources */,
+				69C1CC640827E43C00A71FDE /* Plists */,
+				29B97323FDCFA39411CA2CEA /* Frameworks */,
+				19C28FACFE9D520D11CA2CBB /* Products */,
+			);
+			name = terstes;
+			sourceTree = "<group>";
+		};
+		29B97315FDCFA39411CA2CEA /* Other Sources */ = {
+			isa = PBXGroup;
+			children = (
+				69E247A207A5527C00DDC096 /* VF.h */,
+				29B97316FDCFA39411CA2CEA /* main.m */,
+				692E5AAD0CDBECE300E0BCB8 /* VFMapStimTable.h */,
+				692E5AAE0CDBECE300E0BCB8 /* VFMapStimTable.m */,
+				69E7FC6E04DBE6EF00F95507 /* VFUtilities.h */,
+				69975550043E645C00F95509 /* VFUtilities.m */,
+			);
+			name = "Other Sources";
+			sourceTree = "<group>";
+		};
+		29B97317FDCFA39411CA2CEA /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				69DC9F3622629EB10084AB1B /* InfoPlist.strings */,
+				692B2AFA1FB2AFCA00B01E30 /* VFMap.xib */,
+				692B2AFC1FB2AFCA00B01E30 /* VFSummaryController.xib */,
+			);
+			name = Resources;
+			sourceTree = "<group>";
+		};
+		29B97323FDCFA39411CA2CEA /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				699A24EE1F964198008E0FC9 /* Cocoa.framework */,
+				699A24EC1F964137008E0FC9 /* Lablib.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		694879ED0486A83B00FE06D7 /* On-line Display */ = {
+			isa = PBXGroup;
+			children = (
+				69B9AE720482FBDD00F95509 /* VFSummaryController.h */,
+				69B9AE730482FBDD00F95509 /* VFSummaryController.m */,
+			);
+			name = "On-line Display";
+			sourceTree = "<group>";
+		};
+		694879EE0486A85E00FE06D7 /* State System */ = {
+			isa = PBXGroup;
+			children = (
+				694879F10486AA2000FE06D7 /* VFStateSystem.h */,
+				694879F20486AA2000FE06D7 /* VFStateSystem.m */,
+				69E8A0400486D3B700FE06D7 /* VFEndtrialState.h */,
+				69E8A0410486D3B700FE06D7 /* VFEndtrialState.m */,
+				694879FD0486B06A00FE06D7 /* VFIdleState.h */,
+				694879FE0486B06A00FE06D7 /* VFIdleState.m */,
+				6983253D0486BE9600FE06D7 /* VFIntertrialState.h */,
+				6983253E0486BE9600FE06D7 /* VFIntertrialState.m */,
+				69E8A0440486D59800FE06D7 /* VFStarttrialState.h */,
+				69E8A0450486D59800FE06D7 /* VFStarttrialState.m */,
+				69E8A05C0486F0A700FE06D7 /* VFStimulate.h */,
+				69E8A05D0486F0A700FE06D7 /* VFStimulate.m */,
+				694879F90486AF9300FE06D7 /* VFStopState.h */,
+				694879FA0486AF9300FE06D7 /* VFStopState.m */,
+			);
+			name = "State System";
+			sourceTree = "<group>";
+		};
+		696D3833059E19DE0018E5D5 /* Controllers */ = {
+			isa = PBXGroup;
+			children = (
+				69E247C907A5562500DDC096 /* VFMap.h */,
+				69E247CA07A5562500DDC096 /* VFMap.m */,
+				69EAD86F04352E4F00F95509 /* VFStimuli.h */,
+				69EAD87004352E4F00F95509 /* VFStimuli.m */,
+			);
+			name = Controllers;
+			sourceTree = "<group>";
+		};
+		699A24E21F963EA7008E0FC9 /* xcconfig */ = {
+			isa = PBXGroup;
+			children = (
+				6920D8572A9449B4004DCB16 /* TaskPlugins Universal.xcconfig */,
+				3FA9CAD92ABFA9E6004E4BD8 /* TaskPlugins Native.xcconfig */,
+				3FA9CAD82ABFA9E6004E4BD8 /* TaskPlugins Intel.xcconfig */,
+			);
+			name = xcconfig;
+			sourceTree = "<group>";
+		};
+		69C1CC640827E43C00A71FDE /* Plists */ = {
+			isa = PBXGroup;
+			children = (
+				696D8C8A075D683B0057453A /* UserDefaults.plist */,
+				69E247A907A5529700DDC096 /* Info.plist */,
+			);
+			name = Plists;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		69E24E1507A5C21F00DDC096 /* VFMap */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 69B8D0E9088DAADA002FCFD4 /* Build configuration list for PBXNativeTarget "VFMap" */;
+			buildPhases = (
+				69E24E1207A5C21F00DDC096 /* Resources */,
+				69E24E1307A5C21F00DDC096 /* Sources */,
+				69E24E1407A5C21F00DDC096 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = VFMap;
+			productName = OrientationChange;
+			productReference = 69E24E1607A5C21F00DDC096 /* VFMap.bundle */;
+			productType = "com.apple.product-type.bundle";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		29B97313FDCFA39411CA2CEA /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+			};
+			buildConfigurationList = 69B8D0ED088DAADA002FCFD4 /* Build configuration list for PBXProject "VFMap" */;
+			compatibilityVersion = "Xcode 10.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 1;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 29B97314FDCFA39411CA2CEA /* terstes */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				69E24E1507A5C21F00DDC096 /* VFMap */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		69E24E1207A5C21F00DDC096 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				69E24E1B07A5C25A00DDC096 /* VFMap.h in Resources */,
+				69E24E1E07A5C25E00DDC096 /* VFStimuli.h in Resources */,
+				69E24E2707A5C27400DDC096 /* VFSummaryController.h in Resources */,
+				69E24E2D07A5C29700DDC096 /* VFStateSystem.h in Resources */,
+				69E24E3107A5C29B00DDC096 /* VFEndtrialState.h in Resources */,
+				692B2B081FB2AFCB00B01E30 /* VFSummaryController.xib in Resources */,
+				692B2B071FB2AFCB00B01E30 /* VFMap.xib in Resources */,
+				69E24E3707A5C29F00DDC096 /* VFIdleState.h in Resources */,
+				3FA9CADA2ABFA9E6004E4BD8 /* TaskPlugins Intel.xcconfig in Resources */,
+				69E24E3907A5C2A000DDC096 /* VFIntertrialState.h in Resources */,
+				69E24E3B07A5C2A200DDC096 /* VFStimulate.h in Resources */,
+				69DC9F3822629EB20084AB1B /* InfoPlist.strings in Resources */,
+				3FA9CADB2ABFA9E6004E4BD8 /* TaskPlugins Native.xcconfig in Resources */,
+				69E24E4907A5C2B000DDC096 /* VFStarttrialState.h in Resources */,
+				69E24E4B07A5C2B100DDC096 /* VFStopState.h in Resources */,
+				69E24E5007A5C2BC00DDC096 /* VF.h in Resources */,
+				69E24E5207A5C2BD00DDC096 /* VFUtilities.h in Resources */,
+				69E24E5C07A5C2D100DDC096 /* UserDefaults.plist in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		69E24E1307A5C21F00DDC096 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				69E24E1C07A5C25B00DDC096 /* VFMap.m in Sources */,
+				69E24E1F07A5C25F00DDC096 /* VFStimuli.m in Sources */,
+				69E24E2807A5C27600DDC096 /* VFSummaryController.m in Sources */,
+				69E24E2E07A5C29800DDC096 /* VFStateSystem.m in Sources */,
+				69E24E3207A5C29B00DDC096 /* VFEndtrialState.m in Sources */,
+				69E24E3807A5C2A000DDC096 /* VFIdleState.m in Sources */,
+				69E24E3A07A5C2A100DDC096 /* VFIntertrialState.m in Sources */,
+				69E24E3C07A5C2A300DDC096 /* VFStimulate.m in Sources */,
+				69E24E4A07A5C2B000DDC096 /* VFStarttrialState.m in Sources */,
+				69E24E4C07A5C2B200DDC096 /* VFStopState.m in Sources */,
+				69E24E5107A5C2BD00DDC096 /* main.m in Sources */,
+				69E24E5307A5C2BE00DDC096 /* VFUtilities.m in Sources */,
+				692E5AAF0CDBECE300E0BCB8 /* VFMapStimTable.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXVariantGroup section */
+		692B2AFA1FB2AFCA00B01E30 /* VFMap.xib */ = {
+			isa = PBXVariantGroup;
+			children = (
+				692B2B0D1FB2AFD200B01E30 /* Base */,
+			);
+			name = VFMap.xib;
+			sourceTree = "<group>";
+		};
+		692B2AFC1FB2AFCA00B01E30 /* VFSummaryController.xib */ = {
+			isa = PBXVariantGroup;
+			children = (
+				692B2B121FB2AFD200B01E30 /* Base */,
+			);
+			name = VFSummaryController.xib;
+			sourceTree = "<group>";
+		};
+		69DC9F3622629EB10084AB1B /* InfoPlist.strings */ = {
+			isa = PBXVariantGroup;
+			children = (
+				69DC9F3722629EB10084AB1B /* Base */,
+			);
+			name = InfoPlist.strings;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		6920D85E2A9449E4004DCB16 /* Release Universal */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 6920D8572A9449B4004DCB16 /* TaskPlugins Universal.xcconfig */;
+			buildSettings = {
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				DEAD_CODE_STRIPPING = YES;
+			};
+			name = "Release Universal";
+		};
+		6920D85F2A9449E4004DCB16 /* Release Universal */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				DEAD_CODE_STRIPPING = YES;
+				DEVELOPMENT_TEAM = E54G4AFC7H;
+				INFOPLIST_FILE = "$(SRCROOT)/Info.plist";
+				PRODUCT_BUNDLE_IDENTIFIER = org.lablib.VFMap;
+				PRODUCT_NAME = VFMap;
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				SECTORDER_FLAGS = "";
+			};
+			name = "Release Universal";
+		};
+		697F7ED02AC0DD15002C1B5E /* Release Native */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 3FA9CAD92ABFA9E6004E4BD8 /* TaskPlugins Native.xcconfig */;
+			buildSettings = {
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				DEAD_CODE_STRIPPING = YES;
+			};
+			name = "Release Native";
+		};
+		697F7ED12AC0DD15002C1B5E /* Release Native */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				DEAD_CODE_STRIPPING = YES;
+				DEVELOPMENT_TEAM = E54G4AFC7H;
+				INFOPLIST_FILE = "$(SRCROOT)/Info.plist";
+				PRODUCT_BUNDLE_IDENTIFIER = org.lablib.VFMap;
+				PRODUCT_NAME = VFMap;
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				SECTORDER_FLAGS = "";
+			};
+			name = "Release Native";
+		};
+		69B8D0EA088DAADA002FCFD4 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				DEAD_CODE_STRIPPING = YES;
+				DEVELOPMENT_TEAM = E54G4AFC7H;
+				INFOPLIST_FILE = "$(SRCROOT)/Info.plist";
+				PRODUCT_BUNDLE_IDENTIFIER = org.lablib.VFMap;
+				PRODUCT_NAME = VFMap;
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				SECTORDER_FLAGS = "";
+			};
+			name = Debug;
+		};
+		69B8D0EB088DAADA002FCFD4 /* Release Intel */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				DEAD_CODE_STRIPPING = YES;
+				DEVELOPMENT_TEAM = E54G4AFC7H;
+				INFOPLIST_FILE = "$(SRCROOT)/Info.plist";
+				PRODUCT_BUNDLE_IDENTIFIER = org.lablib.VFMap;
+				PRODUCT_NAME = VFMap;
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				SECTORDER_FLAGS = "";
+			};
+			name = "Release Intel";
+		};
+		69B8D0EE088DAADA002FCFD4 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				DEAD_CODE_STRIPPING = YES;
+				ONLY_ACTIVE_ARCH = YES;
+			};
+			name = Debug;
+		};
+		69B8D0EF088DAADA002FCFD4 /* Release Intel */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 3FA9CAD82ABFA9E6004E4BD8 /* TaskPlugins Intel.xcconfig */;
+			buildSettings = {
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				DEAD_CODE_STRIPPING = YES;
+			};
+			name = "Release Intel";
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		69B8D0E9088DAADA002FCFD4 /* Build configuration list for PBXNativeTarget "VFMap" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				69B8D0EA088DAADA002FCFD4 /* Debug */,
+				69B8D0EB088DAADA002FCFD4 /* Release Intel */,
+				6920D85F2A9449E4004DCB16 /* Release Universal */,
+				697F7ED12AC0DD15002C1B5E /* Release Native */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		69B8D0ED088DAADA002FCFD4 /* Build configuration list for PBXProject "VFMap" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				69B8D0EE088DAADA002FCFD4 /* Debug */,
+				69B8D0EF088DAADA002FCFD4 /* Release Intel */,
+				6920D85E2A9449E4004DCB16 /* Release Universal */,
+				697F7ED02AC0DD15002C1B5E /* Release Native */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 29B97313FDCFA39411CA2CEA /* Project object */;
+}

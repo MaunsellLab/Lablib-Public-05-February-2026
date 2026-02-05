@@ -1,0 +1,567 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 51;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		692B2ABA1FB2A93800B01E30 /* TPOP.xib in Resources */ = {isa = PBXBuildFile; fileRef = 692B2ABC1FB2A93800B01E30 /* TPOP.xib */; };
+		696C8A5A16FA5FCC00347F11 /* TPBehaviorController.xib in Resources */ = {isa = PBXBuildFile; fileRef = 696C8A4E16FA5FCC00347F11 /* TPBehaviorController.xib */; };
+		696C8A5E16FA5FCC00347F11 /* TPSummaryController.xib in Resources */ = {isa = PBXBuildFile; fileRef = 696C8A5616FA5FCC00347F11 /* TPSummaryController.xib */; };
+		696C8A5F16FA5FCC00347F11 /* TPXTController.xib in Resources */ = {isa = PBXBuildFile; fileRef = 696C8A5816FA5FCC00347F11 /* TPXTController.xib */; };
+		699A24F91F9642C0008E0FC9 /* Lablib.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 699A24F81F9642C0008E0FC9 /* Lablib.framework */; };
+		699A25001F9642F5008E0FC9 /* Cocoa.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 699A24FF1F9642F5008E0FC9 /* Cocoa.framework */; };
+		69E24E5107A5C2BD00DDC096 /* main.m in Sources */ = {isa = PBXBuildFile; fileRef = 29B97316FDCFA39411CA2CEA /* main.m */; };
+		69E24E5407A5C2C300DDC096 /* InfoPlist.strings in Resources */ = {isa = PBXBuildFile; fileRef = 089C165CFE840E0CC02AAC07 /* InfoPlist.strings */; };
+		69E24E5C07A5C2D100DDC096 /* UserDefaults.plist in Resources */ = {isa = PBXBuildFile; fileRef = 696D8C8A075D683B0057453A /* UserDefaults.plist */; };
+		69F407C71EA6F647009C42EE /* TPUtilities.m in Sources */ = {isa = PBXBuildFile; fileRef = 69F407C61EA6F647009C42EE /* TPUtilities.m */; };
+		69F407C91EA6F675009C42EE /* TPOP.m in Sources */ = {isa = PBXBuildFile; fileRef = 69F407C81EA6F675009C42EE /* TPOP.m */; };
+		69F407CC1EA6F683009C42EE /* TPStimuli.m in Sources */ = {isa = PBXBuildFile; fileRef = 69F407CB1EA6F683009C42EE /* TPStimuli.m */; };
+		69F407D51EA6F6A6009C42EE /* TPBehaviorController.m in Sources */ = {isa = PBXBuildFile; fileRef = 69F407CE1EA6F6A6009C42EE /* TPBehaviorController.m */; };
+		69F407D61EA6F6A6009C42EE /* TPMatlabController.m in Sources */ = {isa = PBXBuildFile; fileRef = 69F407D01EA6F6A6009C42EE /* TPMatlabController.m */; };
+		69F407D71EA6F6A6009C42EE /* TPSummaryController.m in Sources */ = {isa = PBXBuildFile; fileRef = 69F407D21EA6F6A6009C42EE /* TPSummaryController.m */; };
+		69F407D81EA6F6A6009C42EE /* TPXTController.m in Sources */ = {isa = PBXBuildFile; fileRef = 69F407D41EA6F6A6009C42EE /* TPXTController.m */; };
+		69F407DD1EA6F6CB009C42EE /* TPWaitLeverDownState.m in Sources */ = {isa = PBXBuildFile; fileRef = 69F407DA1EA6F6CB009C42EE /* TPWaitLeverDownState.m */; };
+		69F407DE1EA6F6CB009C42EE /* TPWaitResponseState.m in Sources */ = {isa = PBXBuildFile; fileRef = 69F407DC1EA6F6CB009C42EE /* TPWaitResponseState.m */; };
+		69F407E11EA6F6E1009C42EE /* TPStopState.m in Sources */ = {isa = PBXBuildFile; fileRef = 69F407E01EA6F6E1009C42EE /* TPStopState.m */; };
+		69F407E41EA6F6ED009C42EE /* TPStateSystem.m in Sources */ = {isa = PBXBuildFile; fileRef = 69F407E31EA6F6ED009C42EE /* TPStateSystem.m */; };
+		69F407E91EA6F701009C42EE /* TPStartStimulusState.m in Sources */ = {isa = PBXBuildFile; fileRef = 69F407E61EA6F701009C42EE /* TPStartStimulusState.m */; };
+		69F407EA1EA6F701009C42EE /* TPStarttrialState.m in Sources */ = {isa = PBXBuildFile; fileRef = 69F407E81EA6F701009C42EE /* TPStarttrialState.m */; };
+		69F407ED1EA6F71E009C42EE /* TPLeverDownState.m in Sources */ = {isa = PBXBuildFile; fileRef = 69F407EC1EA6F71E009C42EE /* TPLeverDownState.m */; };
+		69F407F41EA6F735009C42EE /* TPEndtrialState.m in Sources */ = {isa = PBXBuildFile; fileRef = 69F407EF1EA6F735009C42EE /* TPEndtrialState.m */; };
+		69F407F51EA6F735009C42EE /* TPIdleState.m in Sources */ = {isa = PBXBuildFile; fileRef = 69F407F11EA6F735009C42EE /* TPIdleState.m */; };
+		69F407F61EA6F735009C42EE /* TPIntertrialState.m in Sources */ = {isa = PBXBuildFile; fileRef = 69F407F31EA6F735009C42EE /* TPIntertrialState.m */; };
+		69F407F91EA6F745009C42EE /* TPBlockedState.m in Sources */ = {isa = PBXBuildFile; fileRef = 69F407F81EA6F745009C42EE /* TPBlockedState.m */; };
+		69F7A6841EAFD9CC004573A2 /* Matlab in Resources */ = {isa = PBXBuildFile; fileRef = 69EB7AEF1E21B40000B3CF7C /* Matlab */; };
+		69FF92F520795C3300FABB2D /* TPArrayKeys.m in Sources */ = {isa = PBXBuildFile; fileRef = 69FF92F420795C3300FABB2D /* TPArrayKeys.m */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		29B97316FDCFA39411CA2CEA /* main.m */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.objc; path = main.m; sourceTree = "<group>"; };
+		692B2AB71FB2A91D00B01E30 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.xib; name = Base; path = Base.lproj/TPBehaviorController.xib; sourceTree = "<group>"; };
+		692B2AB81FB2A91D00B01E30 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.xib; name = Base; path = Base.lproj/TPSummaryController.xib; sourceTree = "<group>"; };
+		692B2AB91FB2A91D00B01E30 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.xib; name = Base; path = Base.lproj/TPXTController.xib; sourceTree = "<group>"; };
+		692B2ABB1FB2A93800B01E30 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.xib; name = Base; path = Base.lproj/TPOP.xib; sourceTree = "<group>"; };
+		692B2ABD1FB2A94800B01E30 /* Base */ = {isa = PBXFileReference; fileEncoding = 10; lastKnownFileType = text.plist.strings; name = Base; path = Base.lproj/InfoPlist.strings; sourceTree = "<group>"; };
+		696D8C8A075D683B0057453A /* UserDefaults.plist */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = text.plist.xml; path = UserDefaults.plist; sourceTree = "<group>"; };
+		699A24F81F9642C0008E0FC9 /* Lablib.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Lablib.framework; path = ../../../../Documents/Lablib/Frameworks/Lablib/build/Development/Lablib.framework; sourceTree = "<group>"; };
+		699A24FF1F9642F5008E0FC9 /* Cocoa.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Cocoa.framework; path = System/Library/Frameworks/Cocoa.framework; sourceTree = SDKROOT; };
+		69AFD0542335273300175A9D /* AllProjects.xcconfig */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.xcconfig; name = AllProjects.xcconfig; path = "../../Lablib-Core/AllProjects.xcconfig"; sourceTree = "<group>"; };
+		69AFD086233529C600175A9D /* AllTaskPlugins.xcconfig */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.xcconfig; name = AllTaskPlugins.xcconfig; path = "../../Lablib-Core/Task_Plugins/AllTaskPlugins.xcconfig"; sourceTree = "<group>"; };
+		69E247A907A5529700DDC096 /* Info.plist */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		69E24E1607A5C21F00DDC096 /* TPOP.plugin */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = TPOP.plugin; sourceTree = BUILT_PRODUCTS_DIR; };
+		69EB7AEF1E21B40000B3CF7C /* Matlab */ = {isa = PBXFileReference; lastKnownFileType = folder; path = Matlab; sourceTree = "<group>"; };
+		69F407C31EA6F62B009C42EE /* TPOP.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = TPOP.h; sourceTree = "<group>"; };
+		69F407C51EA6F647009C42EE /* TPUtilities.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = TPUtilities.h; sourceTree = "<group>"; };
+		69F407C61EA6F647009C42EE /* TPUtilities.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = TPUtilities.m; sourceTree = "<group>"; };
+		69F407C81EA6F675009C42EE /* TPOP.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = TPOP.m; sourceTree = "<group>"; };
+		69F407CA1EA6F683009C42EE /* TPStimuli.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = TPStimuli.h; sourceTree = "<group>"; };
+		69F407CB1EA6F683009C42EE /* TPStimuli.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = TPStimuli.m; sourceTree = "<group>"; };
+		69F407CD1EA6F6A6009C42EE /* TPBehaviorController.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = TPBehaviorController.h; sourceTree = "<group>"; };
+		69F407CE1EA6F6A6009C42EE /* TPBehaviorController.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = TPBehaviorController.m; sourceTree = "<group>"; };
+		69F407CF1EA6F6A6009C42EE /* TPMatlabController.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = TPMatlabController.h; sourceTree = "<group>"; };
+		69F407D01EA6F6A6009C42EE /* TPMatlabController.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = TPMatlabController.m; sourceTree = "<group>"; };
+		69F407D11EA6F6A6009C42EE /* TPSummaryController.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = TPSummaryController.h; sourceTree = "<group>"; };
+		69F407D21EA6F6A6009C42EE /* TPSummaryController.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = TPSummaryController.m; sourceTree = "<group>"; };
+		69F407D31EA6F6A6009C42EE /* TPXTController.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = TPXTController.h; sourceTree = "<group>"; };
+		69F407D41EA6F6A6009C42EE /* TPXTController.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = TPXTController.m; sourceTree = "<group>"; };
+		69F407D91EA6F6CB009C42EE /* TPWaitLeverDownState.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = TPWaitLeverDownState.h; sourceTree = "<group>"; };
+		69F407DA1EA6F6CB009C42EE /* TPWaitLeverDownState.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = TPWaitLeverDownState.m; sourceTree = "<group>"; };
+		69F407DB1EA6F6CB009C42EE /* TPWaitResponseState.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = TPWaitResponseState.h; sourceTree = "<group>"; };
+		69F407DC1EA6F6CB009C42EE /* TPWaitResponseState.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = TPWaitResponseState.m; sourceTree = "<group>"; };
+		69F407DF1EA6F6E1009C42EE /* TPStopState.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = TPStopState.h; sourceTree = "<group>"; };
+		69F407E01EA6F6E1009C42EE /* TPStopState.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = TPStopState.m; sourceTree = "<group>"; };
+		69F407E21EA6F6ED009C42EE /* TPStateSystem.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = TPStateSystem.h; sourceTree = "<group>"; };
+		69F407E31EA6F6ED009C42EE /* TPStateSystem.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = TPStateSystem.m; sourceTree = "<group>"; };
+		69F407E51EA6F701009C42EE /* TPStartStimulusState.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = TPStartStimulusState.h; sourceTree = "<group>"; };
+		69F407E61EA6F701009C42EE /* TPStartStimulusState.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = TPStartStimulusState.m; sourceTree = "<group>"; };
+		69F407E71EA6F701009C42EE /* TPStarttrialState.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = TPStarttrialState.h; sourceTree = "<group>"; };
+		69F407E81EA6F701009C42EE /* TPStarttrialState.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = TPStarttrialState.m; sourceTree = "<group>"; };
+		69F407EB1EA6F71E009C42EE /* TPLeverDownState.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = TPLeverDownState.h; sourceTree = "<group>"; };
+		69F407EC1EA6F71E009C42EE /* TPLeverDownState.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = TPLeverDownState.m; sourceTree = "<group>"; };
+		69F407EE1EA6F735009C42EE /* TPEndtrialState.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = TPEndtrialState.h; sourceTree = "<group>"; };
+		69F407EF1EA6F735009C42EE /* TPEndtrialState.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = TPEndtrialState.m; sourceTree = "<group>"; };
+		69F407F01EA6F735009C42EE /* TPIdleState.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = TPIdleState.h; sourceTree = "<group>"; };
+		69F407F11EA6F735009C42EE /* TPIdleState.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = TPIdleState.m; sourceTree = "<group>"; };
+		69F407F21EA6F735009C42EE /* TPIntertrialState.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = TPIntertrialState.h; sourceTree = "<group>"; };
+		69F407F31EA6F735009C42EE /* TPIntertrialState.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = TPIntertrialState.m; sourceTree = "<group>"; };
+		69F407F71EA6F745009C42EE /* TPBlockedState.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = TPBlockedState.h; sourceTree = "<group>"; };
+		69F407F81EA6F745009C42EE /* TPBlockedState.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = TPBlockedState.m; sourceTree = "<group>"; };
+		69F407FA1EA6F85D009C42EE /* TP.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = TP.h; sourceTree = "<group>"; };
+		69FF92F320795C3300FABB2D /* TPArrayKeys.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = TPArrayKeys.h; sourceTree = "<group>"; };
+		69FF92F420795C3300FABB2D /* TPArrayKeys.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = TPArrayKeys.m; sourceTree = "<group>"; };
+		967B8E230D08468400219A02 /* LablibITC18.h */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.h; name = LablibITC18.h; path = /Documents/Lablib/Frameworks/LablibITC18/build/Development/LablibITC18.framework/Headers/LablibITC18.h; sourceTree = "<absolute>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		69E24E1407A5C21F00DDC096 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				699A25001F9642F5008E0FC9 /* Cocoa.framework in Frameworks */,
+				699A24F91F9642C0008E0FC9 /* Lablib.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		080E96DDFE201D6D7F000001 /* Classes */ = {
+			isa = PBXGroup;
+			children = (
+				696D3833059E19DE0018E5D5 /* Controllers */,
+				694879ED0486A83B00FE06D7 /* On-line Display */,
+				694879EE0486A85E00FE06D7 /* State System */,
+			);
+			name = Classes;
+			sourceTree = "<group>";
+		};
+		19C28FACFE9D520D11CA2CBB /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				69E24E1607A5C21F00DDC096 /* TPOP.plugin */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		29B97314FDCFA39411CA2CEA /* terstes */ = {
+			isa = PBXGroup;
+			children = (
+				6938C2B41F95994600BCE5DD /* External Configurations */,
+				080E96DDFE201D6D7F000001 /* Classes */,
+				29B97315FDCFA39411CA2CEA /* Other Sources */,
+				29B97317FDCFA39411CA2CEA /* Resources */,
+				69C1CC640827E43C00A71FDE /* Plists */,
+				699A24F71F9642C0008E0FC9 /* Frameworks */,
+				19C28FACFE9D520D11CA2CBB /* Products */,
+			);
+			name = terstes;
+			sourceTree = "<group>";
+		};
+		29B97315FDCFA39411CA2CEA /* Other Sources */ = {
+			isa = PBXGroup;
+			children = (
+				69F407FA1EA6F85D009C42EE /* TP.h */,
+				967B8E230D08468400219A02 /* LablibITC18.h */,
+				29B97316FDCFA39411CA2CEA /* main.m */,
+				69FF92F320795C3300FABB2D /* TPArrayKeys.h */,
+				69FF92F420795C3300FABB2D /* TPArrayKeys.m */,
+				69F407C51EA6F647009C42EE /* TPUtilities.h */,
+				69F407C61EA6F647009C42EE /* TPUtilities.m */,
+			);
+			name = "Other Sources";
+			sourceTree = "<group>";
+		};
+		29B97317FDCFA39411CA2CEA /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				69EB7AEF1E21B40000B3CF7C /* Matlab */,
+				692B2ABC1FB2A93800B01E30 /* TPOP.xib */,
+				696C8A4E16FA5FCC00347F11 /* TPBehaviorController.xib */,
+				696C8A5616FA5FCC00347F11 /* TPSummaryController.xib */,
+				696C8A5816FA5FCC00347F11 /* TPXTController.xib */,
+				089C165CFE840E0CC02AAC07 /* InfoPlist.strings */,
+			);
+			name = Resources;
+			sourceTree = "<group>";
+		};
+		6938C2B41F95994600BCE5DD /* External Configurations */ = {
+			isa = PBXGroup;
+			children = (
+				69AFD0542335273300175A9D /* AllProjects.xcconfig */,
+				69AFD086233529C600175A9D /* AllTaskPlugins.xcconfig */,
+			);
+			name = "External Configurations";
+			sourceTree = "<group>";
+		};
+		694879ED0486A83B00FE06D7 /* On-line Display */ = {
+			isa = PBXGroup;
+			children = (
+				69F407CD1EA6F6A6009C42EE /* TPBehaviorController.h */,
+				69F407CE1EA6F6A6009C42EE /* TPBehaviorController.m */,
+				69F407CF1EA6F6A6009C42EE /* TPMatlabController.h */,
+				69F407D01EA6F6A6009C42EE /* TPMatlabController.m */,
+				69F407D11EA6F6A6009C42EE /* TPSummaryController.h */,
+				69F407D21EA6F6A6009C42EE /* TPSummaryController.m */,
+				69F407D31EA6F6A6009C42EE /* TPXTController.h */,
+				69F407D41EA6F6A6009C42EE /* TPXTController.m */,
+			);
+			name = "On-line Display";
+			sourceTree = "<group>";
+		};
+		694879EE0486A85E00FE06D7 /* State System */ = {
+			isa = PBXGroup;
+			children = (
+				69F407E21EA6F6ED009C42EE /* TPStateSystem.h */,
+				69F407E31EA6F6ED009C42EE /* TPStateSystem.m */,
+				69F407F71EA6F745009C42EE /* TPBlockedState.h */,
+				69F407F81EA6F745009C42EE /* TPBlockedState.m */,
+				69F407EE1EA6F735009C42EE /* TPEndtrialState.h */,
+				69F407EF1EA6F735009C42EE /* TPEndtrialState.m */,
+				69F407F01EA6F735009C42EE /* TPIdleState.h */,
+				69F407F11EA6F735009C42EE /* TPIdleState.m */,
+				69F407F21EA6F735009C42EE /* TPIntertrialState.h */,
+				69F407F31EA6F735009C42EE /* TPIntertrialState.m */,
+				69F407EB1EA6F71E009C42EE /* TPLeverDownState.h */,
+				69F407EC1EA6F71E009C42EE /* TPLeverDownState.m */,
+				69F407E51EA6F701009C42EE /* TPStartStimulusState.h */,
+				69F407E61EA6F701009C42EE /* TPStartStimulusState.m */,
+				69F407E71EA6F701009C42EE /* TPStarttrialState.h */,
+				69F407E81EA6F701009C42EE /* TPStarttrialState.m */,
+				69F407DF1EA6F6E1009C42EE /* TPStopState.h */,
+				69F407E01EA6F6E1009C42EE /* TPStopState.m */,
+				69F407D91EA6F6CB009C42EE /* TPWaitLeverDownState.h */,
+				69F407DA1EA6F6CB009C42EE /* TPWaitLeverDownState.m */,
+				69F407DB1EA6F6CB009C42EE /* TPWaitResponseState.h */,
+				69F407DC1EA6F6CB009C42EE /* TPWaitResponseState.m */,
+			);
+			name = "State System";
+			sourceTree = "<group>";
+		};
+		696D3833059E19DE0018E5D5 /* Controllers */ = {
+			isa = PBXGroup;
+			children = (
+				69F407C31EA6F62B009C42EE /* TPOP.h */,
+				69F407C81EA6F675009C42EE /* TPOP.m */,
+				69F407CA1EA6F683009C42EE /* TPStimuli.h */,
+				69F407CB1EA6F683009C42EE /* TPStimuli.m */,
+			);
+			name = Controllers;
+			sourceTree = "<group>";
+		};
+		699A24F71F9642C0008E0FC9 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				699A24FF1F9642F5008E0FC9 /* Cocoa.framework */,
+				699A24F81F9642C0008E0FC9 /* Lablib.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		69C1CC640827E43C00A71FDE /* Plists */ = {
+			isa = PBXGroup;
+			children = (
+				696D8C8A075D683B0057453A /* UserDefaults.plist */,
+				69E247A907A5529700DDC096 /* Info.plist */,
+			);
+			name = Plists;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		69E24E1507A5C21F00DDC096 /* TPOP */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 69B8D0E9088DAADA002FCFD4 /* Build configuration list for PBXNativeTarget "TPOP" */;
+			buildPhases = (
+				693DB6971F41008200E9D035 /* ShellScript */,
+				69E24E1207A5C21F00DDC096 /* Resources */,
+				69E24E1307A5C21F00DDC096 /* Sources */,
+				69E24E1407A5C21F00DDC096 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = TPOP;
+			productName = OrientationChange;
+			productReference = 69E24E1607A5C21F00DDC096 /* TPOP.plugin */;
+			productType = "com.apple.product-type.bundle";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		29B97313FDCFA39411CA2CEA /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastUpgradeCheck = 1110;
+				TargetAttributes = {
+					69E24E1507A5C21F00DDC096 = {
+						ProvisioningStyle = AUTOMATIC;
+					};
+				};
+			};
+			buildConfigurationList = 69B8D0ED088DAADA002FCFD4 /* Build configuration list for PBXProject "TPOP" */;
+			compatibilityVersion = "Xcode 10.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 1;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 29B97314FDCFA39411CA2CEA /* terstes */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				69E24E1507A5C21F00DDC096 /* TPOP */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		69E24E1207A5C21F00DDC096 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				692B2ABA1FB2A93800B01E30 /* TPOP.xib in Resources */,
+				69E24E5407A5C2C300DDC096 /* InfoPlist.strings in Resources */,
+				69F7A6841EAFD9CC004573A2 /* Matlab in Resources */,
+				69E24E5C07A5C2D100DDC096 /* UserDefaults.plist in Resources */,
+				696C8A5A16FA5FCC00347F11 /* TPBehaviorController.xib in Resources */,
+				696C8A5E16FA5FCC00347F11 /* TPSummaryController.xib in Resources */,
+				696C8A5F16FA5FCC00347F11 /* TPXTController.xib in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		693DB6971F41008200E9D035 /* ShellScript */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputPaths = (
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "rm -rf /Library/Application\\ Support/Knot/Plugins/Development/TPOP.plugin";
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		69E24E1307A5C21F00DDC096 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				69F407E41EA6F6ED009C42EE /* TPStateSystem.m in Sources */,
+				69F407C91EA6F675009C42EE /* TPOP.m in Sources */,
+				69F407CC1EA6F683009C42EE /* TPStimuli.m in Sources */,
+				69F407ED1EA6F71E009C42EE /* TPLeverDownState.m in Sources */,
+				69F407F41EA6F735009C42EE /* TPEndtrialState.m in Sources */,
+				69F407F51EA6F735009C42EE /* TPIdleState.m in Sources */,
+				69F407DD1EA6F6CB009C42EE /* TPWaitLeverDownState.m in Sources */,
+				69FF92F520795C3300FABB2D /* TPArrayKeys.m in Sources */,
+				69F407E91EA6F701009C42EE /* TPStartStimulusState.m in Sources */,
+				69F407E11EA6F6E1009C42EE /* TPStopState.m in Sources */,
+				69F407D51EA6F6A6009C42EE /* TPBehaviorController.m in Sources */,
+				69F407C71EA6F647009C42EE /* TPUtilities.m in Sources */,
+				69F407F91EA6F745009C42EE /* TPBlockedState.m in Sources */,
+				69F407DE1EA6F6CB009C42EE /* TPWaitResponseState.m in Sources */,
+				69F407D71EA6F6A6009C42EE /* TPSummaryController.m in Sources */,
+				69F407D61EA6F6A6009C42EE /* TPMatlabController.m in Sources */,
+				69E24E5107A5C2BD00DDC096 /* main.m in Sources */,
+				69F407D81EA6F6A6009C42EE /* TPXTController.m in Sources */,
+				69F407EA1EA6F701009C42EE /* TPStarttrialState.m in Sources */,
+				69F407F61EA6F735009C42EE /* TPIntertrialState.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXVariantGroup section */
+		089C165CFE840E0CC02AAC07 /* InfoPlist.strings */ = {
+			isa = PBXVariantGroup;
+			children = (
+				692B2ABD1FB2A94800B01E30 /* Base */,
+			);
+			name = InfoPlist.strings;
+			sourceTree = "<group>";
+		};
+		692B2ABC1FB2A93800B01E30 /* TPOP.xib */ = {
+			isa = PBXVariantGroup;
+			children = (
+				692B2ABB1FB2A93800B01E30 /* Base */,
+			);
+			name = TPOP.xib;
+			sourceTree = "<group>";
+		};
+		696C8A4E16FA5FCC00347F11 /* TPBehaviorController.xib */ = {
+			isa = PBXVariantGroup;
+			children = (
+				692B2AB71FB2A91D00B01E30 /* Base */,
+			);
+			name = TPBehaviorController.xib;
+			sourceTree = "<group>";
+		};
+		696C8A5616FA5FCC00347F11 /* TPSummaryController.xib */ = {
+			isa = PBXVariantGroup;
+			children = (
+				692B2AB81FB2A91D00B01E30 /* Base */,
+			);
+			name = TPSummaryController.xib;
+			sourceTree = "<group>";
+		};
+		696C8A5816FA5FCC00347F11 /* TPXTController.xib */ = {
+			isa = PBXVariantGroup;
+			children = (
+				692B2AB91FB2A91D00B01E30 /* Base */,
+			);
+			name = TPXTController.xib;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		69B8D0EA088DAADA002FCFD4 /* Development */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 69AFD086233529C600175A9D /* AllTaskPlugins.xcconfig */;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				INFOPLIST_FILE = Info.plist;
+				PRODUCT_BUNDLE_IDENTIFIER = lablib.TPOP;
+				PRODUCT_NAME = TPOP;
+			};
+			name = Development;
+		};
+		69B8D0EB088DAADA002FCFD4 /* Deployment */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 69AFD086233529C600175A9D /* AllTaskPlugins.xcconfig */;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				INFOPLIST_FILE = Info.plist;
+				PRODUCT_BUNDLE_IDENTIFIER = lablib.TPOP;
+				PRODUCT_NAME = TPOP;
+			};
+			name = Deployment;
+		};
+		69B8D0EC088DAADA002FCFD4 /* Default */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 69AFD086233529C600175A9D /* AllTaskPlugins.xcconfig */;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				INFOPLIST_FILE = Info.plist;
+				PRODUCT_BUNDLE_IDENTIFIER = lablib.TPOP;
+				PRODUCT_NAME = TPOP;
+			};
+			name = Default;
+		};
+		69B8D0EE088DAADA002FCFD4 /* Development */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 69AFD0542335273300175A9D /* AllProjects.xcconfig */;
+			buildSettings = {
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				ONLY_ACTIVE_ARCH = YES;
+			};
+			name = Development;
+		};
+		69B8D0EF088DAADA002FCFD4 /* Deployment */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 69AFD0542335273300175A9D /* AllProjects.xcconfig */;
+			buildSettings = {
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+			};
+			name = Deployment;
+		};
+		69B8D0F0088DAADA002FCFD4 /* Default */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 69AFD0542335273300175A9D /* AllProjects.xcconfig */;
+			buildSettings = {
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+			};
+			name = Default;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		69B8D0E9088DAADA002FCFD4 /* Build configuration list for PBXNativeTarget "TPOP" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				69B8D0EA088DAADA002FCFD4 /* Development */,
+				69B8D0EB088DAADA002FCFD4 /* Deployment */,
+				69B8D0EC088DAADA002FCFD4 /* Default */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Default;
+		};
+		69B8D0ED088DAADA002FCFD4 /* Build configuration list for PBXProject "TPOP" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				69B8D0EE088DAADA002FCFD4 /* Development */,
+				69B8D0EF088DAADA002FCFD4 /* Deployment */,
+				69B8D0F0088DAADA002FCFD4 /* Default */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Default;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 29B97313FDCFA39411CA2CEA /* Project object */;
+}

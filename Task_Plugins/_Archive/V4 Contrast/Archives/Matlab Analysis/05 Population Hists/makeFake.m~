@@ -1,0 +1,74 @@
+function makeFake
+
+files =             [10     25]
+contrasts =         [5      12];
+orientations =      [4      2];
+contrastFactor =    [0.5    1.58];
+overContrast =      [0      1];
+preStimTimeMS =     [500    500];
+stimulusMS =        [100    100];
+interstimMS =       [225    225];
+stimReps =          [20     20];
+variance =          [true   true];
+
+
+               stim: [1x14 struct]
+            eotTime: 5030
+            eotCode: 3
+                 sp: [835 846 967 2233 2924 3414 3423 4993]
+
+    
+types = length(files);
+nameCount = 0;
+
+for i = 1:types
+    tFile = [];
+    tFile.dataType = 'Contrast';
+    tFile.dataVersion = 2;
+    tFile.preStimTime = preStimTimeMS(i);
+    tFile.stimulusMS = stimulusMS(i);
+    tFile.interstimMS = interstimMS(i);
+    tFile.orientations = orientations(i);
+    tFile.contrasts = contrasts(i);
+    tFile.contrastFactor = contrastFactor(i);
+    tFile.overContrast = overContrast(i);    
+
+% For simplicity there are file.contrasts stimuli per trial, and
+% orientation increments for each trial.  Thus, the number of trials
+% equalts file.orientations * stimReps(i)
+
+    for f = 1:files(i)
+        file = tFile;
+        file.fileName = sprintf('test%d', nameCount);
+        nameCount = nameCount + 1;
+        trials = [];
+        for t = 1:stimReps(i) * file.orientations
+            oriIndex = mod(t - 1, file.orientations) + 1;
+            trials(t).attendLoc = mod(t,2) + 1;
+            trials(t).instructionTrial = false;
+            trials(t).eotCode = 0;                  % all correct for now
+            contrastIndex = 1;
+            for s = 1:contrasts(i);
+                stim(s).onTime = preStimTimeMS + (s - 1) * 
+                    (file.stimulusMS + file.interstimMS);
+                stim(s).offTime = stim(s).onTime + file.stimulusMS;
+                contrast = contrastForIndex(contrastIndex, ...
+                    file.contrastFactor, file.overContrast);              
+                for l = 1:2
+                    stim(s).loc(l).type = 0;
+                    stim(s).loc(l).oriIndex = mod(s, oriIndex);
+                    stim(s).loc(l).contrastIndex = contrastIndex;
+                    stim(s).loc(l).contrast = contrast;
+                end
+                spikeCount = contrast * file.stimulusMS / 1000.0;
+                spikeInterval = file.stimulusMS / spikeCount;
+                for s = 1:spikeCount 
+                    sp = [sp (stim(s).onTime + (s - 1) * spikeInterval)];
+                end
+                trials(t).sp = [trials(t).sp 
+                contrastIndex = contrastIndex + 1;
+            end
+        end
+    end
+end
+

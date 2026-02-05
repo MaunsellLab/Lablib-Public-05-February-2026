@@ -1,0 +1,1 @@
+function dataPath = getDataFilePath(fake)% Return a cell array containing the names of .mat files for analysisdivider = pathDivider;temp = pwd;	limit = findstr(temp, divider);volumeName = temp(1:limit(1));if ~fake    dataPath = [volumeName 'Data' divider 'w' divider 'Matlab' divider];else    dataPath = [volumeName 'Data' divider 't' divider 'Matlab' divider];end

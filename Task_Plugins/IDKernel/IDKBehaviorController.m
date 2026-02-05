@@ -1,0 +1,412 @@
+//
+// IDKBehaviorController.m
+// IDKernel
+//
+// Window with summary information about behavioral performance.
+//
+// Copyright 2006-2026 All rights reserved.
+//
+
+#define NoGlobals
+
+#import "IDKBehaviorController.h"
+#import <Lablib/LLBinomDist.h>
+#import <Lablib/LLHistView.h>
+#import <Lablib/LLPlotView.h>
+#import <Lablib/LLRDK.h>
+
+typedef NS_ENUM(unsigned int, RowType) {kIncRow, kDecRow, kNumRows};
+typedef NS_ENUM(unsigned int, Outcome) {kCorrectTrial, kWrongTrial, kOtherTrial};
+
+#define kMaxRT                  5000
+#define kMaxTrialDurMS          30000
+#define kNumCohPlots            (kNumChangeTypes + 1)
+#define kPerfTickSpacingCohPC   10
+#define kPlotBinsDefault        10
+#define kPlotStepCohPC          2
+#define kXTrialTickSpacingMS    500
+#define kXRTTickSpacing         100
+
+@interface IDKBehaviorController()
+
+@property (nonatomic, assign) long lastPreStepMS;
+@property (nonatomic, assign) long lastStepMS;
+
+@end
+
+@implementation IDKBehaviorController
+{
+    BlockStatus blockStatus;
+    float blockData[kNumRows];
+    float correctData[kNumRows];
+    float doneData[kNumRows];
+    NSDictionary *fontAttr;
+    float lastBaseValue[kNumChangeTypes];
+    long numDotsStepRTs;
+    long numStepRTs;
+    long preStepMS;
+    long reactTimeMS;
+    LLPlotView *respCohPlot;
+    NSMutableArray<LLBinomDist *> *respCohStep[kNumChangeTypes][kNumCohNoiseTypes];
+    long responseTimeMS;
+    double rtDotsDist[kMaxRT];
+    double rtDotsEarlyDist[kMaxRT];
+    double rtDist[kMaxRT];
+    double rtEarlyDist[kMaxRT];
+    long stepMS;
+    long targetChosen;
+    long targetDelayMS;
+    TrialDesc trial;
+    long trialCertify;
+    
+    IBOutlet LLHistView *rtHist;
+    IBOutlet LLHistView *rtDotsHist;
+    IBOutlet NSTableView  *prefTable;
+}
+
+- (instancetype)init;
+{
+    if ((self = [super initWithWindowNibName:@"IDKBehaviorController"]) != nil) {
+        // Initialization in -windowDidLoad
+        _lastPreStepMS = -1;
+        _lastStepMS = -1;
+        for (int i = 0; i < kNumChangeTypes; i++) {
+            lastBaseValue[i] = -1.0;
+        }
+    }
+    return self;
+}
+
+- (void)initHist:(LLHistView *)hist dist:(double *)dist earlyDist:(double *)earlyDist titleStr:(NSString *)str;
+{
+    [hist setData:dist length:kMaxRT color:[NSColor colorWithDeviceRed:0.0 green:0.0 blue:1.0 alpha:0.6]];
+    [hist setData:earlyDist length:kMaxRT color:[NSColor colorWithDeviceRed:1.0 green:0.0 blue:0.0 alpha:0.6]];
+    [hist setPlotBins:kPlotBinsDefault];
+    [hist setAutoBinWidth:YES];
+    [hist setSumWhenBinning:YES];
+    [hist setTitle:@"Reaction Times"];
+    [hist setXAxisLabel:[NSString stringWithFormat:@"Reaction Time From %@ (ms)", str]];
+}
+
+- (int)numberOfRowsInTableView:(NSTableView *)tableView;
+{
+    return kNumRows;
+}
+
+- (int)precisionForCoh:(float)coherencePC;
+{
+    int precision = -log10(fabsf(coherencePC));
+    return MAX(0, precision + 1);
+}
+
+- (void)resetPlot;
+{
+    for (ChangeType c = kDecChange; c < kNumChangeTypes; c++) {
+        for (NoiseType n = kNoCohNoise; n < kNumCohNoiseTypes; n++) {
+            [respCohStep[c][n] makeObjectsPerformSelector:NSSelectorFromString(@"clear")];
+            LLBinomDist *theDist = respCohStep[c][n][(long)(blockStatus.baseCohs[c] / kPlotStepCohPC)];
+            for (long count = 0; count < 500; count++) {    // performance at the base coherence set to 50%
+                [theDist addValue:0];
+                [theDist addValue:1];
+            }
+        }
+    }
+    [respCohPlot.xHighlights removeAllObjects];
+    long step = kPlotStepCohPC;
+    for (long c = kDecChange; c < kNumChangeTypes; c++) {
+        long baseStep = blockStatus.baseCohs[c] / step;
+        [respCohPlot addXHighlightXMin:baseStep - 1 xMax:baseStep + 1];
+    }
+    respCohPlot.needsDisplay = YES;
+}
+
+- (id)tableView:(NSTableView *)tableView objectValueForTableColumn:(NSTableColumn *)tableColumn row:(int)row;
+{
+    NSString *labels[kNumRows] = {@"Increments", @"Decrements"};
+    NSString *string =  @"";
+
+    switch (tableColumn.identifier.intValue) {
+        case 0:     // labels
+            string = labels[row];
+            break;
+        case 1:     // per block column
+            string = [NSString stringWithFormat:@"%.0f", blockData[row]];
+            break;
+        case 2:     // done column
+            string = [NSString stringWithFormat:@"%.0f", doneData[row]];
+            break;
+        case 3:     // % correct column
+            if (doneData[row] > 0) {
+                string = [NSString stringWithFormat:@"%.0f%%", correctData[row] / doneData[row] * 100.0];
+            }
+            break;
+        default:
+            break;
+    }
+    return [[NSAttributedString alloc] initWithString:string attributes:fontAttr];
+}
+
+- (BOOL)tableView:(NSTableView *)tableView shouldSelectRow:(int)row;
+{
+    return NO;
+}
+
+- (void)updateHistLimits;
+{
+    if (responseTimeMS == 0) {           // wait until we're fully initialized
+        return;
+    }
+    // Change the ticks and tick label spacing for the RT histogram
+    long tickLabelSpacing;
+    long xLimit = MIN(targetDelayMS + responseTimeMS, kMaxRT);
+    if (xLimit == kMaxRT) {
+        tickLabelSpacing = xLimit / kXRTTickSpacing;
+    }
+    else {
+        long factors[] = {1, 2, 5};
+        long index = 0;
+        long base = 1;
+        while ((responseTimeMS / kXRTTickSpacing) / (base * factors[index]) > 2) {
+            index = (index + 1) % (sizeof(factors) / sizeof(long));
+            if (index == 0) {
+                base *= 10;
+            }
+        }
+        tickLabelSpacing = base * factors[index];
+    }
+    [rtHist setDataLength:xLimit];
+    [rtHist setDisplayXMin:-targetDelayMS xMax:xLimit - targetDelayMS];
+    [rtHist setXTickSpacing:kXRTTickSpacing];
+    [rtHist setXTickLabelSpacing:tickLabelSpacing];
+    rtHist.needsDisplay = YES;
+
+    // Change the ticks for the RT histogram for full trial
+    xLimit = MIN(preStepMS + stepMS + targetDelayMS + responseTimeMS, kMaxRT);
+    [rtDotsHist setDataLength:xLimit];
+    [rtDotsHist setDisplayXMin:0 xMax:xLimit];
+    [rtDotsHist setXTickSpacing:500];
+    [rtDotsHist setXTickLabelSpacing:1];
+    [rtDotsHist clearAllFills];
+    NSColor *fillColor = [NSColor colorWithRed:0.9 green:0.9 blue:0.9 alpha:1.0];
+    long startFill = preStepMS;
+    [rtDotsHist fillXFrom:startFill to:startFill + stepMS color:fillColor];
+    startFill += stepMS + targetDelayMS;
+    [rtDotsHist fillXFrom:startFill  to:startFill + responseTimeMS color:fillColor];
+    rtDotsHist.needsDisplay = YES;
+}
+
+- (void) windowDidLoad;
+{
+    NSColor *plotColors[kNumChangeTypes][kNumCohNoiseTypes];
+
+    [super windowDidLoad];
+    NSMutableParagraphStyle *para = [[NSMutableParagraphStyle alloc] init];
+    [para setParagraphStyle:[NSParagraphStyle defaultParagraphStyle]];
+    para.alignment = NSTextAlignmentRight;
+    para.tailIndent = -12;
+    NSMutableDictionary *attr = [[NSMutableDictionary alloc] init];
+    attr[NSFontAttributeName] = [NSFont systemFontOfSize:[NSFont smallSystemFontSize]];
+    attr[NSParagraphStyleAttributeName] = para;
+    fontAttr = attr;
+    plotColors[kDecChange][kNoCohNoise] = [NSColor colorWithCalibratedRed:0.25 green:0.00 blue:0.25 alpha:1.0]; // magenta
+    plotColors[kDecChange][kCohNoise] = [NSColor colorWithCalibratedRed:0.75 green:0.00 blue:0.75 alpha:1.0];
+    plotColors[kIncChange][kNoCohNoise] = [NSColor colorWithCalibratedRed:0.15 green:0.10 blue:0.05 alpha:1.0]; // brown
+    plotColors[kIncChange][kCohNoise] = [NSColor colorWithCalibratedRed:0.60 green:0.40 blue:0.20 alpha:1.0];
+
+    // Initialize the reaction time re-step histogram
+    [self initHist:rtHist dist:rtDist earlyDist:rtEarlyDist titleStr:@"Targets On"];
+    [self initHist:rtDotsHist dist:rtDotsDist earlyDist:rtDotsEarlyDist titleStr:@"Dots On"];
+    [self updateHistLimits];
+    // Initialize the performance by coherence plot. Separate plots for the two drift directions.
+    for (ChangeType cIndex = kDecChange; cIndex < kNumChangeTypes; cIndex++) {
+        for (NoiseType nIndex = kNoCohNoise; nIndex < kNumCohNoiseTypes; nIndex++) {
+            respCohStep[cIndex][nIndex] = [[NSMutableArray alloc] init];
+            for (long coh = 0; coh < 100 / kPlotStepCohPC + 1; coh++) {
+                [respCohStep[cIndex][nIndex] addObject:[[LLBinomDist alloc] init]];
+            }
+            [respCohPlot addPlot:respCohStep[cIndex][nIndex] plotColor:plotColors[cIndex][nIndex]];
+        }
+    }
+    NSMutableArray *labelArray = [[NSMutableArray alloc] init];
+    respCohPlot.xAxisTickSpacing = kPerfTickSpacingCohPC / kPlotStepCohPC;
+    for (long step = 0; step <= 100 / kPlotStepCohPC; step += kPerfTickSpacingCohPC / kPlotStepCohPC) {
+        long stepCohPC = step * kPlotStepCohPC;
+        BOOL labeledTick = (stepCohPC % 20 == 0);
+        [labelArray addObject:labeledTick ? [NSString stringWithFormat:@"%ld%%", stepCohPC] : @""];
+    }
+    [respCohPlot setXAxisTickLabels:labelArray];
+    [respCohPlot setXAxisLabel:@"Coherence Endpoint"];
+    [respCohPlot.scale setAutoAdjustYMax:NO];
+    [respCohPlot setYMin:0.0 yMax:1.0];
+    [respCohPlot setXMin:0.0 xMax:100 / kPlotStepCohPC];
+    [respCohPlot setHighlightYRangeFrom:0.49 to:0.51];
+    [self resetPlot];
+}
+
+- (void)blockStatus:(NSData *)eventData eventTime:(NSNumber *)eventTime;
+{
+    [eventData getBytes:&blockStatus length:sizeof(BlockStatus)];
+    if (blockStatus.baseCohs[kDecChange] != lastBaseValue[kDecChange] ||
+        blockStatus.baseCohs[kIncChange] != lastBaseValue[kIncChange]) {
+        [self resetPlot];
+    }
+    lastBaseValue[kDecChange] = blockStatus.baseCohs[kDecChange];
+    lastBaseValue[kIncChange] = blockStatus.baseCohs[kIncChange];
+    // Reload the table
+    for (RowType row = 0; row < kNumRows; row++) {
+        blockData[row] = 0;
+    }
+    for (long cIndex = 0; cIndex < kNumChangeTypes; cIndex++) {
+        blockData[kIncChange - cIndex] += blockStatus.repsPerBlock[cIndex];
+    }
+    [prefTable reloadData];
+}
+
+- (void)extendedEOT:(NSData *)eventData eventTime:(NSNumber *)eventTime;
+{
+    long arrayIndex;
+    ExtendedEOTType eotCode;
+    LLBinomDist *theDist;
+ 
+    [eventData getBytes:&eotCode length:sizeof(long)];
+    // Get reaction time for corrects, wrongs and broke (early responses)
+    if (eotCode == kMyEOTCorrect || eotCode == kMyEOTWrong ||
+                                    eotCode == kMyEOTEarlyCorrect || eotCode == kMyEOTEarlyWrong) {
+        long bin = reactTimeMS + targetDelayMS;
+        if (bin >= 0 && bin < kMaxRT) {
+            if (eotCode == kMyEOTEarlyCorrect || eotCode == kMyEOTEarlyWrong) {
+                rtEarlyDist[bin]++;
+            }
+            else if (eotCode == kMyEOTCorrect || eotCode == kMyEOTWrong) {
+                rtDist[bin]++;
+            }
+            rtHist.title = [NSString stringWithFormat:@"Reaction Times (n >= %ld)", ++numStepRTs];
+            rtHist.needsDisplay = YES;
+        }
+        bin = reactTimeMS + preStepMS + stepMS + targetDelayMS;
+        if (bin >= 0 && bin < kMaxRT) {
+            if (eotCode == kMyEOTEarlyCorrect || eotCode == kMyEOTEarlyWrong) {
+                rtDotsEarlyDist[bin]++;
+            }
+            else if (eotCode == kMyEOTCorrect || eotCode == kMyEOTWrong) {
+                rtDotsDist[bin]++;
+            }
+            rtDotsHist.title = [NSString stringWithFormat:@"Reaction Times (n >= %ld)", ++numDotsStepRTs];
+            rtDotsHist.needsDisplay = YES;
+        }
+    }
+    if (trialCertify != 0 || trial.instructTrial || !(eotCode == kMyEOTCorrect || eotCode == kMyEOTWrong)) {
+        return;
+    }
+
+    // Tally the result for hits or misses, and update the behavior plot
+    theDist = respCohStep[trial.changeIndex][trial.cohNoise][(long)(trial.stepCohPC / kPlotStepCohPC)];
+    [theDist addValue:(eotCode == kMyEOTCorrect) ? 1 : 0];
+
+    // compute and display the minimum number of tests for tested points
+    long minN = LONG_MAX;
+    long maxN = LONG_MIN;
+    for (ChangeType cIndex = kDecChange; cIndex < kNumChangeTypes; cIndex++) {
+        if (blockStatus.repsPerBlock[cIndex] > 0) {
+            for (long step = 0; step < blockStatus.numSteps[cIndex]; step++) {
+                arrayIndex = blockStatus.stepCohPC[cIndex][step] / kPlotStepCohPC;
+                long distN = respCohStep[cIndex][blockStatus.cohNoise[cIndex][step]][arrayIndex].n;
+                maxN = MAX(maxN, distN);
+                minN = MIN(minN, distN);
+            }
+        }
+    }
+    LLPlotView *thePlot = respCohPlot;
+    thePlot.title = [NSString stringWithFormat:@"%ld <= n <= %ld (excluding instruction trials)", minN, maxN];
+    thePlot.needsDisplay = YES;
+
+    // Recompute the counts for the behavior table. Here we ignore whether the stim have coherence noise
+    for (RowType row = kIncRow; row < kNumRows; row++) {
+        doneData[row] = correctData[row] = 0;
+    }
+    for (ChangeType cIndex = 0; cIndex < kNumChangeTypes; cIndex++) {               // for inc and decs
+        for (long step = 0; step < blockStatus.numSteps[cIndex]; step++) {          // for each step listed
+            if (blockStatus.numRepsEachBlock[cIndex][step] > 0) {          // if any reps...
+                arrayIndex = blockStatus.stepCohPC[cIndex][step] / kPlotStepCohPC;
+                theDist = respCohStep[cIndex][blockStatus.cohNoise[cIndex][step]][arrayIndex];
+                // we invert because kNumChangeTypes is reversed from kIncCoh/kDecCoh
+                doneData[kIncChange - cIndex] += theDist.n;
+                correctData[kIncChange - cIndex] += theDist.sum;
+                if (theDist.n > 0) {
+                }
+            }
+        }
+    }
+    [prefTable reloadData];
+}
+
+- (void)preStepMS:(NSData *)eventData eventTime:(NSNumber *)eventTime;
+{
+    [eventData getBytes:&preStepMS length:sizeof(long)];
+    if (preStepMS != self.lastPreStepMS) {
+        [self updateHistLimits];
+        self.lastPreStepMS = preStepMS;
+    }
+}
+
+- (void)reactMS:(NSData *)eventData eventTime:(NSNumber *)eventTime;
+{
+    long newReactMS;
+    
+    [eventData getBytes:&newReactMS length:sizeof(long)];
+    if (responseTimeMS != newReactMS) {
+        responseTimeMS = newReactMS;
+        [self updateHistLimits];
+    }
+}
+
+- (void)reactTimeMS:(NSData *)eventData eventTime:(NSNumber *)eventTime;
+{
+    [eventData getBytes:&reactTimeMS length:sizeof(long)];
+}
+
+- (void)reset:(NSData *)eventData eventTime:(NSNumber *)eventTime;
+{
+    for (long bin = numStepRTs = numDotsStepRTs = 0; bin < kMaxRT; bin++) {
+        rtDist[bin] = rtEarlyDist[bin] = 0.0;
+        rtDotsDist[bin] = rtDotsEarlyDist[bin] = 0.0;
+    }
+    rtHist.needsDisplay = rtDotsHist.needsDisplay = YES;
+    for (RowType row = kIncRow; row < kNumRows; row++) {
+        doneData[row] = correctData[row] = 0;
+    }
+    [self resetPlot];
+}
+
+- (void)stepMS:(NSData *)eventData eventTime:(NSNumber *)eventTime;
+{
+    [eventData getBytes:&stepMS length:sizeof(long)];
+    if (stepMS != self.lastStepMS) {
+        [self updateHistLimits];
+        self.lastStepMS = stepMS;
+    }
+}
+
+- (void)trial:(NSData *)eventData eventTime:(NSNumber *)eventTime;
+{
+    [eventData getBytes:&trial length:sizeof(TrialDesc)];
+    reactTimeMS = targetChosen = -1;
+}
+
+- (void)trialCertify:(NSData *)eventData eventTime:(NSNumber *)eventTime;
+{
+    [eventData getBytes:&trialCertify length:sizeof(long)];
+}
+
+- (void)targetChosen:(NSData *)eventData eventTime:(NSNumber *)eventTime;
+{
+    [eventData getBytes:&targetChosen length:sizeof(long)];
+}
+
+- (void)targetDelayMS:(NSData *)eventData eventTime:(NSNumber *)eventTime;
+{
+    [eventData getBytes:&targetDelayMS length:sizeof(long)];
+    [self updateHistLimits];
+}
+
+@end

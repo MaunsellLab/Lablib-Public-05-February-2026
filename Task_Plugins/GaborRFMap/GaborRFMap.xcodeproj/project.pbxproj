@@ -1,0 +1,561 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 54;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		692B2B061FB2AFCB00B01E30 /* GRFStimulusMapping.xib in Resources */ = {isa = PBXBuildFile; fileRef = 692B2AF81FB2AFCA00B01E30 /* GRFStimulusMapping.xib */; };
+		692B2B071FB2AFCB00B01E30 /* GaborRFMap.xib in Resources */ = {isa = PBXBuildFile; fileRef = 692B2AFA1FB2AFCA00B01E30 /* GaborRFMap.xib */; };
+		692B2B091FB2AFCB00B01E30 /* GRFSpikeController.xib in Resources */ = {isa = PBXBuildFile; fileRef = 692B2AFE1FB2AFCA00B01E30 /* GRFSpikeController.xib */; };
+		692B2B0B1FB2AFCB00B01E30 /* GRFBehaviorController.xib in Resources */ = {isa = PBXBuildFile; fileRef = 692B2B021FB2AFCA00B01E30 /* GRFBehaviorController.xib */; };
+		692E5AAF0CDBECE300E0BCB8 /* GRFMapStimTable.m in Sources */ = {isa = PBXBuildFile; fileRef = 692E5AAE0CDBECE300E0BCB8 /* GRFMapStimTable.m */; };
+		695C12F709B108880021A27D /* GRFFixateState.m in Sources */ = {isa = PBXBuildFile; fileRef = 695C12F609B108880021A27D /* GRFFixateState.m */; };
+		699A24ED1F964137008E0FC9 /* Lablib.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 699A24EC1F964137008E0FC9 /* Lablib.framework */; };
+		699A24EF1F964198008E0FC9 /* Cocoa.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 699A24EE1F964198008E0FC9 /* Cocoa.framework */; };
+		69BDCE44098BD2CA00578E91 /* GRFSpikeController.m in Sources */ = {isa = PBXBuildFile; fileRef = 69F13A6004716CF400F95509 /* GRFSpikeController.m */; };
+		69DC9F3822629EB20084AB1B /* InfoPlist.strings in Resources */ = {isa = PBXBuildFile; fileRef = 69DC9F3622629EB10084AB1B /* InfoPlist.strings */; };
+		69DCECFC2C3872D400C73C0A /* GRFBehaviorController.m in Sources */ = {isa = PBXBuildFile; fileRef = 69DCECFA2C3872D300C73C0A /* GRFBehaviorController.m */; };
+		69E24E1B07A5C25A00DDC096 /* GaborRFMap.h in Resources */ = {isa = PBXBuildFile; fileRef = 69E247C907A5562500DDC096 /* GaborRFMap.h */; };
+		69E24E1C07A5C25B00DDC096 /* GaborRFMap.m in Sources */ = {isa = PBXBuildFile; fileRef = 69E247CA07A5562500DDC096 /* GaborRFMap.m */; };
+		69E24E1E07A5C25E00DDC096 /* GRFStimuli.h in Resources */ = {isa = PBXBuildFile; fileRef = 69EAD86F04352E4F00F95509 /* GRFStimuli.h */; };
+		69E24E1F07A5C25F00DDC096 /* GRFStimuli.m in Sources */ = {isa = PBXBuildFile; fileRef = 69EAD87004352E4F00F95509 /* GRFStimuli.m */; };
+		69E24E2507A5C27300DDC096 /* GRFSpikeController.h in Resources */ = {isa = PBXBuildFile; fileRef = 69F13A5F04716CF400F95509 /* GRFSpikeController.h */; };
+		69E24E2707A5C27400DDC096 /* GRFSummaryController.h in Resources */ = {isa = PBXBuildFile; fileRef = 69B9AE720482FBDD00F95509 /* GRFSummaryController.h */; };
+		69E24E2807A5C27600DDC096 /* GRFSummaryController.m in Sources */ = {isa = PBXBuildFile; fileRef = 69B9AE730482FBDD00F95509 /* GRFSummaryController.m */; };
+		69E24E2D07A5C29700DDC096 /* GRFStateSystem.h in Resources */ = {isa = PBXBuildFile; fileRef = 694879F10486AA2000FE06D7 /* GRFStateSystem.h */; };
+		69E24E2E07A5C29800DDC096 /* GRFStateSystem.m in Sources */ = {isa = PBXBuildFile; fileRef = 694879F20486AA2000FE06D7 /* GRFStateSystem.m */; };
+		69E24E3107A5C29B00DDC096 /* GRFEndtrialState.h in Resources */ = {isa = PBXBuildFile; fileRef = 69E8A0400486D3B700FE06D7 /* GRFEndtrialState.h */; };
+		69E24E3207A5C29B00DDC096 /* GRFEndtrialState.m in Sources */ = {isa = PBXBuildFile; fileRef = 69E8A0410486D3B700FE06D7 /* GRFEndtrialState.m */; };
+		69E24E3307A5C29C00DDC096 /* GRFFixonState.h in Resources */ = {isa = PBXBuildFile; fileRef = 69E8A04C0486DB1300FE06D7 /* GRFFixonState.h */; };
+		69E24E3407A5C29D00DDC096 /* GRFFixonState.m in Sources */ = {isa = PBXBuildFile; fileRef = 69E8A04D0486DB1300FE06D7 /* GRFFixonState.m */; };
+		69E24E3707A5C29F00DDC096 /* GRFIdleState.h in Resources */ = {isa = PBXBuildFile; fileRef = 694879FD0486B06A00FE06D7 /* GRFIdleState.h */; };
+		69E24E3807A5C2A000DDC096 /* GRFIdleState.m in Sources */ = {isa = PBXBuildFile; fileRef = 694879FE0486B06A00FE06D7 /* GRFIdleState.m */; };
+		69E24E3907A5C2A000DDC096 /* GRFIntertrialState.h in Resources */ = {isa = PBXBuildFile; fileRef = 6983253D0486BE9600FE06D7 /* GRFIntertrialState.h */; };
+		69E24E3A07A5C2A100DDC096 /* GRFIntertrialState.m in Sources */ = {isa = PBXBuildFile; fileRef = 6983253E0486BE9600FE06D7 /* GRFIntertrialState.m */; };
+		69E24E3B07A5C2A200DDC096 /* GRFStimulate.h in Resources */ = {isa = PBXBuildFile; fileRef = 69E8A05C0486F0A700FE06D7 /* GRFStimulate.h */; };
+		69E24E3C07A5C2A300DDC096 /* GRFStimulate.m in Sources */ = {isa = PBXBuildFile; fileRef = 69E8A05D0486F0A700FE06D7 /* GRFStimulate.m */; };
+		69E24E4507A5C2AD00DDC096 /* GRFSaccadeState.h in Resources */ = {isa = PBXBuildFile; fileRef = 69F443A305DEE56D000705E2 /* GRFSaccadeState.h */; };
+		69E24E4607A5C2AE00DDC096 /* GRFSaccadeState.m in Sources */ = {isa = PBXBuildFile; fileRef = 69F443A405DEE56D000705E2 /* GRFSaccadeState.m */; };
+		69E24E4907A5C2B000DDC096 /* GRFStarttrialState.h in Resources */ = {isa = PBXBuildFile; fileRef = 69E8A0440486D59800FE06D7 /* GRFStarttrialState.h */; };
+		69E24E4A07A5C2B000DDC096 /* GRFStarttrialState.m in Sources */ = {isa = PBXBuildFile; fileRef = 69E8A0450486D59800FE06D7 /* GRFStarttrialState.m */; };
+		69E24E4B07A5C2B100DDC096 /* GRFStopState.h in Resources */ = {isa = PBXBuildFile; fileRef = 694879F90486AF9300FE06D7 /* GRFStopState.h */; };
+		69E24E4C07A5C2B200DDC096 /* GRFStopState.m in Sources */ = {isa = PBXBuildFile; fileRef = 694879FA0486AF9300FE06D7 /* GRFStopState.m */; };
+		69E24E5007A5C2BC00DDC096 /* GRF.h in Resources */ = {isa = PBXBuildFile; fileRef = 69E247A207A5527C00DDC096 /* GRF.h */; };
+		69E24E5107A5C2BD00DDC096 /* main.m in Sources */ = {isa = PBXBuildFile; fileRef = 29B97316FDCFA39411CA2CEA /* main.m */; };
+		69E24E5C07A5C2D100DDC096 /* UserDefaults.plist in Resources */ = {isa = PBXBuildFile; fileRef = 696D8C8A075D683B0057453A /* UserDefaults.plist */; };
+		7CDAE31B172085520051D41E /* GRFUtilities.m in Sources */ = {isa = PBXBuildFile; fileRef = 7CDAE31A172085520051D41E /* GRFUtilities.m */; };
+		AFCACCF80B9D2F610033D226 /* GRFRoundToStimCycle.m in Sources */ = {isa = PBXBuildFile; fileRef = AFCACCF70B9D2F610033D226 /* GRFRoundToStimCycle.m */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		29B97316FDCFA39411CA2CEA /* main.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = main.m; sourceTree = "<group>"; };
+		3FA9CA822ABFA8C2004E4BD8 /* TaskPlugins Intel.xcconfig */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.xcconfig; name = "TaskPlugins Intel.xcconfig"; path = "../../Configurations/TaskPlugins Intel.xcconfig"; sourceTree = "<group>"; };
+		3FA9CA832ABFA8C2004E4BD8 /* TaskPlugins Native.xcconfig */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.xcconfig; name = "TaskPlugins Native.xcconfig"; path = "../../Configurations/TaskPlugins Native.xcconfig"; sourceTree = "<group>"; };
+		6920D8242A94478F004DCB16 /* TaskPlugins Universal.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; name = "TaskPlugins Universal.xcconfig"; path = "../../Configurations/TaskPlugins Universal.xcconfig"; sourceTree = "<group>"; };
+		692B2B0D1FB2AFD200B01E30 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.xib; name = Base; path = Base.lproj/GaborRFMap.xib; sourceTree = "<group>"; };
+		692B2B0E1FB2AFD200B01E30 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.xib; name = Base; path = Base.lproj/GRFBehaviorController.xib; sourceTree = "<group>"; };
+		692B2B101FB2AFD200B01E30 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.xib; name = Base; path = Base.lproj/GRFSpikeController.xib; sourceTree = "<group>"; };
+		692B2B111FB2AFD200B01E30 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.xib; name = Base; path = Base.lproj/GRFStimulusMapping.xib; sourceTree = "<group>"; };
+		692E5AAD0CDBECE300E0BCB8 /* GRFMapStimTable.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = GRFMapStimTable.h; sourceTree = "<group>"; };
+		692E5AAE0CDBECE300E0BCB8 /* GRFMapStimTable.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = GRFMapStimTable.m; sourceTree = "<group>"; };
+		694879F10486AA2000FE06D7 /* GRFStateSystem.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = GRFStateSystem.h; sourceTree = "<group>"; };
+		694879F20486AA2000FE06D7 /* GRFStateSystem.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = GRFStateSystem.m; sourceTree = "<group>"; };
+		694879F90486AF9300FE06D7 /* GRFStopState.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = GRFStopState.h; sourceTree = "<group>"; };
+		694879FA0486AF9300FE06D7 /* GRFStopState.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = GRFStopState.m; sourceTree = "<group>"; };
+		694879FD0486B06A00FE06D7 /* GRFIdleState.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = GRFIdleState.h; sourceTree = "<group>"; };
+		694879FE0486B06A00FE06D7 /* GRFIdleState.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = GRFIdleState.m; sourceTree = "<group>"; };
+		695C12F509B108880021A27D /* GRFFixateState.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = GRFFixateState.h; sourceTree = "<group>"; };
+		695C12F609B108880021A27D /* GRFFixateState.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = GRFFixateState.m; sourceTree = "<group>"; };
+		696D8C8A075D683B0057453A /* UserDefaults.plist */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = text.plist.xml; path = UserDefaults.plist; sourceTree = "<group>"; };
+		6983253D0486BE9600FE06D7 /* GRFIntertrialState.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = GRFIntertrialState.h; sourceTree = "<group>"; };
+		6983253E0486BE9600FE06D7 /* GRFIntertrialState.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = GRFIntertrialState.m; sourceTree = "<group>"; };
+		699A24EC1F964137008E0FC9 /* Lablib.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Lablib.framework; path = ../../../../Documents/Lablib/Frameworks/Lablib/build/Development/Lablib.framework; sourceTree = "<group>"; };
+		699A24EE1F964198008E0FC9 /* Cocoa.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Cocoa.framework; path = System/Library/Frameworks/Cocoa.framework; sourceTree = SDKROOT; };
+		69B9AE720482FBDD00F95509 /* GRFSummaryController.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = GRFSummaryController.h; sourceTree = "<group>"; };
+		69B9AE730482FBDD00F95509 /* GRFSummaryController.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = GRFSummaryController.m; sourceTree = "<group>"; };
+		69DC9F3722629EB10084AB1B /* Base */ = {isa = PBXFileReference; fileEncoding = 10; lastKnownFileType = text.plist.strings; name = Base; path = Base.lproj/InfoPlist.strings; sourceTree = "<group>"; };
+		69DCECFA2C3872D300C73C0A /* GRFBehaviorController.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = GRFBehaviorController.m; sourceTree = "<group>"; };
+		69DCECFB2C3872D400C73C0A /* GRFBehaviorController.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = GRFBehaviorController.h; sourceTree = "<group>"; };
+		69E247A207A5527C00DDC096 /* GRF.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = GRF.h; sourceTree = "<group>"; };
+		69E247A907A5529700DDC096 /* Info.plist */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		69E247C907A5562500DDC096 /* GaborRFMap.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = GaborRFMap.h; sourceTree = "<group>"; };
+		69E247CA07A5562500DDC096 /* GaborRFMap.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = GaborRFMap.m; sourceTree = "<group>"; };
+		69E24E1607A5C21F00DDC096 /* GaborRFMap.bundle */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = GaborRFMap.bundle; sourceTree = BUILT_PRODUCTS_DIR; };
+		69E8A0400486D3B700FE06D7 /* GRFEndtrialState.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = GRFEndtrialState.h; sourceTree = "<group>"; };
+		69E8A0410486D3B700FE06D7 /* GRFEndtrialState.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = GRFEndtrialState.m; sourceTree = "<group>"; };
+		69E8A0440486D59800FE06D7 /* GRFStarttrialState.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = GRFStarttrialState.h; sourceTree = "<group>"; };
+		69E8A0450486D59800FE06D7 /* GRFStarttrialState.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = GRFStarttrialState.m; sourceTree = "<group>"; };
+		69E8A04C0486DB1300FE06D7 /* GRFFixonState.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = GRFFixonState.h; sourceTree = "<group>"; };
+		69E8A04D0486DB1300FE06D7 /* GRFFixonState.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = GRFFixonState.m; sourceTree = "<group>"; };
+		69E8A05C0486F0A700FE06D7 /* GRFStimulate.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = GRFStimulate.h; sourceTree = "<group>"; };
+		69E8A05D0486F0A700FE06D7 /* GRFStimulate.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = GRFStimulate.m; sourceTree = "<group>"; };
+		69EAD86F04352E4F00F95509 /* GRFStimuli.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = GRFStimuli.h; sourceTree = "<group>"; };
+		69EAD87004352E4F00F95509 /* GRFStimuli.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = GRFStimuli.m; sourceTree = "<group>"; };
+		69F13A5F04716CF400F95509 /* GRFSpikeController.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = GRFSpikeController.h; sourceTree = "<group>"; };
+		69F13A6004716CF400F95509 /* GRFSpikeController.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = GRFSpikeController.m; sourceTree = "<group>"; };
+		69F443A305DEE56D000705E2 /* GRFSaccadeState.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = GRFSaccadeState.h; sourceTree = "<group>"; };
+		69F443A405DEE56D000705E2 /* GRFSaccadeState.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = GRFSaccadeState.m; sourceTree = "<group>"; };
+		7CDAE319172085520051D41E /* GRFUtilities.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = GRFUtilities.h; sourceTree = "<group>"; };
+		7CDAE31A172085520051D41E /* GRFUtilities.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = GRFUtilities.m; sourceTree = "<group>"; };
+		AFCACCF60B9D2F610033D226 /* GRFRoundToStimCycle.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = GRFRoundToStimCycle.h; sourceTree = "<group>"; };
+		AFCACCF70B9D2F610033D226 /* GRFRoundToStimCycle.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = GRFRoundToStimCycle.m; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		69E24E1407A5C21F00DDC096 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				699A24EF1F964198008E0FC9 /* Cocoa.framework in Frameworks */,
+				699A24ED1F964137008E0FC9 /* Lablib.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		080E96DDFE201D6D7F000001 /* Classes */ = {
+			isa = PBXGroup;
+			children = (
+				696D3833059E19DE0018E5D5 /* Controllers */,
+				694879ED0486A83B00FE06D7 /* On-line Display */,
+				694879EE0486A85E00FE06D7 /* State System */,
+				AFCB086E0B9E0F4600422186 /* Transformers */,
+			);
+			name = Classes;
+			sourceTree = "<group>";
+		};
+		19C28FACFE9D520D11CA2CBB /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				69E24E1607A5C21F00DDC096 /* GaborRFMap.bundle */,
+			);
+			name = Products;
+			path = "/Library/Application Support/Knot/Plugins";
+			sourceTree = "<absolute>";
+		};
+		29B97314FDCFA39411CA2CEA /* terstes */ = {
+			isa = PBXGroup;
+			children = (
+				699A24E21F963EA7008E0FC9 /* xcconfig */,
+				080E96DDFE201D6D7F000001 /* Classes */,
+				29B97323FDCFA39411CA2CEA /* Frameworks */,
+				29B97315FDCFA39411CA2CEA /* Other Sources */,
+				29B97317FDCFA39411CA2CEA /* Resources */,
+				69C1CC640827E43C00A71FDE /* Plists */,
+				19C28FACFE9D520D11CA2CBB /* Products */,
+			);
+			name = terstes;
+			sourceTree = "<group>";
+		};
+		29B97315FDCFA39411CA2CEA /* Other Sources */ = {
+			isa = PBXGroup;
+			children = (
+				69E247A207A5527C00DDC096 /* GRF.h */,
+				29B97316FDCFA39411CA2CEA /* main.m */,
+				7CDAE319172085520051D41E /* GRFUtilities.h */,
+				7CDAE31A172085520051D41E /* GRFUtilities.m */,
+			);
+			name = "Other Sources";
+			sourceTree = "<group>";
+		};
+		29B97317FDCFA39411CA2CEA /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				69DC9F3622629EB10084AB1B /* InfoPlist.strings */,
+				692B2AFA1FB2AFCA00B01E30 /* GaborRFMap.xib */,
+				692B2B021FB2AFCA00B01E30 /* GRFBehaviorController.xib */,
+				692B2AFE1FB2AFCA00B01E30 /* GRFSpikeController.xib */,
+				692B2AF81FB2AFCA00B01E30 /* GRFStimulusMapping.xib */,
+			);
+			name = Resources;
+			sourceTree = "<group>";
+		};
+		29B97323FDCFA39411CA2CEA /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				699A24EE1F964198008E0FC9 /* Cocoa.framework */,
+				699A24EC1F964137008E0FC9 /* Lablib.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		694879ED0486A83B00FE06D7 /* On-line Display */ = {
+			isa = PBXGroup;
+			children = (
+				69DCECFB2C3872D400C73C0A /* GRFBehaviorController.h */,
+				69DCECFA2C3872D300C73C0A /* GRFBehaviorController.m */,
+				69F13A5F04716CF400F95509 /* GRFSpikeController.h */,
+				69F13A6004716CF400F95509 /* GRFSpikeController.m */,
+				69B9AE720482FBDD00F95509 /* GRFSummaryController.h */,
+				69B9AE730482FBDD00F95509 /* GRFSummaryController.m */,
+			);
+			name = "On-line Display";
+			sourceTree = "<group>";
+		};
+		694879EE0486A85E00FE06D7 /* State System */ = {
+			isa = PBXGroup;
+			children = (
+				694879F10486AA2000FE06D7 /* GRFStateSystem.h */,
+				694879F20486AA2000FE06D7 /* GRFStateSystem.m */,
+				69E8A0400486D3B700FE06D7 /* GRFEndtrialState.h */,
+				69E8A0410486D3B700FE06D7 /* GRFEndtrialState.m */,
+				695C12F509B108880021A27D /* GRFFixateState.h */,
+				695C12F609B108880021A27D /* GRFFixateState.m */,
+				69E8A04C0486DB1300FE06D7 /* GRFFixonState.h */,
+				69E8A04D0486DB1300FE06D7 /* GRFFixonState.m */,
+				694879FD0486B06A00FE06D7 /* GRFIdleState.h */,
+				694879FE0486B06A00FE06D7 /* GRFIdleState.m */,
+				6983253D0486BE9600FE06D7 /* GRFIntertrialState.h */,
+				6983253E0486BE9600FE06D7 /* GRFIntertrialState.m */,
+				69F443A305DEE56D000705E2 /* GRFSaccadeState.h */,
+				69F443A405DEE56D000705E2 /* GRFSaccadeState.m */,
+				69E8A0440486D59800FE06D7 /* GRFStarttrialState.h */,
+				69E8A0450486D59800FE06D7 /* GRFStarttrialState.m */,
+				69E8A05C0486F0A700FE06D7 /* GRFStimulate.h */,
+				69E8A05D0486F0A700FE06D7 /* GRFStimulate.m */,
+				694879F90486AF9300FE06D7 /* GRFStopState.h */,
+				694879FA0486AF9300FE06D7 /* GRFStopState.m */,
+			);
+			name = "State System";
+			sourceTree = "<group>";
+		};
+		696D3833059E19DE0018E5D5 /* Controllers */ = {
+			isa = PBXGroup;
+			children = (
+				69E247C907A5562500DDC096 /* GaborRFMap.h */,
+				69E247CA07A5562500DDC096 /* GaborRFMap.m */,
+				69EAD86F04352E4F00F95509 /* GRFStimuli.h */,
+				69EAD87004352E4F00F95509 /* GRFStimuli.m */,
+				692E5AAD0CDBECE300E0BCB8 /* GRFMapStimTable.h */,
+				692E5AAE0CDBECE300E0BCB8 /* GRFMapStimTable.m */,
+			);
+			name = Controllers;
+			sourceTree = "<group>";
+		};
+		699A24E21F963EA7008E0FC9 /* xcconfig */ = {
+			isa = PBXGroup;
+			children = (
+				6920D8242A94478F004DCB16 /* TaskPlugins Universal.xcconfig */,
+				3FA9CA822ABFA8C2004E4BD8 /* TaskPlugins Intel.xcconfig */,
+				3FA9CA832ABFA8C2004E4BD8 /* TaskPlugins Native.xcconfig */,
+			);
+			name = xcconfig;
+			sourceTree = "<group>";
+		};
+		69C1CC640827E43C00A71FDE /* Plists */ = {
+			isa = PBXGroup;
+			children = (
+				696D8C8A075D683B0057453A /* UserDefaults.plist */,
+				69E247A907A5529700DDC096 /* Info.plist */,
+			);
+			name = Plists;
+			sourceTree = "<group>";
+		};
+		AFCB086E0B9E0F4600422186 /* Transformers */ = {
+			isa = PBXGroup;
+			children = (
+				AFCACCF60B9D2F610033D226 /* GRFRoundToStimCycle.h */,
+				AFCACCF70B9D2F610033D226 /* GRFRoundToStimCycle.m */,
+			);
+			name = Transformers;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		69E24E1507A5C21F00DDC096 /* GaborRFMap */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 69B8D0E9088DAADA002FCFD4 /* Build configuration list for PBXNativeTarget "GaborRFMap" */;
+			buildPhases = (
+				69E24E1207A5C21F00DDC096 /* Resources */,
+				69E24E1307A5C21F00DDC096 /* Sources */,
+				69E24E1407A5C21F00DDC096 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = GaborRFMap;
+			productName = OrientationChange;
+			productReference = 69E24E1607A5C21F00DDC096 /* GaborRFMap.bundle */;
+			productType = "com.apple.product-type.bundle";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		29B97313FDCFA39411CA2CEA /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1630;
+			};
+			buildConfigurationList = 69B8D0ED088DAADA002FCFD4 /* Build configuration list for PBXProject "GaborRFMap" */;
+			compatibilityVersion = "Xcode 10.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 1;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 29B97314FDCFA39411CA2CEA /* terstes */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				69E24E1507A5C21F00DDC096 /* GaborRFMap */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		69E24E1207A5C21F00DDC096 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				69E24E1B07A5C25A00DDC096 /* GaborRFMap.h in Resources */,
+				69E24E1E07A5C25E00DDC096 /* GRFStimuli.h in Resources */,
+				69E24E2507A5C27300DDC096 /* GRFSpikeController.h in Resources */,
+				69E24E2707A5C27400DDC096 /* GRFSummaryController.h in Resources */,
+				69E24E2D07A5C29700DDC096 /* GRFStateSystem.h in Resources */,
+				69E24E3107A5C29B00DDC096 /* GRFEndtrialState.h in Resources */,
+				692B2B071FB2AFCB00B01E30 /* GaborRFMap.xib in Resources */,
+				69E24E3307A5C29C00DDC096 /* GRFFixonState.h in Resources */,
+				69E24E3707A5C29F00DDC096 /* GRFIdleState.h in Resources */,
+				69E24E3907A5C2A000DDC096 /* GRFIntertrialState.h in Resources */,
+				69E24E3B07A5C2A200DDC096 /* GRFStimulate.h in Resources */,
+				69DC9F3822629EB20084AB1B /* InfoPlist.strings in Resources */,
+				69E24E4507A5C2AD00DDC096 /* GRFSaccadeState.h in Resources */,
+				692B2B091FB2AFCB00B01E30 /* GRFSpikeController.xib in Resources */,
+				69E24E4907A5C2B000DDC096 /* GRFStarttrialState.h in Resources */,
+				69E24E4B07A5C2B100DDC096 /* GRFStopState.h in Resources */,
+				692B2B061FB2AFCB00B01E30 /* GRFStimulusMapping.xib in Resources */,
+				69E24E5007A5C2BC00DDC096 /* GRF.h in Resources */,
+				692B2B0B1FB2AFCB00B01E30 /* GRFBehaviorController.xib in Resources */,
+				69E24E5C07A5C2D100DDC096 /* UserDefaults.plist in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		69E24E1307A5C21F00DDC096 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				69E24E1C07A5C25B00DDC096 /* GaborRFMap.m in Sources */,
+				69E24E1F07A5C25F00DDC096 /* GRFStimuli.m in Sources */,
+				69E24E2807A5C27600DDC096 /* GRFSummaryController.m in Sources */,
+				69E24E2E07A5C29800DDC096 /* GRFStateSystem.m in Sources */,
+				69DCECFC2C3872D400C73C0A /* GRFBehaviorController.m in Sources */,
+				69E24E3207A5C29B00DDC096 /* GRFEndtrialState.m in Sources */,
+				69E24E3407A5C29D00DDC096 /* GRFFixonState.m in Sources */,
+				69E24E3807A5C2A000DDC096 /* GRFIdleState.m in Sources */,
+				69E24E3A07A5C2A100DDC096 /* GRFIntertrialState.m in Sources */,
+				69E24E3C07A5C2A300DDC096 /* GRFStimulate.m in Sources */,
+				69E24E4607A5C2AE00DDC096 /* GRFSaccadeState.m in Sources */,
+				69E24E4A07A5C2B000DDC096 /* GRFStarttrialState.m in Sources */,
+				69E24E4C07A5C2B200DDC096 /* GRFStopState.m in Sources */,
+				69E24E5107A5C2BD00DDC096 /* main.m in Sources */,
+				69BDCE44098BD2CA00578E91 /* GRFSpikeController.m in Sources */,
+				695C12F709B108880021A27D /* GRFFixateState.m in Sources */,
+				AFCACCF80B9D2F610033D226 /* GRFRoundToStimCycle.m in Sources */,
+				692E5AAF0CDBECE300E0BCB8 /* GRFMapStimTable.m in Sources */,
+				7CDAE31B172085520051D41E /* GRFUtilities.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXVariantGroup section */
+		692B2AF81FB2AFCA00B01E30 /* GRFStimulusMapping.xib */ = {
+			isa = PBXVariantGroup;
+			children = (
+				692B2B111FB2AFD200B01E30 /* Base */,
+			);
+			name = GRFStimulusMapping.xib;
+			sourceTree = "<group>";
+		};
+		692B2AFA1FB2AFCA00B01E30 /* GaborRFMap.xib */ = {
+			isa = PBXVariantGroup;
+			children = (
+				692B2B0D1FB2AFD200B01E30 /* Base */,
+			);
+			name = GaborRFMap.xib;
+			sourceTree = "<group>";
+		};
+		692B2AFE1FB2AFCA00B01E30 /* GRFSpikeController.xib */ = {
+			isa = PBXVariantGroup;
+			children = (
+				692B2B101FB2AFD200B01E30 /* Base */,
+			);
+			name = GRFSpikeController.xib;
+			sourceTree = "<group>";
+		};
+		692B2B021FB2AFCA00B01E30 /* GRFBehaviorController.xib */ = {
+			isa = PBXVariantGroup;
+			children = (
+				692B2B0E1FB2AFD200B01E30 /* Base */,
+			);
+			name = GRFBehaviorController.xib;
+			sourceTree = "<group>";
+		};
+		69DC9F3622629EB10084AB1B /* InfoPlist.strings */ = {
+			isa = PBXVariantGroup;
+			children = (
+				69DC9F3722629EB10084AB1B /* Base */,
+			);
+			name = InfoPlist.strings;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		6920D8252A94479D004DCB16 /* Release Universal */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 6920D8242A94478F004DCB16 /* TaskPlugins Universal.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				DEAD_CODE_STRIPPING = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+			};
+			name = "Release Universal";
+		};
+		6920D8262A94479D004DCB16 /* Release Universal */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				DEAD_CODE_STRIPPING = YES;
+				DEVELOPMENT_TEAM = E54G4AFC7H;
+				INFOPLIST_FILE = "$(SRCROOT)/Info.plist";
+				PRODUCT_BUNDLE_IDENTIFIER = org.lablib.GaborRFMap;
+				PRODUCT_NAME = GaborRFMap;
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				SECTORDER_FLAGS = "";
+			};
+			name = "Release Universal";
+		};
+		697F7EA62AC0DBE6002C1B5E /* Release Native */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 3FA9CA832ABFA8C2004E4BD8 /* TaskPlugins Native.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				DEAD_CODE_STRIPPING = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+			};
+			name = "Release Native";
+		};
+		697F7EA72AC0DBE6002C1B5E /* Release Native */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				DEAD_CODE_STRIPPING = YES;
+				DEVELOPMENT_TEAM = E54G4AFC7H;
+				INFOPLIST_FILE = "$(SRCROOT)/Info.plist";
+				PRODUCT_BUNDLE_IDENTIFIER = org.lablib.GaborRFMap;
+				PRODUCT_NAME = GaborRFMap;
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				SECTORDER_FLAGS = "";
+			};
+			name = "Release Native";
+		};
+		69B8D0EA088DAADA002FCFD4 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				DEAD_CODE_STRIPPING = YES;
+				DEVELOPMENT_TEAM = E54G4AFC7H;
+				INFOPLIST_FILE = "$(SRCROOT)/Info.plist";
+				PRODUCT_BUNDLE_IDENTIFIER = org.lablib.GaborRFMap;
+				PRODUCT_NAME = GaborRFMap;
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				SECTORDER_FLAGS = "";
+			};
+			name = Debug;
+		};
+		69B8D0EB088DAADA002FCFD4 /* Release Intel */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				DEAD_CODE_STRIPPING = YES;
+				DEVELOPMENT_TEAM = E54G4AFC7H;
+				INFOPLIST_FILE = "$(SRCROOT)/Info.plist";
+				PRODUCT_BUNDLE_IDENTIFIER = org.lablib.GaborRFMap;
+				PRODUCT_NAME = GaborRFMap;
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				SECTORDER_FLAGS = "";
+			};
+			name = "Release Intel";
+		};
+		69B8D0EE088DAADA002FCFD4 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 3FA9CA832ABFA8C2004E4BD8 /* TaskPlugins Native.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				DEAD_CODE_STRIPPING = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				ONLY_ACTIVE_ARCH = YES;
+			};
+			name = Debug;
+		};
+		69B8D0EF088DAADA002FCFD4 /* Release Intel */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 3FA9CA822ABFA8C2004E4BD8 /* TaskPlugins Intel.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				DEAD_CODE_STRIPPING = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+			};
+			name = "Release Intel";
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		69B8D0E9088DAADA002FCFD4 /* Build configuration list for PBXNativeTarget "GaborRFMap" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				69B8D0EA088DAADA002FCFD4 /* Debug */,
+				69B8D0EB088DAADA002FCFD4 /* Release Intel */,
+				6920D8262A94479D004DCB16 /* Release Universal */,
+				697F7EA72AC0DBE6002C1B5E /* Release Native */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		69B8D0ED088DAADA002FCFD4 /* Build configuration list for PBXProject "GaborRFMap" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				69B8D0EE088DAADA002FCFD4 /* Debug */,
+				69B8D0EF088DAADA002FCFD4 /* Release Intel */,
+				6920D8252A94479D004DCB16 /* Release Universal */,
+				697F7EA62AC0DBE6002C1B5E /* Release Native */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 29B97313FDCFA39411CA2CEA /* Project object */;
+}

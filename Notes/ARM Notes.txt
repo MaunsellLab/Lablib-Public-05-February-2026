@@ -1,0 +1,69 @@
+Notes on making x86_64 arm64 universal Knot
+
+This is complicated because most of the library installers want to install only the active architecture.  There is
+probably some way to get the make files or other install tools to create universal libraries, but I haven't found it.
+
+One of the key libraries is libusb.  The install puts several files into /usr/local/lib.  The are links that point to
+files in a /usr/local/Cellar/libusb subdirectory.
+
+1) Install libusb on the local architecture.  Download material from https://libusb.info.  You can use
+    lipo -archs filename
+    to find out what architecture a library contains
+2) Go to a machine with the other architecture and install libusb for that architecture.
+3) You can copy the dylibs using drag-and-drop or Terminal
+4) Make a combined file using lipo:
+    lipo lib1.dylib lib2.dylib -output combined.dylib -create
+5) Use lipo -archs combined.dylib to make sure you've got it right
+6) The combined file can be copied to other machines
+
+ARM64
+    ¥ LabJack library doesn't work with ARM64 as of summmer 2021. Perhaps they'll come up with something, but
+        presumably we can retire all the LabJacks soon.
+    ¥ usblib needs to be built as a universal library.  Need to look into this because the MCC needs it.
+
+M1 Macs work fine with Rosetta, but:
+
+I tried a lot of things to get configure to make a fat binary for the libraries we need. libusb was reasonably well
+behaved.  It builds an x86_64 version on Intel machines, but it builds a fat version on M1 machines. Possibly the
+configure file for libusb would allow building a fat binary on an Intel machine, but I just copied a fat version
+over from one built on an M1 machhine.
+
+The library for the MCCs (libuldaq) was more of a problem.  Its configure file doen't seem to have any way I could
+find to build a fat version. In particular, attempts to get cross-compiling to work with --build/--host/--target
+switches never worked.  There were no errors reports, but I only got the non-fat version of whichever architecture
+I built on.
+
+./configure --build x86_64-apple-darwin20.6.0 --host arm-apple-darwin21.1.0 --target x86_64-apple-darwin20.6.0
+
+Similarly, trying to pass CFLAGS didn't work. The Makefile.in that was produced only had CFLAGS='-03', which is
+what was in the configure.ac file.  If I tried to edit the configure.ac file I got complaints that the autoconfig
+needed to re-run but was missing lots of components (unsurprisingly).
+
+My guess is that there is a switch setting that I didn't find, and that the ones I tried were being ignored, or the MCC
+configure file isn't sophisticated enough to handle fat binaries.  In the end I did a manual merge of Intel and M1
+versions built as defaults on different machines.  This seemed to work.  I placed that in /usr/local/lib
+
+    lipo lib1.dylib lib2.dylib -output combined.dylib -create
+    lipo -archs combined.dylib
+    
+In the process, I started bundling these libraries into Knot, so we don't have to do this crazy fat binary
+distribution on every machine that needs to run Knot.
+
+I got hung up on embedding libraries calling other libraries that were not embeded.
+
+    otool -L libusb
+
+lists all the dependencies.  Probably not worth trying to track all these down.
+
+For now, it looks like libusb is behaving itself, but liblabjackusb and libuldaq are not. So I'm not embedding them.
+
+I had some trouble getting libraries set up on an old iMac that upgraded to OS 12.5.  I built/tranferred libraries to
+/usr/local/lib, but they kept showing as universal for: i386 x86_64 ppc
+
+    lipo -archs libusb*
+
+Xcode complained that these universal libraries had a malformed slice.  I used:
+
+    lipo libusb* -thin x86_64 -output temp.dylib
+
+to thin them down to just x86_64 and that seemed to work better.

@@ -1,0 +1,14 @@
+Copied from SignalDetection
+
+Parameters of the goal spot aren't being saved. That should change.
+
+*2017-07-04: Supriya Ghosh
+digitalOuts have been added for react and juiceOn
+event was added for juiceOn
+
+1. Once the plugin is stopped, the following error occurs.
+
+Error writing to output stream.
+{Error using clear
+Error writing to output stream.
+}

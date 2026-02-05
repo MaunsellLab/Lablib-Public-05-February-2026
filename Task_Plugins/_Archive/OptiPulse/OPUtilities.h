@@ -1,0 +1,21 @@
+//
+//  OPUtilities.h
+//  OptiPulse
+//
+//  Copyright (c) 2013-2020 All rights reserved.
+//
+
+@interface OPUtilities:NSObject {
+    
+}
+
++ (void)postFileEvents;
++ (StimSetting *)getStimSetting;
++ (void)requestReset;
++ (void)reset;
++ (BOOL)setArrayToCount:(StimType)stimType;
++ (void)setArrayValues:(StimType)stimType;
++ (void)updateBlockStatus;
+
+@end
+

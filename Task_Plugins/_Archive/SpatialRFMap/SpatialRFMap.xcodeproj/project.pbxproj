@@ -1,0 +1,636 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 48;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		690FF7D41AE01F3E00A82006 /* SpatialRFMap.xib in Resources */ = {isa = PBXBuildFile; fileRef = 690FF7CE1AE01F3E00A82006 /* SpatialRFMap.xib */; };
+		690FF7D51AE01F3E00A82006 /* SRFMDigitalOut.xib in Resources */ = {isa = PBXBuildFile; fileRef = 690FF7CF1AE01F3E00A82006 /* SRFMDigitalOut.xib */; };
+		690FF7D61AE01F3E00A82006 /* SRFMEyeXYController.xib in Resources */ = {isa = PBXBuildFile; fileRef = 690FF7D01AE01F3E00A82006 /* SRFMEyeXYController.xib */; };
+		690FF7D71AE01F3E00A82006 /* SRFMSpikeController.xib in Resources */ = {isa = PBXBuildFile; fileRef = 690FF7D11AE01F3E00A82006 /* SRFMSpikeController.xib */; };
+		690FF7D81AE01F3E00A82006 /* SRFMSummaryController.xib in Resources */ = {isa = PBXBuildFile; fileRef = 690FF7D21AE01F3E00A82006 /* SRFMSummaryController.xib */; };
+		690FF7D91AE01F3E00A82006 /* SRFMXTController.xib in Resources */ = {isa = PBXBuildFile; fileRef = 690FF7D31AE01F3E00A82006 /* SRFMXTController.xib */; };
+		693BB74815C8006A00390101 /* Lablib.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 693BB74715C8006A00390101 /* Lablib.framework */; };
+		693E232C08227BAB006BD680 /* Release Notes.txt in Resources */ = {isa = PBXBuildFile; fileRef = 693E232B08227BAB006BD680 /* Release Notes.txt */; };
+		694D0C82077B65400025BAA4 /* SpatialRFMap.h in Resources */ = {isa = PBXBuildFile; fileRef = 694D0C80077B65400025BAA4 /* SpatialRFMap.h */; };
+		694D0C83077B65400025BAA4 /* SpatialRFMap.m in Sources */ = {isa = PBXBuildFile; fileRef = 694D0C81077B65400025BAA4 /* SpatialRFMap.m */; };
+		694D127D077B8EC50025BAA4 /* SRFMBlockedState.h in Resources */ = {isa = PBXBuildFile; fileRef = 694D125B077B8EC50025BAA4 /* SRFMBlockedState.h */; };
+		694D127E077B8EC50025BAA4 /* SRFMBlockedState.m in Sources */ = {isa = PBXBuildFile; fileRef = 694D125C077B8EC50025BAA4 /* SRFMBlockedState.m */; };
+		694D127F077B8EC50025BAA4 /* SRFMEndtrialState.h in Resources */ = {isa = PBXBuildFile; fileRef = 694D125D077B8EC50025BAA4 /* SRFMEndtrialState.h */; };
+		694D1280077B8EC50025BAA4 /* SRFMEndtrialState.m in Sources */ = {isa = PBXBuildFile; fileRef = 694D125E077B8EC50025BAA4 /* SRFMEndtrialState.m */; };
+		694D1281077B8EC50025BAA4 /* SRFMFixonState.h in Resources */ = {isa = PBXBuildFile; fileRef = 694D125F077B8EC50025BAA4 /* SRFMFixonState.h */; };
+		694D1282077B8EC50025BAA4 /* SRFMFixonState.m in Sources */ = {isa = PBXBuildFile; fileRef = 694D1260077B8EC50025BAA4 /* SRFMFixonState.m */; };
+		694D1285077B8EC50025BAA4 /* SRFMIdleState.h in Resources */ = {isa = PBXBuildFile; fileRef = 694D1263077B8EC50025BAA4 /* SRFMIdleState.h */; };
+		694D1286077B8EC50025BAA4 /* SRFMIdleState.m in Sources */ = {isa = PBXBuildFile; fileRef = 694D1264077B8EC50025BAA4 /* SRFMIdleState.m */; };
+		694D1287077B8EC50025BAA4 /* SRFMIntertrialState.h in Resources */ = {isa = PBXBuildFile; fileRef = 694D1265077B8EC50025BAA4 /* SRFMIntertrialState.h */; };
+		694D1288077B8EC50025BAA4 /* SRFMIntertrialState.m in Sources */ = {isa = PBXBuildFile; fileRef = 694D1266077B8EC50025BAA4 /* SRFMIntertrialState.m */; };
+		694D1295077B8EC50025BAA4 /* SRFMStartState.h in Resources */ = {isa = PBXBuildFile; fileRef = 694D1273077B8EC50025BAA4 /* SRFMStartState.h */; };
+		694D1296077B8EC50025BAA4 /* SRFMStartState.m in Sources */ = {isa = PBXBuildFile; fileRef = 694D1274077B8EC50025BAA4 /* SRFMStartState.m */; };
+		694D1297077B8EC50025BAA4 /* SRFMStarttrialState.h in Resources */ = {isa = PBXBuildFile; fileRef = 694D1275077B8EC50025BAA4 /* SRFMStarttrialState.h */; };
+		694D1298077B8EC50025BAA4 /* SRFMStarttrialState.m in Sources */ = {isa = PBXBuildFile; fileRef = 694D1276077B8EC50025BAA4 /* SRFMStarttrialState.m */; };
+		694D1299077B8EC50025BAA4 /* SRFMStateSystem.h in Resources */ = {isa = PBXBuildFile; fileRef = 694D1277077B8EC50025BAA4 /* SRFMStateSystem.h */; };
+		694D129A077B8EC50025BAA4 /* SRFMStateSystem.m in Sources */ = {isa = PBXBuildFile; fileRef = 694D1278077B8EC50025BAA4 /* SRFMStateSystem.m */; };
+		694D129B077B8EC50025BAA4 /* SRFMStopState.h in Resources */ = {isa = PBXBuildFile; fileRef = 694D1279077B8EC50025BAA4 /* SRFMStopState.h */; };
+		694D129C077B8EC50025BAA4 /* SRFMStopState.m in Sources */ = {isa = PBXBuildFile; fileRef = 694D127A077B8EC50025BAA4 /* SRFMStopState.m */; };
+		694D14FF077BA5CC0025BAA4 /* SRFMPreStimState.h in Resources */ = {isa = PBXBuildFile; fileRef = 694D14FE077BA5CC0025BAA4 /* SRFMPreStimState.h */; };
+		694D17C3077C618D0025BAA4 /* SRFMPreStimState.m in Sources */ = {isa = PBXBuildFile; fileRef = 694D17C2077C618D0025BAA4 /* SRFMPreStimState.m */; };
+		694D184E077C67B50025BAA4 /* SRFMEyeXYController.h in Resources */ = {isa = PBXBuildFile; fileRef = 694D1844077C67B50025BAA4 /* SRFMEyeXYController.h */; };
+		694D184F077C67B50025BAA4 /* SRFMEyeXYController.m in Sources */ = {isa = PBXBuildFile; fileRef = 694D1845077C67B50025BAA4 /* SRFMEyeXYController.m */; };
+		694D19B5077C76B70025BAA4 /* SRFMXTController.h in Resources */ = {isa = PBXBuildFile; fileRef = 694D19B3077C76B70025BAA4 /* SRFMXTController.h */; };
+		694D19B6077C76B70025BAA4 /* SRFMXTController.m in Sources */ = {isa = PBXBuildFile; fileRef = 694D19B4077C76B70025BAA4 /* SRFMXTController.m */; };
+		694D215C077D34A10025BAA4 /* UserDefaults.plist in Resources */ = {isa = PBXBuildFile; fileRef = 694D215B077D34A10025BAA4 /* UserDefaults.plist */; };
+		694E0E6E07C2B90400A965E0 /* SRFM_Prefix.h in Resources */ = {isa = PBXBuildFile; fileRef = 694E0E6D07C2B90400A965E0 /* SRFM_Prefix.h */; };
+		697CC50F077DD6F10025E7D2 /* SRFM.h in Resources */ = {isa = PBXBuildFile; fileRef = 697CC50E077DD6F10025E7D2 /* SRFM.h */; };
+		697CC99D077E01CA0025E7D2 /* SRFMStimuli.h in Resources */ = {isa = PBXBuildFile; fileRef = 697CC99C077E01CA0025E7D2 /* SRFMStimuli.h */; };
+		697CC9A1077E01E00025E7D2 /* SRFMStimuli.m in Sources */ = {isa = PBXBuildFile; fileRef = 697CC9A0077E01E00025E7D2 /* SRFMStimuli.m */; };
+		697CD04B077F6B510025E7D2 /* OpenGL.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 697CD04A077F6B510025E7D2 /* OpenGL.framework */; };
+		699834A510758924009BF6C1 /* SRFMDigitalOut.m in Sources */ = {isa = PBXBuildFile; fileRef = 699834A310758924009BF6C1 /* SRFMDigitalOut.m */; };
+		69AFBB39106976B400F68FC8 /* Utilities.m in Sources */ = {isa = PBXBuildFile; fileRef = 69AFBB38106976B400F68FC8 /* Utilities.m */; };
+		69C19D6007834E7B00D2B044 /* SRFMSummaryController.h in Resources */ = {isa = PBXBuildFile; fileRef = 69C19D5F07834E7B00D2B044 /* SRFMSummaryController.h */; };
+		69C19D6407834E8C00D2B044 /* SRFMSummaryController.m in Sources */ = {isa = PBXBuildFile; fileRef = 69C19D6307834E8C00D2B044 /* SRFMSummaryController.m */; };
+		8D5B49B0048680CD000E48DA /* InfoPlist.strings in Resources */ = {isa = PBXBuildFile; fileRef = 089C167DFE841241C02AAC07 /* InfoPlist.strings */; };
+		8D5B49B4048680CD000E48DA /* Cocoa.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 1058C7ADFEA557BF11CA2CBB /* Cocoa.framework */; };
+		F342355008F5E0BB004D0C33 /* JLNormDist.m in Sources */ = {isa = PBXBuildFile; fileRef = F342354F08F5E0BB004D0C33 /* JLNormDist.m */; };
+		F34A102A0890578900447495 /* SRFMInterStimState.m in Sources */ = {isa = PBXBuildFile; fileRef = F34A10290890578900447495 /* SRFMInterStimState.m */; };
+		F378E1F808871BB800CCE92A /* SRFMStimState.h in Resources */ = {isa = PBXBuildFile; fileRef = F378E1F608871BB800CCE92A /* SRFMStimState.h */; };
+		F378E1F908871BB800CCE92A /* SRFMStimState.m in Sources */ = {isa = PBXBuildFile; fileRef = F378E1F708871BB800CCE92A /* SRFMStimState.m */; };
+		F38052EC08EC639500083DE5 /* SRFMSpikeController.m in Sources */ = {isa = PBXBuildFile; fileRef = F38052EB08EC639500083DE5 /* SRFMSpikeController.m */; };
+		F38A63CC088C553800CAAE52 /* SRFMStimListController.h in Resources */ = {isa = PBXBuildFile; fileRef = F38A63CA088C553800CAAE52 /* SRFMStimListController.h */; };
+		F38A63CD088C553800CAAE52 /* SRFMStimListController.m in Sources */ = {isa = PBXBuildFile; fileRef = F38A63CB088C553800CAAE52 /* SRFMStimListController.m */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		089C1672FE841209C02AAC07 /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = /System/Library/Frameworks/Foundation.framework; sourceTree = "<absolute>"; };
+		089C167EFE841241C02AAC07 /* English */ = {isa = PBXFileReference; fileEncoding = 10; lastKnownFileType = text.plist.strings; name = English; path = English.lproj/InfoPlist.strings; sourceTree = "<group>"; };
+		089C167FFE841241C02AAC07 /* AppKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = AppKit.framework; path = /System/Library/Frameworks/AppKit.framework; sourceTree = "<absolute>"; };
+		1058C7ADFEA557BF11CA2CBB /* Cocoa.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Cocoa.framework; path = /System/Library/Frameworks/Cocoa.framework; sourceTree = "<absolute>"; };
+		690FF7CE1AE01F3E00A82006 /* SpatialRFMap.xib */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.xib; path = SpatialRFMap.xib; sourceTree = "<group>"; };
+		690FF7CF1AE01F3E00A82006 /* SRFMDigitalOut.xib */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.xib; path = SRFMDigitalOut.xib; sourceTree = "<group>"; };
+		690FF7D01AE01F3E00A82006 /* SRFMEyeXYController.xib */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.xib; path = SRFMEyeXYController.xib; sourceTree = "<group>"; };
+		690FF7D11AE01F3E00A82006 /* SRFMSpikeController.xib */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.xib; path = SRFMSpikeController.xib; sourceTree = "<group>"; };
+		690FF7D21AE01F3E00A82006 /* SRFMSummaryController.xib */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.xib; path = SRFMSummaryController.xib; sourceTree = "<group>"; };
+		690FF7D31AE01F3E00A82006 /* SRFMXTController.xib */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.xib; path = SRFMXTController.xib; sourceTree = "<group>"; };
+		693BB74715C8006A00390101 /* Lablib.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Lablib.framework; path = ../../../../Documents/Lablib/Frameworks/Lablib/build/Development/Lablib.framework; sourceTree = "<group>"; };
+		693E232B08227BAB006BD680 /* Release Notes.txt */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text; path = "Release Notes.txt"; sourceTree = "<group>"; };
+		694D0C80077B65400025BAA4 /* SpatialRFMap.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = SpatialRFMap.h; sourceTree = "<group>"; };
+		694D0C81077B65400025BAA4 /* SpatialRFMap.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = SpatialRFMap.m; sourceTree = "<group>"; };
+		694D125B077B8EC50025BAA4 /* SRFMBlockedState.h */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.h; path = SRFMBlockedState.h; sourceTree = "<group>"; };
+		694D125C077B8EC50025BAA4 /* SRFMBlockedState.m */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.objc; path = SRFMBlockedState.m; sourceTree = "<group>"; };
+		694D125D077B8EC50025BAA4 /* SRFMEndtrialState.h */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.h; path = SRFMEndtrialState.h; sourceTree = "<group>"; };
+		694D125E077B8EC50025BAA4 /* SRFMEndtrialState.m */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.objc; path = SRFMEndtrialState.m; sourceTree = "<group>"; };
+		694D125F077B8EC50025BAA4 /* SRFMFixonState.h */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.h; path = SRFMFixonState.h; sourceTree = "<group>"; };
+		694D1260077B8EC50025BAA4 /* SRFMFixonState.m */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.objc; path = SRFMFixonState.m; sourceTree = "<group>"; };
+		694D1263077B8EC50025BAA4 /* SRFMIdleState.h */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.h; path = SRFMIdleState.h; sourceTree = "<group>"; };
+		694D1264077B8EC50025BAA4 /* SRFMIdleState.m */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.objc; path = SRFMIdleState.m; sourceTree = "<group>"; };
+		694D1265077B8EC50025BAA4 /* SRFMIntertrialState.h */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.h; path = SRFMIntertrialState.h; sourceTree = "<group>"; };
+		694D1266077B8EC50025BAA4 /* SRFMIntertrialState.m */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.objc; path = SRFMIntertrialState.m; sourceTree = "<group>"; };
+		694D1273077B8EC50025BAA4 /* SRFMStartState.h */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.h; path = SRFMStartState.h; sourceTree = "<group>"; };
+		694D1274077B8EC50025BAA4 /* SRFMStartState.m */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.objc; path = SRFMStartState.m; sourceTree = "<group>"; };
+		694D1275077B8EC50025BAA4 /* SRFMStarttrialState.h */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.h; path = SRFMStarttrialState.h; sourceTree = "<group>"; };
+		694D1276077B8EC50025BAA4 /* SRFMStarttrialState.m */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.objc; path = SRFMStarttrialState.m; sourceTree = "<group>"; };
+		694D1277077B8EC50025BAA4 /* SRFMStateSystem.h */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.h; path = SRFMStateSystem.h; sourceTree = "<group>"; };
+		694D1278077B8EC50025BAA4 /* SRFMStateSystem.m */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.objc; path = SRFMStateSystem.m; sourceTree = "<group>"; };
+		694D1279077B8EC50025BAA4 /* SRFMStopState.h */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.h; path = SRFMStopState.h; sourceTree = "<group>"; };
+		694D127A077B8EC50025BAA4 /* SRFMStopState.m */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.objc; path = SRFMStopState.m; sourceTree = "<group>"; };
+		694D14FE077BA5CC0025BAA4 /* SRFMPreStimState.h */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.h; path = SRFMPreStimState.h; sourceTree = "<group>"; };
+		694D17C2077C618D0025BAA4 /* SRFMPreStimState.m */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.objc; path = SRFMPreStimState.m; sourceTree = "<group>"; };
+		694D1844077C67B50025BAA4 /* SRFMEyeXYController.h */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.h; path = SRFMEyeXYController.h; sourceTree = "<group>"; };
+		694D1845077C67B50025BAA4 /* SRFMEyeXYController.m */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.objc; path = SRFMEyeXYController.m; sourceTree = "<group>"; };
+		694D19B3077C76B70025BAA4 /* SRFMXTController.h */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.h; path = SRFMXTController.h; sourceTree = "<group>"; };
+		694D19B4077C76B70025BAA4 /* SRFMXTController.m */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.objc; path = SRFMXTController.m; sourceTree = "<group>"; };
+		694D215B077D34A10025BAA4 /* UserDefaults.plist */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = text.plist.xml; path = UserDefaults.plist; sourceTree = "<group>"; };
+		694E0E6D07C2B90400A965E0 /* SRFM_Prefix.h */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.h; path = SRFM_Prefix.h; sourceTree = "<group>"; };
+		697CC50E077DD6F10025E7D2 /* SRFM.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = SRFM.h; sourceTree = "<group>"; };
+		697CC99C077E01CA0025E7D2 /* SRFMStimuli.h */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.h; path = SRFMStimuli.h; sourceTree = "<group>"; };
+		697CC9A0077E01E00025E7D2 /* SRFMStimuli.m */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.objc; path = SRFMStimuli.m; sourceTree = "<group>"; };
+		697CD04A077F6B510025E7D2 /* OpenGL.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = OpenGL.framework; path = /System/Library/Frameworks/OpenGL.framework; sourceTree = "<absolute>"; };
+		699834A310758924009BF6C1 /* SRFMDigitalOut.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = SRFMDigitalOut.m; sourceTree = "<group>"; };
+		699834A410758924009BF6C1 /* SRFMDigitalOut.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = SRFMDigitalOut.h; sourceTree = "<group>"; };
+		69AFBB37106976B400F68FC8 /* Utilities.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = Utilities.h; sourceTree = "<group>"; };
+		69AFBB38106976B400F68FC8 /* Utilities.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = Utilities.m; sourceTree = "<group>"; };
+		69C19D5F07834E7B00D2B044 /* SRFMSummaryController.h */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.h; path = SRFMSummaryController.h; sourceTree = "<group>"; };
+		69C19D6307834E8C00D2B044 /* SRFMSummaryController.m */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.objc; path = SRFMSummaryController.m; sourceTree = "<group>"; };
+		8D5B49B6048680CD000E48DA /* SpatialRFMap.plugin */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = SpatialRFMap.plugin; sourceTree = BUILT_PRODUCTS_DIR; };
+		8D5B49B7048680CD000E48DA /* Info.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		F342354E08F5E0BB004D0C33 /* JLNormDist.h */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.h; path = JLNormDist.h; sourceTree = "<group>"; };
+		F342354F08F5E0BB004D0C33 /* JLNormDist.m */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.objc; path = JLNormDist.m; sourceTree = "<group>"; };
+		F34A10280890578900447495 /* SRFMInterStimState.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = SRFMInterStimState.h; sourceTree = "<group>"; };
+		F34A10290890578900447495 /* SRFMInterStimState.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = SRFMInterStimState.m; sourceTree = "<group>"; };
+		F378E1F608871BB800CCE92A /* SRFMStimState.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = SRFMStimState.h; sourceTree = "<group>"; };
+		F378E1F708871BB800CCE92A /* SRFMStimState.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = SRFMStimState.m; sourceTree = "<group>"; };
+		F38052EA08EC639500083DE5 /* SRFMSpikeController.h */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.h; path = SRFMSpikeController.h; sourceTree = "<group>"; };
+		F38052EB08EC639500083DE5 /* SRFMSpikeController.m */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.objc; path = SRFMSpikeController.m; sourceTree = "<group>"; };
+		F38A63CA088C553800CAAE52 /* SRFMStimListController.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = SRFMStimListController.h; sourceTree = "<group>"; };
+		F38A63CB088C553800CAAE52 /* SRFMStimListController.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = SRFMStimListController.m; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		8D5B49B3048680CD000E48DA /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8D5B49B4048680CD000E48DA /* Cocoa.framework in Frameworks */,
+				697CD04B077F6B510025E7D2 /* OpenGL.framework in Frameworks */,
+				693BB74815C8006A00390101 /* Lablib.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		089C166AFE841209C02AAC07 /* SpatialRFMap */ = {
+			isa = PBXGroup;
+			children = (
+				693E232B08227BAB006BD680 /* Release Notes.txt */,
+				08FB77AFFE84173DC02AAC07 /* Classes */,
+				32C88E010371C26100C91783 /* Other Sources */,
+				694D215F077D34C00025BAA4 /* Plists */,
+				089C167CFE841241C02AAC07 /* Resources */,
+				089C1671FE841209C02AAC07 /* Frameworks */,
+				19C28FB8FE9D52D311CA2CBB /* Products */,
+			);
+			name = SpatialRFMap;
+			sourceTree = "<group>";
+		};
+		089C1671FE841209C02AAC07 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				1058C7ACFEA557BF11CA2CBB /* Linked Frameworks */,
+				1058C7AEFEA557BF11CA2CBB /* Other Frameworks */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		089C167CFE841241C02AAC07 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				690FF7CE1AE01F3E00A82006 /* SpatialRFMap.xib */,
+				690FF7CF1AE01F3E00A82006 /* SRFMDigitalOut.xib */,
+				690FF7D01AE01F3E00A82006 /* SRFMEyeXYController.xib */,
+				690FF7D11AE01F3E00A82006 /* SRFMSpikeController.xib */,
+				690FF7D21AE01F3E00A82006 /* SRFMSummaryController.xib */,
+				690FF7D31AE01F3E00A82006 /* SRFMXTController.xib */,
+				089C167DFE841241C02AAC07 /* InfoPlist.strings */,
+			);
+			name = Resources;
+			sourceTree = "<group>";
+		};
+		08FB77AFFE84173DC02AAC07 /* Classes */ = {
+			isa = PBXGroup;
+			children = (
+				694D0C80077B65400025BAA4 /* SpatialRFMap.h */,
+				694D0C81077B65400025BAA4 /* SpatialRFMap.m */,
+				697CC99C077E01CA0025E7D2 /* SRFMStimuli.h */,
+				697CC9A0077E01E00025E7D2 /* SRFMStimuli.m */,
+				699834A410758924009BF6C1 /* SRFMDigitalOut.h */,
+				699834A310758924009BF6C1 /* SRFMDigitalOut.m */,
+				F38A63CA088C553800CAAE52 /* SRFMStimListController.h */,
+				F38A63CB088C553800CAAE52 /* SRFMStimListController.m */,
+				F3817D5708EB4ADF00C493C1 /* On-line Displays */,
+				694D1258077B8E9D0025BAA4 /* State System */,
+				F342354D08F5E094004D0C33 /* Custom Classes */,
+			);
+			name = Classes;
+			sourceTree = "<group>";
+		};
+		1058C7ACFEA557BF11CA2CBB /* Linked Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				693BB74715C8006A00390101 /* Lablib.framework */,
+			);
+			name = "Linked Frameworks";
+			sourceTree = "<group>";
+		};
+		1058C7AEFEA557BF11CA2CBB /* Other Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				1058C7ADFEA557BF11CA2CBB /* Cocoa.framework */,
+				089C167FFE841241C02AAC07 /* AppKit.framework */,
+				089C1672FE841209C02AAC07 /* Foundation.framework */,
+				697CD04A077F6B510025E7D2 /* OpenGL.framework */,
+			);
+			name = "Other Frameworks";
+			sourceTree = "<group>";
+		};
+		19C28FB8FE9D52D311CA2CBB /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				8D5B49B6048680CD000E48DA /* SpatialRFMap.plugin */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		32C88E010371C26100C91783 /* Other Sources */ = {
+			isa = PBXGroup;
+			children = (
+				697CC50E077DD6F10025E7D2 /* SRFM.h */,
+				694E0E6D07C2B90400A965E0 /* SRFM_Prefix.h */,
+				69AFBB37106976B400F68FC8 /* Utilities.h */,
+				69AFBB38106976B400F68FC8 /* Utilities.m */,
+			);
+			name = "Other Sources";
+			sourceTree = "<group>";
+		};
+		694D1258077B8E9D0025BAA4 /* State System */ = {
+			isa = PBXGroup;
+			children = (
+				694D1277077B8EC50025BAA4 /* SRFMStateSystem.h */,
+				694D1278077B8EC50025BAA4 /* SRFMStateSystem.m */,
+				694D1273077B8EC50025BAA4 /* SRFMStartState.h */,
+				694D1274077B8EC50025BAA4 /* SRFMStartState.m */,
+				694D1279077B8EC50025BAA4 /* SRFMStopState.h */,
+				694D127A077B8EC50025BAA4 /* SRFMStopState.m */,
+				694D1275077B8EC50025BAA4 /* SRFMStarttrialState.h */,
+				694D1276077B8EC50025BAA4 /* SRFMStarttrialState.m */,
+				694D125B077B8EC50025BAA4 /* SRFMBlockedState.h */,
+				694D125C077B8EC50025BAA4 /* SRFMBlockedState.m */,
+				694D125F077B8EC50025BAA4 /* SRFMFixonState.h */,
+				694D1260077B8EC50025BAA4 /* SRFMFixonState.m */,
+				694D14FE077BA5CC0025BAA4 /* SRFMPreStimState.h */,
+				694D17C2077C618D0025BAA4 /* SRFMPreStimState.m */,
+				F378E1F608871BB800CCE92A /* SRFMStimState.h */,
+				F378E1F708871BB800CCE92A /* SRFMStimState.m */,
+				F34A10280890578900447495 /* SRFMInterStimState.h */,
+				F34A10290890578900447495 /* SRFMInterStimState.m */,
+				694D1263077B8EC50025BAA4 /* SRFMIdleState.h */,
+				694D1264077B8EC50025BAA4 /* SRFMIdleState.m */,
+				694D1265077B8EC50025BAA4 /* SRFMIntertrialState.h */,
+				694D1266077B8EC50025BAA4 /* SRFMIntertrialState.m */,
+				694D125D077B8EC50025BAA4 /* SRFMEndtrialState.h */,
+				694D125E077B8EC50025BAA4 /* SRFMEndtrialState.m */,
+			);
+			name = "State System";
+			sourceTree = "<group>";
+		};
+		694D215F077D34C00025BAA4 /* Plists */ = {
+			isa = PBXGroup;
+			children = (
+				8D5B49B7048680CD000E48DA /* Info.plist */,
+				694D215B077D34A10025BAA4 /* UserDefaults.plist */,
+			);
+			name = Plists;
+			sourceTree = "<group>";
+		};
+		F342354D08F5E094004D0C33 /* Custom Classes */ = {
+			isa = PBXGroup;
+			children = (
+				F342354E08F5E0BB004D0C33 /* JLNormDist.h */,
+				F342354F08F5E0BB004D0C33 /* JLNormDist.m */,
+			);
+			name = "Custom Classes";
+			sourceTree = "<group>";
+		};
+		F3817D5708EB4ADF00C493C1 /* On-line Displays */ = {
+			isa = PBXGroup;
+			children = (
+				694D1844077C67B50025BAA4 /* SRFMEyeXYController.h */,
+				694D1845077C67B50025BAA4 /* SRFMEyeXYController.m */,
+				F38052EA08EC639500083DE5 /* SRFMSpikeController.h */,
+				F38052EB08EC639500083DE5 /* SRFMSpikeController.m */,
+				69C19D6307834E8C00D2B044 /* SRFMSummaryController.m */,
+				69C19D5F07834E7B00D2B044 /* SRFMSummaryController.h */,
+				694D19B3077C76B70025BAA4 /* SRFMXTController.h */,
+				694D19B4077C76B70025BAA4 /* SRFMXTController.m */,
+			);
+			name = "On-line Displays";
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		8D5B49AC048680CD000E48DA /* SpatialRFMap */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F364046D08931D2700694213 /* Build configuration list for PBXNativeTarget "SpatialRFMap" */;
+			buildPhases = (
+				8D5B49AF048680CD000E48DA /* Resources */,
+				8D5B49B1048680CD000E48DA /* Sources */,
+				8D5B49B3048680CD000E48DA /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = SpatialRFMap;
+			productInstallPath = "$(HOME)/Library/Bundles";
+			productName = SpatialRFMap;
+			productReference = 8D5B49B6048680CD000E48DA /* SpatialRFMap.plugin */;
+			productType = "com.apple.product-type.bundle";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		089C1669FE841209C02AAC07 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastUpgradeCheck = 0800;
+			};
+			buildConfigurationList = F364047108931D2700694213 /* Build configuration list for PBXProject "SpatialRFMap" */;
+			compatibilityVersion = "Xcode 8.0";
+			developmentRegion = English;
+			hasScannedForEncodings = 1;
+			knownRegions = (
+				en,
+			);
+			mainGroup = 089C166AFE841209C02AAC07 /* SpatialRFMap */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				8D5B49AC048680CD000E48DA /* SpatialRFMap */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		8D5B49AF048680CD000E48DA /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				690FF7D91AE01F3E00A82006 /* SRFMXTController.xib in Resources */,
+				8D5B49B0048680CD000E48DA /* InfoPlist.strings in Resources */,
+				694D0C82077B65400025BAA4 /* SpatialRFMap.h in Resources */,
+				694D127D077B8EC50025BAA4 /* SRFMBlockedState.h in Resources */,
+				690FF7D71AE01F3E00A82006 /* SRFMSpikeController.xib in Resources */,
+				694D127F077B8EC50025BAA4 /* SRFMEndtrialState.h in Resources */,
+				694D1281077B8EC50025BAA4 /* SRFMFixonState.h in Resources */,
+				694D1285077B8EC50025BAA4 /* SRFMIdleState.h in Resources */,
+				694D1287077B8EC50025BAA4 /* SRFMIntertrialState.h in Resources */,
+				694D1295077B8EC50025BAA4 /* SRFMStartState.h in Resources */,
+				694D1297077B8EC50025BAA4 /* SRFMStarttrialState.h in Resources */,
+				694D1299077B8EC50025BAA4 /* SRFMStateSystem.h in Resources */,
+				694D129B077B8EC50025BAA4 /* SRFMStopState.h in Resources */,
+				694D14FF077BA5CC0025BAA4 /* SRFMPreStimState.h in Resources */,
+				694D184E077C67B50025BAA4 /* SRFMEyeXYController.h in Resources */,
+				694D19B5077C76B70025BAA4 /* SRFMXTController.h in Resources */,
+				690FF7D81AE01F3E00A82006 /* SRFMSummaryController.xib in Resources */,
+				694D215C077D34A10025BAA4 /* UserDefaults.plist in Resources */,
+				697CC50F077DD6F10025E7D2 /* SRFM.h in Resources */,
+				690FF7D41AE01F3E00A82006 /* SpatialRFMap.xib in Resources */,
+				697CC99D077E01CA0025E7D2 /* SRFMStimuli.h in Resources */,
+				690FF7D51AE01F3E00A82006 /* SRFMDigitalOut.xib in Resources */,
+				69C19D6007834E7B00D2B044 /* SRFMSummaryController.h in Resources */,
+				694E0E6E07C2B90400A965E0 /* SRFM_Prefix.h in Resources */,
+				693E232C08227BAB006BD680 /* Release Notes.txt in Resources */,
+				F378E1F808871BB800CCE92A /* SRFMStimState.h in Resources */,
+				690FF7D61AE01F3E00A82006 /* SRFMEyeXYController.xib in Resources */,
+				F38A63CC088C553800CAAE52 /* SRFMStimListController.h in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		8D5B49B1048680CD000E48DA /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				694D0C83077B65400025BAA4 /* SpatialRFMap.m in Sources */,
+				694D127E077B8EC50025BAA4 /* SRFMBlockedState.m in Sources */,
+				694D1280077B8EC50025BAA4 /* SRFMEndtrialState.m in Sources */,
+				694D1282077B8EC50025BAA4 /* SRFMFixonState.m in Sources */,
+				694D1286077B8EC50025BAA4 /* SRFMIdleState.m in Sources */,
+				694D1288077B8EC50025BAA4 /* SRFMIntertrialState.m in Sources */,
+				694D1296077B8EC50025BAA4 /* SRFMStartState.m in Sources */,
+				694D1298077B8EC50025BAA4 /* SRFMStarttrialState.m in Sources */,
+				694D129A077B8EC50025BAA4 /* SRFMStateSystem.m in Sources */,
+				694D129C077B8EC50025BAA4 /* SRFMStopState.m in Sources */,
+				694D17C3077C618D0025BAA4 /* SRFMPreStimState.m in Sources */,
+				694D184F077C67B50025BAA4 /* SRFMEyeXYController.m in Sources */,
+				694D19B6077C76B70025BAA4 /* SRFMXTController.m in Sources */,
+				697CC9A1077E01E00025E7D2 /* SRFMStimuli.m in Sources */,
+				69C19D6407834E8C00D2B044 /* SRFMSummaryController.m in Sources */,
+				F378E1F908871BB800CCE92A /* SRFMStimState.m in Sources */,
+				F38A63CD088C553800CAAE52 /* SRFMStimListController.m in Sources */,
+				F34A102A0890578900447495 /* SRFMInterStimState.m in Sources */,
+				F38052EC08EC639500083DE5 /* SRFMSpikeController.m in Sources */,
+				F342355008F5E0BB004D0C33 /* JLNormDist.m in Sources */,
+				69AFBB39106976B400F68FC8 /* Utilities.m in Sources */,
+				699834A510758924009BF6C1 /* SRFMDigitalOut.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXVariantGroup section */
+		089C167DFE841241C02AAC07 /* InfoPlist.strings */ = {
+			isa = PBXVariantGroup;
+			children = (
+				089C167EFE841241C02AAC07 /* English */,
+			);
+			name = InfoPlist.strings;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		F364046E08931D2700694213 /* Development */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				COMBINE_HIDPI_IMAGES = YES;
+				CONFIGURATION_BUILD_DIR = "/Library/Application Support/Knot/Plugins/$(CONFIGURATION)";
+				CONFIGURATION_TEMP_DIR = "$(PROJECT_DIR)/$(BUILD_DIR)";
+				COPY_PHASE_STRIP = NO;
+				FRAMEWORK_SEARCH_PATHS = (
+					/Documents/Lablib/Frameworks/Lablib/build/Development,
+					/Documents/Lablib/Frameworks/LablibITC18/build/Development,
+				);
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_GENERATE_DEBUGGING_SYMBOLS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PRECOMPILE_PREFIX_HEADER = YES;
+				GCC_PREFIX_HEADER = SRFM_Prefix.h;
+				INFOPLIST_FILE = Info.plist;
+				INSTALL_PATH = "";
+				OBJROOT = "$(PROJECT_DIR)/$(BUILD_DIR)";
+				PRODUCT_BUNDLE_IDENTIFIER = lablib.SpatialRFMap;
+				PRODUCT_NAME = SpatialRFMap;
+				SKIP_INSTALL = NO;
+				SYMROOT = "$(PROJECT_DIR)/$(BUILD_DIR)";
+				WRAPPER_EXTENSION = plugin;
+				ZERO_LINK = NO;
+			};
+			name = Development;
+		};
+		F364046F08931D2700694213 /* Deployment */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				COMBINE_HIDPI_IMAGES = YES;
+				CONFIGURATION_BUILD_DIR = "/Library/Application Support/Knot/Plugins/$(CONFIGURATION)";
+				CONFIGURATION_TEMP_DIR = "$(PROJECT_DIR)/$(BUILD_DIR)";
+				COPY_PHASE_STRIP = YES;
+				FRAMEWORK_SEARCH_PATHS = (
+					/Documents/Lablib/Frameworks/Lablib/build/Development,
+					/Documents/Lablib/Frameworks/LablibITC18/build/Development,
+				);
+				GCC_GENERATE_DEBUGGING_SYMBOLS = YES;
+				GCC_PRECOMPILE_PREFIX_HEADER = YES;
+				GCC_PREFIX_HEADER = SRFM_Prefix.h;
+				INFOPLIST_FILE = Info.plist;
+				INSTALL_PATH = "";
+				OBJROOT = "$(PROJECT_DIR)/$(BUILD_DIR)";
+				PRODUCT_BUNDLE_IDENTIFIER = lablib.SpatialRFMap;
+				PRODUCT_NAME = SpatialRFMap;
+				SKIP_INSTALL = NO;
+				SYMROOT = "$(PROJECT_DIR)/$(BUILD_DIR)";
+				WRAPPER_EXTENSION = plugin;
+				ZERO_LINK = NO;
+			};
+			name = Deployment;
+		};
+		F364047008931D2700694213 /* Default */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				COMBINE_HIDPI_IMAGES = YES;
+				CONFIGURATION_BUILD_DIR = "/Library/Application Support/Knot/Plugins/$(CONFIGURATION)";
+				CONFIGURATION_TEMP_DIR = "$(PROJECT_DIR)/$(BUILD_DIR)";
+				FRAMEWORK_SEARCH_PATHS = (
+					/Documents/Lablib/Frameworks/Lablib/build/Development,
+					/Documents/Lablib/Frameworks/LablibITC18/build/Development,
+				);
+				GCC_GENERATE_DEBUGGING_SYMBOLS = YES;
+				GCC_PRECOMPILE_PREFIX_HEADER = YES;
+				GCC_PREFIX_HEADER = SRFM_Prefix.h;
+				INFOPLIST_FILE = Info.plist;
+				INSTALL_PATH = "";
+				OBJROOT = "$(PROJECT_DIR)/$(BUILD_DIR)";
+				PRODUCT_BUNDLE_IDENTIFIER = lablib.SpatialRFMap;
+				PRODUCT_NAME = SpatialRFMap;
+				SKIP_INSTALL = NO;
+				SYMROOT = "$(PROJECT_DIR)/$(BUILD_DIR)";
+				WRAPPER_EXTENSION = plugin;
+			};
+			name = Default;
+		};
+		F364047208931D2700694213 /* Development */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CONFIGURATION_BUILD_DIR = "/Library/Application Support/Knot/Plugins/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)";
+				CONFIGURATION_TEMP_DIR = "$(PROJECT_DIR)/$(BUILD_DIR)";
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				FRAMEWORK_SEARCH_PATHS = (
+					"/Documents/Lablib/Frameworks/Lablib/build/**",
+					"/Documents/Lablib/Frameworks/LablibITC18/build/**",
+				);
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 10.10;
+				OBJROOT = "$(PROJECT_DIR)/$(BUILD_DIR)";
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				SYMROOT = "$(PROJECT_DIR)/$(BUILD_DIR)";
+			};
+			name = Development;
+		};
+		F364047308931D2700694213 /* Deployment */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CONFIGURATION_BUILD_DIR = "/Library/Application Support/Knot/Plugins/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)";
+				CONFIGURATION_TEMP_DIR = "$(PROJECT_DIR)/$(BUILD_DIR)";
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				FRAMEWORK_SEARCH_PATHS = (
+					"/Documents/Lablib/Frameworks/Lablib/build/**",
+					"/Documents/Lablib/Frameworks/LablibITC18/build/**",
+				);
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 10.10;
+				OBJROOT = "$(PROJECT_DIR)/$(BUILD_DIR)";
+				SDKROOT = macosx;
+				SYMROOT = "$(PROJECT_DIR)/$(BUILD_DIR)";
+			};
+			name = Deployment;
+		};
+		F364047408931D2700694213 /* Default */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CONFIGURATION_BUILD_DIR = "/Library/Application Support/Knot/Plugins/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)";
+				CONFIGURATION_TEMP_DIR = "$(PROJECT_DIR)/$(BUILD_DIR)";
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				FRAMEWORK_SEARCH_PATHS = (
+					"/Documents/Lablib/Frameworks/Lablib/build/**",
+					"/Documents/Lablib/Frameworks/LablibITC18/build/**",
+				);
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 10.10;
+				OBJROOT = "$(PROJECT_DIR)/$(BUILD_DIR)";
+				SDKROOT = macosx;
+				SYMROOT = "$(PROJECT_DIR)/$(BUILD_DIR)";
+			};
+			name = Default;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		F364046D08931D2700694213 /* Build configuration list for PBXNativeTarget "SpatialRFMap" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F364046E08931D2700694213 /* Development */,
+				F364046F08931D2700694213 /* Deployment */,
+				F364047008931D2700694213 /* Default */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Default;
+		};
+		F364047108931D2700694213 /* Build configuration list for PBXProject "SpatialRFMap" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F364047208931D2700694213 /* Development */,
+				F364047308931D2700694213 /* Deployment */,
+				F364047408931D2700694213 /* Default */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Default;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 089C1669FE841209C02AAC07 /* Project object */;
+}

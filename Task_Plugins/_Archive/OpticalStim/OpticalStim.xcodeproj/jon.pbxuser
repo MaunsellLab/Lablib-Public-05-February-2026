@@ -1,0 +1,59 @@
+// !$*UTF8*$!
+{
+	29B97313FDCFA39411CA2CEA /* Project object */ = {
+		activeBuildConfigurationName = Development;
+		activeTarget = 69E24E1507A5C21F00DDC096 /* Microstim */;
+		breakpointsGroup = FCBF159B0D3E9B9700EC248B /* XCBreakpointsBucket */;
+		codeSenseManager = FCBF159A0D3E9B9700EC248B /* Code sense */;
+		perUserDictionary = {
+			PBXConfiguration.PBXFileTableDataSource3.PBXFileTableDataSource = {
+				PBXFileTableDataSourceColumnSortingDirectionKey = "-1";
+				PBXFileTableDataSourceColumnSortingKey = PBXFileDataSource_Filename_ColumnID;
+				PBXFileTableDataSourceColumnWidthsKey = (
+					20,
+					243,
+					20,
+					48.1626,
+					43,
+					43,
+					20,
+				);
+				PBXFileTableDataSourceColumnsKey = (
+					PBXFileDataSource_FiletypeID,
+					PBXFileDataSource_Filename_ColumnID,
+					PBXFileDataSource_Built_ColumnID,
+					PBXFileDataSource_ObjectSize_ColumnID,
+					PBXFileDataSource_Errors_ColumnID,
+					PBXFileDataSource_Warnings_ColumnID,
+					PBXFileDataSource_Target_ColumnID,
+				);
+			};
+			PBXPerProjectTemplateStateSaveDate = 222206866;
+			PBXWorkspaceStateSaveDate = 222206866;
+		};
+		sourceControlManager = FCBF15990D3E9B9700EC248B /* Source Control */;
+		userBuildSettings = {
+		};
+	};
+	69E24E1507A5C21F00DDC096 /* Microstim */ = {
+		activeExec = 0;
+	};
+	FCBF15990D3E9B9700EC248B /* Source Control */ = {
+		isa = PBXSourceControlManager;
+		fallbackIsa = XCSourceControlManager;
+		isSCMEnabled = 0;
+		scmConfiguration = {
+		};
+		scmType = "";
+	};
+	FCBF159A0D3E9B9700EC248B /* Code sense */ = {
+		isa = PBXCodeSenseManager;
+		indexTemplatePath = "";
+	};
+	FCBF159B0D3E9B9700EC248B /* XCBreakpointsBucket */ = {
+		isa = XCBreakpointsBucket;
+		name = Microstim;
+		objects = (
+		);
+	};
+}

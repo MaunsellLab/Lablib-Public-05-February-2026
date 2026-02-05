@@ -1,0 +1,382 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 54;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		691143AE24941AF6001ED02E /* LLNIDAQConfigure.m in Sources */ = {isa = PBXBuildFile; fileRef = 691143AD24941AF6001ED02E /* LLNIDAQConfigure.m */; };
+		697EE40C248BDE69002DA030 /* Lablib.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 697EE40B248BDE68002DA030 /* Lablib.framework */; };
+		69FAC4381FD3603F00148EB1 /* InfoPlist.strings in Resources */ = {isa = PBXBuildFile; fileRef = 69FAC4361FD3603E00148EB1 /* InfoPlist.strings */; };
+		69FC01E9242301BB00552D39 /* LLNIDAQMonitorSettings.m in Sources */ = {isa = PBXBuildFile; fileRef = 69FC01E4242301BB00552D39 /* LLNIDAQMonitorSettings.m */; };
+		69FC01EA242301BB00552D39 /* LLNIDAQMonitor.m in Sources */ = {isa = PBXBuildFile; fileRef = 69FC01E5242301BB00552D39 /* LLNIDAQMonitor.m */; };
+		69FC01EB242301BB00552D39 /* LLNIDAQDataDevice.m in Sources */ = {isa = PBXBuildFile; fileRef = 69FC01E8242301BB00552D39 /* LLNIDAQDataDevice.m */; };
+		69FC01EF242301D900552D39 /* LLNIDAQMonitorSettings.xib in Resources */ = {isa = PBXBuildFile; fileRef = 69FC01ED242301D900552D39 /* LLNIDAQMonitorSettings.xib */; };
+		69FD8938248F266600D9E58E /* LLNIDAQDataSettings.xib in Resources */ = {isa = PBXBuildFile; fileRef = 69FD8936248F266600D9E58E /* LLNIDAQDataSettings.xib */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		FC0ED5240CA067EA00BE2453 /* Copy Files */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 10;
+			files = (
+			);
+			name = "Copy Files";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		3FA9CA712ABF9DD6004E4BD8 /* DataPlugins Native.xcconfig */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.xcconfig; name = "DataPlugins Native.xcconfig"; path = "../../Configurations/DataPlugins Native.xcconfig"; sourceTree = "<group>"; };
+		3FA9CA722ABF9DD6004E4BD8 /* DataPlugins Intel.xcconfig */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.xcconfig; name = "DataPlugins Intel.xcconfig"; path = "../../Configurations/DataPlugins Intel.xcconfig"; sourceTree = "<group>"; };
+		691143AC24941AE2001ED02E /* LLNIDAQConfigure.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = LLNIDAQConfigure.h; sourceTree = "<group>"; };
+		691143AD24941AF6001ED02E /* LLNIDAQConfigure.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = LLNIDAQConfigure.m; sourceTree = "<group>"; };
+		6920D8192A9446BE004DCB16 /* DataPlugins Universal.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; name = "DataPlugins Universal.xcconfig"; path = "../../Configurations/DataPlugins Universal.xcconfig"; sourceTree = "<group>"; };
+		697BD6710988415500D9176F /* Info.plist */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		697EE40B248BDE68002DA030 /* Lablib.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Lablib.framework; path = ../../Frameworks/Lablib/build/Development/Lablib.framework; sourceTree = "<group>"; };
+		69FAC4371FD3603E00148EB1 /* Base */ = {isa = PBXFileReference; fileEncoding = 10; lastKnownFileType = text.plist.strings; name = Base; path = Base.lproj/InfoPlist.strings; sourceTree = "<group>"; };
+		69FC01E3242301BB00552D39 /* LLNIDAQMonitorSettings.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = LLNIDAQMonitorSettings.h; sourceTree = "<group>"; };
+		69FC01E4242301BB00552D39 /* LLNIDAQMonitorSettings.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = LLNIDAQMonitorSettings.m; sourceTree = "<group>"; };
+		69FC01E5242301BB00552D39 /* LLNIDAQMonitor.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = LLNIDAQMonitor.m; sourceTree = "<group>"; };
+		69FC01E6242301BB00552D39 /* LLNIDAQDataDevice.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = LLNIDAQDataDevice.h; sourceTree = "<group>"; };
+		69FC01E7242301BB00552D39 /* LLNIDAQMonitor.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = LLNIDAQMonitor.h; sourceTree = "<group>"; };
+		69FC01E8242301BB00552D39 /* LLNIDAQDataDevice.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = LLNIDAQDataDevice.m; sourceTree = "<group>"; };
+		69FC01EC242301CA00552D39 /* LLNIDAQ.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = LLNIDAQ.h; sourceTree = "<group>"; };
+		69FC01EE242301D900552D39 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.xib; name = Base; path = Base.lproj/LLNIDAQMonitorSettings.xib; sourceTree = "<group>"; };
+		69FD8937248F266600D9E58E /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.xib; name = Base; path = Base.lproj/LLNIDAQDataSettings.xib; sourceTree = "<group>"; };
+		FCDA921E0CC017D4001C4E70 /* LLNIDAQ.plugin */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = LLNIDAQ.plugin; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		FC0ED5210CA067EA00BE2453 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				697EE40C248BDE69002DA030 /* Lablib.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		034768DFFF38A50411DB9C8B /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				FCDA921E0CC017D4001C4E70 /* LLNIDAQ.plugin */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		0867D691FE84028FC02AAC07 /* LablibITC18 */ = {
+			isa = PBXGroup;
+			children = (
+				6970BC3E1F954A370058CE60 /* xcconfig */,
+				08FB77AEFE84172EC02AAC07 /* Classes */,
+				0867D69AFE84028FC02AAC07 /* Frameworks */,
+				32C88DFF0371C24200C91783 /* Other Sources */,
+				089C1665FE841158C02AAC07 /* Resources */,
+				034768DFFF38A50411DB9C8B /* Products */,
+			);
+			name = LablibITC18;
+			sourceTree = "<group>";
+		};
+		0867D69AFE84028FC02AAC07 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				697EE40B248BDE68002DA030 /* Lablib.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		089C1665FE841158C02AAC07 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				697BD6710988415500D9176F /* Info.plist */,
+				69FAC4361FD3603E00148EB1 /* InfoPlist.strings */,
+				69FD8936248F266600D9E58E /* LLNIDAQDataSettings.xib */,
+				69FC01ED242301D900552D39 /* LLNIDAQMonitorSettings.xib */,
+			);
+			name = Resources;
+			sourceTree = "<group>";
+		};
+		08FB77AEFE84172EC02AAC07 /* Classes */ = {
+			isa = PBXGroup;
+			children = (
+				691143AC24941AE2001ED02E /* LLNIDAQConfigure.h */,
+				691143AD24941AF6001ED02E /* LLNIDAQConfigure.m */,
+				69FC01E6242301BB00552D39 /* LLNIDAQDataDevice.h */,
+				69FC01E8242301BB00552D39 /* LLNIDAQDataDevice.m */,
+				69FC01E7242301BB00552D39 /* LLNIDAQMonitor.h */,
+				69FC01E5242301BB00552D39 /* LLNIDAQMonitor.m */,
+				69FC01E3242301BB00552D39 /* LLNIDAQMonitorSettings.h */,
+				69FC01E4242301BB00552D39 /* LLNIDAQMonitorSettings.m */,
+			);
+			name = Classes;
+			sourceTree = "<group>";
+		};
+		32C88DFF0371C24200C91783 /* Other Sources */ = {
+			isa = PBXGroup;
+			children = (
+				69FC01EC242301CA00552D39 /* LLNIDAQ.h */,
+			);
+			name = "Other Sources";
+			sourceTree = "<group>";
+		};
+		6970BC3E1F954A370058CE60 /* xcconfig */ = {
+			isa = PBXGroup;
+			children = (
+				3FA9CA722ABF9DD6004E4BD8 /* DataPlugins Intel.xcconfig */,
+				3FA9CA712ABF9DD6004E4BD8 /* DataPlugins Native.xcconfig */,
+				6920D8192A9446BE004DCB16 /* DataPlugins Universal.xcconfig */,
+			);
+			name = xcconfig;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		FC0ED5120CA067EA00BE2453 /* LLNIDAQ */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = FC0ED5270CA067EA00BE2453 /* Build configuration list for PBXNativeTarget "LLNIDAQ" */;
+			buildPhases = (
+				FC0ED5130CA067EA00BE2453 /* Resources */,
+				FC0ED51A0CA067EA00BE2453 /* Sources */,
+				FC0ED5210CA067EA00BE2453 /* Frameworks */,
+				FC0ED5240CA067EA00BE2453 /* Copy Files */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = LLNIDAQ;
+			productName = "LablibITC18 Plugin";
+			productReference = FCDA921E0CC017D4001C4E70 /* LLNIDAQ.plugin */;
+			productType = "com.apple.product-type.bundle";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		0867D690FE84028FC02AAC07 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					FC0ED5120CA067EA00BE2453 = {
+						ProvisioningStyle = AUTOMATIC;
+					};
+				};
+			};
+			buildConfigurationList = 69B8D103088DAB78002FCFD4 /* Build configuration list for PBXProject "LLNIDAQ" */;
+			compatibilityVersion = "Xcode 10.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 1;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 0867D691FE84028FC02AAC07 /* LablibITC18 */;
+			productRefGroup = 034768DFFF38A50411DB9C8B /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				FC0ED5120CA067EA00BE2453 /* LLNIDAQ */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		FC0ED5130CA067EA00BE2453 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				69FC01EF242301D900552D39 /* LLNIDAQMonitorSettings.xib in Resources */,
+				69FD8938248F266600D9E58E /* LLNIDAQDataSettings.xib in Resources */,
+				69FAC4381FD3603F00148EB1 /* InfoPlist.strings in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		FC0ED51A0CA067EA00BE2453 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				691143AE24941AF6001ED02E /* LLNIDAQConfigure.m in Sources */,
+				69FC01EB242301BB00552D39 /* LLNIDAQDataDevice.m in Sources */,
+				69FC01EA242301BB00552D39 /* LLNIDAQMonitor.m in Sources */,
+				69FC01E9242301BB00552D39 /* LLNIDAQMonitorSettings.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXVariantGroup section */
+		69FAC4361FD3603E00148EB1 /* InfoPlist.strings */ = {
+			isa = PBXVariantGroup;
+			children = (
+				69FAC4371FD3603E00148EB1 /* Base */,
+			);
+			name = InfoPlist.strings;
+			sourceTree = "<group>";
+		};
+		69FC01ED242301D900552D39 /* LLNIDAQMonitorSettings.xib */ = {
+			isa = PBXVariantGroup;
+			children = (
+				69FC01EE242301D900552D39 /* Base */,
+			);
+			name = LLNIDAQMonitorSettings.xib;
+			sourceTree = "<group>";
+		};
+		69FD8936248F266600D9E58E /* LLNIDAQDataSettings.xib */ = {
+			isa = PBXVariantGroup;
+			children = (
+				69FD8937248F266600D9E58E /* Base */,
+			);
+			name = LLNIDAQDataSettings.xib;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		6920D81A2A9446C5004DCB16 /* Release Universal */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 6920D8192A9446BE004DCB16 /* DataPlugins Universal.xcconfig */;
+			buildSettings = {
+				DEAD_CODE_STRIPPING = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+			};
+			name = "Release Universal";
+		};
+		6920D81B2A9446C5004DCB16 /* Release Universal */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				DEAD_CODE_STRIPPING = YES;
+				FRAMEWORK_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(LOCAL_LIBRARY_DIR)/Frameworks",
+				);
+				INFOPLIST_FILE = "$(SRCROOT)/Info.plist";
+				MACOSX_DEPLOYMENT_TARGET = 11.0;
+				MARKETING_VERSION = "";
+				PRODUCT_BUNDLE_IDENTIFIER = org.lablib.LLNIDAQ;
+				PRODUCT_NAME = LLNIDAQ;
+			};
+			name = "Release Universal";
+		};
+		697F7ED22AC0DEF5002C1B5E /* Release Native */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 3FA9CA712ABF9DD6004E4BD8 /* DataPlugins Native.xcconfig */;
+			buildSettings = {
+				DEAD_CODE_STRIPPING = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+			};
+			name = "Release Native";
+		};
+		697F7ED32AC0DEF5002C1B5E /* Release Native */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				DEAD_CODE_STRIPPING = YES;
+				FRAMEWORK_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(LOCAL_LIBRARY_DIR)/Frameworks",
+				);
+				INFOPLIST_FILE = "$(SRCROOT)/Info.plist";
+				MACOSX_DEPLOYMENT_TARGET = 11.0;
+				MARKETING_VERSION = "";
+				PRODUCT_BUNDLE_IDENTIFIER = org.lablib.LLNIDAQ;
+				PRODUCT_NAME = LLNIDAQ;
+			};
+			name = "Release Native";
+		};
+		69B8D104088DAB78002FCFD4 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 3FA9CA712ABF9DD6004E4BD8 /* DataPlugins Native.xcconfig */;
+			buildSettings = {
+				DEAD_CODE_STRIPPING = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				ONLY_ACTIVE_ARCH = YES;
+			};
+			name = Debug;
+		};
+		69B8D105088DAB78002FCFD4 /* Release Intel */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 3FA9CA722ABF9DD6004E4BD8 /* DataPlugins Intel.xcconfig */;
+			buildSettings = {
+				DEAD_CODE_STRIPPING = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+			};
+			name = "Release Intel";
+		};
+		FC0ED5280CA067EA00BE2453 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				DEAD_CODE_STRIPPING = YES;
+				DEVELOPMENT_TEAM = E54G4AFC7H;
+				FRAMEWORK_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(LOCAL_LIBRARY_DIR)/Frameworks",
+				);
+				INFOPLIST_FILE = "$(SRCROOT)/Info.plist";
+				MACOSX_DEPLOYMENT_TARGET = 11.0;
+				MARKETING_VERSION = "";
+				PRODUCT_BUNDLE_IDENTIFIER = org.lablib.LLNIDAQ;
+				PRODUCT_NAME = LLNIDAQ;
+			};
+			name = Debug;
+		};
+		FC0ED5290CA067EA00BE2453 /* Release Intel */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				DEAD_CODE_STRIPPING = YES;
+				DEVELOPMENT_TEAM = E54G4AFC7H;
+				FRAMEWORK_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(LOCAL_LIBRARY_DIR)/Frameworks",
+				);
+				INFOPLIST_FILE = "$(SRCROOT)/Info.plist";
+				MACOSX_DEPLOYMENT_TARGET = 11.0;
+				MARKETING_VERSION = "";
+				PRODUCT_BUNDLE_IDENTIFIER = org.lablib.LLNIDAQ;
+				PRODUCT_NAME = LLNIDAQ;
+			};
+			name = "Release Intel";
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		69B8D103088DAB78002FCFD4 /* Build configuration list for PBXProject "LLNIDAQ" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				69B8D104088DAB78002FCFD4 /* Debug */,
+				69B8D105088DAB78002FCFD4 /* Release Intel */,
+				6920D81A2A9446C5004DCB16 /* Release Universal */,
+				697F7ED22AC0DEF5002C1B5E /* Release Native */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		FC0ED5270CA067EA00BE2453 /* Build configuration list for PBXNativeTarget "LLNIDAQ" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				FC0ED5280CA067EA00BE2453 /* Debug */,
+				FC0ED5290CA067EA00BE2453 /* Release Intel */,
+				6920D81B2A9446C5004DCB16 /* Release Universal */,
+				697F7ED32AC0DEF5002C1B5E /* Release Native */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 0867D690FE84028FC02AAC07 /* Project object */;
+}

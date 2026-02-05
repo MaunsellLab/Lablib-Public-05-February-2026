@@ -1,0 +1,10 @@
+Copied from SignalDetection
+
+Parameters of the goal spot aren't being saved. That should change.
+
+1. Once the plugin is stopped, the following error occurs.
+
+Error writing to output stream.
+{Error using clear
+Error writing to output stream.
+}

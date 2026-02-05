@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>PRFBlockLimit</key>
+	<integer>100</integer>
+	<key>PRFAnimalConfig</key>
+	<integer>1</integer>
+	<key>PRFMaxContrast</key>
+	<real>0.5</real>
+	<key>PRFContrastFactor</key>
+	<real>0.5</real>
+	<key>PRFContrasts</key>
+	<integer>4</integer>
+	<key>PRFDoLeader</key>
+	<true/>
+	<key>PRFDoSounds</key>
+	<true/>
+	<key>PRFIntertrialMS</key>
+	<integer>1500</integer>
+	<key>PRFPoststimJitterPC</key>
+	<integer>50</integer>
+	<key>PRFPoststimMS</key>
+	<integer>250</integer>
+	<key>PRFPrestimMS</key>
+	<integer>200</integer>
+	<key>PRFPrestimJitterPC</key>
+	<integer>0</integer>
+	<key>PRFSpikeWindowVisible</key>
+	<true/>
+	<key>PRFSpikeWindowZoom</key>
+	<integer>100</integer>
+	<key>PRFStimDurationMS</key>
+	<integer>250</integer>
+	<key>PRFStimJitterPC</key>
+	<integer>0</integer>
+	<key>PRFSummaryWindowVisible</key>
+	<true/>
+	<key>PRFSummaryWindowZoom</key>
+	<integer>100</integer>
+</dict>
+</plist>

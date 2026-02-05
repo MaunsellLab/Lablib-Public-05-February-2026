@@ -1,0 +1,20 @@
+JHRM Notes:
+
+Fixation spot if flickering during trial
+Need separate rewards on target/non-target
+Not clear that reps are registering in the block
+
+Spike window is not working
+XT Window is not work
+
+Knot seems to have lost the method switchToTaskWithName:(NSString *)
+
+IN LABLIB: The values in the display calibration dialog don't seem to stick between runs of Knot.  
+Thomas says they are changed if you go into the plist file and change them permanently there.
+
+____________
+Other Notes:
+
+BUGs
+
+- A category for mislocalized trials in the Summary window ('wrong side')

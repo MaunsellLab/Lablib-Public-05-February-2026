@@ -1,0 +1,6 @@
+#include "Common Native.xcconfig"
+
+INFOPLIST_FILE = Info.plist
+WRAPPER_EXTENSION = plugin
+HEADER_SEARCH_PATHS = $(inherited) /Users/Shared/Lablib/Lablib-Core/Frameworks/LablibMatlab
+

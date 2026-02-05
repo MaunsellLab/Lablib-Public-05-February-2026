@@ -1,0 +1,145 @@
+MAKEFILE=Makefile.osx
+
+all:sdl_util
+	xcodebuild build -target AllSampleExperiments -configuration Release
+	
+install: all
+	cp -R build/Release/* . 
+
+sdl_util:
+	cd ../../sdl_util && make -f Makefile.osx
+
+clean:
+	xcodebuild clean -target AllSampleExperiments -configuration Release
+	rm -rf build        
+        
+INSTALLNAME=eyelinkdispsamples
+INSTALLERNAME=$(INSTALLNAME).pkg
+INSTALLERDATA=../../macinstall/eyelinkapi/eyelinkdispsamples
+INSTALLERLOC=../../macinstall/eyelinkapi/packages
+INSTALLERCONTENT=$(INSTALLERLOC)/$(INSTALLERNAME)
+INSTALLERDATASAMPLES=$(INSTALLERDATA)/Applications/EyeLink/SampleExperiments/sdl
+
+package: clean install
+	-rm -rf $(INSTALLERDATA)
+	mkdir   $(INSTALLERDATA)
+	mkdir   $(INSTALLERDATA)/Applications
+	mkdir   $(INSTALLERDATA)/Applications/EyeLink
+	cp -R   ../../SampleExperiments $(INSTALLERDATA)/Applications/EyeLink
+	cp -R ../../sdl_util $(INSTALLERDATA)/Applications/EyeLink
+
+	rm -rf $(INSTALLERDATASAMPLES)/comm_simple/*.o \
+	$(INSTALLERDATASAMPLES)/eyedata/*.o \
+	$(INSTALLERDATASAMPLES)/control/*.o\
+	$(INSTALLERDATASAMPLES)/gcwindow/*.o\
+	$(INSTALLERDATASAMPLES)/simple/*.o\
+	$(INSTALLERDATASAMPLES)/broadcast/*.o\
+	$(INSTALLERDATASAMPLES)/picture/*.o\
+	$(INSTALLERDATASAMPLES)/text/*.o\
+	$(INSTALLERDATASAMPLES)/comm_listener/*.o\
+	$(INSTALLERDATASAMPLES)/dynamic/*.o \
+	$(INSTALLERDATA)/Applications/EyeLink/SampleExperiments/gdi
+	find  $(INSTALLERDATA) -name ".DS_Store" -depth -exec rm  {} \;
+	find  $(INSTALLERDATA) -name "CVS" -depth -exec rm -rf {} \;
+	rm -rf $(INSTALLERDATASAMPLES)/eyelinkdispsamples.pkg.tar.gz\
+	$(INSTALLERDATASAMPLES)/asc_proc \
+	$(INSTALLERDATASAMPLES)/shared \
+	$(INSTALLERDATASAMPLES)/delayTester \
+	$(INSTALLERDATASAMPLES)/timingtest \
+	$(INSTALLERDATASAMPLES)/track \
+	$(INSTALLERDATASAMPLES)/build \
+	$(INSTALLERDATASAMPLES)/comgcwindow\
+	$(INSTALLERDATASAMPLES)/SampleExperiments.xcode.tar.gz\
+	$(INSTALLERDATA)/Applications/EyeLink/sdl_util/build
+
+	find  $(INSTALLERDATA) -name "ProjectBuilder*" -depth -exec rm -rf {} \;
+	find  $(INSTALLERDATA) -name "*.dsw" -depth -exec rm -rf {} \;
+	find  $(INSTALLERDATA) -name "*.dsp" -depth -exec rm -rf {} \;
+	find  $(INSTALLERDATA) -name "*.mak" -depth -exec rm -rf {} \;
+	find  $(INSTALLERDATA) -name "Makefile.*" -depth -exec rm -rf {} \;
+	find  $(INSTALLERDATA) -name "eyelink.ico" -depth -exec rm -rf {} \;
+	find  $(INSTALLERDATA) -name "suganthan*" -depth -exec rm -rf {} \;
+	
+	mkdir $(INSTALLERDATASAMPLES)/shared
+	cp shared/eyelink.icns shared/Arial.ttf $(INSTALLERDATASAMPLES)/shared									
+	
+	
+	
+	
+	rm -rf $(INSTALLERCONTENT)
+	cd $(INSTALLERLOC) && (tar -zxvf ../../../SampleExperiments/sdl/$(INSTALLERNAME).tar.gz)
+	cd $(INSTALLERDATA) && (pax -w -z -x cpio . >../packages/$(INSTALLERNAME)/Contents/Archive.pax.gz)
+	mkbom $(INSTALLERDATA) Archive.bom 
+	mv Archive.bom $(INSTALLERCONTENT)/Contents
+	ln -s $(INSTALLERCONTENT)/Contents/Archive.bom $(INSTALLERCONTENT)/Contents/Resources/$(INSTALLNAME).bom
+	ln -s $(INSTALLERCONTENT)/Contents/Archive.pax.gz $(INSTALLERCONTENT)/Contents/Resources/$(INSTALLNAME).pax.gz
+
+
+INSTALLERSAMPLEEXPERIMENTS=../../EyeLinkDevKit/SampleExperiments
+sampleExperiments64bits: clean64bits
+	cd ./simple     && (make -f Makefile.osx)
+	cd ./text       && (make -f Makefile.osx)
+	cd ./gcwindow   && (make -f Makefile.osx)
+	cd ./dynamic    && (make -f Makefile.osx)
+	cd ./picture    && (make -f Makefile.osx)
+	cd ./eyedata    && (make -f Makefile.osx)
+	cd ./control    && (make -f Makefile.osx)
+	-rm -rf ../../EyeLinkDevKit
+	mkdir -p ../../EyeLinkDevKit/SampleExperiments
+	cp -R . ../../EyeLinkDevKit/SampleExperiments
+	mkdir -p ../../EyeLinkDevKit/EyeLink/Frameworks
+	cp -R /Library/Frameworks/eyelink_core.framework ../../EyeLinkDevKit/EyeLink/Frameworks
+	cp -R /Library/Frameworks/eyelink_core_graphics.framework ../../EyeLinkDevKit/EyeLink/Frameworks
+	mkdir -p ../../EyeLinkDevKit/SDL/Frameworks
+	cp -R /Library/Frameworks/SDL.framework       ../../EyeLinkDevKit/SDL/Frameworks
+	cp -R /Library/Frameworks/SDL_gfx.framework   ../../EyeLinkDevKit/SDL/Frameworks
+	cp -R /Library/Frameworks/SDL_image.framework ../../EyeLinkDevKit/SDL/Frameworks
+	cp -R /Library/Frameworks/SDL_mixer.framework ../../EyeLinkDevKit/SDL/Frameworks
+	cp -R /Library/Frameworks/SDL_ttf.framework   ../../EyeLinkDevKit/SDL/Frameworks
+	cp ../../Install/linuxlicense.txt ../../EyeLinkDevKit/license.txt
+	cp ../../Install/readmeformacosxx64.txt ../../EyeLinkDevKit/Readme.txt
+	rm -rf $(INSTALLERSAMPLEEXPERIMENTS)/eyedata/*.o \
+	$(INSTALLERSAMPLEEXPERIMENTS)/control/*.o \
+	$(INSTALLERSAMPLEEXPERIMENTS)/gcwindow/*.o \
+	$(INSTALLERSAMPLEEXPERIMENTS)/simple/*.o \
+	$(INSTALLERSAMPLEEXPERIMENTS)/broadcast/*.o \
+	$(INSTALLERSAMPLEEXPERIMENTS)/picture/*.o \
+	$(INSTALLERSAMPLEEXPERIMENTS)/text/*.o \
+	$(INSTALLERSAMPLEEXPERIMENTS)/comm_listener/*.o \
+	$(INSTALLERSAMPLEEXPERIMENTS)/dynamic/*.o 
+	find  ../../EyeLinkDevKit/SampleExperiments -name ".DS_Store" -depth -exec rm  {} \;
+	find  ../../EyeLinkDevKit/SampleExperiments -name "CVS" -depth -exec rm -rf {} \;
+	find  ../../EyeLinkDevKit/SampleExperiments -name "ProjectBuilder*" -depth -exec rm -rf {} \;
+	find  ../../EyeLinkDevKit/SampleExperiments -name "*.dsw" -depth -exec rm -rf {} \;
+	find  ../../EyeLinkDevKit/SampleExperiments -name "*.dsp" -depth -exec rm -rf {} \;
+	find  ../../EyeLinkDevKit/SampleExperiments -name "*.mak" -depth -exec rm -rf {} \;
+	find  ../../EyeLinkDevKit/SampleExperiments -name "Makefile.linux" -depth -exec rm -rf {} \;
+	find  ../../EyeLinkDevKit/SampleExperiments -name "eyelink.ico" -depth -exec rm -rf {} \;
+	find  ../../EyeLinkDevKit/SampleExperiments -name "suganthan*" -depth -exec rm -rf {} \;
+	find  ../../EyeLinkDevKit/SampleExperiments -name "*.EDF" -depth -exec rm -rf {} \;
+
+
+	rm -rf $(INSTALLERSAMPLEEXPERIMENTS)/eyelinkdispsamples.pkg.tar.gz
+	rm -rf $(INSTALLERSAMPLEEXPERIMENTS)/asc_proc 
+	rm -rf $(INSTALLERSAMPLEEXPERIMENTS)/shared 
+	rm -rf $(INSTALLERSAMPLEEXPERIMENTS)/delayTester 
+	rm -rf $(INSTALLERSAMPLEEXPERIMENTS)/timingtest 
+	rm -rf $(INSTALLERSAMPLEEXPERIMENTS)/track 
+	rm -rf $(INSTALLERSAMPLEEXPERIMENTS)/build 
+	rm -rf $(INSTALLERSAMPLEEXPERIMENTS)/comgcwindow
+	rm -rf $(INSTALLERSAMPLEEXPERIMENTS)/SampleExperiments.xcode.tar.gz
+	rm -rf $(INSTALLERSAMPLEEXPERIMENTS)/comm_simple
+	rm -rf $(INSTALLERSAMPLEEXPERIMENTS)/broadcast
+	rm -rf $(INSTALLERSAMPLEEXPERIMENTS)/comm_listener
+	rm -rf $(INSTALLERSAMPLEEXPERIMENTS)/simpleExample
+
+
+clean64bits:
+	cd ./simple   && (rm -rf simple.app)
+	cd ./text     && (rm -rf text.app)
+	cd ./gcwindow && (rm -rf gcwindow.app)
+	cd ./dynamic  && (rm -rf dynamic.app)
+	cd ./picture  && (rm -rf picture.app)
+	cd ./eyedata  && (rm -rf eyedata.app)
+	cd ./control  && (rm -rf control.app)
+	find  . -name "*.o" -depth -exec rm -rf {} \;

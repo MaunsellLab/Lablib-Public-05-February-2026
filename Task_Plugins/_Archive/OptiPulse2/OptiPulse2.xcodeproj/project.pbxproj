@@ -1,0 +1,512 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 51;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		691CA5191E0ED03600BBB16E /* OPABehaviorController.m in Sources */ = {isa = PBXBuildFile; fileRef = 691CA5181E0ED03600BBB16E /* OPABehaviorController.m */; };
+		692B2AC81FB2AB1B00B01E30 /* OptiPulse2.xib in Resources */ = {isa = PBXBuildFile; fileRef = 692B2AC01FB2AB1A00B01E30 /* OptiPulse2.xib */; };
+		692B2ACA1FB2AB1B00B01E30 /* OPASignalController.xib in Resources */ = {isa = PBXBuildFile; fileRef = 692B2AC41FB2AB1A00B01E30 /* OPASignalController.xib */; };
+		692B2ACB1FB2AB1B00B01E30 /* InfoPlist.strings in Resources */ = {isa = PBXBuildFile; fileRef = 692B2AC61FB2AB1A00B01E30 /* InfoPlist.strings */; };
+		693638251F634CF400B72EF6 /* Lablib.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 693638241F634CF400B72EF6 /* Lablib.framework */; };
+		6948B87B1E107EA700CC35CB /* OPABlockedState.m in Sources */ = {isa = PBXBuildFile; fileRef = 6948B87A1E107EA700CC35CB /* OPABlockedState.m */; };
+		695C12F709B108880021A27D /* OPAStartStimulusState.m in Sources */ = {isa = PBXBuildFile; fileRef = 695C12F609B108880021A27D /* OPAStartStimulusState.m */; };
+		696C8A5A16FA5FCC00347F11 /* OPABehaviorController.xib in Resources */ = {isa = PBXBuildFile; fileRef = 696C8A4E16FA5FCC00347F11 /* OPABehaviorController.xib */; };
+		696C8A5E16FA5FCC00347F11 /* OPASummaryController.xib in Resources */ = {isa = PBXBuildFile; fileRef = 696C8A5616FA5FCC00347F11 /* OPASummaryController.xib */; };
+		69E24E1B07A5C25A00DDC096 /* OptiPulse2.h in Resources */ = {isa = PBXBuildFile; fileRef = 69E247C907A5562500DDC096 /* OptiPulse2.h */; };
+		69E24E1C07A5C25B00DDC096 /* OptiPulse2.m in Sources */ = {isa = PBXBuildFile; fileRef = 69E247CA07A5562500DDC096 /* OptiPulse2.m */; };
+		69E24E1E07A5C25E00DDC096 /* OPAStimuli.h in Resources */ = {isa = PBXBuildFile; fileRef = 69EAD86F04352E4F00F95509 /* OPAStimuli.h */; };
+		69E24E1F07A5C25F00DDC096 /* OPAStimuli.m in Sources */ = {isa = PBXBuildFile; fileRef = 69EAD87004352E4F00F95509 /* OPAStimuli.m */; };
+		69E24E2707A5C27400DDC096 /* OPASummaryController.h in Resources */ = {isa = PBXBuildFile; fileRef = 69B9AE720482FBDD00F95509 /* OPASummaryController.h */; };
+		69E24E2807A5C27600DDC096 /* OPASummaryController.m in Sources */ = {isa = PBXBuildFile; fileRef = 69B9AE730482FBDD00F95509 /* OPASummaryController.m */; };
+		69E24E2D07A5C29700DDC096 /* OPAStateSystem.h in Resources */ = {isa = PBXBuildFile; fileRef = 694879F10486AA2000FE06D7 /* OPAStateSystem.h */; };
+		69E24E2E07A5C29800DDC096 /* OPAStateSystem.m in Sources */ = {isa = PBXBuildFile; fileRef = 694879F20486AA2000FE06D7 /* OPAStateSystem.m */; };
+		69E24E3107A5C29B00DDC096 /* OPAEndtrialState.h in Resources */ = {isa = PBXBuildFile; fileRef = 69E8A0400486D3B700FE06D7 /* OPAEndtrialState.h */; };
+		69E24E3207A5C29B00DDC096 /* OPAEndtrialState.m in Sources */ = {isa = PBXBuildFile; fileRef = 69E8A0410486D3B700FE06D7 /* OPAEndtrialState.m */; };
+		69E24E3307A5C29C00DDC096 /* OPALeverDownState.h in Resources */ = {isa = PBXBuildFile; fileRef = 69E8A04C0486DB1300FE06D7 /* OPALeverDownState.h */; };
+		69E24E3407A5C29D00DDC096 /* OPALeverDownState.m in Sources */ = {isa = PBXBuildFile; fileRef = 69E8A04D0486DB1300FE06D7 /* OPALeverDownState.m */; };
+		69E24E3707A5C29F00DDC096 /* OPAIdleState.h in Resources */ = {isa = PBXBuildFile; fileRef = 694879FD0486B06A00FE06D7 /* OPAIdleState.h */; };
+		69E24E3807A5C2A000DDC096 /* OPAIdleState.m in Sources */ = {isa = PBXBuildFile; fileRef = 694879FE0486B06A00FE06D7 /* OPAIdleState.m */; };
+		69E24E3907A5C2A000DDC096 /* OPAIntertrialState.h in Resources */ = {isa = PBXBuildFile; fileRef = 6983253D0486BE9600FE06D7 /* OPAIntertrialState.h */; };
+		69E24E3A07A5C2A100DDC096 /* OPAIntertrialState.m in Sources */ = {isa = PBXBuildFile; fileRef = 6983253E0486BE9600FE06D7 /* OPAIntertrialState.m */; };
+		69E24E4307A5C2AC00DDC096 /* OPAWaitResponseState.h in Resources */ = {isa = PBXBuildFile; fileRef = 69E8A0640486F23700FE06D7 /* OPAWaitResponseState.h */; };
+		69E24E4407A5C2AC00DDC096 /* OPAWaitResponseState.m in Sources */ = {isa = PBXBuildFile; fileRef = 69E8A0650486F23700FE06D7 /* OPAWaitResponseState.m */; };
+		69E24E4907A5C2B000DDC096 /* OPAStarttrialState.h in Resources */ = {isa = PBXBuildFile; fileRef = 69E8A0440486D59800FE06D7 /* OPAStarttrialState.h */; };
+		69E24E4A07A5C2B000DDC096 /* OPAStarttrialState.m in Sources */ = {isa = PBXBuildFile; fileRef = 69E8A0450486D59800FE06D7 /* OPAStarttrialState.m */; };
+		69E24E4B07A5C2B100DDC096 /* OPAStopState.h in Resources */ = {isa = PBXBuildFile; fileRef = 694879F90486AF9300FE06D7 /* OPAStopState.h */; };
+		69E24E4C07A5C2B200DDC096 /* OPAStopState.m in Sources */ = {isa = PBXBuildFile; fileRef = 694879FA0486AF9300FE06D7 /* OPAStopState.m */; };
+		69E24E4F07A5C2BB00DDC096 /* OPA.h in Resources */ = {isa = PBXBuildFile; fileRef = 69E247A107A5527C00DDC096 /* OPA.h */; };
+		69E24E5207A5C2BD00DDC096 /* OPAUtilities.h in Resources */ = {isa = PBXBuildFile; fileRef = 69E7FC6E04DBE6EF00F95507 /* OPAUtilities.h */; };
+		69E24E5307A5C2BE00DDC096 /* OPAUtilities.m in Sources */ = {isa = PBXBuildFile; fileRef = 69975550043E645C00F95509 /* OPAUtilities.m */; };
+		69E24E5C07A5C2D100DDC096 /* UserDefaults.plist in Resources */ = {isa = PBXBuildFile; fileRef = 696D8C8A075D683B0057453A /* UserDefaults.plist */; };
+		69E24E5E07A5C2E100DDC096 /* Cocoa.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 1058C7A1FEA54F0111CA2CBB /* Cocoa.framework */; };
+		69E9545017DF424B00F3789A /* OPAWaitLeverDownState.m in Sources */ = {isa = PBXBuildFile; fileRef = 69E9544E17DF424B00F3789A /* OPAWaitLeverDownState.m */; };
+		69EB7AE41E219C6300B3CF7C /* OPAMatlabController.m in Sources */ = {isa = PBXBuildFile; fileRef = 69EB7AE31E219C6300B3CF7C /* OPAMatlabController.m */; };
+		69EB7AF01E21B40000B3CF7C /* Matlab in Resources */ = {isa = PBXBuildFile; fileRef = 69EB7AEF1E21B40000B3CF7C /* Matlab */; };
+		69FF92F8207986F600FABB2D /* OPAArrayKeys.m in Sources */ = {isa = PBXBuildFile; fileRef = 69FF92F7207986F600FABB2D /* OPAArrayKeys.m */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		1058C7A1FEA54F0111CA2CBB /* Cocoa.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Cocoa.framework; path = /System/Library/Frameworks/Cocoa.framework; sourceTree = "<absolute>"; };
+		691CA5171E0ED03600BBB16E /* OPABehaviorController.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = OPABehaviorController.h; sourceTree = "<group>"; };
+		691CA5181E0ED03600BBB16E /* OPABehaviorController.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = OPABehaviorController.m; sourceTree = "<group>"; };
+		692B2ABE1FB2AAD700B01E30 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.xib; name = Base; path = Base.lproj/OPABehaviorController.xib; sourceTree = "<group>"; };
+		692B2ABF1FB2AAD700B01E30 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.xib; name = Base; path = Base.lproj/OPASummaryController.xib; sourceTree = "<group>"; };
+		692B2AC11FB2AB1A00B01E30 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.xib; name = Base; path = Base.lproj/OptiPulse2.xib; sourceTree = "<group>"; };
+		692B2AC51FB2AB1A00B01E30 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.xib; name = Base; path = Base.lproj/OPASignalController.xib; sourceTree = "<group>"; };
+		692B2AC71FB2AB1A00B01E30 /* Base */ = {isa = PBXFileReference; fileEncoding = 10; lastKnownFileType = text.plist.strings; name = Base; path = Base.lproj/InfoPlist.strings; sourceTree = "<group>"; };
+		693638241F634CF400B72EF6 /* Lablib.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Lablib.framework; path = ../../../../Documents/Lablib/Frameworks/Lablib/build/Development/Lablib.framework; sourceTree = "<group>"; };
+		694879F10486AA2000FE06D7 /* OPAStateSystem.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = OPAStateSystem.h; sourceTree = "<group>"; };
+		694879F20486AA2000FE06D7 /* OPAStateSystem.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = OPAStateSystem.m; sourceTree = "<group>"; };
+		694879F90486AF9300FE06D7 /* OPAStopState.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = OPAStopState.h; sourceTree = "<group>"; };
+		694879FA0486AF9300FE06D7 /* OPAStopState.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = OPAStopState.m; sourceTree = "<group>"; };
+		694879FD0486B06A00FE06D7 /* OPAIdleState.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = OPAIdleState.h; sourceTree = "<group>"; };
+		694879FE0486B06A00FE06D7 /* OPAIdleState.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = OPAIdleState.m; sourceTree = "<group>"; };
+		6948B8791E107EA700CC35CB /* OPABlockedState.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = OPABlockedState.h; sourceTree = "<group>"; };
+		6948B87A1E107EA700CC35CB /* OPABlockedState.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = OPABlockedState.m; sourceTree = "<group>"; };
+		695C12F509B108880021A27D /* OPAStartStimulusState.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = OPAStartStimulusState.h; sourceTree = "<group>"; };
+		695C12F609B108880021A27D /* OPAStartStimulusState.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = OPAStartStimulusState.m; sourceTree = "<group>"; };
+		696D8C8A075D683B0057453A /* UserDefaults.plist */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = text.plist.xml; path = UserDefaults.plist; sourceTree = "<group>"; };
+		6983253D0486BE9600FE06D7 /* OPAIntertrialState.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = OPAIntertrialState.h; sourceTree = "<group>"; };
+		6983253E0486BE9600FE06D7 /* OPAIntertrialState.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = OPAIntertrialState.m; sourceTree = "<group>"; };
+		69975550043E645C00F95509 /* OPAUtilities.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = OPAUtilities.m; sourceTree = "<group>"; };
+		69AFD0612335282900175A9D /* AllProjects.xcconfig */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.xcconfig; name = AllProjects.xcconfig; path = "../../Lablib-Core/AllProjects.xcconfig"; sourceTree = "<group>"; };
+		69AFD0782335293900175A9D /* AllTaskPlugins.xcconfig */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.xcconfig; name = AllTaskPlugins.xcconfig; path = "../../Lablib-Core/Task_Plugins/AllTaskPlugins.xcconfig"; sourceTree = "<group>"; };
+		69B9AE720482FBDD00F95509 /* OPASummaryController.h */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.h; path = OPASummaryController.h; sourceTree = "<group>"; };
+		69B9AE730482FBDD00F95509 /* OPASummaryController.m */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.objc; path = OPASummaryController.m; sourceTree = "<group>"; };
+		69E247A107A5527C00DDC096 /* OPA.h */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.h; path = OPA.h; sourceTree = "<group>"; };
+		69E247A907A5529700DDC096 /* Info.plist */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		69E247C907A5562500DDC096 /* OptiPulse2.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = OptiPulse2.h; sourceTree = "<group>"; };
+		69E247CA07A5562500DDC096 /* OptiPulse2.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = OptiPulse2.m; sourceTree = "<group>"; };
+		69E24E1607A5C21F00DDC096 /* OptiPulse2.plugin */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = OptiPulse2.plugin; sourceTree = BUILT_PRODUCTS_DIR; };
+		69E7FC6E04DBE6EF00F95507 /* OPAUtilities.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = OPAUtilities.h; sourceTree = "<group>"; };
+		69E8A0400486D3B700FE06D7 /* OPAEndtrialState.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = OPAEndtrialState.h; sourceTree = "<group>"; };
+		69E8A0410486D3B700FE06D7 /* OPAEndtrialState.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = OPAEndtrialState.m; sourceTree = "<group>"; };
+		69E8A0440486D59800FE06D7 /* OPAStarttrialState.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = OPAStarttrialState.h; sourceTree = "<group>"; };
+		69E8A0450486D59800FE06D7 /* OPAStarttrialState.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = OPAStarttrialState.m; sourceTree = "<group>"; };
+		69E8A04C0486DB1300FE06D7 /* OPALeverDownState.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = OPALeverDownState.h; sourceTree = "<group>"; };
+		69E8A04D0486DB1300FE06D7 /* OPALeverDownState.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = OPALeverDownState.m; sourceTree = "<group>"; };
+		69E8A0640486F23700FE06D7 /* OPAWaitResponseState.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = OPAWaitResponseState.h; sourceTree = "<group>"; };
+		69E8A0650486F23700FE06D7 /* OPAWaitResponseState.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = OPAWaitResponseState.m; sourceTree = "<group>"; };
+		69E9544E17DF424B00F3789A /* OPAWaitLeverDownState.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = OPAWaitLeverDownState.m; sourceTree = "<group>"; };
+		69E9544F17DF424B00F3789A /* OPAWaitLeverDownState.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = OPAWaitLeverDownState.h; sourceTree = "<group>"; };
+		69EAD86F04352E4F00F95509 /* OPAStimuli.h */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.h; path = OPAStimuli.h; sourceTree = "<group>"; };
+		69EAD87004352E4F00F95509 /* OPAStimuli.m */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.objc; path = OPAStimuli.m; sourceTree = "<group>"; };
+		69EB7AE21E219C6300B3CF7C /* OPAMatlabController.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = OPAMatlabController.h; sourceTree = "<group>"; };
+		69EB7AE31E219C6300B3CF7C /* OPAMatlabController.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = OPAMatlabController.m; sourceTree = "<group>"; };
+		69EB7AEF1E21B40000B3CF7C /* Matlab */ = {isa = PBXFileReference; lastKnownFileType = folder; path = Matlab; sourceTree = "<group>"; };
+		69FF92F6207986F600FABB2D /* OPAArrayKeys.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = OPAArrayKeys.h; sourceTree = "<group>"; };
+		69FF92F7207986F600FABB2D /* OPAArrayKeys.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = OPAArrayKeys.m; sourceTree = "<group>"; };
+		967B8E230D08468400219A02 /* LablibITC18.h */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.h; name = LablibITC18.h; path = /Documents/Lablib/Frameworks/LablibITC18/build/Development/LablibITC18.framework/Headers/LablibITC18.h; sourceTree = "<absolute>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		69E24E1407A5C21F00DDC096 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				69E24E5E07A5C2E100DDC096 /* Cocoa.framework in Frameworks */,
+				693638251F634CF400B72EF6 /* Lablib.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		080E96DDFE201D6D7F000001 /* Classes */ = {
+			isa = PBXGroup;
+			children = (
+				696D3833059E19DE0018E5D5 /* Controllers */,
+				694879ED0486A83B00FE06D7 /* On-line Display */,
+				694879EE0486A85E00FE06D7 /* State System */,
+			);
+			name = Classes;
+			sourceTree = "<group>";
+		};
+		19C28FACFE9D520D11CA2CBB /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				69E24E1607A5C21F00DDC096 /* OptiPulse2.plugin */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		29B97314FDCFA39411CA2CEA /* terstes */ = {
+			isa = PBXGroup;
+			children = (
+				6938C2AF1F9587F200BCE5DD /* External Configurations */,
+				080E96DDFE201D6D7F000001 /* Classes */,
+				29B97315FDCFA39411CA2CEA /* Other Sources */,
+				29B97317FDCFA39411CA2CEA /* Resources */,
+				69C1CC640827E43C00A71FDE /* Plists */,
+				29B97323FDCFA39411CA2CEA /* Frameworks */,
+				19C28FACFE9D520D11CA2CBB /* Products */,
+			);
+			name = terstes;
+			sourceTree = "<group>";
+		};
+		29B97315FDCFA39411CA2CEA /* Other Sources */ = {
+			isa = PBXGroup;
+			children = (
+				69E247A107A5527C00DDC096 /* OPA.h */,
+				967B8E230D08468400219A02 /* LablibITC18.h */,
+				69E7FC6E04DBE6EF00F95507 /* OPAUtilities.h */,
+				69975550043E645C00F95509 /* OPAUtilities.m */,
+				69FF92F6207986F600FABB2D /* OPAArrayKeys.h */,
+				69FF92F7207986F600FABB2D /* OPAArrayKeys.m */,
+			);
+			name = "Other Sources";
+			sourceTree = "<group>";
+		};
+		29B97317FDCFA39411CA2CEA /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				69EB7AEF1E21B40000B3CF7C /* Matlab */,
+				692B2AC01FB2AB1A00B01E30 /* OptiPulse2.xib */,
+				696C8A4E16FA5FCC00347F11 /* OPABehaviorController.xib */,
+				692B2AC41FB2AB1A00B01E30 /* OPASignalController.xib */,
+				696C8A5616FA5FCC00347F11 /* OPASummaryController.xib */,
+				692B2AC61FB2AB1A00B01E30 /* InfoPlist.strings */,
+			);
+			name = Resources;
+			sourceTree = "<group>";
+		};
+		29B97323FDCFA39411CA2CEA /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				693638241F634CF400B72EF6 /* Lablib.framework */,
+				1058C7A1FEA54F0111CA2CBB /* Cocoa.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		6938C2AF1F9587F200BCE5DD /* External Configurations */ = {
+			isa = PBXGroup;
+			children = (
+				69AFD0612335282900175A9D /* AllProjects.xcconfig */,
+				69AFD0782335293900175A9D /* AllTaskPlugins.xcconfig */,
+			);
+			name = "External Configurations";
+			sourceTree = "<group>";
+		};
+		694879ED0486A83B00FE06D7 /* On-line Display */ = {
+			isa = PBXGroup;
+			children = (
+				691CA5171E0ED03600BBB16E /* OPABehaviorController.h */,
+				691CA5181E0ED03600BBB16E /* OPABehaviorController.m */,
+				69EB7AE21E219C6300B3CF7C /* OPAMatlabController.h */,
+				69EB7AE31E219C6300B3CF7C /* OPAMatlabController.m */,
+				69B9AE720482FBDD00F95509 /* OPASummaryController.h */,
+				69B9AE730482FBDD00F95509 /* OPASummaryController.m */,
+			);
+			name = "On-line Display";
+			sourceTree = "<group>";
+		};
+		694879EE0486A85E00FE06D7 /* State System */ = {
+			isa = PBXGroup;
+			children = (
+				694879F10486AA2000FE06D7 /* OPAStateSystem.h */,
+				694879F20486AA2000FE06D7 /* OPAStateSystem.m */,
+				6948B8791E107EA700CC35CB /* OPABlockedState.h */,
+				6948B87A1E107EA700CC35CB /* OPABlockedState.m */,
+				69E8A0400486D3B700FE06D7 /* OPAEndtrialState.h */,
+				69E8A0410486D3B700FE06D7 /* OPAEndtrialState.m */,
+				694879FD0486B06A00FE06D7 /* OPAIdleState.h */,
+				694879FE0486B06A00FE06D7 /* OPAIdleState.m */,
+				6983253D0486BE9600FE06D7 /* OPAIntertrialState.h */,
+				6983253E0486BE9600FE06D7 /* OPAIntertrialState.m */,
+				69E8A04C0486DB1300FE06D7 /* OPALeverDownState.h */,
+				69E8A04D0486DB1300FE06D7 /* OPALeverDownState.m */,
+				695C12F509B108880021A27D /* OPAStartStimulusState.h */,
+				695C12F609B108880021A27D /* OPAStartStimulusState.m */,
+				69E8A0440486D59800FE06D7 /* OPAStarttrialState.h */,
+				69E8A0450486D59800FE06D7 /* OPAStarttrialState.m */,
+				694879F90486AF9300FE06D7 /* OPAStopState.h */,
+				694879FA0486AF9300FE06D7 /* OPAStopState.m */,
+				69E9544F17DF424B00F3789A /* OPAWaitLeverDownState.h */,
+				69E9544E17DF424B00F3789A /* OPAWaitLeverDownState.m */,
+				69E8A0640486F23700FE06D7 /* OPAWaitResponseState.h */,
+				69E8A0650486F23700FE06D7 /* OPAWaitResponseState.m */,
+			);
+			name = "State System";
+			sourceTree = "<group>";
+		};
+		696D3833059E19DE0018E5D5 /* Controllers */ = {
+			isa = PBXGroup;
+			children = (
+				69E247C907A5562500DDC096 /* OptiPulse2.h */,
+				69E247CA07A5562500DDC096 /* OptiPulse2.m */,
+				69EAD86F04352E4F00F95509 /* OPAStimuli.h */,
+				69EAD87004352E4F00F95509 /* OPAStimuli.m */,
+			);
+			name = Controllers;
+			sourceTree = "<group>";
+		};
+		69C1CC640827E43C00A71FDE /* Plists */ = {
+			isa = PBXGroup;
+			children = (
+				696D8C8A075D683B0057453A /* UserDefaults.plist */,
+				69E247A907A5529700DDC096 /* Info.plist */,
+			);
+			name = Plists;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		69E24E1507A5C21F00DDC096 /* OptiPulse2 */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 69B8D0E9088DAADA002FCFD4 /* Build configuration list for PBXNativeTarget "OptiPulse2" */;
+			buildPhases = (
+				693DB6931F40FDC400E9D035 /* ShellScript */,
+				69E24E1207A5C21F00DDC096 /* Resources */,
+				69E24E1307A5C21F00DDC096 /* Sources */,
+				69E24E1407A5C21F00DDC096 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = OptiPulse2;
+			productName = OrientationChange;
+			productReference = 69E24E1607A5C21F00DDC096 /* OptiPulse2.plugin */;
+			productType = "com.apple.product-type.bundle";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		29B97313FDCFA39411CA2CEA /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastUpgradeCheck = 1200;
+				TargetAttributes = {
+					69E24E1507A5C21F00DDC096 = {
+						ProvisioningStyle = AUTOMATIC;
+					};
+				};
+			};
+			buildConfigurationList = 69B8D0ED088DAADA002FCFD4 /* Build configuration list for PBXProject "OptiPulse2" */;
+			compatibilityVersion = "Xcode 10.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 1;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 29B97314FDCFA39411CA2CEA /* terstes */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				69E24E1507A5C21F00DDC096 /* OptiPulse2 */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		69E24E1207A5C21F00DDC096 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				69E24E1B07A5C25A00DDC096 /* OptiPulse2.h in Resources */,
+				692B2ACB1FB2AB1B00B01E30 /* InfoPlist.strings in Resources */,
+				69E24E1E07A5C25E00DDC096 /* OPAStimuli.h in Resources */,
+				69E24E2707A5C27400DDC096 /* OPASummaryController.h in Resources */,
+				69E24E2D07A5C29700DDC096 /* OPAStateSystem.h in Resources */,
+				692B2ACA1FB2AB1B00B01E30 /* OPASignalController.xib in Resources */,
+				69E24E3107A5C29B00DDC096 /* OPAEndtrialState.h in Resources */,
+				69E24E3307A5C29C00DDC096 /* OPALeverDownState.h in Resources */,
+				69E24E3707A5C29F00DDC096 /* OPAIdleState.h in Resources */,
+				69E24E3907A5C2A000DDC096 /* OPAIntertrialState.h in Resources */,
+				69E24E4307A5C2AC00DDC096 /* OPAWaitResponseState.h in Resources */,
+				69E24E4907A5C2B000DDC096 /* OPAStarttrialState.h in Resources */,
+				69EB7AF01E21B40000B3CF7C /* Matlab in Resources */,
+				69E24E4B07A5C2B100DDC096 /* OPAStopState.h in Resources */,
+				69E24E4F07A5C2BB00DDC096 /* OPA.h in Resources */,
+				69E24E5207A5C2BD00DDC096 /* OPAUtilities.h in Resources */,
+				692B2AC81FB2AB1B00B01E30 /* OptiPulse2.xib in Resources */,
+				69E24E5C07A5C2D100DDC096 /* UserDefaults.plist in Resources */,
+				696C8A5A16FA5FCC00347F11 /* OPABehaviorController.xib in Resources */,
+				696C8A5E16FA5FCC00347F11 /* OPASummaryController.xib in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		693DB6931F40FDC400E9D035 /* ShellScript */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputPaths = (
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "rm -rf /Library/Application\\ Support/Knot/Plugins/Development/OptiPulse2.plugin";
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		69E24E1307A5C21F00DDC096 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				691CA5191E0ED03600BBB16E /* OPABehaviorController.m in Sources */,
+				69E24E1C07A5C25B00DDC096 /* OptiPulse2.m in Sources */,
+				69E24E1F07A5C25F00DDC096 /* OPAStimuli.m in Sources */,
+				69E24E2807A5C27600DDC096 /* OPASummaryController.m in Sources */,
+				69E24E2E07A5C29800DDC096 /* OPAStateSystem.m in Sources */,
+				69E24E3207A5C29B00DDC096 /* OPAEndtrialState.m in Sources */,
+				69E24E3407A5C29D00DDC096 /* OPALeverDownState.m in Sources */,
+				69E24E3807A5C2A000DDC096 /* OPAIdleState.m in Sources */,
+				69E24E3A07A5C2A100DDC096 /* OPAIntertrialState.m in Sources */,
+				69E24E4407A5C2AC00DDC096 /* OPAWaitResponseState.m in Sources */,
+				69E24E4A07A5C2B000DDC096 /* OPAStarttrialState.m in Sources */,
+				69E24E4C07A5C2B200DDC096 /* OPAStopState.m in Sources */,
+				69FF92F8207986F600FABB2D /* OPAArrayKeys.m in Sources */,
+				69EB7AE41E219C6300B3CF7C /* OPAMatlabController.m in Sources */,
+				6948B87B1E107EA700CC35CB /* OPABlockedState.m in Sources */,
+				69E24E5307A5C2BE00DDC096 /* OPAUtilities.m in Sources */,
+				695C12F709B108880021A27D /* OPAStartStimulusState.m in Sources */,
+				69E9545017DF424B00F3789A /* OPAWaitLeverDownState.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXVariantGroup section */
+		692B2AC01FB2AB1A00B01E30 /* OptiPulse2.xib */ = {
+			isa = PBXVariantGroup;
+			children = (
+				692B2AC11FB2AB1A00B01E30 /* Base */,
+			);
+			name = OptiPulse2.xib;
+			sourceTree = "<group>";
+		};
+		692B2AC41FB2AB1A00B01E30 /* OPASignalController.xib */ = {
+			isa = PBXVariantGroup;
+			children = (
+				692B2AC51FB2AB1A00B01E30 /* Base */,
+			);
+			name = OPASignalController.xib;
+			sourceTree = "<group>";
+		};
+		692B2AC61FB2AB1A00B01E30 /* InfoPlist.strings */ = {
+			isa = PBXVariantGroup;
+			children = (
+				692B2AC71FB2AB1A00B01E30 /* Base */,
+			);
+			name = InfoPlist.strings;
+			sourceTree = "<group>";
+		};
+		696C8A4E16FA5FCC00347F11 /* OPABehaviorController.xib */ = {
+			isa = PBXVariantGroup;
+			children = (
+				692B2ABE1FB2AAD700B01E30 /* Base */,
+			);
+			name = OPABehaviorController.xib;
+			sourceTree = "<group>";
+		};
+		696C8A5616FA5FCC00347F11 /* OPASummaryController.xib */ = {
+			isa = PBXVariantGroup;
+			children = (
+				692B2ABF1FB2AAD700B01E30 /* Base */,
+			);
+			name = OPASummaryController.xib;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		69B8D0EA088DAADA002FCFD4 /* Development */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 69AFD0782335293900175A9D /* AllTaskPlugins.xcconfig */;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				LIBRARY_SEARCH_PATHS = "";
+				PRODUCT_BUNDLE_IDENTIFIER = lablib.OptiPulse2;
+				PRODUCT_NAME = OptiPulse2;
+			};
+			name = Development;
+		};
+		69B8D0EB088DAADA002FCFD4 /* Deployment */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 69AFD0782335293900175A9D /* AllTaskPlugins.xcconfig */;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				LIBRARY_SEARCH_PATHS = "";
+				PRODUCT_BUNDLE_IDENTIFIER = lablib.OptiPulse2;
+				PRODUCT_NAME = OptiPulse2;
+			};
+			name = Deployment;
+		};
+		69B8D0EC088DAADA002FCFD4 /* Default */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 69AFD0782335293900175A9D /* AllTaskPlugins.xcconfig */;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				LIBRARY_SEARCH_PATHS = "";
+				PRODUCT_BUNDLE_IDENTIFIER = lablib.OptiPulse2;
+				PRODUCT_NAME = OptiPulse2;
+			};
+			name = Default;
+		};
+		69B8D0EE088DAADA002FCFD4 /* Development */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 69AFD0612335282900175A9D /* AllProjects.xcconfig */;
+			buildSettings = {
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+			};
+			name = Development;
+		};
+		69B8D0EF088DAADA002FCFD4 /* Deployment */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 69AFD0612335282900175A9D /* AllProjects.xcconfig */;
+			buildSettings = {
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+			};
+			name = Deployment;
+		};
+		69B8D0F0088DAADA002FCFD4 /* Default */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 69AFD0612335282900175A9D /* AllProjects.xcconfig */;
+			buildSettings = {
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+			};
+			name = Default;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		69B8D0E9088DAADA002FCFD4 /* Build configuration list for PBXNativeTarget "OptiPulse2" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				69B8D0EA088DAADA002FCFD4 /* Development */,
+				69B8D0EB088DAADA002FCFD4 /* Deployment */,
+				69B8D0EC088DAADA002FCFD4 /* Default */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Default;
+		};
+		69B8D0ED088DAADA002FCFD4 /* Build configuration list for PBXProject "OptiPulse2" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				69B8D0EE088DAADA002FCFD4 /* Development */,
+				69B8D0EF088DAADA002FCFD4 /* Deployment */,
+				69B8D0F0088DAADA002FCFD4 /* Default */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Default;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 29B97313FDCFA39411CA2CEA /* Project object */;
+}

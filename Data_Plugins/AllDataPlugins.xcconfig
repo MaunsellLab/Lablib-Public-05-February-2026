@@ -1,0 +1,18 @@
+// Architectures
+// Assets
+// Build Locations
+// Build Options
+// Deployment
+// Headers
+// Kernel Module
+// Linking
+// Packaging
+INFOPLIST_FILE = Info.plist
+WRAPPER_EXTENSION = plugin
+// Search Paths
+HEADER_SEARCH_PATHS = $(inherited) /Users/Shared/Lablib/Lablib-Core/Frameworks/LablibMatlab
+// Signing
+// Testing
+// Text-Based API
+// Versioning
+

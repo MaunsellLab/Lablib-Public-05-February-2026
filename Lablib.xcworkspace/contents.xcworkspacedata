@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Workspace
+   version = "1.0">
+   <Group
+      location = "container:"
+      name = "Documentation">
+      <FileRef
+         location = "group:Notes/ARM Notes.txt">
+      </FileRef>
+      <FileRef
+         location = "group:Notes/Package Notes.txt">
+      </FileRef>
+      <FileRef
+         location = "group:Notes/Plugin Notes.txt">
+      </FileRef>
+      <FileRef
+         location = "group:readme.md">
+      </FileRef>
+      <FileRef
+         location = "group:Notes/Things to Do.txt">
+      </FileRef>
+   </Group>
+   <Group
+      location = "container:"
+      name = "Applications">
+      <FileRef
+         location = "group:Applications/Knot/Knot.xcodeproj">
+      </FileRef>
+      <FileRef
+         location = "group:Applications/DataConvert/DataConvert.xcodeproj">
+      </FileRef>
+   </Group>
+   <Group
+      location = "container:"
+      name = "Frameworks">
+      <FileRef
+         location = "container:Frameworks/Lablib/Lablib.xcodeproj">
+      </FileRef>
+      <FileRef
+         location = "group:Frameworks/LablibMatlab/LablibMatlab.xcodeproj">
+      </FileRef>
+   </Group>
+   <Group
+      location = "container:"
+      name = "Data Plugins">
+      <FileRef
+         location = "group:Data_Plugins/LablibITC18/LablibITC18.xcodeproj">
+      </FileRef>
+      <FileRef
+         location = "group:Data_Plugins/LLEyeLinkPlugin/LLEyeLinkPlugin.xcodeproj">
+      </FileRef>
+      <FileRef
+         location = "group:Data_Plugins/LLMCCDAQ/LLMCCDAQ.xcodeproj">
+      </FileRef>
+      <FileRef
+         location = "group:Data_Plugins/LLMouseDataDevice/LLMouseDataDevice.xcodeproj">
+      </FileRef>
+      <FileRef
+         location = "group:Data_Plugins/LLSynthDataDevice/LLSynthDataDevice.xcodeproj">
+      </FileRef>
+   </Group>
+   <Group
+      location = "container:"
+      name = "Task Plugins">
+      <FileRef
+         location = "group:Task_Plugins/AttendTuning/AttendTuning.xcodeproj">
+      </FileRef>
+      <FileRef
+         location = "group:Task_Plugins/Blink/Blink.xcodeproj">
+      </FileRef>
+      <FileRef
+         location = "group:Task_Plugins/DotsRFMap/DotsRFMap.xcodeproj">
+      </FileRef>
+      <FileRef
+         location = "group:Task_Plugins/Fixate/Fixate.xcodeproj">
+      </FileRef>
+      <FileRef
+         location = "group:Task_Plugins/GaborARFMap/GaborARFMap.xcodeproj">
+      </FileRef>
+      <FileRef
+         location = "group:Task_Plugins/GaborRFMap/GaborRFMap.xcodeproj">
+      </FileRef>
+      <FileRef
+         location = "group:Task_Plugins/IDKernel/IDKernel.xcodeproj">
+      </FileRef>
+      <FileRef
+         location = "group:Task_Plugins/IDPhys3/IDPhys3.xcodeproj">
+      </FileRef>
+      <FileRef
+         location = "group:Task_Plugins/IDPsych/IDPsych.xcodeproj">
+      </FileRef>
+      <FileRef
+         location = "group:Task_Plugins/IDReadout/IDReadout.xcodeproj">
+      </FileRef>
+      <FileRef
+         location = "group:Task_Plugins/MemorySaccade/MemorySaccade.xcodeproj">
+      </FileRef>
+      <FileRef
+         location = "group:Task_Plugins/MTNC/MTNC.xcodeproj">
+      </FileRef>
+      <FileRef
+         location = "group:Task_Plugins/MTND/MTND.xcodeproj">
+      </FileRef>
+      <FileRef
+         location = "group:Task_Plugins/MTSigma/MTSigma.xcodeproj">
+      </FileRef>
+      <FileRef
+         location = "group:Task_Plugins/OKernel/OKernel.xcodeproj">
+      </FileRef>
+      <FileRef
+         location = "container:Task_Plugins/OKPower/OKPower.xcodeproj">
+      </FileRef>
+      <FileRef
+         location = "group:Task_Plugins/OptoTrain/OptoTrain.xcodeproj">
+      </FileRef>
+      <FileRef
+         location = "group:Task_Plugins/RFMap/RFMap.xcodeproj">
+      </FileRef>
+      <FileRef
+         location = "group:Task_Plugins/SignalDetection5/SignalDetection5.xcodeproj">
+      </FileRef>
+      <FileRef
+         location = "group:Task_Plugins/RFMap/../Staircase/Staircase.xcodeproj">
+      </FileRef>
+      <FileRef
+         location = "group:Task_Plugins/StimQuench/StimQuench.xcodeproj">
+      </FileRef>
+      <FileRef
+         location = "group:Task_Plugins/Transect/Transect.xcodeproj">
+      </FileRef>
+      <FileRef
+         location = "group:Task_Plugins/TwoOpto/TwoOpto.xcodeproj">
+      </FileRef>
+   </Group>
+</Workspace>

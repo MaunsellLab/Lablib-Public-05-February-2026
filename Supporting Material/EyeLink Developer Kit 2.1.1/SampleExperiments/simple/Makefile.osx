@@ -1,0 +1,42 @@
+RESOURCES=eyelink.icns Arial.ttf
+INCLUDEROOT=/Library/Frameworks
+OBJS = main.o trial.o   trials.o ../../../sdl_util/sdl_text_support.o  ../../../sdl_util/gazecursor.o
+
+EYELINK_INCLUDE=-I$(INCLUDEROOT)/eyelink_core.framework/Headers -I$(INCLUDEROOT)/eyelink_core_graphics.framework/Headers -I$(INCLUDEROOT)/SDL_image.framework/Headers -I$(INCLUDEROOT)/SDL.framework/Headers
+LINKLIBS= -framework Cocoa -F$(INCLUDEROOT) -framework SDL_gfx -framework SDL -framework eyelink_core -framework eyelink_core_graphics -framework SDL_ttf   -L. -lSDLMain -framework SDL_image -framework SDL_mixer
+FRAMEWORK=/Library/Frameworks
+CFLAGS=$(EYELINK_INCLUDE) -I$(FRAMEWORK)/SDL_gfx.framework/Headers -I../../../sdl_util/ -DMACOSX -DMACAPP
+simple: $(OBJS)
+	-mkdir $@.app
+	-mkdir $@.app/Contents
+	-mkdir $@.app/Contents/MacOS
+	-mkdir $@.app/Contents/Resources
+	cp $(RESOURCES) $@.app/Contents/Resources
+	@echo "<?xml version=\"1.0\" encoding=\"UTF-8\"?>">$@.app/Contents/Info.plist
+	@echo "<!DOCTYPE plist SYSTEM \"file://localhost/System/Library/DTDs/PropertyList.dtd\">">>$@.app/Contents/Info.plist
+	@echo "<plist version=\"0.9\">">>$@.app/Contents/Info.plist
+	@echo "<dict>">>$@.app/Contents/Info.plist
+	@echo "  <key>CFBundleName</key>">>$@.app/Contents/Info.plist
+	@echo "  <string>$@</string>">>$@.app/Contents/Info.plist
+	@echo "  <key>CFBundleVersion</key>">>$@.app/Contents/Info.plist
+	@echo "  <string>1.2.179</string>">>$@.app/Contents/Info.plist
+	@echo "  <key>CFBundleAllowMixedLocalizations</key>">>$@.app/Contents/Info.plist
+	@echo "  <string>true</string>">>$@.app/Contents/Info.plist
+	@echo "  <key>CFBundleExecutable</key>">>$@.app/Contents/Info.plist
+	@echo "  <string>$@</string>">>$@.app/Contents/Info.plist
+	@echo "  <key>CFBundleDevelopmentRegion</key>">>$@.app/Contents/Info.plist
+	@echo "  <string>English</string>">>$@.app/Contents/Info.plist
+	@echo "  <key>CFBundlePackageType</key>">>$@.app/Contents/Info.plist
+	@echo "  <string>AAPL</string>">>$@.app/Contents/Info.plist
+	@echo "  <key>CFBundleSignature</key>">>$@.app/Contents/Info.plist
+	@echo "  <string>????</string>">> $@.app/Contents/Info.plist
+	@echo "  <key>CFBundleInfoDictionaryVersion</key>">>$@.app/Contents/Info.plist
+	@echo "  <string>6.0</string>">> $@.app/Contents/Info.plist
+	@echo "  <key>CFBundleIconFile</key>">> $@.app/Contents/Info.plist
+	@echo "  <string>eyelink.icns</string>">>$@.app/Contents/Info.plist
+	@echo "</dict>">>$@.app/Contents/Info.plist
+	@echo "</plist>" >> $@.app/Contents/Info.plist
+	$(CC) -o $@.app/Contents/MacOS/$@ $(OBJS) $(LINKLIBS) -lObjC
+
+clean:
+	-rm -rf $(OBJS) simple.app

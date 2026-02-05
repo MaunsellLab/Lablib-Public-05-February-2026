@@ -1,0 +1,14 @@
+// Architectures
+// Assets
+// Build Locations
+// Build Options
+// Deployment
+// Headers
+// Kernel Module
+// Linking
+LD_RUNPATH_SEARCH_PATHS = @executable_path/../Frameworks
+// Packaging
+INFOPLIST_FILE = Info.plist
+WRAPPER_EXTENSION = plugin
+// Search Paths
+FRAMEWORK_SEARCH_PATHS = $(FRAMEWORK_SEARCH_PATHS) /Library/Frameworks /Users/Shared/Lablib/Lablib-Core/Frameworks/Lablib/build/$(CONFIGURATION)

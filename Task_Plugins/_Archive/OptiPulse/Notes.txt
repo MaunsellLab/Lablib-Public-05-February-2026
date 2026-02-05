@@ -1,0 +1,20 @@
+NIDAQ:
+
+Need to do the timing measurements to see if things are working.
+Can we clean up "usingSynthetic"?  We should really care about whether we are depending on the lever or not --
+the rest should follow from there.
+
+
+
+Separate RT/Psych plots with <= 2 delays?
+
+
+Seemed like the Behavior window trial outcomes were different than the Summary and Matlab outcomes, which seemed
+to agree. That was on the rigs with mice.  Couldn't replicate with fake data.
+
+• There is a crash associated with settings that seems to occur when the number of powers is greater than the
+length of the power array.  Can't reproduce it reliably, however.
+
+• Outcomes over trials: For mice it seems to be limted to the first few 100 ms of the trial.
+
+

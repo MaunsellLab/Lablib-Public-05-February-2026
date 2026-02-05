@@ -1,0 +1,1720 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 54;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		3F2165982A965EB0003D0C31 /* Lablib.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 3F2165972A965EB0003D0C31 /* Lablib.framework */; };
+		3F21659C2A965F6C003D0C31 /* LablibMatlab.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 3F2165992A965ED6003D0C31 /* LablibMatlab.framework */; };
+		3F21659D2A965F6C003D0C31 /* LablibMatlab.framework in Embed Frameworks and Libraries */ = {isa = PBXBuildFile; fileRef = 3F2165992A965ED6003D0C31 /* LablibMatlab.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+		3FEE891B2EFA145500F66F36 /* LLNIDAQ.plugin in Resources */ = {isa = PBXBuildFile; fileRef = 3FEE891A2EFA145500F66F36 /* LLNIDAQ.plugin */; };
+		6920D8652A9645BA004DCB16 /* KNAppController.h in Headers */ = {isa = PBXBuildFile; fileRef = 69822BCA044760BB00A80164 /* KNAppController.h */; };
+		6920D8662A9645BA004DCB16 /* KNSummaryController.h in Headers */ = {isa = PBXBuildFile; fileRef = 69B9AE720482FBDD00F95509 /* KNSummaryController.h */; };
+		6920D8682A9645BA004DCB16 /* UserDefaults.plist in Resources */ = {isa = PBXBuildFile; fileRef = 696D8C8A075D683B0057453A /* UserDefaults.plist */; };
+		6920D8692A9645BA004DCB16 /* KnotPlugin.icns in Resources */ = {isa = PBXBuildFile; fileRef = 69DACB3A0A1787EE00B914AA /* KnotPlugin.icns */; };
+		6920D86A2A9645BA004DCB16 /* loud200Hz200msSq.aiff in Resources */ = {isa = PBXBuildFile; fileRef = 699981DD0A8A7B5400101ABF /* loud200Hz200msSq.aiff */; };
+		6920D86B2A9645BA004DCB16 /* 200Hz300msSq.aiff in Resources */ = {isa = PBXBuildFile; fileRef = 69B1234020328F960064A57C /* 200Hz300msSq.aiff */; };
+		6920D86C2A9645BA004DCB16 /* Credits.rtf in Resources */ = {isa = PBXBuildFile; fileRef = 69A5868026F3AD4500FFD76A /* Credits.rtf */; };
+		6920D86D2A9645BA004DCB16 /* shortCorrect.aiff in Resources */ = {isa = PBXBuildFile; fileRef = 699981DE0A8A7B5400101ABF /* shortCorrect.aiff */; };
+		6920D86E2A9645BA004DCB16 /* MainMenu.xib in Resources */ = {isa = PBXBuildFile; fileRef = 69A4A16B1FCA18B3002F6F8C /* MainMenu.xib */; };
+		6920D86F2A9645BA004DCB16 /* MouseWrong.wav in Resources */ = {isa = PBXBuildFile; fileRef = 69EE5FC71E994C2A00BC3787 /* MouseWrong.wav */; };
+		6920D8702A9645BA004DCB16 /* MouseCorrect.wav in Resources */ = {isa = PBXBuildFile; fileRef = 69EE5FC31E994C2A00BC3787 /* MouseCorrect.wav */; };
+		6920D8712A9645BA004DCB16 /* MouseWaitForLever.wav in Resources */ = {isa = PBXBuildFile; fileRef = 69EE5FC61E994C2A00BC3787 /* MouseWaitForLever.wav */; };
+		6920D8722A9645BA004DCB16 /* Media.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 6917A28124BBB699002E0275 /* Media.xcassets */; };
+		6920D8732A9645BA004DCB16 /* shortNotCorrect.aiff in Resources */ = {isa = PBXBuildFile; fileRef = 699981DF0A8A7B5400101ABF /* shortNotCorrect.aiff */; };
+		6920D8742A9645BA004DCB16 /* 200Hz200msSq.aiff in Resources */ = {isa = PBXBuildFile; fileRef = 69B1234120328F970064A57C /* 200Hz200msSq.aiff */; };
+		6920D8752A9645BA004DCB16 /* 4G.aiff in Resources */ = {isa = PBXBuildFile; fileRef = 69F11F460B1E70260068A6CF /* 4G.aiff */; };
+		6920D8762A9645BA004DCB16 /* 5C.aiff in Resources */ = {isa = PBXBuildFile; fileRef = 69F11F480B1E70380068A6CF /* 5C.aiff */; };
+		6920D8772A9645BA004DCB16 /* 5G.aiff in Resources */ = {isa = PBXBuildFile; fileRef = 69F11F490B1E70380068A6CF /* 5G.aiff */; };
+		6920D8782A9645BA004DCB16 /* 6C.aiff in Resources */ = {isa = PBXBuildFile; fileRef = 69F11F4A0B1E70380068A6CF /* 6C.aiff */; };
+		6920D8792A9645BA004DCB16 /* 6G.aiff in Resources */ = {isa = PBXBuildFile; fileRef = 69F11F4B0B1E70380068A6CF /* 6G.aiff */; };
+		6920D87A2A9645BA004DCB16 /* 7C.aiff in Resources */ = {isa = PBXBuildFile; fileRef = 69F11F4C0B1E70380068A6CF /* 7C.aiff */; };
+		6920D87B2A9645BA004DCB16 /* Matlab in Resources */ = {isa = PBXBuildFile; fileRef = 69AFD0512335248800175A9D /* Matlab */; };
+		6920D87C2A9645BA004DCB16 /* 7G.aiff in Resources */ = {isa = PBXBuildFile; fileRef = 69F11F4D0B1E70380068A6CF /* 7G.aiff */; };
+		6920D87D2A9645BA004DCB16 /* Correct.aiff in Resources */ = {isa = PBXBuildFile; fileRef = 69F11F540B1E70410068A6CF /* Correct.aiff */; };
+		6920D87E2A9645BA004DCB16 /* 200Hz400msSq.aiff in Resources */ = {isa = PBXBuildFile; fileRef = 69B1234320328F970064A57C /* 200Hz400msSq.aiff */; };
+		6920D87F2A9645BA004DCB16 /* InfoPlist.strings in Resources */ = {isa = PBXBuildFile; fileRef = 69A4A1731FCA18F8002F6F8C /* InfoPlist.strings */; };
+		6920D8802A9645BA004DCB16 /* KNSummaryController.xib in Resources */ = {isa = PBXBuildFile; fileRef = 69A4A1691FCA18B3002F6F8C /* KNSummaryController.xib */; };
+		6920D8812A9645BA004DCB16 /* MouseFailed.wav in Resources */ = {isa = PBXBuildFile; fileRef = 69EE5FC41E994C2A00BC3787 /* MouseFailed.wav */; };
+		6920D8822A9645BA004DCB16 /* Wrong.aiff in Resources */ = {isa = PBXBuildFile; fileRef = 69F11F560B1E704A0068A6CF /* Wrong.aiff */; };
+		6920D8832A9645BA004DCB16 /* 200Hz500msSq.aiff in Resources */ = {isa = PBXBuildFile; fileRef = 69B1234220328F970064A57C /* 200Hz500msSq.aiff */; };
+		6920D8842A9645BA004DCB16 /* 200Hz100msSq.aiff in Resources */ = {isa = PBXBuildFile; fileRef = 69E3C29C0C4ABF1A003C6763 /* 200Hz100msSq.aiff */; };
+		6920D8862A9645BA004DCB16 /* KNAppController.m in Sources */ = {isa = PBXBuildFile; fileRef = 69822BCB044760BB00A80164 /* KNAppController.m */; };
+		6920D8872A9645BA004DCB16 /* main.m in Sources */ = {isa = PBXBuildFile; fileRef = 29B97316FDCFA39411CA2CEA /* main.m */; };
+		6920D8882A9645BA004DCB16 /* KNSummaryController.m in Sources */ = {isa = PBXBuildFile; fileRef = 69B9AE730482FBDD00F95509 /* KNSummaryController.m */; };
+		6920D88A2A9645BA004DCB16 /* Cocoa.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 1058C7A1FEA54F0111CA2CBB /* Cocoa.framework */; };
+		6920D8B42A964628004DCB16 /* Fixate.plugin in Embed Lablib Plugins */ = {isa = PBXBuildFile; fileRef = 6920D8B32A964628004DCB16 /* Fixate.plugin */; settings = {ATTRIBUTES = (CodeSignOnCopy, ); }; };
+		6920D8B62A964649004DCB16 /* GaborRFMap.plugin in Embed Lablib Plugins */ = {isa = PBXBuildFile; fileRef = 6920D8B52A964649004DCB16 /* GaborRFMap.plugin */; settings = {ATTRIBUTES = (CodeSignOnCopy, ); }; };
+		6920D8B82A964668004DCB16 /* TwoOpto.plugin in Embed Lablib Plugins */ = {isa = PBXBuildFile; fileRef = 6920D8B72A964668004DCB16 /* TwoOpto.plugin */; settings = {ATTRIBUTES = (CodeSignOnCopy, ); }; };
+		6920D8BA2A96467E004DCB16 /* Transect.plugin in Embed Lablib Plugins */ = {isa = PBXBuildFile; fileRef = 6920D8B92A96467E004DCB16 /* Transect.plugin */; settings = {ATTRIBUTES = (CodeSignOnCopy, ); }; };
+		6920D8BC2A9646A7004DCB16 /* StimQuench.plugin in Embed Lablib Plugins */ = {isa = PBXBuildFile; fileRef = 6920D8BB2A9646A7004DCB16 /* StimQuench.plugin */; settings = {ATTRIBUTES = (CodeSignOnCopy, ); }; };
+		6920D8BE2A9646C1004DCB16 /* Staircase.plugin in Embed Lablib Plugins */ = {isa = PBXBuildFile; fileRef = 6920D8BD2A9646C0004DCB16 /* Staircase.plugin */; settings = {ATTRIBUTES = (CodeSignOnCopy, ); }; };
+		6920D8C02A9646D3004DCB16 /* SignalDetection5.plugin in Embed Lablib Plugins */ = {isa = PBXBuildFile; fileRef = 6920D8BF2A9646D3004DCB16 /* SignalDetection5.plugin */; settings = {ATTRIBUTES = (CodeSignOnCopy, ); }; };
+		6920D8C22A9646EA004DCB16 /* RFMap.plugin in Embed Lablib Plugins */ = {isa = PBXBuildFile; fileRef = 6920D8C12A9646EA004DCB16 /* RFMap.plugin */; settings = {ATTRIBUTES = (CodeSignOnCopy, ); }; };
+		6920D8C42A964703004DCB16 /* OptoMap.plugin in Embed Lablib Plugins */ = {isa = PBXBuildFile; fileRef = 6920D8C32A964703004DCB16 /* OptoMap.plugin */; settings = {ATTRIBUTES = (CodeSignOnCopy, ); }; };
+		6920D8C62A96471C004DCB16 /* OKPower.plugin in Embed Lablib Plugins */ = {isa = PBXBuildFile; fileRef = 6920D8C52A96471C004DCB16 /* OKPower.plugin */; settings = {ATTRIBUTES = (CodeSignOnCopy, ); }; };
+		6920D8C82A96472E004DCB16 /* OKernel.plugin in Embed Lablib Plugins */ = {isa = PBXBuildFile; fileRef = 6920D8C72A96472E004DCB16 /* OKernel.plugin */; settings = {ATTRIBUTES = (CodeSignOnCopy, ); }; };
+		6920D8CA2A965818004DCB16 /* MTND.plugin in Embed Lablib Plugins */ = {isa = PBXBuildFile; fileRef = 6920D8C92A965818004DCB16 /* MTND.plugin */; settings = {ATTRIBUTES = (CodeSignOnCopy, ); }; };
+		6920D8CC2A965831004DCB16 /* MTNC.plugin in Embed Lablib Plugins */ = {isa = PBXBuildFile; fileRef = 6920D8CB2A965830004DCB16 /* MTNC.plugin */; settings = {ATTRIBUTES = (CodeSignOnCopy, ); }; };
+		69512C7F2752942800C864A8 /* KNAppController.h in Headers */ = {isa = PBXBuildFile; fileRef = 69822BCA044760BB00A80164 /* KNAppController.h */; };
+		69512C802752942800C864A8 /* KNSummaryController.h in Headers */ = {isa = PBXBuildFile; fileRef = 69B9AE720482FBDD00F95509 /* KNSummaryController.h */; };
+		69512C822752942800C864A8 /* UserDefaults.plist in Resources */ = {isa = PBXBuildFile; fileRef = 696D8C8A075D683B0057453A /* UserDefaults.plist */; };
+		69512C832752942800C864A8 /* KnotPlugin.icns in Resources */ = {isa = PBXBuildFile; fileRef = 69DACB3A0A1787EE00B914AA /* KnotPlugin.icns */; };
+		69512C852752942800C864A8 /* loud200Hz200msSq.aiff in Resources */ = {isa = PBXBuildFile; fileRef = 699981DD0A8A7B5400101ABF /* loud200Hz200msSq.aiff */; };
+		69512C862752942800C864A8 /* 200Hz300msSq.aiff in Resources */ = {isa = PBXBuildFile; fileRef = 69B1234020328F960064A57C /* 200Hz300msSq.aiff */; };
+		69512C882752942800C864A8 /* Credits.rtf in Resources */ = {isa = PBXBuildFile; fileRef = 69A5868026F3AD4500FFD76A /* Credits.rtf */; };
+		69512C892752942800C864A8 /* shortCorrect.aiff in Resources */ = {isa = PBXBuildFile; fileRef = 699981DE0A8A7B5400101ABF /* shortCorrect.aiff */; };
+		69512C8B2752942800C864A8 /* MainMenu.xib in Resources */ = {isa = PBXBuildFile; fileRef = 69A4A16B1FCA18B3002F6F8C /* MainMenu.xib */; };
+		69512C8C2752942800C864A8 /* MouseWrong.wav in Resources */ = {isa = PBXBuildFile; fileRef = 69EE5FC71E994C2A00BC3787 /* MouseWrong.wav */; };
+		69512C8D2752942800C864A8 /* MouseCorrect.wav in Resources */ = {isa = PBXBuildFile; fileRef = 69EE5FC31E994C2A00BC3787 /* MouseCorrect.wav */; };
+		69512C8E2752942800C864A8 /* MouseWaitForLever.wav in Resources */ = {isa = PBXBuildFile; fileRef = 69EE5FC61E994C2A00BC3787 /* MouseWaitForLever.wav */; };
+		69512C902752942800C864A8 /* Media.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 6917A28124BBB699002E0275 /* Media.xcassets */; };
+		69512C922752942800C864A8 /* shortNotCorrect.aiff in Resources */ = {isa = PBXBuildFile; fileRef = 699981DF0A8A7B5400101ABF /* shortNotCorrect.aiff */; };
+		69512C932752942800C864A8 /* 200Hz200msSq.aiff in Resources */ = {isa = PBXBuildFile; fileRef = 69B1234120328F970064A57C /* 200Hz200msSq.aiff */; };
+		69512C942752942800C864A8 /* 4G.aiff in Resources */ = {isa = PBXBuildFile; fileRef = 69F11F460B1E70260068A6CF /* 4G.aiff */; };
+		69512C952752942800C864A8 /* 5C.aiff in Resources */ = {isa = PBXBuildFile; fileRef = 69F11F480B1E70380068A6CF /* 5C.aiff */; };
+		69512C962752942800C864A8 /* 5G.aiff in Resources */ = {isa = PBXBuildFile; fileRef = 69F11F490B1E70380068A6CF /* 5G.aiff */; };
+		69512C972752942800C864A8 /* 6C.aiff in Resources */ = {isa = PBXBuildFile; fileRef = 69F11F4A0B1E70380068A6CF /* 6C.aiff */; };
+		69512C992752942800C864A8 /* 6G.aiff in Resources */ = {isa = PBXBuildFile; fileRef = 69F11F4B0B1E70380068A6CF /* 6G.aiff */; };
+		69512C9B2752942800C864A8 /* 7C.aiff in Resources */ = {isa = PBXBuildFile; fileRef = 69F11F4C0B1E70380068A6CF /* 7C.aiff */; };
+		69512C9C2752942800C864A8 /* Matlab in Resources */ = {isa = PBXBuildFile; fileRef = 69AFD0512335248800175A9D /* Matlab */; };
+		69512C9D2752942800C864A8 /* 7G.aiff in Resources */ = {isa = PBXBuildFile; fileRef = 69F11F4D0B1E70380068A6CF /* 7G.aiff */; };
+		69512C9E2752942800C864A8 /* Correct.aiff in Resources */ = {isa = PBXBuildFile; fileRef = 69F11F540B1E70410068A6CF /* Correct.aiff */; };
+		69512CA02752942800C864A8 /* 200Hz400msSq.aiff in Resources */ = {isa = PBXBuildFile; fileRef = 69B1234320328F970064A57C /* 200Hz400msSq.aiff */; };
+		69512CA12752942800C864A8 /* InfoPlist.strings in Resources */ = {isa = PBXBuildFile; fileRef = 69A4A1731FCA18F8002F6F8C /* InfoPlist.strings */; };
+		69512CA22752942800C864A8 /* KNSummaryController.xib in Resources */ = {isa = PBXBuildFile; fileRef = 69A4A1691FCA18B3002F6F8C /* KNSummaryController.xib */; };
+		69512CA42752942800C864A8 /* MouseFailed.wav in Resources */ = {isa = PBXBuildFile; fileRef = 69EE5FC41E994C2A00BC3787 /* MouseFailed.wav */; };
+		69512CA52752942800C864A8 /* Wrong.aiff in Resources */ = {isa = PBXBuildFile; fileRef = 69F11F560B1E704A0068A6CF /* Wrong.aiff */; };
+		69512CA62752942800C864A8 /* 200Hz500msSq.aiff in Resources */ = {isa = PBXBuildFile; fileRef = 69B1234220328F970064A57C /* 200Hz500msSq.aiff */; };
+		69512CA72752942800C864A8 /* 200Hz100msSq.aiff in Resources */ = {isa = PBXBuildFile; fileRef = 69E3C29C0C4ABF1A003C6763 /* 200Hz100msSq.aiff */; };
+		69512CAA2752942800C864A8 /* KNAppController.m in Sources */ = {isa = PBXBuildFile; fileRef = 69822BCB044760BB00A80164 /* KNAppController.m */; };
+		69512CAB2752942800C864A8 /* KNSummaryController.m in Sources */ = {isa = PBXBuildFile; fileRef = 69B9AE730482FBDD00F95509 /* KNSummaryController.m */; };
+		69512CAD2752942800C864A8 /* Cocoa.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 1058C7A1FEA54F0111CA2CBB /* Cocoa.framework */; };
+		696497392E9DB51A003FC969 /* IDReadout.plugin in Resources */ = {isa = PBXBuildFile; fileRef = 696497382E9DB51A003FC969 /* IDReadout.plugin */; };
+		6964973A2E9DB53F003FC969 /* IDReadout.plugin in Embed Lablib Plugins */ = {isa = PBXBuildFile; fileRef = 696497382E9DB51A003FC969 /* IDReadout.plugin */; settings = {ATTRIBUTES = (CodeSignOnCopy, ); }; };
+		6973ACE62CCEAA18003F8EF6 /* MTSigma.plugin in Embed Lablib Plugins */ = {isa = PBXBuildFile; fileRef = 6973ACE52CCEAA17003F8EF6 /* MTSigma.plugin */; settings = {ATTRIBUTES = (CodeSignOnCopy, ); }; };
+		6976BE602BD897DE00A2328A /* MTSigma.plugin in Resources */ = {isa = PBXBuildFile; fileRef = 6976BE5F2BD897DD00A2328A /* MTSigma.plugin */; };
+		697F7D912AC09184002C1B5E /* LLEyeLinkDataDevice.plugin in Embed Lablib Plugins */ = {isa = PBXBuildFile; fileRef = 697F7D852AC09096002C1B5E /* LLEyeLinkDataDevice.plugin */; settings = {ATTRIBUTES = (CodeSignOnCopy, ); }; };
+		697F7D932AC0918B002C1B5E /* LLMCCDAQ.plugin in Embed Lablib Plugins */ = {isa = PBXBuildFile; fileRef = 697F7D872AC090C6002C1B5E /* LLMCCDAQ.plugin */; settings = {ATTRIBUTES = (CodeSignOnCopy, ); }; };
+		697F7D942AC0918E002C1B5E /* LLMouseDataDevice.plugin in Embed Lablib Plugins */ = {isa = PBXBuildFile; fileRef = 697F7D892AC090D7002C1B5E /* LLMouseDataDevice.plugin */; settings = {ATTRIBUTES = (CodeSignOnCopy, ); }; };
+		697F7D962AC09194002C1B5E /* LLSynthDataDevice.plugin in Embed Lablib Plugins */ = {isa = PBXBuildFile; fileRef = 697F7D8D2AC090F4002C1B5E /* LLSynthDataDevice.plugin */; settings = {ATTRIBUTES = (CodeSignOnCopy, ); }; };
+		697F7E1F2AC0A413002C1B5E /* OKernel.plugin in Embed Lablib Plugins */ = {isa = PBXBuildFile; fileRef = 697F7DD52AC0A326002C1B5E /* OKernel.plugin */; settings = {ATTRIBUTES = (CodeSignOnCopy, ); }; };
+		697F7E222AC0A413002C1B5E /* LLNIDAQ.plugin in Embed Lablib Plugins */ = {isa = PBXBuildFile; fileRef = 697F7DB12AC0A205002C1B5E /* LLNIDAQ.plugin */; settings = {ATTRIBUTES = (CodeSignOnCopy, ); }; };
+		697F7E232AC0A413002C1B5E /* LLEyeLinkDataDevice.plugin in Embed Lablib Plugins */ = {isa = PBXBuildFile; fileRef = 697F7DAB2AC0A1D8002C1B5E /* LLEyeLinkDataDevice.plugin */; settings = {ATTRIBUTES = (CodeSignOnCopy, ); }; };
+		697F7E242AC0A413002C1B5E /* LLMCCDAQ.plugin in Embed Lablib Plugins */ = {isa = PBXBuildFile; fileRef = 697F7DAD2AC0A1E5002C1B5E /* LLMCCDAQ.plugin */; settings = {ATTRIBUTES = (CodeSignOnCopy, ); }; };
+		697F7E252AC0A413002C1B5E /* TwoOpto.plugin in Embed Lablib Plugins */ = {isa = PBXBuildFile; fileRef = 697F7DE72AC0A404002C1B5E /* TwoOpto.plugin */; settings = {ATTRIBUTES = (CodeSignOnCopy, ); }; };
+		697F7E262AC0A413002C1B5E /* LLMouseDataDevice.plugin in Embed Lablib Plugins */ = {isa = PBXBuildFile; fileRef = 697F7DAF2AC0A1F8002C1B5E /* LLMouseDataDevice.plugin */; settings = {ATTRIBUTES = (CodeSignOnCopy, ); }; };
+		697F7E282AC0A413002C1B5E /* OptoMap.plugin in Embed Lablib Plugins */ = {isa = PBXBuildFile; fileRef = 697F7DD92AC0A392002C1B5E /* OptoMap.plugin */; settings = {ATTRIBUTES = (CodeSignOnCopy, ); }; };
+		697F7E2A2AC0A413002C1B5E /* StimQuench.plugin in Embed Lablib Plugins */ = {isa = PBXBuildFile; fileRef = 697F7DE32AC0A3EE002C1B5E /* StimQuench.plugin */; settings = {ATTRIBUTES = (CodeSignOnCopy, ); }; };
+		697F7E2B2AC0A413002C1B5E /* MTNC.plugin in Embed Lablib Plugins */ = {isa = PBXBuildFile; fileRef = 697F7DD12AC0A306002C1B5E /* MTNC.plugin */; settings = {ATTRIBUTES = (CodeSignOnCopy, ); }; };
+		697F7E2C2AC0A413002C1B5E /* DotsRFMap.plugin in Embed Lablib Plugins */ = {isa = PBXBuildFile; fileRef = 697F7DB52AC0A23B002C1B5E /* DotsRFMap.plugin */; settings = {ATTRIBUTES = (CodeSignOnCopy, ); }; };
+		697F7E2D2AC0A413002C1B5E /* RFMap.plugin in Embed Lablib Plugins */ = {isa = PBXBuildFile; fileRef = 697F7DDD2AC0A3AF002C1B5E /* RFMap.plugin */; settings = {ATTRIBUTES = (CodeSignOnCopy, ); }; };
+		697F7E2E2AC0A413002C1B5E /* Pavlop.plugin in Embed Lablib Plugins */ = {isa = PBXBuildFile; fileRef = 697F7DDB2AC0A3A3002C1B5E /* Pavlop.plugin */; settings = {ATTRIBUTES = (CodeSignOnCopy, ); }; };
+		697F7E2F2AC0A413002C1B5E /* OKPower.plugin in Embed Lablib Plugins */ = {isa = PBXBuildFile; fileRef = 697F7DD72AC0A37F002C1B5E /* OKPower.plugin */; settings = {ATTRIBUTES = (CodeSignOnCopy, ); }; };
+		697F7E312AC0A413002C1B5E /* LLSynthDataDevice.plugin in Embed Lablib Plugins */ = {isa = PBXBuildFile; fileRef = 697F7DB32AC0A212002C1B5E /* LLSynthDataDevice.plugin */; settings = {ATTRIBUTES = (CodeSignOnCopy, ); }; };
+		697F7E322AC0A413002C1B5E /* GaborRFMap.plugin in Embed Lablib Plugins */ = {isa = PBXBuildFile; fileRef = 697F7DB92AC0A259002C1B5E /* GaborRFMap.plugin */; settings = {ATTRIBUTES = (CodeSignOnCopy, ); }; };
+		697F7E342AC0A413002C1B5E /* Transect.plugin in Embed Lablib Plugins */ = {isa = PBXBuildFile; fileRef = 697F7DE52AC0A3FA002C1B5E /* Transect.plugin */; settings = {ATTRIBUTES = (CodeSignOnCopy, ); }; };
+		697F7E352AC0A413002C1B5E /* LabJackU6DataDevice.plugin in Embed Lablib Plugins */ = {isa = PBXBuildFile; fileRef = 697F7DA72AC0A1B8002C1B5E /* LabJackU6DataDevice.plugin */; settings = {ATTRIBUTES = (CodeSignOnCopy, ); }; };
+		697F7E362AC0A413002C1B5E /* LablibITC18.plugin in Embed Lablib Plugins */ = {isa = PBXBuildFile; fileRef = 697F7DA92AC0A1CA002C1B5E /* LablibITC18.plugin */; settings = {ATTRIBUTES = (CodeSignOnCopy, ); }; };
+		697F7E372AC0A414002C1B5E /* Fixate.plugin in Embed Lablib Plugins */ = {isa = PBXBuildFile; fileRef = 697F7DB72AC0A246002C1B5E /* Fixate.plugin */; settings = {ATTRIBUTES = (CodeSignOnCopy, ); }; };
+		697F7E3B2AC0A41D002C1B5E /* DotsRFMap.plugin in Embed Lablib Plugins */ = {isa = PBXBuildFile; fileRef = 697F7D8F2AC09151002C1B5E /* DotsRFMap.plugin */; settings = {ATTRIBUTES = (CodeSignOnCopy, ); }; };
+		697F7E3F2AC0A6D4002C1B5E /* SignalDetection5.plugin in Embed Lablib Plugins */ = {isa = PBXBuildFile; fileRef = 697F7E3E2AC0A6D4002C1B5E /* SignalDetection5.plugin */; settings = {ATTRIBUTES = (CodeSignOnCopy, ); }; };
+		697F7E442AC0A9CB002C1B5E /* Staircase.plugin in Embed Lablib Plugins */ = {isa = PBXBuildFile; fileRef = 697F7E432AC0A9CB002C1B5E /* Staircase.plugin */; settings = {ATTRIBUTES = (CodeSignOnCopy, ); }; };
+		697F7E4C2AC0C13B002C1B5E /* MTND.plugin in Embed Lablib Plugins */ = {isa = PBXBuildFile; fileRef = 697F7E4B2AC0C13B002C1B5E /* MTND.plugin */; settings = {ATTRIBUTES = (CodeSignOnCopy, ); }; };
+		697F7E552AC0D8F4002C1B5E /* KNAppController.h in Headers */ = {isa = PBXBuildFile; fileRef = 69822BCA044760BB00A80164 /* KNAppController.h */; };
+		697F7E562AC0D8F4002C1B5E /* KNSummaryController.h in Headers */ = {isa = PBXBuildFile; fileRef = 69B9AE720482FBDD00F95509 /* KNSummaryController.h */; };
+		697F7E582AC0D8F4002C1B5E /* UserDefaults.plist in Resources */ = {isa = PBXBuildFile; fileRef = 696D8C8A075D683B0057453A /* UserDefaults.plist */; };
+		697F7E592AC0D8F4002C1B5E /* KnotPlugin.icns in Resources */ = {isa = PBXBuildFile; fileRef = 69DACB3A0A1787EE00B914AA /* KnotPlugin.icns */; };
+		697F7E5A2AC0D8F4002C1B5E /* loud200Hz200msSq.aiff in Resources */ = {isa = PBXBuildFile; fileRef = 699981DD0A8A7B5400101ABF /* loud200Hz200msSq.aiff */; };
+		697F7E5B2AC0D8F4002C1B5E /* 200Hz300msSq.aiff in Resources */ = {isa = PBXBuildFile; fileRef = 69B1234020328F960064A57C /* 200Hz300msSq.aiff */; };
+		697F7E5C2AC0D8F4002C1B5E /* Credits.rtf in Resources */ = {isa = PBXBuildFile; fileRef = 69A5868026F3AD4500FFD76A /* Credits.rtf */; };
+		697F7E5D2AC0D8F4002C1B5E /* shortCorrect.aiff in Resources */ = {isa = PBXBuildFile; fileRef = 699981DE0A8A7B5400101ABF /* shortCorrect.aiff */; };
+		697F7E5E2AC0D8F4002C1B5E /* MainMenu.xib in Resources */ = {isa = PBXBuildFile; fileRef = 69A4A16B1FCA18B3002F6F8C /* MainMenu.xib */; };
+		697F7E5F2AC0D8F4002C1B5E /* MouseWrong.wav in Resources */ = {isa = PBXBuildFile; fileRef = 69EE5FC71E994C2A00BC3787 /* MouseWrong.wav */; };
+		697F7E602AC0D8F4002C1B5E /* MouseCorrect.wav in Resources */ = {isa = PBXBuildFile; fileRef = 69EE5FC31E994C2A00BC3787 /* MouseCorrect.wav */; };
+		697F7E612AC0D8F4002C1B5E /* MouseWaitForLever.wav in Resources */ = {isa = PBXBuildFile; fileRef = 69EE5FC61E994C2A00BC3787 /* MouseWaitForLever.wav */; };
+		697F7E622AC0D8F4002C1B5E /* Media.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 6917A28124BBB699002E0275 /* Media.xcassets */; };
+		697F7E632AC0D8F4002C1B5E /* shortNotCorrect.aiff in Resources */ = {isa = PBXBuildFile; fileRef = 699981DF0A8A7B5400101ABF /* shortNotCorrect.aiff */; };
+		697F7E642AC0D8F4002C1B5E /* 200Hz200msSq.aiff in Resources */ = {isa = PBXBuildFile; fileRef = 69B1234120328F970064A57C /* 200Hz200msSq.aiff */; };
+		697F7E652AC0D8F4002C1B5E /* 4G.aiff in Resources */ = {isa = PBXBuildFile; fileRef = 69F11F460B1E70260068A6CF /* 4G.aiff */; };
+		697F7E662AC0D8F4002C1B5E /* 5C.aiff in Resources */ = {isa = PBXBuildFile; fileRef = 69F11F480B1E70380068A6CF /* 5C.aiff */; };
+		697F7E672AC0D8F4002C1B5E /* 5G.aiff in Resources */ = {isa = PBXBuildFile; fileRef = 69F11F490B1E70380068A6CF /* 5G.aiff */; };
+		697F7E682AC0D8F4002C1B5E /* 6C.aiff in Resources */ = {isa = PBXBuildFile; fileRef = 69F11F4A0B1E70380068A6CF /* 6C.aiff */; };
+		697F7E692AC0D8F4002C1B5E /* 6G.aiff in Resources */ = {isa = PBXBuildFile; fileRef = 69F11F4B0B1E70380068A6CF /* 6G.aiff */; };
+		697F7E6A2AC0D8F4002C1B5E /* 7C.aiff in Resources */ = {isa = PBXBuildFile; fileRef = 69F11F4C0B1E70380068A6CF /* 7C.aiff */; };
+		697F7E6B2AC0D8F4002C1B5E /* Matlab in Resources */ = {isa = PBXBuildFile; fileRef = 69AFD0512335248800175A9D /* Matlab */; };
+		697F7E6C2AC0D8F4002C1B5E /* 7G.aiff in Resources */ = {isa = PBXBuildFile; fileRef = 69F11F4D0B1E70380068A6CF /* 7G.aiff */; };
+		697F7E6D2AC0D8F4002C1B5E /* Correct.aiff in Resources */ = {isa = PBXBuildFile; fileRef = 69F11F540B1E70410068A6CF /* Correct.aiff */; };
+		697F7E6E2AC0D8F4002C1B5E /* 200Hz400msSq.aiff in Resources */ = {isa = PBXBuildFile; fileRef = 69B1234320328F970064A57C /* 200Hz400msSq.aiff */; };
+		697F7E6F2AC0D8F4002C1B5E /* InfoPlist.strings in Resources */ = {isa = PBXBuildFile; fileRef = 69A4A1731FCA18F8002F6F8C /* InfoPlist.strings */; };
+		697F7E702AC0D8F4002C1B5E /* KNSummaryController.xib in Resources */ = {isa = PBXBuildFile; fileRef = 69A4A1691FCA18B3002F6F8C /* KNSummaryController.xib */; };
+		697F7E712AC0D8F4002C1B5E /* MouseFailed.wav in Resources */ = {isa = PBXBuildFile; fileRef = 69EE5FC41E994C2A00BC3787 /* MouseFailed.wav */; };
+		697F7E722AC0D8F4002C1B5E /* Wrong.aiff in Resources */ = {isa = PBXBuildFile; fileRef = 69F11F560B1E704A0068A6CF /* Wrong.aiff */; };
+		697F7E732AC0D8F4002C1B5E /* 200Hz500msSq.aiff in Resources */ = {isa = PBXBuildFile; fileRef = 69B1234220328F970064A57C /* 200Hz500msSq.aiff */; };
+		697F7E742AC0D8F4002C1B5E /* 200Hz100msSq.aiff in Resources */ = {isa = PBXBuildFile; fileRef = 69E3C29C0C4ABF1A003C6763 /* 200Hz100msSq.aiff */; };
+		697F7E762AC0D8F4002C1B5E /* KNAppController.m in Sources */ = {isa = PBXBuildFile; fileRef = 69822BCB044760BB00A80164 /* KNAppController.m */; };
+		697F7E772AC0D8F4002C1B5E /* main.m in Sources */ = {isa = PBXBuildFile; fileRef = 29B97316FDCFA39411CA2CEA /* main.m */; };
+		697F7E782AC0D8F4002C1B5E /* KNSummaryController.m in Sources */ = {isa = PBXBuildFile; fileRef = 69B9AE730482FBDD00F95509 /* KNSummaryController.m */; };
+		697F7E7C2AC0D8F4002C1B5E /* Cocoa.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 1058C7A1FEA54F0111CA2CBB /* Cocoa.framework */; };
+		69815A502ACE4E76004FEC57 /* Lablib.framework in Embed Frameworks and Libraries */ = {isa = PBXBuildFile; fileRef = 69C63C332ACE4E1500EECAA7 /* Lablib.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+		69815A692ACE4EAA004FEC57 /* Lablib.framework in Embed Frameworks and Libraries */ = {isa = PBXBuildFile; fileRef = 3F2165972A965EB0003D0C31 /* Lablib.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+		69815A6D2ACE4ED7004FEC57 /* Lablib.framework in Embed Frameworks and Libraries */ = {isa = PBXBuildFile; fileRef = 69A9F9472AC0E73A004A2ABE /* Lablib.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+		69815A712ACE4ED7004FEC57 /* LablibMatlab.framework in Embed Frameworks and Libraries */ = {isa = PBXBuildFile; fileRef = 69A9F9492AC0E74D004A2ABE /* LablibMatlab.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+		69815AA92ACE5074004FEC57 /* LablibMatlab.framework in Embed Frameworks and Libraries */ = {isa = PBXBuildFile; fileRef = 69815AA72ACE5061004FEC57 /* LablibMatlab.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+		69815AAA2ACE5128004FEC57 /* LablibMatlab.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 69815AA72ACE5061004FEC57 /* LablibMatlab.framework */; };
+		69815ADD2ACF3022004FEC57 /* Default Calibration.txt in Resources */ = {isa = PBXBuildFile; fileRef = 69815ADB2ACF3022004FEC57 /* Default Calibration.txt */; };
+		69815ADE2ACF3022004FEC57 /* Default Calibration.txt in Resources */ = {isa = PBXBuildFile; fileRef = 69815ADB2ACF3022004FEC57 /* Default Calibration.txt */; };
+		69815ADF2ACF3022004FEC57 /* Default Calibration.txt in Resources */ = {isa = PBXBuildFile; fileRef = 69815ADB2ACF3022004FEC57 /* Default Calibration.txt */; };
+		69A7123B2A8BF00A00D405B9 /* main.m in Sources */ = {isa = PBXBuildFile; fileRef = 29B97316FDCFA39411CA2CEA /* main.m */; };
+		69A9F9482AC0E73E004A2ABE /* Lablib.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 69A9F9472AC0E73A004A2ABE /* Lablib.framework */; };
+		69A9F94B2AC0E757004A2ABE /* LablibMatlab.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 69A9F9492AC0E74D004A2ABE /* LablibMatlab.framework */; };
+		69B5F8CA2DE6A12200B452B3 /* OKernel.plugin in Resources */ = {isa = PBXBuildFile; fileRef = 69B5F8C92DE6A12200B452B3 /* OKernel.plugin */; };
+		69B5F8CC2DE6A14C00B452B3 /* OKPower.plugin in Resources */ = {isa = PBXBuildFile; fileRef = 69B5F8CB2DE6A14C00B452B3 /* OKPower.plugin */; };
+		69B5F8CD2DE6A17500B452B3 /* OKPower.plugin in Embed Lablib Plugins */ = {isa = PBXBuildFile; fileRef = 69B5F8CB2DE6A14C00B452B3 /* OKPower.plugin */; settings = {ATTRIBUTES = (CodeSignOnCopy, ); }; };
+		69B5F8CE2DE6A17500B452B3 /* OKernel.plugin in Embed Lablib Plugins */ = {isa = PBXBuildFile; fileRef = 69B5F8C92DE6A12200B452B3 /* OKernel.plugin */; settings = {ATTRIBUTES = (CodeSignOnCopy, ); }; };
+		69B5F8D02DE73DA800B452B3 /* IDKernel.plugin in Resources */ = {isa = PBXBuildFile; fileRef = 69B5F8CF2DE73DA800B452B3 /* IDKernel.plugin */; };
+		69B5F8D12DE73DC100B452B3 /* IDKernel.plugin in Embed Lablib Plugins */ = {isa = PBXBuildFile; fileRef = 69B5F8CF2DE73DA800B452B3 /* IDKernel.plugin */; settings = {ATTRIBUTES = (CodeSignOnCopy, ); }; };
+		69C63C342ACE4E1500EECAA7 /* Lablib.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 69C63C332ACE4E1500EECAA7 /* Lablib.framework */; };
+		69D2332B2DFBBC5400C52AB6 /* OptoTrain.plugin in Resources */ = {isa = PBXBuildFile; fileRef = 69D2332A2DFBBC5400C52AB6 /* OptoTrain.plugin */; };
+		69D2332C2DFBBC6E00C52AB6 /* OptoTrain.plugin in Embed Lablib Plugins */ = {isa = PBXBuildFile; fileRef = 69D2332A2DFBBC5400C52AB6 /* OptoTrain.plugin */; settings = {ATTRIBUTES = (CodeSignOnCopy, ); }; };
+		69D61BEC2D94BA7300082EDB /* AttendTuning.plugin in Embed Lablib Plugins */ = {isa = PBXBuildFile; fileRef = 69D8FB1F2D6EB15E0093BAAC /* AttendTuning.plugin */; settings = {ATTRIBUTES = (CodeSignOnCopy, ); }; };
+		69D61BED2D94BA7E00082EDB /* MemorySaccade.plugin in Embed Lablib Plugins */ = {isa = PBXBuildFile; fileRef = 3F7697792CCB085800F164D2 /* MemorySaccade.plugin */; settings = {ATTRIBUTES = (CodeSignOnCopy, ); }; };
+		69D61BF02D94BAF600082EDB /* Fixate.plugin in Embed Lablib Plugins */ = {isa = PBXBuildFile; fileRef = 69D61BEE2D94BAD000082EDB /* Fixate.plugin */; settings = {ATTRIBUTES = (CodeSignOnCopy, ); }; };
+		69D61BF32D94BBAA00082EDB /* Blink.plugin in Resources */ = {isa = PBXBuildFile; fileRef = 69D61BF22D94BBAA00082EDB /* Blink.plugin */; };
+		69D61BF42D94BBBE00082EDB /* Blink.plugin in Embed Lablib Plugins */ = {isa = PBXBuildFile; fileRef = 69D61BF22D94BBAA00082EDB /* Blink.plugin */; settings = {ATTRIBUTES = (CodeSignOnCopy, ); }; };
+		69E167E82DDFD815001AB1CF /* IDPsych.plugin in Resources */ = {isa = PBXBuildFile; fileRef = 69E167E72DDFD815001AB1CF /* IDPsych.plugin */; };
+		69E167E92DDFD831001AB1CF /* IDPsych.plugin in Embed Lablib Plugins */ = {isa = PBXBuildFile; fileRef = 69E167E72DDFD815001AB1CF /* IDPsych.plugin */; settings = {ATTRIBUTES = (CodeSignOnCopy, ); }; };
+		69ED37E02CB0A48100233781 /* IDPhys3.plugin in Embed Lablib Plugins */ = {isa = PBXBuildFile; fileRef = 69EF3C222BE085FF00D23A61 /* IDPhys3.plugin */; settings = {ATTRIBUTES = (CodeSignOnCopy, ); }; };
+		69ED37F42CB0A6A000233781 /* LLMCCDAQ.plugin in Embed Lablib Plugins */ = {isa = PBXBuildFile; fileRef = 69ED37F32CB0A6A000233781 /* LLMCCDAQ.plugin */; settings = {ATTRIBUTES = (CodeSignOnCopy, ); }; };
+		69ED37F62CB0A6E700233781 /* LLMouseDataDevice.plugin in Embed Lablib Plugins */ = {isa = PBXBuildFile; fileRef = 69ED37F52CB0A6E700233781 /* LLMouseDataDevice.plugin */; settings = {ATTRIBUTES = (CodeSignOnCopy, ); }; };
+		69ED37F82CB0A6FF00233781 /* LLSynthDataDevice.plugin in Embed Lablib Plugins */ = {isa = PBXBuildFile; fileRef = 69ED37F72CB0A6FF00233781 /* LLSynthDataDevice.plugin */; settings = {ATTRIBUTES = (CodeSignOnCopy, ); }; };
+		69ED37FC2CB0A7DC00233781 /* GaborARFMap.plugin in Embed Lablib Plugins */ = {isa = PBXBuildFile; fileRef = 69ED37FB2CB0A7DB00233781 /* GaborARFMap.plugin */; settings = {ATTRIBUTES = (CodeSignOnCopy, ); }; };
+		69ED37FE2CB0A7F500233781 /* GaborRFMap.plugin in Embed Lablib Plugins */ = {isa = PBXBuildFile; fileRef = 69ED37FD2CB0A7F500233781 /* GaborRFMap.plugin */; settings = {ATTRIBUTES = (CodeSignOnCopy, ); }; };
+		69F35F452CEE73AC00906A71 /* DotsRFMap.plugin in Embed Lablib Plugins */ = {isa = PBXBuildFile; fileRef = 69F35F442CEE73AC00906A71 /* DotsRFMap.plugin */; settings = {ATTRIBUTES = (CodeSignOnCopy, ); }; };
+		69F5A62C2CB5FF8400DDA37C /* RFMap.plugin in Embed Lablib Plugins */ = {isa = PBXBuildFile; fileRef = 69F5A62B2CB5FF8300DDA37C /* RFMap.plugin */; settings = {ATTRIBUTES = (CodeSignOnCopy, ); }; };
+		69F5A62E2CB6006400DDA37C /* LLEyeLinkDataDevice.plugin in Embed Lablib Plugins */ = {isa = PBXBuildFile; fileRef = 69F5A62D2CB6006400DDA37C /* LLEyeLinkDataDevice.plugin */; settings = {ATTRIBUTES = (CodeSignOnCopy, ); }; };
+		69F5A6392CB6019200DDA37C /* SignalDetection5.plugin in Embed Lablib Plugins */ = {isa = PBXBuildFile; fileRef = 69F5A6382CB6019100DDA37C /* SignalDetection5.plugin */; settings = {ATTRIBUTES = (CodeSignOnCopy, ); }; };
+		69F5A63B2CB601BD00DDA37C /* Staircase.plugin in Embed Lablib Plugins */ = {isa = PBXBuildFile; fileRef = 69F5A63A2CB601BD00DDA37C /* Staircase.plugin */; settings = {ATTRIBUTES = (CodeSignOnCopy, ); }; };
+		69F5A63D2CB601E300DDA37C /* StimQuench.plugin in Embed Lablib Plugins */ = {isa = PBXBuildFile; fileRef = 69F5A63C2CB601E200DDA37C /* StimQuench.plugin */; settings = {ATTRIBUTES = (CodeSignOnCopy, ); }; };
+		69F5A63F2CB6020F00DDA37C /* Transect.plugin in Embed Lablib Plugins */ = {isa = PBXBuildFile; fileRef = 69F5A63E2CB6020F00DDA37C /* Transect.plugin */; settings = {ATTRIBUTES = (CodeSignOnCopy, ); }; };
+		69F7326C2CBEB5B100D15AC3 /* MTNC.plugin in Embed Lablib Plugins */ = {isa = PBXBuildFile; fileRef = 69F7326B2CBEB5B100D15AC3 /* MTNC.plugin */; settings = {ATTRIBUTES = (CodeSignOnCopy, ); }; };
+		69F7326E2CBEB5C900D15AC3 /* MTND.plugin in Embed Lablib Plugins */ = {isa = PBXBuildFile; fileRef = 69F7326D2CBEB5C900D15AC3 /* MTND.plugin */; settings = {ATTRIBUTES = (CodeSignOnCopy, ); }; };
+		69FB753E2E54C12E00DD842F /* TwoOpto.plugin in Resources */ = {isa = PBXBuildFile; fileRef = 69FB753D2E54C12E00DD842F /* TwoOpto.plugin */; };
+		69FB75402E54C1D900DD842F /* TwoOpto.plugin in Embed Lablib Plugins */ = {isa = PBXBuildFile; fileRef = 69FB753D2E54C12E00DD842F /* TwoOpto.plugin */; settings = {ATTRIBUTES = (CodeSignOnCopy, ); }; };
+/* End PBXBuildFile section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		6920D88D2A9645BA004DCB16 /* Embed Frameworks and Libraries */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 12;
+			dstPath = "";
+			dstSubfolderSpec = 10;
+			files = (
+				69815A692ACE4EAA004FEC57 /* Lablib.framework in Embed Frameworks and Libraries */,
+				3F21659D2A965F6C003D0C31 /* LablibMatlab.framework in Embed Frameworks and Libraries */,
+			);
+			name = "Embed Frameworks and Libraries";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		6920D8902A9645BA004DCB16 /* Embed Lablib Plugins */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				697F7D912AC09184002C1B5E /* LLEyeLinkDataDevice.plugin in Embed Lablib Plugins */,
+				697F7D932AC0918B002C1B5E /* LLMCCDAQ.plugin in Embed Lablib Plugins */,
+				697F7D942AC0918E002C1B5E /* LLMouseDataDevice.plugin in Embed Lablib Plugins */,
+				697F7D962AC09194002C1B5E /* LLSynthDataDevice.plugin in Embed Lablib Plugins */,
+				697F7E3B2AC0A41D002C1B5E /* DotsRFMap.plugin in Embed Lablib Plugins */,
+				6920D8B42A964628004DCB16 /* Fixate.plugin in Embed Lablib Plugins */,
+				6920D8B62A964649004DCB16 /* GaborRFMap.plugin in Embed Lablib Plugins */,
+				6920D8CC2A965831004DCB16 /* MTNC.plugin in Embed Lablib Plugins */,
+				6920D8CA2A965818004DCB16 /* MTND.plugin in Embed Lablib Plugins */,
+				6920D8C82A96472E004DCB16 /* OKernel.plugin in Embed Lablib Plugins */,
+				6920D8C62A96471C004DCB16 /* OKPower.plugin in Embed Lablib Plugins */,
+				6920D8C42A964703004DCB16 /* OptoMap.plugin in Embed Lablib Plugins */,
+				6920D8C22A9646EA004DCB16 /* RFMap.plugin in Embed Lablib Plugins */,
+				6920D8C02A9646D3004DCB16 /* SignalDetection5.plugin in Embed Lablib Plugins */,
+				6920D8BE2A9646C1004DCB16 /* Staircase.plugin in Embed Lablib Plugins */,
+				6920D8BC2A9646A7004DCB16 /* StimQuench.plugin in Embed Lablib Plugins */,
+				6920D8BA2A96467E004DCB16 /* Transect.plugin in Embed Lablib Plugins */,
+				6920D8B82A964668004DCB16 /* TwoOpto.plugin in Embed Lablib Plugins */,
+			);
+			name = "Embed Lablib Plugins";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		69512CB02752942800C864A8 /* Embed Frameworks and Libraries */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 12;
+			dstPath = "";
+			dstSubfolderSpec = 10;
+			files = (
+				69815AA92ACE5074004FEC57 /* LablibMatlab.framework in Embed Frameworks and Libraries */,
+				69815A502ACE4E76004FEC57 /* Lablib.framework in Embed Frameworks and Libraries */,
+			);
+			name = "Embed Frameworks and Libraries";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		69512CB32752942800C864A8 /* Embed Lablib Plugins */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				697F7E362AC0A413002C1B5E /* LablibITC18.plugin in Embed Lablib Plugins */,
+				697F7E352AC0A413002C1B5E /* LabJackU6DataDevice.plugin in Embed Lablib Plugins */,
+				697F7E312AC0A413002C1B5E /* LLSynthDataDevice.plugin in Embed Lablib Plugins */,
+				697F7E232AC0A413002C1B5E /* LLEyeLinkDataDevice.plugin in Embed Lablib Plugins */,
+				697F7E242AC0A413002C1B5E /* LLMCCDAQ.plugin in Embed Lablib Plugins */,
+				697F7E262AC0A413002C1B5E /* LLMouseDataDevice.plugin in Embed Lablib Plugins */,
+				697F7E222AC0A413002C1B5E /* LLNIDAQ.plugin in Embed Lablib Plugins */,
+				697F7E2C2AC0A413002C1B5E /* DotsRFMap.plugin in Embed Lablib Plugins */,
+				697F7E372AC0A414002C1B5E /* Fixate.plugin in Embed Lablib Plugins */,
+				697F7E322AC0A413002C1B5E /* GaborRFMap.plugin in Embed Lablib Plugins */,
+				697F7E2B2AC0A413002C1B5E /* MTNC.plugin in Embed Lablib Plugins */,
+				697F7E4C2AC0C13B002C1B5E /* MTND.plugin in Embed Lablib Plugins */,
+				697F7E282AC0A413002C1B5E /* OptoMap.plugin in Embed Lablib Plugins */,
+				697F7E1F2AC0A413002C1B5E /* OKernel.plugin in Embed Lablib Plugins */,
+				697F7E2F2AC0A413002C1B5E /* OKPower.plugin in Embed Lablib Plugins */,
+				697F7E2E2AC0A413002C1B5E /* Pavlop.plugin in Embed Lablib Plugins */,
+				697F7E2D2AC0A413002C1B5E /* RFMap.plugin in Embed Lablib Plugins */,
+				697F7E3F2AC0A6D4002C1B5E /* SignalDetection5.plugin in Embed Lablib Plugins */,
+				697F7E442AC0A9CB002C1B5E /* Staircase.plugin in Embed Lablib Plugins */,
+				697F7E2A2AC0A413002C1B5E /* StimQuench.plugin in Embed Lablib Plugins */,
+				697F7E342AC0A413002C1B5E /* Transect.plugin in Embed Lablib Plugins */,
+				697F7E252AC0A413002C1B5E /* TwoOpto.plugin in Embed Lablib Plugins */,
+			);
+			name = "Embed Lablib Plugins";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		697F7E7D2AC0D8F4002C1B5E /* Embed Frameworks and Libraries */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 12;
+			dstPath = "";
+			dstSubfolderSpec = 10;
+			files = (
+				69815A6D2ACE4ED7004FEC57 /* Lablib.framework in Embed Frameworks and Libraries */,
+				69815A712ACE4ED7004FEC57 /* LablibMatlab.framework in Embed Frameworks and Libraries */,
+			);
+			name = "Embed Frameworks and Libraries";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		697F7E802AC0D8F4002C1B5E /* Embed Lablib Plugins */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				69D61BEC2D94BA7300082EDB /* AttendTuning.plugin in Embed Lablib Plugins */,
+				69D61BF42D94BBBE00082EDB /* Blink.plugin in Embed Lablib Plugins */,
+				69F35F452CEE73AC00906A71 /* DotsRFMap.plugin in Embed Lablib Plugins */,
+				69D61BF02D94BAF600082EDB /* Fixate.plugin in Embed Lablib Plugins */,
+				69F5A62E2CB6006400DDA37C /* LLEyeLinkDataDevice.plugin in Embed Lablib Plugins */,
+				69ED37F62CB0A6E700233781 /* LLMouseDataDevice.plugin in Embed Lablib Plugins */,
+				69ED37F42CB0A6A000233781 /* LLMCCDAQ.plugin in Embed Lablib Plugins */,
+				69ED37F82CB0A6FF00233781 /* LLSynthDataDevice.plugin in Embed Lablib Plugins */,
+				69ED37FC2CB0A7DC00233781 /* GaborARFMap.plugin in Embed Lablib Plugins */,
+				69ED37FE2CB0A7F500233781 /* GaborRFMap.plugin in Embed Lablib Plugins */,
+				69B5F8D12DE73DC100B452B3 /* IDKernel.plugin in Embed Lablib Plugins */,
+				69ED37E02CB0A48100233781 /* IDPhys3.plugin in Embed Lablib Plugins */,
+				69E167E92DDFD831001AB1CF /* IDPsych.plugin in Embed Lablib Plugins */,
+				6964973A2E9DB53F003FC969 /* IDReadout.plugin in Embed Lablib Plugins */,
+				69D61BED2D94BA7E00082EDB /* MemorySaccade.plugin in Embed Lablib Plugins */,
+				69F7326E2CBEB5C900D15AC3 /* MTND.plugin in Embed Lablib Plugins */,
+				69F7326C2CBEB5B100D15AC3 /* MTNC.plugin in Embed Lablib Plugins */,
+				6973ACE62CCEAA18003F8EF6 /* MTSigma.plugin in Embed Lablib Plugins */,
+				69B5F8CE2DE6A17500B452B3 /* OKernel.plugin in Embed Lablib Plugins */,
+				69B5F8CD2DE6A17500B452B3 /* OKPower.plugin in Embed Lablib Plugins */,
+				69D2332C2DFBBC6E00C52AB6 /* OptoTrain.plugin in Embed Lablib Plugins */,
+				69F5A62C2CB5FF8400DDA37C /* RFMap.plugin in Embed Lablib Plugins */,
+				69F5A6392CB6019200DDA37C /* SignalDetection5.plugin in Embed Lablib Plugins */,
+				69F5A63B2CB601BD00DDA37C /* Staircase.plugin in Embed Lablib Plugins */,
+				69F5A63D2CB601E300DDA37C /* StimQuench.plugin in Embed Lablib Plugins */,
+				69F5A63F2CB6020F00DDA37C /* Transect.plugin in Embed Lablib Plugins */,
+				69FB75402E54C1D900DD842F /* TwoOpto.plugin in Embed Lablib Plugins */,
+			);
+			name = "Embed Lablib Plugins";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		1058C7A1FEA54F0111CA2CBB /* Cocoa.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Cocoa.framework; path = /System/Library/Frameworks/Cocoa.framework; sourceTree = "<absolute>"; };
+		29B97316FDCFA39411CA2CEA /* main.m */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.objc; path = main.m; sourceTree = "<group>"; };
+		29B97325FDCFA39411CA2CEA /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = /System/Library/Frameworks/Foundation.framework; sourceTree = "<absolute>"; };
+		3F2165912A95A400003D0C31 /* Knot Universal.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; name = "Knot Universal.xcconfig"; path = "../../Configurations/Knot Universal.xcconfig"; sourceTree = "<group>"; };
+		3F2165972A965EB0003D0C31 /* Lablib.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Lablib.framework; path = "../../Frameworks/Lablib/build/Release Universal/Lablib.framework"; sourceTree = "<group>"; };
+		3F2165992A965ED6003D0C31 /* LablibMatlab.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = LablibMatlab.framework; path = "../../Frameworks/LablibMatlab/build/Release Universal/LablibMatlab.framework"; sourceTree = "<group>"; };
+		3F7697792CCB085800F164D2 /* MemorySaccade.plugin */ = {isa = PBXFileReference; lastKnownFileType = wrapper; name = MemorySaccade.plugin; path = "../../../Task_Plugins/MemorySaccade/build/Release Native/MemorySaccade.plugin"; sourceTree = "<group>"; };
+		3FA9CA622ABF9CE3004E4BD8 /* Knot Native.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; name = "Knot Native.xcconfig"; path = "../../Configurations/Knot Native.xcconfig"; sourceTree = "<group>"; };
+		3FEE891A2EFA145500F66F36 /* LLNIDAQ.plugin */ = {isa = PBXFileReference; lastKnownFileType = wrapper; path = LLNIDAQ.plugin; sourceTree = "<group>"; };
+		6917A28124BBB699002E0275 /* Media.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Media.xcassets; sourceTree = "<group>"; };
+		6920D8B12A9645BA004DCB16 /* Knot.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Knot.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		6920D8B32A964628004DCB16 /* Fixate.plugin */ = {isa = PBXFileReference; lastKnownFileType = wrapper; name = Fixate.plugin; path = "../../Task_Plugins/Fixate/build/Release Universal/Fixate.plugin"; sourceTree = "<group>"; };
+		6920D8B52A964649004DCB16 /* GaborRFMap.plugin */ = {isa = PBXFileReference; lastKnownFileType = wrapper; name = GaborRFMap.plugin; path = "../../Task_Plugins/GaborRFMap/build/Release Universal/GaborRFMap.plugin"; sourceTree = "<group>"; };
+		6920D8B72A964668004DCB16 /* TwoOpto.plugin */ = {isa = PBXFileReference; lastKnownFileType = wrapper; name = TwoOpto.plugin; path = "../../Task_Plugins/TwoOpto/build/Release Universal/TwoOpto.plugin"; sourceTree = "<group>"; };
+		6920D8B92A96467E004DCB16 /* Transect.plugin */ = {isa = PBXFileReference; lastKnownFileType = wrapper; name = Transect.plugin; path = "../../Task_Plugins/Transect/build/Release Universal/Transect.plugin"; sourceTree = "<group>"; };
+		6920D8BB2A9646A7004DCB16 /* StimQuench.plugin */ = {isa = PBXFileReference; lastKnownFileType = wrapper; name = StimQuench.plugin; path = "../../Task_Plugins/StimQuench/build/Release Universal/StimQuench.plugin"; sourceTree = "<group>"; };
+		6920D8BD2A9646C0004DCB16 /* Staircase.plugin */ = {isa = PBXFileReference; lastKnownFileType = wrapper; name = Staircase.plugin; path = "../../Task_Plugins/Staircase/build/Release Universal/Staircase.plugin"; sourceTree = "<group>"; };
+		6920D8BF2A9646D3004DCB16 /* SignalDetection5.plugin */ = {isa = PBXFileReference; lastKnownFileType = wrapper; name = SignalDetection5.plugin; path = "../../Task_Plugins/SignalDetection5/build/Release Universal/SignalDetection5.plugin"; sourceTree = "<group>"; };
+		6920D8C12A9646EA004DCB16 /* RFMap.plugin */ = {isa = PBXFileReference; lastKnownFileType = wrapper; name = RFMap.plugin; path = "../../Task_Plugins/RFMap/build/Release Universal/RFMap.plugin"; sourceTree = "<group>"; };
+		6920D8C32A964703004DCB16 /* OptoMap.plugin */ = {isa = PBXFileReference; lastKnownFileType = wrapper; name = OptoMap.plugin; path = "../../Task_Plugins/OptoMap/build/Release Universal/OptoMap.plugin"; sourceTree = "<group>"; };
+		6920D8C52A96471C004DCB16 /* OKPower.plugin */ = {isa = PBXFileReference; lastKnownFileType = wrapper; name = OKPower.plugin; path = "../../Task_Plugins/OKPower/build/Release Universal/OKPower.plugin"; sourceTree = "<group>"; };
+		6920D8C72A96472E004DCB16 /* OKernel.plugin */ = {isa = PBXFileReference; lastKnownFileType = wrapper; name = OKernel.plugin; path = "../../Task_Plugins/OKernel/build/Release Universal/OKernel.plugin"; sourceTree = "<group>"; };
+		6920D8C92A965818004DCB16 /* MTND.plugin */ = {isa = PBXFileReference; lastKnownFileType = wrapper; name = MTND.plugin; path = "../../Task_Plugins/MTND/build/Release Universal/MTND.plugin"; sourceTree = "<group>"; };
+		6920D8CB2A965830004DCB16 /* MTNC.plugin */ = {isa = PBXFileReference; lastKnownFileType = wrapper; name = MTNC.plugin; path = "../../Task_Plugins/MTNC/build/Release Universal/MTNC.plugin"; sourceTree = "<group>"; };
+		69512C7827503C8E00C864A8 /* Info Universal.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "Info Universal.plist"; sourceTree = SOURCE_ROOT; };
+		69512CC72752942800C864A8 /* Knot.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Knot.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		695CB2FF2767D79300D7F097 /* Knot Intel.xcconfig */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.xcconfig; name = "Knot Intel.xcconfig"; path = "../../Configurations/Knot Intel.xcconfig"; sourceTree = "<group>"; };
+		696497382E9DB51A003FC969 /* IDReadout.plugin */ = {isa = PBXFileReference; lastKnownFileType = wrapper; name = IDReadout.plugin; path = "../../Task_Plugins/IDReadout/build/Release Native/IDReadout.plugin"; sourceTree = SOURCE_ROOT; };
+		696D8C8A075D683B0057453A /* UserDefaults.plist */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = text.plist.xml; path = UserDefaults.plist; sourceTree = SOURCE_ROOT; };
+		6973ACE52CCEAA17003F8EF6 /* MTSigma.plugin */ = {isa = PBXFileReference; lastKnownFileType = wrapper; name = MTSigma.plugin; path = "../../../Task_Plugins/MTSigma/build/Release Native/MTSigma.plugin"; sourceTree = "<group>"; };
+		6976BE5F2BD897DD00A2328A /* MTSigma.plugin */ = {isa = PBXFileReference; lastKnownFileType = wrapper; name = MTSigma.plugin; path = "../../Task_Plugins/MTSigma/build/Release Intel/MTSigma.plugin"; sourceTree = "<group>"; };
+		697F7D852AC09096002C1B5E /* LLEyeLinkDataDevice.plugin */ = {isa = PBXFileReference; lastKnownFileType = wrapper; name = LLEyeLinkDataDevice.plugin; path = "../../Data_Plugins/LLEyeLinkPlugin/build/Release Universal/LLEyeLinkDataDevice.plugin"; sourceTree = "<group>"; };
+		697F7D872AC090C6002C1B5E /* LLMCCDAQ.plugin */ = {isa = PBXFileReference; lastKnownFileType = wrapper; name = LLMCCDAQ.plugin; path = "../../Data_Plugins/LLMCCDAQ/build/Release Universal/LLMCCDAQ.plugin"; sourceTree = "<group>"; };
+		697F7D892AC090D7002C1B5E /* LLMouseDataDevice.plugin */ = {isa = PBXFileReference; lastKnownFileType = wrapper; name = LLMouseDataDevice.plugin; path = "../../Data_Plugins/LLMouseDataDevice/build/Release Universal/LLMouseDataDevice.plugin"; sourceTree = "<group>"; };
+		697F7D8D2AC090F4002C1B5E /* LLSynthDataDevice.plugin */ = {isa = PBXFileReference; lastKnownFileType = wrapper; name = LLSynthDataDevice.plugin; path = "../../Data_Plugins/LLSynthDataDevice/build/Release Universal/LLSynthDataDevice.plugin"; sourceTree = "<group>"; };
+		697F7D8F2AC09151002C1B5E /* DotsRFMap.plugin */ = {isa = PBXFileReference; lastKnownFileType = wrapper; name = DotsRFMap.plugin; path = "../../Task_Plugins/DotsRFMap/build/Release Universal/DotsRFMap.plugin"; sourceTree = "<group>"; };
+		697F7DA72AC0A1B8002C1B5E /* LabJackU6DataDevice.plugin */ = {isa = PBXFileReference; lastKnownFileType = wrapper; name = LabJackU6DataDevice.plugin; path = "../../Data_Plugins/LabJackU6DataDevice/build/Release Intel/LabJackU6DataDevice.plugin"; sourceTree = "<group>"; };
+		697F7DA92AC0A1CA002C1B5E /* LablibITC18.plugin */ = {isa = PBXFileReference; lastKnownFileType = wrapper; name = LablibITC18.plugin; path = "../../Data_Plugins/LablibITC18/build/Release Intel/LablibITC18.plugin"; sourceTree = "<group>"; };
+		697F7DAB2AC0A1D8002C1B5E /* LLEyeLinkDataDevice.plugin */ = {isa = PBXFileReference; lastKnownFileType = wrapper; name = LLEyeLinkDataDevice.plugin; path = "../../Data_Plugins/LLEyeLinkPlugin/build/Release Intel/LLEyeLinkDataDevice.plugin"; sourceTree = "<group>"; };
+		697F7DAD2AC0A1E5002C1B5E /* LLMCCDAQ.plugin */ = {isa = PBXFileReference; lastKnownFileType = wrapper; name = LLMCCDAQ.plugin; path = "../../Data_Plugins/LLMCCDAQ/build/Release Intel/LLMCCDAQ.plugin"; sourceTree = "<group>"; };
+		697F7DAF2AC0A1F8002C1B5E /* LLMouseDataDevice.plugin */ = {isa = PBXFileReference; lastKnownFileType = wrapper; name = LLMouseDataDevice.plugin; path = "../../Data_Plugins/LLMouseDataDevice/build/Release Intel/LLMouseDataDevice.plugin"; sourceTree = "<group>"; };
+		697F7DB12AC0A205002C1B5E /* LLNIDAQ.plugin */ = {isa = PBXFileReference; lastKnownFileType = wrapper; name = LLNIDAQ.plugin; path = "../../Data_Plugins/LLNIDAQ/build/Release Intel/LLNIDAQ.plugin"; sourceTree = "<group>"; };
+		697F7DB32AC0A212002C1B5E /* LLSynthDataDevice.plugin */ = {isa = PBXFileReference; lastKnownFileType = wrapper; name = LLSynthDataDevice.plugin; path = "../../Data_Plugins/LLSynthDataDevice/build/Release Intel/LLSynthDataDevice.plugin"; sourceTree = "<group>"; };
+		697F7DB52AC0A23B002C1B5E /* DotsRFMap.plugin */ = {isa = PBXFileReference; lastKnownFileType = wrapper; name = DotsRFMap.plugin; path = "../../Task_Plugins/DotsRFMap/build/Release Intel/DotsRFMap.plugin"; sourceTree = "<group>"; };
+		697F7DB72AC0A246002C1B5E /* Fixate.plugin */ = {isa = PBXFileReference; lastKnownFileType = wrapper; name = Fixate.plugin; path = "../../Task_Plugins/Fixate/build/Release Intel/Fixate.plugin"; sourceTree = "<group>"; };
+		697F7DB92AC0A259002C1B5E /* GaborRFMap.plugin */ = {isa = PBXFileReference; lastKnownFileType = wrapper; name = GaborRFMap.plugin; path = "../../Task_Plugins/GaborRFMap/build/Release Intel/GaborRFMap.plugin"; sourceTree = "<group>"; };
+		697F7DD12AC0A306002C1B5E /* MTNC.plugin */ = {isa = PBXFileReference; lastKnownFileType = wrapper; name = MTNC.plugin; path = "../../Task_Plugins/MTNC/build/Release Intel/MTNC.plugin"; sourceTree = "<group>"; };
+		697F7DD52AC0A326002C1B5E /* OKernel.plugin */ = {isa = PBXFileReference; lastKnownFileType = wrapper; name = OKernel.plugin; path = "../../Task_Plugins/OKernel/build/Release Intel/OKernel.plugin"; sourceTree = "<group>"; };
+		697F7DD72AC0A37F002C1B5E /* OKPower.plugin */ = {isa = PBXFileReference; lastKnownFileType = wrapper; name = OKPower.plugin; path = "../../Task_Plugins/OKPower/build/Release Intel/OKPower.plugin"; sourceTree = "<group>"; };
+		697F7DD92AC0A392002C1B5E /* OptoMap.plugin */ = {isa = PBXFileReference; lastKnownFileType = wrapper; name = OptoMap.plugin; path = "../../Task_Plugins/OptoMap/build/Release Intel/OptoMap.plugin"; sourceTree = "<group>"; };
+		697F7DDB2AC0A3A3002C1B5E /* Pavlop.plugin */ = {isa = PBXFileReference; lastKnownFileType = wrapper; name = Pavlop.plugin; path = "../../Task_Plugins/Pavlop/build/Release Intel/Pavlop.plugin"; sourceTree = "<group>"; };
+		697F7DDD2AC0A3AF002C1B5E /* RFMap.plugin */ = {isa = PBXFileReference; lastKnownFileType = wrapper; name = RFMap.plugin; path = "../../Task_Plugins/RFMap/build/Release Intel/RFMap.plugin"; sourceTree = "<group>"; };
+		697F7DE32AC0A3EE002C1B5E /* StimQuench.plugin */ = {isa = PBXFileReference; lastKnownFileType = wrapper; name = StimQuench.plugin; path = "../../Task_Plugins/StimQuench/build/Release Intel/StimQuench.plugin"; sourceTree = "<group>"; };
+		697F7DE52AC0A3FA002C1B5E /* Transect.plugin */ = {isa = PBXFileReference; lastKnownFileType = wrapper; name = Transect.plugin; path = "../../Task_Plugins/Transect/build/Release Intel/Transect.plugin"; sourceTree = "<group>"; };
+		697F7DE72AC0A404002C1B5E /* TwoOpto.plugin */ = {isa = PBXFileReference; lastKnownFileType = wrapper; name = TwoOpto.plugin; path = "../../Task_Plugins/TwoOpto/build/Release Intel/TwoOpto.plugin"; sourceTree = "<group>"; };
+		697F7E3E2AC0A6D4002C1B5E /* SignalDetection5.plugin */ = {isa = PBXFileReference; lastKnownFileType = wrapper; name = SignalDetection5.plugin; path = "../../Task_Plugins/SignalDetection5/build/Release Intel/SignalDetection5.plugin"; sourceTree = "<group>"; };
+		697F7E432AC0A9CB002C1B5E /* Staircase.plugin */ = {isa = PBXFileReference; lastKnownFileType = wrapper; name = Staircase.plugin; path = "../../Task_Plugins/Staircase/build/Release Intel/Staircase.plugin"; sourceTree = "<group>"; };
+		697F7E452AC0BC78002C1B5E /* Info Intel.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = "Info Intel.plist"; sourceTree = SOURCE_ROOT; };
+		697F7E4B2AC0C13B002C1B5E /* MTND.plugin */ = {isa = PBXFileReference; lastKnownFileType = wrapper; name = MTND.plugin; path = "../../Task_Plugins/MTND/build/Release Intel/MTND.plugin"; sourceTree = "<group>"; };
+		697F7E4D2AC0D8A1002C1B5E /* Info Native.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "Info Native.plist"; sourceTree = SOURCE_ROOT; };
+		697F7E9F2AC0D8F4002C1B5E /* Knot.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Knot.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		69815AA72ACE5061004FEC57 /* LablibMatlab.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = LablibMatlab.framework; path = "../../Frameworks/LablibMatlab/build/Release Intel/LablibMatlab.framework"; sourceTree = "<group>"; };
+		69815ADB2ACF3022004FEC57 /* Default Calibration.txt */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text; path = "Default Calibration.txt"; sourceTree = "<group>"; };
+		69822BCA044760BB00A80164 /* KNAppController.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = KNAppController.h; sourceTree = "<group>"; };
+		69822BCB044760BB00A80164 /* KNAppController.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = KNAppController.m; sourceTree = "<group>"; };
+		699981DD0A8A7B5400101ABF /* loud200Hz200msSq.aiff */ = {isa = PBXFileReference; lastKnownFileType = audio.aiff; name = loud200Hz200msSq.aiff; path = ../../Resources/Sounds/loud200Hz200msSq.aiff; sourceTree = SOURCE_ROOT; };
+		699981DE0A8A7B5400101ABF /* shortCorrect.aiff */ = {isa = PBXFileReference; lastKnownFileType = audio.aiff; name = shortCorrect.aiff; path = ../../Resources/Sounds/shortCorrect.aiff; sourceTree = SOURCE_ROOT; };
+		699981DF0A8A7B5400101ABF /* shortNotCorrect.aiff */ = {isa = PBXFileReference; lastKnownFileType = audio.aiff; name = shortNotCorrect.aiff; path = ../../Resources/Sounds/shortNotCorrect.aiff; sourceTree = SOURCE_ROOT; };
+		69A4A1711FCA18C7002F6F8C /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.xib; name = Base; path = Base.lproj/KNSummaryController.xib; sourceTree = "<group>"; };
+		69A4A1721FCA18C7002F6F8C /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.xib; name = Base; path = Base.lproj/MainMenu.xib; sourceTree = "<group>"; };
+		69A4A1741FCA18F8002F6F8C /* Base */ = {isa = PBXFileReference; fileEncoding = 10; lastKnownFileType = text.plist.strings; name = Base; path = Base.lproj/InfoPlist.strings; sourceTree = "<group>"; };
+		69A5868026F3AD4500FFD76A /* Credits.rtf */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.rtf; path = Credits.rtf; sourceTree = "<group>"; };
+		69A9F9472AC0E73A004A2ABE /* Lablib.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Lablib.framework; path = "../../Frameworks/Lablib/build/Release Native/Lablib.framework"; sourceTree = "<group>"; };
+		69A9F9492AC0E74D004A2ABE /* LablibMatlab.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = LablibMatlab.framework; path = "../../Frameworks/LablibMatlab/build/Release Native/LablibMatlab.framework"; sourceTree = "<group>"; };
+		69AFD0512335248800175A9D /* Matlab */ = {isa = PBXFileReference; lastKnownFileType = folder; name = Matlab; path = "../../../Lablib-Matlab/Matlab"; sourceTree = "<group>"; };
+		69B1234020328F960064A57C /* 200Hz300msSq.aiff */ = {isa = PBXFileReference; lastKnownFileType = audio.aiff; name = 200Hz300msSq.aiff; path = ../../Resources/Sounds/200Hz300msSq.aiff; sourceTree = "<group>"; };
+		69B1234120328F970064A57C /* 200Hz200msSq.aiff */ = {isa = PBXFileReference; lastKnownFileType = audio.aiff; name = 200Hz200msSq.aiff; path = ../../Resources/Sounds/200Hz200msSq.aiff; sourceTree = "<group>"; };
+		69B1234220328F970064A57C /* 200Hz500msSq.aiff */ = {isa = PBXFileReference; lastKnownFileType = audio.aiff; name = 200Hz500msSq.aiff; path = ../../Resources/Sounds/200Hz500msSq.aiff; sourceTree = "<group>"; };
+		69B1234320328F970064A57C /* 200Hz400msSq.aiff */ = {isa = PBXFileReference; lastKnownFileType = audio.aiff; name = 200Hz400msSq.aiff; path = ../../Resources/Sounds/200Hz400msSq.aiff; sourceTree = "<group>"; };
+		69B5F8C92DE6A12200B452B3 /* OKernel.plugin */ = {isa = PBXFileReference; lastKnownFileType = wrapper; name = OKernel.plugin; path = "../../Task_Plugins/OKernel/build/Release Native/OKernel.plugin"; sourceTree = SOURCE_ROOT; };
+		69B5F8CB2DE6A14C00B452B3 /* OKPower.plugin */ = {isa = PBXFileReference; lastKnownFileType = wrapper; name = OKPower.plugin; path = "../../Task_Plugins/OKPower/build/Release Native/OKPower.plugin"; sourceTree = SOURCE_ROOT; };
+		69B5F8CF2DE73DA800B452B3 /* IDKernel.plugin */ = {isa = PBXFileReference; lastKnownFileType = wrapper; name = IDKernel.plugin; path = "../../Task_Plugins/IDKernel/build/Release Native/IDKernel.plugin"; sourceTree = SOURCE_ROOT; };
+		69B9AE720482FBDD00F95509 /* KNSummaryController.h */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.h; path = KNSummaryController.h; sourceTree = "<group>"; };
+		69B9AE730482FBDD00F95509 /* KNSummaryController.m */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.objc; path = KNSummaryController.m; sourceTree = "<group>"; };
+		69C63C332ACE4E1500EECAA7 /* Lablib.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Lablib.framework; path = "../../Frameworks/Lablib/build/Release Intel/Lablib.framework"; sourceTree = "<group>"; };
+		69D2332A2DFBBC5400C52AB6 /* OptoTrain.plugin */ = {isa = PBXFileReference; lastKnownFileType = wrapper; name = OptoTrain.plugin; path = "../../Task_Plugins/OptoTrain/build/Release Native/OptoTrain.plugin"; sourceTree = SOURCE_ROOT; };
+		69D61BEE2D94BAD000082EDB /* Fixate.plugin */ = {isa = PBXFileReference; lastKnownFileType = wrapper; name = Fixate.plugin; path = "../../Task_Plugins/Fixate/build/Release Native/Fixate.plugin"; sourceTree = SOURCE_ROOT; };
+		69D61BF22D94BBAA00082EDB /* Blink.plugin */ = {isa = PBXFileReference; lastKnownFileType = wrapper; name = Blink.plugin; path = "../../Task_Plugins/Blink/build/Release Native/Blink.plugin"; sourceTree = SOURCE_ROOT; };
+		69D8FB1F2D6EB15E0093BAAC /* AttendTuning.plugin */ = {isa = PBXFileReference; lastKnownFileType = wrapper; name = AttendTuning.plugin; path = "../../Task_Plugins/AttendTuning/build/Release Native/AttendTuning.plugin"; sourceTree = SOURCE_ROOT; };
+		69DACB3A0A1787EE00B914AA /* KnotPlugin.icns */ = {isa = PBXFileReference; lastKnownFileType = image.icns; path = KnotPlugin.icns; sourceTree = "<group>"; };
+		69DC9F392262B3200084AB1B /* Knot.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = Knot.entitlements; sourceTree = "<group>"; };
+		69E167E72DDFD815001AB1CF /* IDPsych.plugin */ = {isa = PBXFileReference; lastKnownFileType = wrapper; name = IDPsych.plugin; path = "../../Task_Plugins/IDPsych/build/Release Native/IDPsych.plugin"; sourceTree = SOURCE_ROOT; };
+		69E3C29C0C4ABF1A003C6763 /* 200Hz100msSq.aiff */ = {isa = PBXFileReference; lastKnownFileType = audio.aiff; name = 200Hz100msSq.aiff; path = ../../Resources/Sounds/200Hz100msSq.aiff; sourceTree = SOURCE_ROOT; };
+		69ED37F32CB0A6A000233781 /* LLMCCDAQ.plugin */ = {isa = PBXFileReference; lastKnownFileType = wrapper; name = LLMCCDAQ.plugin; path = "../../../Data_Plugins/LLMCCDAQ/build/Release Native/LLMCCDAQ.plugin"; sourceTree = "<group>"; };
+		69ED37F52CB0A6E700233781 /* LLMouseDataDevice.plugin */ = {isa = PBXFileReference; lastKnownFileType = wrapper; name = LLMouseDataDevice.plugin; path = "../../../Data_Plugins/LLMouseDataDevice/build/Release Native/LLMouseDataDevice.plugin"; sourceTree = "<group>"; };
+		69ED37F72CB0A6FF00233781 /* LLSynthDataDevice.plugin */ = {isa = PBXFileReference; lastKnownFileType = wrapper; name = LLSynthDataDevice.plugin; path = "../../../Data_Plugins/LLSynthDataDevice/build/Release Native/LLSynthDataDevice.plugin"; sourceTree = "<group>"; };
+		69ED37FB2CB0A7DB00233781 /* GaborARFMap.plugin */ = {isa = PBXFileReference; lastKnownFileType = wrapper; name = GaborARFMap.plugin; path = "../../../Task_Plugins/GaborARFMap/build/Release Native/GaborARFMap.plugin"; sourceTree = "<group>"; };
+		69ED37FD2CB0A7F500233781 /* GaborRFMap.plugin */ = {isa = PBXFileReference; lastKnownFileType = wrapper; name = GaborRFMap.plugin; path = "../../../Task_Plugins/GaborRFMap/build/Release Native/GaborRFMap.plugin"; sourceTree = "<group>"; };
+		69EE5FC31E994C2A00BC3787 /* MouseCorrect.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = MouseCorrect.wav; sourceTree = "<group>"; };
+		69EE5FC41E994C2A00BC3787 /* MouseFailed.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = MouseFailed.wav; sourceTree = "<group>"; };
+		69EE5FC51E994C2A00BC3787 /* MouseLeverDown.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = MouseLeverDown.wav; sourceTree = "<group>"; };
+		69EE5FC61E994C2A00BC3787 /* MouseWaitForLever.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = MouseWaitForLever.wav; sourceTree = "<group>"; };
+		69EE5FC71E994C2A00BC3787 /* MouseWrong.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = MouseWrong.wav; sourceTree = "<group>"; };
+		69EF3C222BE085FF00D23A61 /* IDPhys3.plugin */ = {isa = PBXFileReference; lastKnownFileType = wrapper; name = IDPhys3.plugin; path = "../../../Task_Plugins/IDPhys3/build/Release Native/IDPhys3.plugin"; sourceTree = "<group>"; };
+		69F11F460B1E70260068A6CF /* 4G.aiff */ = {isa = PBXFileReference; lastKnownFileType = audio.aiff; name = 4G.aiff; path = ../../Resources/Sounds/4G.aiff; sourceTree = SOURCE_ROOT; };
+		69F11F480B1E70380068A6CF /* 5C.aiff */ = {isa = PBXFileReference; lastKnownFileType = audio.aiff; name = 5C.aiff; path = ../../Resources/Sounds/5C.aiff; sourceTree = SOURCE_ROOT; };
+		69F11F490B1E70380068A6CF /* 5G.aiff */ = {isa = PBXFileReference; lastKnownFileType = audio.aiff; name = 5G.aiff; path = ../../Resources/Sounds/5G.aiff; sourceTree = SOURCE_ROOT; };
+		69F11F4A0B1E70380068A6CF /* 6C.aiff */ = {isa = PBXFileReference; lastKnownFileType = audio.aiff; name = 6C.aiff; path = ../../Resources/Sounds/6C.aiff; sourceTree = SOURCE_ROOT; };
+		69F11F4B0B1E70380068A6CF /* 6G.aiff */ = {isa = PBXFileReference; lastKnownFileType = audio.aiff; name = 6G.aiff; path = ../../Resources/Sounds/6G.aiff; sourceTree = SOURCE_ROOT; };
+		69F11F4C0B1E70380068A6CF /* 7C.aiff */ = {isa = PBXFileReference; lastKnownFileType = audio.aiff; name = 7C.aiff; path = ../../Resources/Sounds/7C.aiff; sourceTree = SOURCE_ROOT; };
+		69F11F4D0B1E70380068A6CF /* 7G.aiff */ = {isa = PBXFileReference; lastKnownFileType = audio.aiff; name = 7G.aiff; path = ../../Resources/Sounds/7G.aiff; sourceTree = SOURCE_ROOT; };
+		69F11F540B1E70410068A6CF /* Correct.aiff */ = {isa = PBXFileReference; lastKnownFileType = audio.aiff; name = Correct.aiff; path = ../../Resources/Sounds/Correct.aiff; sourceTree = SOURCE_ROOT; };
+		69F11F560B1E704A0068A6CF /* Wrong.aiff */ = {isa = PBXFileReference; lastKnownFileType = audio.aiff; name = Wrong.aiff; path = ../../Resources/Sounds/Wrong.aiff; sourceTree = SOURCE_ROOT; };
+		69F35F442CEE73AC00906A71 /* DotsRFMap.plugin */ = {isa = PBXFileReference; lastKnownFileType = wrapper; name = DotsRFMap.plugin; path = "../../../Task_Plugins/DotsRFMap/build/Release Native/DotsRFMap.plugin"; sourceTree = "<group>"; };
+		69F5A62B2CB5FF8300DDA37C /* RFMap.plugin */ = {isa = PBXFileReference; lastKnownFileType = wrapper; name = RFMap.plugin; path = "../../../Task_Plugins/RFMap/build/Release Native/RFMap.plugin"; sourceTree = "<group>"; };
+		69F5A62D2CB6006400DDA37C /* LLEyeLinkDataDevice.plugin */ = {isa = PBXFileReference; lastKnownFileType = wrapper; name = LLEyeLinkDataDevice.plugin; path = "../../../Data_Plugins/LLEyeLinkPlugin/build/Release Native/LLEyeLinkDataDevice.plugin"; sourceTree = "<group>"; };
+		69F5A6382CB6019100DDA37C /* SignalDetection5.plugin */ = {isa = PBXFileReference; lastKnownFileType = wrapper; name = SignalDetection5.plugin; path = "../../../Task_Plugins/SignalDetection5/build/Release Native/SignalDetection5.plugin"; sourceTree = "<group>"; };
+		69F5A63A2CB601BD00DDA37C /* Staircase.plugin */ = {isa = PBXFileReference; lastKnownFileType = wrapper; name = Staircase.plugin; path = "../../../Task_Plugins/Staircase/build/Release Native/Staircase.plugin"; sourceTree = "<group>"; };
+		69F5A63C2CB601E200DDA37C /* StimQuench.plugin */ = {isa = PBXFileReference; lastKnownFileType = wrapper; name = StimQuench.plugin; path = "../../../Task_Plugins/StimQuench/build/Release Native/StimQuench.plugin"; sourceTree = "<group>"; };
+		69F5A63E2CB6020F00DDA37C /* Transect.plugin */ = {isa = PBXFileReference; lastKnownFileType = wrapper; name = Transect.plugin; path = "../../../Task_Plugins/Transect/build/Release Native/Transect.plugin"; sourceTree = "<group>"; };
+		69F7326B2CBEB5B100D15AC3 /* MTNC.plugin */ = {isa = PBXFileReference; lastKnownFileType = wrapper; name = MTNC.plugin; path = "../../../Task_Plugins/MTNC/build/Release Native/MTNC.plugin"; sourceTree = "<group>"; };
+		69F7326D2CBEB5C900D15AC3 /* MTND.plugin */ = {isa = PBXFileReference; lastKnownFileType = wrapper; name = MTND.plugin; path = "../../../Task_Plugins/MTND/build/Release Native/MTND.plugin"; sourceTree = "<group>"; };
+		69FB753D2E54C12E00DD842F /* TwoOpto.plugin */ = {isa = PBXFileReference; lastKnownFileType = wrapper; name = TwoOpto.plugin; path = "../../Task_Plugins/TwoOpto/build/Release Native/TwoOpto.plugin"; sourceTree = SOURCE_ROOT; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		6920D8892A9645BA004DCB16 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3F2165982A965EB0003D0C31 /* Lablib.framework in Frameworks */,
+				3F21659C2A965F6C003D0C31 /* LablibMatlab.framework in Frameworks */,
+				6920D88A2A9645BA004DCB16 /* Cocoa.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		69512CAC2752942800C864A8 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				69512CAD2752942800C864A8 /* Cocoa.framework in Frameworks */,
+				69C63C342ACE4E1500EECAA7 /* Lablib.framework in Frameworks */,
+				69815AAA2ACE5128004FEC57 /* LablibMatlab.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		697F7E792AC0D8F4002C1B5E /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				69A9F9482AC0E73E004A2ABE /* Lablib.framework in Frameworks */,
+				69A9F94B2AC0E757004A2ABE /* LablibMatlab.framework in Frameworks */,
+				697F7E7C2AC0D8F4002C1B5E /* Cocoa.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		080E96DDFE201D6D7F000001 /* Classes */ = {
+			isa = PBXGroup;
+			children = (
+				69822BCA044760BB00A80164 /* KNAppController.h */,
+				69822BCB044760BB00A80164 /* KNAppController.m */,
+				69B9AE720482FBDD00F95509 /* KNSummaryController.h */,
+				69B9AE730482FBDD00F95509 /* KNSummaryController.m */,
+			);
+			name = Classes;
+			sourceTree = "<group>";
+		};
+		19C28FACFE9D520D11CA2CBB /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				69512CC72752942800C864A8 /* Knot.app */,
+				6920D8B12A9645BA004DCB16 /* Knot.app */,
+				697F7E9F2AC0D8F4002C1B5E /* Knot.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		29B97314FDCFA39411CA2CEA /* terstes */ = {
+			isa = PBXGroup;
+			children = (
+				696A9CD31F95528600C6527B /* xcconfig */,
+				080E96DDFE201D6D7F000001 /* Classes */,
+				6972F5CC27652AE6007C45E7 /* Embedded Plugins Intel */,
+				697F7F102AC0E3AA002C1B5E /* Embedded Plugins Native */,
+				6920D8622A964571004DCB16 /* Embedded Plugins Universal */,
+				29B97323FDCFA39411CA2CEA /* Frameworks */,
+				29B97315FDCFA39411CA2CEA /* Other Sources */,
+				696D3830059E19990018E5D5 /* Plists */,
+				19C28FACFE9D520D11CA2CBB /* Products */,
+				29B97317FDCFA39411CA2CEA /* Resources */,
+			);
+			name = terstes;
+			sourceTree = "<group>";
+		};
+		29B97315FDCFA39411CA2CEA /* Other Sources */ = {
+			isa = PBXGroup;
+			children = (
+				29B97316FDCFA39411CA2CEA /* main.m */,
+			);
+			name = "Other Sources";
+			sourceTree = "<group>";
+		};
+		29B97317FDCFA39411CA2CEA /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				69A5868026F3AD4500FFD76A /* Credits.rtf */,
+				69815ADB2ACF3022004FEC57 /* Default Calibration.txt */,
+				69A4A1731FCA18F8002F6F8C /* InfoPlist.strings */,
+				69DC9F392262B3200084AB1B /* Knot.entitlements */,
+				69DACB3A0A1787EE00B914AA /* KnotPlugin.icns */,
+				69A4A1691FCA18B3002F6F8C /* KNSummaryController.xib */,
+				69A4A16B1FCA18B3002F6F8C /* MainMenu.xib */,
+				6917A28124BBB699002E0275 /* Media.xcassets */,
+				69AFD0512335248800175A9D /* Matlab */,
+				69EE5FC21E993B9800BC3787 /* Sounds */,
+			);
+			name = Resources;
+			sourceTree = "<group>";
+		};
+		29B97323FDCFA39411CA2CEA /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				69815AA72ACE5061004FEC57 /* LablibMatlab.framework */,
+				3F2165972A965EB0003D0C31 /* Lablib.framework */,
+				69A9F9472AC0E73A004A2ABE /* Lablib.framework */,
+				69C63C332ACE4E1500EECAA7 /* Lablib.framework */,
+				3F2165992A965ED6003D0C31 /* LablibMatlab.framework */,
+				69A9F9492AC0E74D004A2ABE /* LablibMatlab.framework */,
+				1058C7A1FEA54F0111CA2CBB /* Cocoa.framework */,
+				29B97325FDCFA39411CA2CEA /* Foundation.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		6920D8622A964571004DCB16 /* Embedded Plugins Universal */ = {
+			isa = PBXGroup;
+			children = (
+				697F7D852AC09096002C1B5E /* LLEyeLinkDataDevice.plugin */,
+				697F7D872AC090C6002C1B5E /* LLMCCDAQ.plugin */,
+				697F7D892AC090D7002C1B5E /* LLMouseDataDevice.plugin */,
+				697F7D8D2AC090F4002C1B5E /* LLSynthDataDevice.plugin */,
+				697F7D8F2AC09151002C1B5E /* DotsRFMap.plugin */,
+				6920D8B32A964628004DCB16 /* Fixate.plugin */,
+				6920D8B52A964649004DCB16 /* GaborRFMap.plugin */,
+				6920D8CB2A965830004DCB16 /* MTNC.plugin */,
+				6920D8C92A965818004DCB16 /* MTND.plugin */,
+				6920D8C72A96472E004DCB16 /* OKernel.plugin */,
+				6920D8C52A96471C004DCB16 /* OKPower.plugin */,
+				6920D8C32A964703004DCB16 /* OptoMap.plugin */,
+				6920D8C12A9646EA004DCB16 /* RFMap.plugin */,
+				6920D8BF2A9646D3004DCB16 /* SignalDetection5.plugin */,
+				6920D8BD2A9646C0004DCB16 /* Staircase.plugin */,
+				6920D8BB2A9646A7004DCB16 /* StimQuench.plugin */,
+				6920D8B92A96467E004DCB16 /* Transect.plugin */,
+				6920D8B72A964668004DCB16 /* TwoOpto.plugin */,
+			);
+			name = "Embedded Plugins Universal";
+			sourceTree = "<group>";
+		};
+		696A9CD31F95528600C6527B /* xcconfig */ = {
+			isa = PBXGroup;
+			children = (
+				695CB2FF2767D79300D7F097 /* Knot Intel.xcconfig */,
+				3FA9CA622ABF9CE3004E4BD8 /* Knot Native.xcconfig */,
+				3F2165912A95A400003D0C31 /* Knot Universal.xcconfig */,
+			);
+			name = xcconfig;
+			sourceTree = "<group>";
+		};
+		696D3830059E19990018E5D5 /* Plists */ = {
+			isa = PBXGroup;
+			children = (
+				697F7E452AC0BC78002C1B5E /* Info Intel.plist */,
+				69512C7827503C8E00C864A8 /* Info Universal.plist */,
+				697F7E4D2AC0D8A1002C1B5E /* Info Native.plist */,
+				696D8C8A075D683B0057453A /* UserDefaults.plist */,
+			);
+			name = Plists;
+			path = Sounds;
+			sourceTree = "<group>";
+		};
+		6972F5CC27652AE6007C45E7 /* Embedded Plugins Intel */ = {
+			isa = PBXGroup;
+			children = (
+				697F7DA72AC0A1B8002C1B5E /* LabJackU6DataDevice.plugin */,
+				697F7DA92AC0A1CA002C1B5E /* LablibITC18.plugin */,
+				697F7DAB2AC0A1D8002C1B5E /* LLEyeLinkDataDevice.plugin */,
+				697F7DAD2AC0A1E5002C1B5E /* LLMCCDAQ.plugin */,
+				697F7DAF2AC0A1F8002C1B5E /* LLMouseDataDevice.plugin */,
+				697F7DB12AC0A205002C1B5E /* LLNIDAQ.plugin */,
+				697F7DB32AC0A212002C1B5E /* LLSynthDataDevice.plugin */,
+				697F7DB52AC0A23B002C1B5E /* DotsRFMap.plugin */,
+				697F7DB72AC0A246002C1B5E /* Fixate.plugin */,
+				697F7DB92AC0A259002C1B5E /* GaborRFMap.plugin */,
+				697F7DD12AC0A306002C1B5E /* MTNC.plugin */,
+				697F7E4B2AC0C13B002C1B5E /* MTND.plugin */,
+				6976BE5F2BD897DD00A2328A /* MTSigma.plugin */,
+				697F7DD52AC0A326002C1B5E /* OKernel.plugin */,
+				697F7DD72AC0A37F002C1B5E /* OKPower.plugin */,
+				697F7DD92AC0A392002C1B5E /* OptoMap.plugin */,
+				697F7DDB2AC0A3A3002C1B5E /* Pavlop.plugin */,
+				697F7DDD2AC0A3AF002C1B5E /* RFMap.plugin */,
+				697F7E3E2AC0A6D4002C1B5E /* SignalDetection5.plugin */,
+				697F7E432AC0A9CB002C1B5E /* Staircase.plugin */,
+				697F7DE32AC0A3EE002C1B5E /* StimQuench.plugin */,
+				697F7DE52AC0A3FA002C1B5E /* Transect.plugin */,
+				697F7DE72AC0A404002C1B5E /* TwoOpto.plugin */,
+			);
+			name = "Embedded Plugins Intel";
+			sourceTree = "<group>";
+		};
+		697F7F102AC0E3AA002C1B5E /* Embedded Plugins Native */ = {
+			isa = PBXGroup;
+			children = (
+				3FEE891A2EFA145500F66F36 /* LLNIDAQ.plugin */,
+				69F5A62D2CB6006400DDA37C /* LLEyeLinkDataDevice.plugin */,
+				69ED37F72CB0A6FF00233781 /* LLSynthDataDevice.plugin */,
+				69ED37F52CB0A6E700233781 /* LLMouseDataDevice.plugin */,
+				69ED37F32CB0A6A000233781 /* LLMCCDAQ.plugin */,
+				69D8FB1F2D6EB15E0093BAAC /* AttendTuning.plugin */,
+				69D61BF22D94BBAA00082EDB /* Blink.plugin */,
+				69F35F442CEE73AC00906A71 /* DotsRFMap.plugin */,
+				69D61BEE2D94BAD000082EDB /* Fixate.plugin */,
+				69ED37FB2CB0A7DB00233781 /* GaborARFMap.plugin */,
+				69ED37FD2CB0A7F500233781 /* GaborRFMap.plugin */,
+				69B5F8CF2DE73DA800B452B3 /* IDKernel.plugin */,
+				69EF3C222BE085FF00D23A61 /* IDPhys3.plugin */,
+				69E167E72DDFD815001AB1CF /* IDPsych.plugin */,
+				696497382E9DB51A003FC969 /* IDReadout.plugin */,
+				3F7697792CCB085800F164D2 /* MemorySaccade.plugin */,
+				69F7326B2CBEB5B100D15AC3 /* MTNC.plugin */,
+				69F7326D2CBEB5C900D15AC3 /* MTND.plugin */,
+				6973ACE52CCEAA17003F8EF6 /* MTSigma.plugin */,
+				69B5F8CB2DE6A14C00B452B3 /* OKPower.plugin */,
+				69B5F8C92DE6A12200B452B3 /* OKernel.plugin */,
+				69D2332A2DFBBC5400C52AB6 /* OptoTrain.plugin */,
+				69F5A62B2CB5FF8300DDA37C /* RFMap.plugin */,
+				69F5A6382CB6019100DDA37C /* SignalDetection5.plugin */,
+				69F5A63A2CB601BD00DDA37C /* Staircase.plugin */,
+				69F5A63C2CB601E200DDA37C /* StimQuench.plugin */,
+				69F5A63E2CB6020F00DDA37C /* Transect.plugin */,
+				69FB753D2E54C12E00DD842F /* TwoOpto.plugin */,
+			);
+			path = "Embedded Plugins Native";
+			sourceTree = "<group>";
+		};
+		69EE5FC21E993B9800BC3787 /* Sounds */ = {
+			isa = PBXGroup;
+			children = (
+				69F11F460B1E70260068A6CF /* 4G.aiff */,
+				69F11F480B1E70380068A6CF /* 5C.aiff */,
+				69F11F490B1E70380068A6CF /* 5G.aiff */,
+				69F11F4A0B1E70380068A6CF /* 6C.aiff */,
+				69F11F4B0B1E70380068A6CF /* 6G.aiff */,
+				69F11F4C0B1E70380068A6CF /* 7C.aiff */,
+				69F11F4D0B1E70380068A6CF /* 7G.aiff */,
+				69E3C29C0C4ABF1A003C6763 /* 200Hz100msSq.aiff */,
+				69B1234120328F970064A57C /* 200Hz200msSq.aiff */,
+				69B1234020328F960064A57C /* 200Hz300msSq.aiff */,
+				69B1234320328F970064A57C /* 200Hz400msSq.aiff */,
+				69B1234220328F970064A57C /* 200Hz500msSq.aiff */,
+				69F11F540B1E70410068A6CF /* Correct.aiff */,
+				699981DD0A8A7B5400101ABF /* loud200Hz200msSq.aiff */,
+				69EE5FC31E994C2A00BC3787 /* MouseCorrect.wav */,
+				69EE5FC41E994C2A00BC3787 /* MouseFailed.wav */,
+				69EE5FC51E994C2A00BC3787 /* MouseLeverDown.wav */,
+				69EE5FC61E994C2A00BC3787 /* MouseWaitForLever.wav */,
+				69EE5FC71E994C2A00BC3787 /* MouseWrong.wav */,
+				699981DE0A8A7B5400101ABF /* shortCorrect.aiff */,
+				699981DF0A8A7B5400101ABF /* shortNotCorrect.aiff */,
+				69F11F560B1E704A0068A6CF /* Wrong.aiff */,
+			);
+			name = Sounds;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXHeadersBuildPhase section */
+		6920D8642A9645BA004DCB16 /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				6920D8652A9645BA004DCB16 /* KNAppController.h in Headers */,
+				6920D8662A9645BA004DCB16 /* KNSummaryController.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		69512C7E2752942800C864A8 /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				69512C7F2752942800C864A8 /* KNAppController.h in Headers */,
+				69512C802752942800C864A8 /* KNSummaryController.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		697F7E542AC0D8F4002C1B5E /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				697F7E552AC0D8F4002C1B5E /* KNAppController.h in Headers */,
+				697F7E562AC0D8F4002C1B5E /* KNSummaryController.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXHeadersBuildPhase section */
+
+/* Begin PBXNativeTarget section */
+		6920D8632A9645BA004DCB16 /* Knot Universal */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 6920D8AD2A9645BA004DCB16 /* Build configuration list for PBXNativeTarget "Knot Universal" */;
+			buildPhases = (
+				6920D8642A9645BA004DCB16 /* Headers */,
+				6920D8672A9645BA004DCB16 /* Resources */,
+				6920D8852A9645BA004DCB16 /* Sources */,
+				6920D8892A9645BA004DCB16 /* Frameworks */,
+				6920D88D2A9645BA004DCB16 /* Embed Frameworks and Libraries */,
+				6920D8902A9645BA004DCB16 /* Embed Lablib Plugins */,
+				6920D8AC2A9645BA004DCB16 /* Run Script Increment Build Count */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "Knot Universal";
+			productInstallPath = "$(HOME)/Applications";
+			productName = terstes;
+			productReference = 6920D8B12A9645BA004DCB16 /* Knot.app */;
+			productType = "com.apple.product-type.application";
+		};
+		69512C7D2752942800C864A8 /* Knot Intel */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 69512CC42752942800C864A8 /* Build configuration list for PBXNativeTarget "Knot Intel" */;
+			buildPhases = (
+				69512C7E2752942800C864A8 /* Headers */,
+				69512C812752942800C864A8 /* Resources */,
+				69512CA82752942800C864A8 /* Sources */,
+				69512CAC2752942800C864A8 /* Frameworks */,
+				69512CB02752942800C864A8 /* Embed Frameworks and Libraries */,
+				69512CB32752942800C864A8 /* Embed Lablib Plugins */,
+				69512CC32752942800C864A8 /* Run Script Increment Build Count */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "Knot Intel";
+			productInstallPath = "$(HOME)/Applications";
+			productName = terstes;
+			productReference = 69512CC72752942800C864A8 /* Knot.app */;
+			productType = "com.apple.product-type.application";
+		};
+		697F7E532AC0D8F4002C1B5E /* Knot */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 697F7E9A2AC0D8F4002C1B5E /* Build configuration list for PBXNativeTarget "Knot" */;
+			buildPhases = (
+				697F7E542AC0D8F4002C1B5E /* Headers */,
+				697F7E572AC0D8F4002C1B5E /* Resources */,
+				697F7E752AC0D8F4002C1B5E /* Sources */,
+				697F7E792AC0D8F4002C1B5E /* Frameworks */,
+				697F7E7D2AC0D8F4002C1B5E /* Embed Frameworks and Libraries */,
+				697F7E802AC0D8F4002C1B5E /* Embed Lablib Plugins */,
+				697F7E992AC0D8F4002C1B5E /* Increment Build Count */,
+				692020002C8246A7006E31A4 /* CodeSign Error Fix */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Knot;
+			productInstallPath = "$(HOME)/Applications";
+			productName = terstes;
+			productReference = 697F7E9F2AC0D8F4002C1B5E /* Knot.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		29B97313FDCFA39411CA2CEA /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 2600;
+			};
+			buildConfigurationList = 69CA1DF1088DA56D00D7ADEE /* Build configuration list for PBXProject "Knot" */;
+			compatibilityVersion = "Xcode 10.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 1;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 29B97314FDCFA39411CA2CEA /* terstes */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				69512C7D2752942800C864A8 /* Knot Intel */,
+				6920D8632A9645BA004DCB16 /* Knot Universal */,
+				697F7E532AC0D8F4002C1B5E /* Knot */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		6920D8672A9645BA004DCB16 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				6920D8682A9645BA004DCB16 /* UserDefaults.plist in Resources */,
+				6920D8692A9645BA004DCB16 /* KnotPlugin.icns in Resources */,
+				6920D86A2A9645BA004DCB16 /* loud200Hz200msSq.aiff in Resources */,
+				6920D86B2A9645BA004DCB16 /* 200Hz300msSq.aiff in Resources */,
+				6920D86C2A9645BA004DCB16 /* Credits.rtf in Resources */,
+				6920D86D2A9645BA004DCB16 /* shortCorrect.aiff in Resources */,
+				6920D86E2A9645BA004DCB16 /* MainMenu.xib in Resources */,
+				6920D86F2A9645BA004DCB16 /* MouseWrong.wav in Resources */,
+				6920D8702A9645BA004DCB16 /* MouseCorrect.wav in Resources */,
+				6920D8712A9645BA004DCB16 /* MouseWaitForLever.wav in Resources */,
+				6920D8722A9645BA004DCB16 /* Media.xcassets in Resources */,
+				69815ADE2ACF3022004FEC57 /* Default Calibration.txt in Resources */,
+				6920D8732A9645BA004DCB16 /* shortNotCorrect.aiff in Resources */,
+				6920D8742A9645BA004DCB16 /* 200Hz200msSq.aiff in Resources */,
+				6920D8752A9645BA004DCB16 /* 4G.aiff in Resources */,
+				6920D8762A9645BA004DCB16 /* 5C.aiff in Resources */,
+				6920D8772A9645BA004DCB16 /* 5G.aiff in Resources */,
+				6920D8782A9645BA004DCB16 /* 6C.aiff in Resources */,
+				6920D8792A9645BA004DCB16 /* 6G.aiff in Resources */,
+				6920D87A2A9645BA004DCB16 /* 7C.aiff in Resources */,
+				6920D87B2A9645BA004DCB16 /* Matlab in Resources */,
+				6920D87C2A9645BA004DCB16 /* 7G.aiff in Resources */,
+				6920D87D2A9645BA004DCB16 /* Correct.aiff in Resources */,
+				6920D87E2A9645BA004DCB16 /* 200Hz400msSq.aiff in Resources */,
+				6920D87F2A9645BA004DCB16 /* InfoPlist.strings in Resources */,
+				6920D8802A9645BA004DCB16 /* KNSummaryController.xib in Resources */,
+				6920D8812A9645BA004DCB16 /* MouseFailed.wav in Resources */,
+				6920D8822A9645BA004DCB16 /* Wrong.aiff in Resources */,
+				6920D8832A9645BA004DCB16 /* 200Hz500msSq.aiff in Resources */,
+				6920D8842A9645BA004DCB16 /* 200Hz100msSq.aiff in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		69512C812752942800C864A8 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				69512C822752942800C864A8 /* UserDefaults.plist in Resources */,
+				69512C832752942800C864A8 /* KnotPlugin.icns in Resources */,
+				69512C852752942800C864A8 /* loud200Hz200msSq.aiff in Resources */,
+				69512C862752942800C864A8 /* 200Hz300msSq.aiff in Resources */,
+				69512C882752942800C864A8 /* Credits.rtf in Resources */,
+				69512C892752942800C864A8 /* shortCorrect.aiff in Resources */,
+				69512C8B2752942800C864A8 /* MainMenu.xib in Resources */,
+				69512C8C2752942800C864A8 /* MouseWrong.wav in Resources */,
+				69512C8D2752942800C864A8 /* MouseCorrect.wav in Resources */,
+				69512C8E2752942800C864A8 /* MouseWaitForLever.wav in Resources */,
+				69512C902752942800C864A8 /* Media.xcassets in Resources */,
+				69815ADD2ACF3022004FEC57 /* Default Calibration.txt in Resources */,
+				69512C922752942800C864A8 /* shortNotCorrect.aiff in Resources */,
+				69512C932752942800C864A8 /* 200Hz200msSq.aiff in Resources */,
+				69512C942752942800C864A8 /* 4G.aiff in Resources */,
+				69512C952752942800C864A8 /* 5C.aiff in Resources */,
+				69512C962752942800C864A8 /* 5G.aiff in Resources */,
+				69512C972752942800C864A8 /* 6C.aiff in Resources */,
+				69512C992752942800C864A8 /* 6G.aiff in Resources */,
+				69512C9B2752942800C864A8 /* 7C.aiff in Resources */,
+				69512C9C2752942800C864A8 /* Matlab in Resources */,
+				69512C9D2752942800C864A8 /* 7G.aiff in Resources */,
+				69512C9E2752942800C864A8 /* Correct.aiff in Resources */,
+				69512CA02752942800C864A8 /* 200Hz400msSq.aiff in Resources */,
+				69512CA12752942800C864A8 /* InfoPlist.strings in Resources */,
+				69512CA22752942800C864A8 /* KNSummaryController.xib in Resources */,
+				69512CA42752942800C864A8 /* MouseFailed.wav in Resources */,
+				69512CA52752942800C864A8 /* Wrong.aiff in Resources */,
+				69512CA62752942800C864A8 /* 200Hz500msSq.aiff in Resources */,
+				6976BE602BD897DE00A2328A /* MTSigma.plugin in Resources */,
+				69512CA72752942800C864A8 /* 200Hz100msSq.aiff in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		697F7E572AC0D8F4002C1B5E /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				697F7E582AC0D8F4002C1B5E /* UserDefaults.plist in Resources */,
+				697F7E592AC0D8F4002C1B5E /* KnotPlugin.icns in Resources */,
+				697F7E5A2AC0D8F4002C1B5E /* loud200Hz200msSq.aiff in Resources */,
+				697F7E5B2AC0D8F4002C1B5E /* 200Hz300msSq.aiff in Resources */,
+				697F7E5C2AC0D8F4002C1B5E /* Credits.rtf in Resources */,
+				69FB753E2E54C12E00DD842F /* TwoOpto.plugin in Resources */,
+				697F7E5D2AC0D8F4002C1B5E /* shortCorrect.aiff in Resources */,
+				697F7E5E2AC0D8F4002C1B5E /* MainMenu.xib in Resources */,
+				69B5F8CA2DE6A12200B452B3 /* OKernel.plugin in Resources */,
+				697F7E5F2AC0D8F4002C1B5E /* MouseWrong.wav in Resources */,
+				697F7E602AC0D8F4002C1B5E /* MouseCorrect.wav in Resources */,
+				697F7E612AC0D8F4002C1B5E /* MouseWaitForLever.wav in Resources */,
+				697F7E622AC0D8F4002C1B5E /* Media.xcassets in Resources */,
+				69815ADF2ACF3022004FEC57 /* Default Calibration.txt in Resources */,
+				697F7E632AC0D8F4002C1B5E /* shortNotCorrect.aiff in Resources */,
+				697F7E642AC0D8F4002C1B5E /* 200Hz200msSq.aiff in Resources */,
+				697F7E652AC0D8F4002C1B5E /* 4G.aiff in Resources */,
+				697F7E662AC0D8F4002C1B5E /* 5C.aiff in Resources */,
+				3FEE891B2EFA145500F66F36 /* LLNIDAQ.plugin in Resources */,
+				697F7E672AC0D8F4002C1B5E /* 5G.aiff in Resources */,
+				69B5F8CC2DE6A14C00B452B3 /* OKPower.plugin in Resources */,
+				697F7E682AC0D8F4002C1B5E /* 6C.aiff in Resources */,
+				697F7E692AC0D8F4002C1B5E /* 6G.aiff in Resources */,
+				69D61BF32D94BBAA00082EDB /* Blink.plugin in Resources */,
+				697F7E6A2AC0D8F4002C1B5E /* 7C.aiff in Resources */,
+				697F7E6B2AC0D8F4002C1B5E /* Matlab in Resources */,
+				697F7E6C2AC0D8F4002C1B5E /* 7G.aiff in Resources */,
+				69D2332B2DFBBC5400C52AB6 /* OptoTrain.plugin in Resources */,
+				697F7E6D2AC0D8F4002C1B5E /* Correct.aiff in Resources */,
+				697F7E6E2AC0D8F4002C1B5E /* 200Hz400msSq.aiff in Resources */,
+				697F7E6F2AC0D8F4002C1B5E /* InfoPlist.strings in Resources */,
+				69B5F8D02DE73DA800B452B3 /* IDKernel.plugin in Resources */,
+				697F7E702AC0D8F4002C1B5E /* KNSummaryController.xib in Resources */,
+				697F7E712AC0D8F4002C1B5E /* MouseFailed.wav in Resources */,
+				697F7E722AC0D8F4002C1B5E /* Wrong.aiff in Resources */,
+				696497392E9DB51A003FC969 /* IDReadout.plugin in Resources */,
+				697F7E732AC0D8F4002C1B5E /* 200Hz500msSq.aiff in Resources */,
+				697F7E742AC0D8F4002C1B5E /* 200Hz100msSq.aiff in Resources */,
+				69E167E82DDFD815001AB1CF /* IDPsych.plugin in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		692020002C8246A7006E31A4 /* CodeSign Error Fix */ = {
+			isa = PBXShellScriptBuildPhase;
+			alwaysOutOfDate = 1;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+			);
+			name = "CodeSign Error Fix";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "xattr -cr ~/Library/Developer/Xcode/DerivedData || echo Clear\n";
+		};
+		6920D8AC2A9645BA004DCB16 /* Run Script Increment Build Count */ = {
+			isa = PBXShellScriptBuildPhase;
+			alwaysOutOfDate = 1;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+			);
+			name = "Run Script Increment Build Count";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "$PROJECT_DIR/Utilities/IncBuildNum\n";
+		};
+		69512CC32752942800C864A8 /* Run Script Increment Build Count */ = {
+			isa = PBXShellScriptBuildPhase;
+			alwaysOutOfDate = 1;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+			);
+			name = "Run Script Increment Build Count";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "$PROJECT_DIR/Utilities/IncBuildNum\n";
+		};
+		697F7E992AC0D8F4002C1B5E /* Increment Build Count */ = {
+			isa = PBXShellScriptBuildPhase;
+			alwaysOutOfDate = 1;
+			buildActionMask = 12;
+			files = (
+			);
+			inputFileListPaths = (
+				"",
+			);
+			inputPaths = (
+			);
+			name = "Increment Build Count";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/zsh;
+			shellScript = "$PROJECT_DIR/Utilities/IncBuildNum\n";
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		6920D8852A9645BA004DCB16 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				6920D8862A9645BA004DCB16 /* KNAppController.m in Sources */,
+				6920D8872A9645BA004DCB16 /* main.m in Sources */,
+				6920D8882A9645BA004DCB16 /* KNSummaryController.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		69512CA82752942800C864A8 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				69512CAA2752942800C864A8 /* KNAppController.m in Sources */,
+				69A7123B2A8BF00A00D405B9 /* main.m in Sources */,
+				69512CAB2752942800C864A8 /* KNSummaryController.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		697F7E752AC0D8F4002C1B5E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				697F7E762AC0D8F4002C1B5E /* KNAppController.m in Sources */,
+				697F7E772AC0D8F4002C1B5E /* main.m in Sources */,
+				697F7E782AC0D8F4002C1B5E /* KNSummaryController.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXVariantGroup section */
+		69A4A1691FCA18B3002F6F8C /* KNSummaryController.xib */ = {
+			isa = PBXVariantGroup;
+			children = (
+				69A4A1711FCA18C7002F6F8C /* Base */,
+			);
+			name = KNSummaryController.xib;
+			sourceTree = "<group>";
+		};
+		69A4A16B1FCA18B3002F6F8C /* MainMenu.xib */ = {
+			isa = PBXVariantGroup;
+			children = (
+				69A4A1721FCA18C7002F6F8C /* Base */,
+			);
+			name = MainMenu.xib;
+			sourceTree = "<group>";
+		};
+		69A4A1731FCA18F8002F6F8C /* InfoPlist.strings */ = {
+			isa = PBXVariantGroup;
+			children = (
+				69A4A1741FCA18F8002F6F8C /* Base */,
+			);
+			name = InfoPlist.strings;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		3F21658E2A95A3D9003D0C31 /* Release Universal */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				DEAD_CODE_STRIPPING = YES;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LD_RUNPATH_SEARCH_PATHS = "";
+				MACOSX_DEPLOYMENT_TARGET = "";
+				ONLY_ACTIVE_ARCH = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				WATCHOS_DEPLOYMENT_TARGET = "";
+			};
+			name = "Release Universal";
+		};
+		3F2165902A95A3D9003D0C31 /* Release Universal */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 695CB2FF2767D79300D7F097 /* Knot Intel.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CODE_SIGN_ENTITLEMENTS = Knot.entitlements;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				DEAD_CODE_STRIPPING = YES;
+				DEVELOPMENT_TEAM = E54G4AFC7H;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_INCOMING_NETWORK_CONNECTIONS = YES;
+				ENABLE_OUTGOING_NETWORK_CONNECTIONS = YES;
+				ENABLE_RESOURCE_ACCESS_USB = YES;
+				ENABLE_USER_SELECTED_FILES = readwrite;
+				FRAMEWORK_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(PROJECT_DIR)",
+					"$(LOCAL_LIBRARY_DIR)/Frameworks",
+				);
+				INFOPLIST_FILE = "Info Universal.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "Knot Intel";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 10.15;
+				PRODUCT_BUNDLE_IDENTIFIER = org.lablib.knot;
+				PRODUCT_NAME = "Knot Universal";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+			};
+			name = "Release Universal";
+		};
+		6920D8AE2A9645BA004DCB16 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 3F2165912A95A400003D0C31 /* Knot Universal.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CODE_SIGN_ENTITLEMENTS = Knot.entitlements;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				"CODE_SIGN_IDENTITY[sdk=macosx*]" = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				DEAD_CODE_STRIPPING = YES;
+				DEVELOPMENT_TEAM = E54G4AFC7H;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				FRAMEWORK_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(PROJECT_DIR)",
+					"$(LOCAL_LIBRARY_DIR)/Frameworks",
+				);
+				INFOPLIST_FILE = "Info Debug.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "Knot Universal";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 11.0;
+				PRODUCT_BUNDLE_IDENTIFIER = org.lablib.knot;
+				PRODUCT_NAME = Knot;
+				PROVISIONING_PROFILE_SPECIFIER = "";
+			};
+			name = Debug;
+		};
+		6920D8AF2A9645BA004DCB16 /* Release Intel */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 3F2165912A95A400003D0C31 /* Knot Universal.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CODE_SIGN_ENTITLEMENTS = Knot.entitlements;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				"CODE_SIGN_IDENTITY[sdk=macosx*]" = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				DEAD_CODE_STRIPPING = YES;
+				DEVELOPMENT_TEAM = E54G4AFC7H;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				FRAMEWORK_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(PROJECT_DIR)",
+					"$(LOCAL_LIBRARY_DIR)/Frameworks",
+				);
+				INFOPLIST_FILE = "Info Intel.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "Knot Universal";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 11.0;
+				PRODUCT_BUNDLE_IDENTIFIER = org.lablib.knot;
+				PRODUCT_NAME = "Knot Intel";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+			};
+			name = "Release Intel";
+		};
+		6920D8B02A9645BA004DCB16 /* Release Universal */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 3F2165912A95A400003D0C31 /* Knot Universal.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CODE_SIGN_ENTITLEMENTS = Knot.entitlements;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				"CODE_SIGN_IDENTITY[sdk=macosx*]" = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				DEAD_CODE_STRIPPING = YES;
+				DEVELOPMENT_TEAM = E54G4AFC7H;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				FRAMEWORK_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(PROJECT_DIR)",
+					"$(LOCAL_LIBRARY_DIR)/Frameworks",
+				);
+				INFOPLIST_FILE = "Info Universal.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "Knot Universal";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 11.0;
+				PRODUCT_BUNDLE_IDENTIFIER = org.lablib.knot;
+				PRODUCT_NAME = "Knot Universal";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+			};
+			name = "Release Universal";
+		};
+		69512CC52752942800C864A8 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 695CB2FF2767D79300D7F097 /* Knot Intel.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CODE_SIGN_ENTITLEMENTS = Knot.entitlements;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				DEAD_CODE_STRIPPING = YES;
+				DEVELOPMENT_TEAM = E54G4AFC7H;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_INCOMING_NETWORK_CONNECTIONS = YES;
+				ENABLE_OUTGOING_NETWORK_CONNECTIONS = YES;
+				ENABLE_RESOURCE_ACCESS_USB = YES;
+				ENABLE_USER_SELECTED_FILES = readwrite;
+				FRAMEWORK_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(PROJECT_DIR)",
+					"$(LOCAL_LIBRARY_DIR)/Frameworks",
+				);
+				INFOPLIST_FILE = "Info Debug.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "Knot Intel";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 10.15;
+				PRODUCT_BUNDLE_IDENTIFIER = org.lablib.knot;
+				PRODUCT_NAME = Knot;
+				PROVISIONING_PROFILE_SPECIFIER = "";
+			};
+			name = Debug;
+		};
+		69512CC62752942800C864A8 /* Release Intel */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 695CB2FF2767D79300D7F097 /* Knot Intel.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CODE_SIGN_ENTITLEMENTS = Knot.entitlements;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				DEAD_CODE_STRIPPING = YES;
+				DEVELOPMENT_TEAM = E54G4AFC7H;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_INCOMING_NETWORK_CONNECTIONS = YES;
+				ENABLE_OUTGOING_NETWORK_CONNECTIONS = YES;
+				ENABLE_RESOURCE_ACCESS_USB = YES;
+				ENABLE_USER_SELECTED_FILES = readwrite;
+				FRAMEWORK_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(PROJECT_DIR)",
+					"$(LOCAL_LIBRARY_DIR)/Frameworks",
+				);
+				INFOPLIST_KEY_CFBundleDisplayName = "Knot Intel";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 10.15;
+				PRODUCT_BUNDLE_IDENTIFIER = org.lablib.knot;
+				PROVISIONING_PROFILE_SPECIFIER = "";
+			};
+			name = "Release Intel";
+		};
+		697F7E4F2AC0D8CD002C1B5E /* Release Native */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				DEAD_CODE_STRIPPING = YES;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LD_RUNPATH_SEARCH_PATHS = "";
+				MACOSX_DEPLOYMENT_TARGET = "";
+				ONLY_ACTIVE_ARCH = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				WATCHOS_DEPLOYMENT_TARGET = "";
+			};
+			name = "Release Native";
+		};
+		697F7E512AC0D8CD002C1B5E /* Release Native */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 695CB2FF2767D79300D7F097 /* Knot Intel.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CODE_SIGN_ENTITLEMENTS = Knot.entitlements;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				DEAD_CODE_STRIPPING = YES;
+				DEVELOPMENT_TEAM = E54G4AFC7H;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_INCOMING_NETWORK_CONNECTIONS = YES;
+				ENABLE_OUTGOING_NETWORK_CONNECTIONS = YES;
+				ENABLE_RESOURCE_ACCESS_USB = YES;
+				ENABLE_USER_SELECTED_FILES = readwrite;
+				FRAMEWORK_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(PROJECT_DIR)",
+					"$(LOCAL_LIBRARY_DIR)/Frameworks",
+				);
+				INFOPLIST_FILE = "Info Native.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "Knot Intel";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 10.15;
+				PRODUCT_BUNDLE_IDENTIFIER = org.lablib.knot;
+				PRODUCT_NAME = Knot;
+				PROVISIONING_PROFILE_SPECIFIER = "";
+			};
+			name = "Release Native";
+		};
+		697F7E522AC0D8CD002C1B5E /* Release Native */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 3F2165912A95A400003D0C31 /* Knot Universal.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CODE_SIGN_ENTITLEMENTS = Knot.entitlements;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				"CODE_SIGN_IDENTITY[sdk=macosx*]" = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				DEAD_CODE_STRIPPING = YES;
+				DEVELOPMENT_TEAM = E54G4AFC7H;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				FRAMEWORK_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(PROJECT_DIR)",
+					"$(LOCAL_LIBRARY_DIR)/Frameworks",
+				);
+				INFOPLIST_FILE = "Info Native.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "Knot Universal";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 11.0;
+				PRODUCT_BUNDLE_IDENTIFIER = org.lablib.knot;
+				PRODUCT_NAME = Knot;
+				PROVISIONING_PROFILE_SPECIFIER = "";
+			};
+			name = "Release Native";
+		};
+		697F7E9B2AC0D8F4002C1B5E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 3FA9CA622ABF9CE3004E4BD8 /* Knot Native.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CODE_SIGN_ENTITLEMENTS = Knot.entitlements;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				DEAD_CODE_STRIPPING = YES;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = NO;
+				FRAMEWORK_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(PROJECT_DIR)",
+					"$(LOCAL_LIBRARY_DIR)/Frameworks",
+				);
+				INFOPLIST_FILE = "Info Debug.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = Knot;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 11.0;
+				PRODUCT_BUNDLE_IDENTIFIER = org.lablib.knot;
+				PRODUCT_NAME = Knot;
+				PROVISIONING_PROFILE_SPECIFIER = "";
+			};
+			name = Debug;
+		};
+		697F7E9C2AC0D8F4002C1B5E /* Release Intel */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 3FA9CA622ABF9CE3004E4BD8 /* Knot Native.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CODE_SIGN_ENTITLEMENTS = Knot.entitlements;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				DEAD_CODE_STRIPPING = YES;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = NO;
+				FRAMEWORK_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(PROJECT_DIR)",
+					"$(LOCAL_LIBRARY_DIR)/Frameworks",
+				);
+				INFOPLIST_FILE = "Info Intel.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = Knot;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 11.0;
+				PRODUCT_BUNDLE_IDENTIFIER = org.lablib.knot;
+				PRODUCT_NAME = "Knot Intel";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+			};
+			name = "Release Intel";
+		};
+		697F7E9D2AC0D8F4002C1B5E /* Release Universal */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 3FA9CA622ABF9CE3004E4BD8 /* Knot Native.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CODE_SIGN_ENTITLEMENTS = Knot.entitlements;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				DEAD_CODE_STRIPPING = YES;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = NO;
+				FRAMEWORK_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(PROJECT_DIR)",
+					"$(LOCAL_LIBRARY_DIR)/Frameworks",
+				);
+				INFOPLIST_FILE = "Info Universal.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = Knot;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 11.0;
+				PRODUCT_BUNDLE_IDENTIFIER = org.lablib.knot;
+				PRODUCT_NAME = "Knot Universal";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+			};
+			name = "Release Universal";
+		};
+		697F7E9E2AC0D8F4002C1B5E /* Release Native */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 3FA9CA622ABF9CE3004E4BD8 /* Knot Native.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CODE_SIGN_ENTITLEMENTS = Knot.entitlements;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				"CODE_SIGN_IDENTITY[sdk=macosx*]" = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				DEAD_CODE_STRIPPING = YES;
+				DEVELOPMENT_TEAM = E54G4AFC7H;
+				ENABLE_APP_SANDBOX = NO;
+				ENABLE_HARDENED_RUNTIME = NO;
+				FRAMEWORK_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(PROJECT_DIR)",
+					"$(LOCAL_LIBRARY_DIR)/Frameworks",
+				);
+				INFOPLIST_FILE = "Info Native.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = Knot;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 11.0;
+				PRODUCT_BUNDLE_IDENTIFIER = org.lablib.knot;
+				PRODUCT_NAME = Knot;
+				PROVISIONING_PROFILE_SPECIFIER = "";
+			};
+			name = "Release Native";
+		};
+		69CA1DF2088DA56D00D7ADEE /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				DEAD_CODE_STRIPPING = YES;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LD_RUNPATH_SEARCH_PATHS = "";
+				MACOSX_DEPLOYMENT_TARGET = "";
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				WATCHOS_DEPLOYMENT_TARGET = "";
+			};
+			name = Debug;
+		};
+		69CA1DF3088DA56D00D7ADEE /* Release Intel */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				DEAD_CODE_STRIPPING = YES;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LD_RUNPATH_SEARCH_PATHS = "";
+				MACOSX_DEPLOYMENT_TARGET = "";
+				ONLY_ACTIVE_ARCH = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				WATCHOS_DEPLOYMENT_TARGET = "";
+			};
+			name = "Release Intel";
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		6920D8AD2A9645BA004DCB16 /* Build configuration list for PBXNativeTarget "Knot Universal" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				6920D8AE2A9645BA004DCB16 /* Debug */,
+				6920D8AF2A9645BA004DCB16 /* Release Intel */,
+				6920D8B02A9645BA004DCB16 /* Release Universal */,
+				697F7E522AC0D8CD002C1B5E /* Release Native */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = "Release Native";
+		};
+		69512CC42752942800C864A8 /* Build configuration list for PBXNativeTarget "Knot Intel" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				69512CC52752942800C864A8 /* Debug */,
+				69512CC62752942800C864A8 /* Release Intel */,
+				3F2165902A95A3D9003D0C31 /* Release Universal */,
+				697F7E512AC0D8CD002C1B5E /* Release Native */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = "Release Native";
+		};
+		697F7E9A2AC0D8F4002C1B5E /* Build configuration list for PBXNativeTarget "Knot" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				697F7E9B2AC0D8F4002C1B5E /* Debug */,
+				697F7E9C2AC0D8F4002C1B5E /* Release Intel */,
+				697F7E9D2AC0D8F4002C1B5E /* Release Universal */,
+				697F7E9E2AC0D8F4002C1B5E /* Release Native */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = "Release Native";
+		};
+		69CA1DF1088DA56D00D7ADEE /* Build configuration list for PBXProject "Knot" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				69CA1DF2088DA56D00D7ADEE /* Debug */,
+				69CA1DF3088DA56D00D7ADEE /* Release Intel */,
+				3F21658E2A95A3D9003D0C31 /* Release Universal */,
+				697F7E4F2AC0D8CD002C1B5E /* Release Native */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = "Release Native";
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 29B97313FDCFA39411CA2CEA /* Project object */;
+}

@@ -1,0 +1,1798 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 70;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		6918AEAC2598F53B00DBABFE /* LLRewardCompute.h in Headers */ = {isa = PBXBuildFile; fileRef = 6918AEAB2598F53B00DBABFE /* LLRewardCompute.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		6918AEAF2598F54700DBABFE /* LLRewardCompute.m in Sources */ = {isa = PBXBuildFile; fileRef = 6918AEAE2598F54700DBABFE /* LLRewardCompute.m */; };
+		692CBB162194EE5B008BA0E6 /* LLVisualStimController.h in Headers */ = {isa = PBXBuildFile; fileRef = 692CBB152194EE5B008BA0E6 /* LLVisualStimController.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		692CBB182194EE69008BA0E6 /* LLVisualStimController.m in Sources */ = {isa = PBXBuildFile; fileRef = 692CBB172194EE69008BA0E6 /* LLVisualStimController.m */; };
+		692CBB1A2194F0E5008BA0E6 /* LLStimController.xib in Resources */ = {isa = PBXBuildFile; fileRef = 692CBB192194F0E5008BA0E6 /* LLStimController.xib */; };
+		692CBB1C21951569008BA0E6 /* MetalKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 692CBB1B21951569008BA0E6 /* MetalKit.framework */; };
+		692CBB1E21951725008BA0E6 /* Metal.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 692CBB1D21951725008BA0E6 /* Metal.framework */; };
+		69366665139E66B9000508B6 /* ResetButton.tif in Resources */ = {isa = PBXBuildFile; fileRef = 69366664139E66B9000508B6 /* ResetButton.tif */; };
+		6939D786274E969D00A71852 /* LLBar.xib in Resources */ = {isa = PBXBuildFile; fileRef = 6939D785274E969D00A71852 /* LLBar.xib */; };
+		693B3C8226F6785800F7F758 /* LLControlPanel.xib in Resources */ = {isa = PBXBuildFile; fileRef = 693B3C8126F6785800F7F758 /* LLControlPanel.xib */; };
+		693B3C8426F6787A00F7F758 /* LLBehaveMonitorController.xib in Resources */ = {isa = PBXBuildFile; fileRef = 693B3C8326F6787A00F7F758 /* LLBehaveMonitorController.xib */; };
+		6945D6F32364BCC300A66542 /* LLDataToColorTransformer.h in Headers */ = {isa = PBXBuildFile; fileRef = 6945D6F22364BCC300A66542 /* LLDataToColorTransformer.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		6945D6F52364BCD700A66542 /* LLDataToColorTransformer.m in Sources */ = {isa = PBXBuildFile; fileRef = 6945D6F42364BCD700A66542 /* LLDataToColorTransformer.m */; };
+		6946026025A2877A002E810F /* LLBehaveMonitor.h in Headers */ = {isa = PBXBuildFile; fileRef = 6946025F25A2877A002E810F /* LLBehaveMonitor.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		6946026425A28A35002E810F /* LLBehaveMonitor.m in Sources */ = {isa = PBXBuildFile; fileRef = 6946026325A28A35002E810F /* LLBehaveMonitor.m */; };
+		6946027725A299CA002E810F /* LLBehaveMonitorKey.h in Headers */ = {isa = PBXBuildFile; fileRef = 6946027625A299CA002E810F /* LLBehaveMonitorKey.h */; };
+		6946027B25A299D9002E810F /* LLBehaveMonitorKey.m in Sources */ = {isa = PBXBuildFile; fileRef = 6946027A25A299D9002E810F /* LLBehaveMonitorKey.m */; };
+		69476829092BE72B00841167 /* PlayButton.tif in Resources */ = {isa = PBXBuildFile; fileRef = 69476826092BE72B00841167 /* PlayButton.tif */; };
+		6947682A092BE72B00841167 /* StopButton.tif in Resources */ = {isa = PBXBuildFile; fileRef = 69476827092BE72B00841167 /* StopButton.tif */; };
+		6947682B092BE72B00841167 /* StoppingButton.tif in Resources */ = {isa = PBXBuildFile; fileRef = 69476828092BE72B00841167 /* StoppingButton.tif */; };
+		69499B5C21EBA89E00A61697 /* LLNullStimulus.h in Headers */ = {isa = PBXBuildFile; fileRef = 69499B5B21EBA89E00A61697 /* LLNullStimulus.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		69499B5E21EBA8B200A61697 /* LLNullStimulus.m in Sources */ = {isa = PBXBuildFile; fileRef = 69499B5D21EBA8B200A61697 /* LLNullStimulus.m */; };
+		694D586623272C0B0056621B /* LLNoiseProfile.h in Headers */ = {isa = PBXBuildFile; fileRef = 694D586523272C0B0056621B /* LLNoiseProfile.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		694D586823272C1B0056621B /* LLNoiseProfile.m in Sources */ = {isa = PBXBuildFile; fileRef = 694D586723272C1B0056621B /* LLNoiseProfile.m */; };
+		6955D26E27485132006014FB /* LLPhotodiodeTest.xib in Resources */ = {isa = PBXBuildFile; fileRef = 6955D26D27485132006014FB /* LLPhotodiodeTest.xib */; };
+		695C88152C72936100432EE7 /* LLText.m in Sources */ = {isa = PBXBuildFile; fileRef = 695C88132C72936100432EE7 /* LLText.m */; };
+		695C88162C72936100432EE7 /* LLText.h in Headers */ = {isa = PBXBuildFile; fileRef = 695C88142C72936100432EE7 /* LLText.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		695C88322C74056F00432EE7 /* LLTextMesh.h in Headers */ = {isa = PBXBuildFile; fileRef = 695C88302C74056F00432EE7 /* LLTextMesh.h */; };
+		695C88332C74056F00432EE7 /* LLTextMesh.m in Sources */ = {isa = PBXBuildFile; fileRef = 695C88312C74056F00432EE7 /* LLTextMesh.m */; };
+		695C88382C7405EF00432EE7 /* LLTextTypes.m in Sources */ = {isa = PBXBuildFile; fileRef = 695C88362C7405EE00432EE7 /* LLTextTypes.m */; };
+		695C88392C7405EF00432EE7 /* LLTextTypes.h in Headers */ = {isa = PBXBuildFile; fileRef = 695C88372C7405EE00432EE7 /* LLTextTypes.h */; };
+		695C88752C7408E600432EE7 /* tesselator.h in Headers */ = {isa = PBXBuildFile; fileRef = 695C88742C7408E500432EE7 /* tesselator.h */; };
+		695C88842C7408F600432EE7 /* priorityq.c in Sources */ = {isa = PBXBuildFile; fileRef = 695C88762C7408F500432EE7 /* priorityq.c */; };
+		695C88852C7408F600432EE7 /* bucketalloc.h in Headers */ = {isa = PBXBuildFile; fileRef = 695C88772C7408F500432EE7 /* bucketalloc.h */; };
+		695C88862C7408F600432EE7 /* bucketalloc.c in Sources */ = {isa = PBXBuildFile; fileRef = 695C88782C7408F500432EE7 /* bucketalloc.c */; };
+		695C88872C7408F600432EE7 /* geom.h in Headers */ = {isa = PBXBuildFile; fileRef = 695C88792C7408F500432EE7 /* geom.h */; };
+		695C88882C7408F600432EE7 /* tess.h in Headers */ = {isa = PBXBuildFile; fileRef = 695C887A2C7408F500432EE7 /* tess.h */; };
+		695C88892C7408F600432EE7 /* tess.c in Sources */ = {isa = PBXBuildFile; fileRef = 695C887B2C7408F600432EE7 /* tess.c */; };
+		695C888A2C7408F600432EE7 /* priorityq.h in Headers */ = {isa = PBXBuildFile; fileRef = 695C887C2C7408F600432EE7 /* priorityq.h */; };
+		695C888B2C7408F600432EE7 /* dict.h in Headers */ = {isa = PBXBuildFile; fileRef = 695C887D2C7408F600432EE7 /* dict.h */; };
+		695C888C2C7408F600432EE7 /* sweep.h in Headers */ = {isa = PBXBuildFile; fileRef = 695C887E2C7408F600432EE7 /* sweep.h */; };
+		695C888D2C7408F600432EE7 /* sweep.c in Sources */ = {isa = PBXBuildFile; fileRef = 695C887F2C7408F600432EE7 /* sweep.c */; };
+		695C888E2C7408F600432EE7 /* dict.c in Sources */ = {isa = PBXBuildFile; fileRef = 695C88802C7408F600432EE7 /* dict.c */; };
+		695C888F2C7408F600432EE7 /* mesh.h in Headers */ = {isa = PBXBuildFile; fileRef = 695C88812C7408F600432EE7 /* mesh.h */; };
+		695C88902C7408F600432EE7 /* mesh.c in Sources */ = {isa = PBXBuildFile; fileRef = 695C88822C7408F600432EE7 /* mesh.c */; };
+		695C88912C7408F600432EE7 /* geom.c in Sources */ = {isa = PBXBuildFile; fileRef = 695C88832C7408F600432EE7 /* geom.c */; };
+		696255702AE5BAAD0041AF56 /* LLEyeXYController.h in Headers */ = {isa = PBXBuildFile; fileRef = 6962556E2AE5BAAD0041AF56 /* LLEyeXYController.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		696255712AE5BAAD0041AF56 /* LLEyeXYController.m in Sources */ = {isa = PBXBuildFile; fileRef = 6962556F2AE5BAAD0041AF56 /* LLEyeXYController.m */; };
+		696497372E9DAF9C003FC969 /* LLRDKMixture.xib in Resources */ = {isa = PBXBuildFile; fileRef = 696497362E9DAF9C003FC969 /* LLRDKMixture.xib */; };
+		6964F9432A576BA1009225E5 /* LLChoiceBias.h in Headers */ = {isa = PBXBuildFile; fileRef = 6964F9422A576BA1009225E5 /* LLChoiceBias.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		6964F9452A576BAD009225E5 /* LLChoiceBias.m in Sources */ = {isa = PBXBuildFile; fileRef = 6964F9442A576BAD009225E5 /* LLChoiceBias.m */; };
+		696BB4E62AE5C50B00EFA412 /* LLEyeXYController.xib in Resources */ = {isa = PBXBuildFile; fileRef = 696BB4E52AE5C50B00EFA412 /* LLEyeXYController.xib */; };
+		6974A2A42CA3A05900C19496 /* LLMatlabEngine.h in Headers */ = {isa = PBXBuildFile; fileRef = 6974A2A32CA3A05900C19496 /* LLMatlabEngine.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		6976550021A8E08900AB9E59 /* LLVisualStimOwner.h in Headers */ = {isa = PBXBuildFile; fileRef = 697654FF21A8E08900AB9E59 /* LLVisualStimOwner.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		6978630925A67FF10086299B /* LLBehaveStates.h in Headers */ = {isa = PBXBuildFile; fileRef = 6978630825A67FF10086299B /* LLBehaveStates.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		697CD13E2487470D008EAB73 /* LLDataDevice.m in Sources */ = {isa = PBXBuildFile; fileRef = 69996359205DB83F0094B012 /* LLDataDevice.m */; };
+		697DB5EA25A7C803001DFE7D /* LLBehaveMonitorLick.m in Sources */ = {isa = PBXBuildFile; fileRef = 697DB5E925A7C803001DFE7D /* LLBehaveMonitorLick.m */; };
+		697DB5ED25A7C816001DFE7D /* LLBehaveMonitorLick.h in Headers */ = {isa = PBXBuildFile; fileRef = 697DB5EC25A7C816001DFE7D /* LLBehaveMonitorLick.h */; };
+		6983F816206D241300AACA1E /* LLDataEvent.h in Headers */ = {isa = PBXBuildFile; fileRef = 6983F814206D241300AACA1E /* LLDataEvent.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		6983F817206D241300AACA1E /* LLDataEvent.m in Sources */ = {isa = PBXBuildFile; fileRef = 6983F815206D241300AACA1E /* LLDataEvent.m */; };
+		698513AA22D28C4B00177552 /* LLDigitalOut.h in Headers */ = {isa = PBXBuildFile; fileRef = 698513A922D28C4A00177552 /* LLDigitalOut.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		698513AC22D28C5500177552 /* LLDigitalOut.m in Sources */ = {isa = PBXBuildFile; fileRef = 698513AB22D28C5400177552 /* LLDigitalOut.m */; };
+		69874EB721A4C55100448261 /* LLDiodeStimulus.m in Sources */ = {isa = PBXBuildFile; fileRef = 69874EB621A4C36000448261 /* LLDiodeStimulus.m */; };
+		698B51872DECFD6D0027E020 /* LLForceToFrameTransformer.m in Sources */ = {isa = PBXBuildFile; fileRef = 698B51862DECFD6D0027E020 /* LLForceToFrameTransformer.m */; };
+		698B51892DECFD710027E020 /* LLForceToFrameTransformer.h in Headers */ = {isa = PBXBuildFile; fileRef = 698B51882DECFD710027E020 /* LLForceToFrameTransformer.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		69996374205DB8400094B012 /* LLNIDAQTask.h in Headers */ = {isa = PBXBuildFile; fileRef = 6999635A205DB83F0094B012 /* LLNIDAQTask.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		69996375205DB8400094B012 /* LLSynthDataSettings.h in Headers */ = {isa = PBXBuildFile; fileRef = 6999635B205DB83F0094B012 /* LLSynthDataSettings.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		69996377205DB8400094B012 /* LLNullDataDevice.m in Sources */ = {isa = PBXBuildFile; fileRef = 6999635D205DB83F0094B012 /* LLNullDataDevice.m */; };
+		69996378205DB8400094B012 /* LLStimulusTrain.h in Headers */ = {isa = PBXBuildFile; fileRef = 6999635E205DB83F0094B012 /* LLStimulusTrain.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		6999637A205DB8400094B012 /* LLSynthDataDevice.h in Headers */ = {isa = PBXBuildFile; fileRef = 69996360205DB83F0094B012 /* LLSynthDataDevice.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		6999637B205DB8400094B012 /* LLNE500Pump.m in Sources */ = {isa = PBXBuildFile; fileRef = 69996361205DB83F0094B012 /* LLNE500Pump.m */; };
+		6999637D205DB8400094B012 /* LLDataAssignment.h in Headers */ = {isa = PBXBuildFile; fileRef = 69996363205DB83F0094B012 /* LLDataAssignment.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		6999637E205DB8400094B012 /* LLDataDeviceController.h in Headers */ = {isa = PBXBuildFile; fileRef = 69996364205DB83F0094B012 /* LLDataDeviceController.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		6999637F205DB8400094B012 /* LLPulseTrain.m in Sources */ = {isa = PBXBuildFile; fileRef = 69996365205DB83F0094B012 /* LLPulseTrain.m */; };
+		69996380205DB8400094B012 /* LLSynthDataSettings.m in Sources */ = {isa = PBXBuildFile; fileRef = 69996366205DB83F0094B012 /* LLSynthDataSettings.m */; };
+		69996381205DB8400094B012 /* LLNIDAQTask.m in Sources */ = {isa = PBXBuildFile; fileRef = 69996367205DB83F0094B012 /* LLNIDAQTask.m */; };
+		69996382205DB8400094B012 /* LLDataDevice.h in Headers */ = {isa = PBXBuildFile; fileRef = 69996368205DB83F0094B012 /* LLDataDevice.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		69996383205DB8400094B012 /* LLNE500Pump.h in Headers */ = {isa = PBXBuildFile; fileRef = 69996369205DB83F0094B012 /* LLNE500Pump.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		69996384205DB8400094B012 /* LLSynthDataDevice.m in Sources */ = {isa = PBXBuildFile; fileRef = 6999636A205DB83F0094B012 /* LLSynthDataDevice.m */; };
+		69996386205DB8400094B012 /* LLStimulusTrain.m in Sources */ = {isa = PBXBuildFile; fileRef = 6999636C205DB83F0094B012 /* LLStimulusTrain.m */; };
+		69996387205DB8400094B012 /* LLNullDataDevice.h in Headers */ = {isa = PBXBuildFile; fileRef = 6999636D205DB83F0094B012 /* LLNullDataDevice.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		6999638A205DB8400094B012 /* LLPulseTrain.h in Headers */ = {isa = PBXBuildFile; fileRef = 69996370205DB83F0094B012 /* LLPulseTrain.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		6999638B205DB8400094B012 /* LLDataDeviceController.m in Sources */ = {isa = PBXBuildFile; fileRef = 69996371205DB83F0094B012 /* LLDataDeviceController.m */; };
+		6999638C205DB8400094B012 /* LLDataAssignment.m in Sources */ = {isa = PBXBuildFile; fileRef = 69996372205DB83F0094B012 /* LLDataAssignment.m */; };
+		6999638F205DB9220094B012 /* LLPulseProfile.m in Sources */ = {isa = PBXBuildFile; fileRef = 6999638D205DB9210094B012 /* LLPulseProfile.m */; };
+		69996390205DB9220094B012 /* LLPulseProfile.h in Headers */ = {isa = PBXBuildFile; fileRef = 6999638E205DB9220094B012 /* LLPulseProfile.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		6999AB3026603730005F81DB /* LLBehaveMonitorEye.h in Headers */ = {isa = PBXBuildFile; fileRef = 6999AB2F26603730005F81DB /* LLBehaveMonitorEye.h */; };
+		6999AB322660373E005F81DB /* LLBehaveMonitorEye.m in Sources */ = {isa = PBXBuildFile; fileRef = 6999AB312660373E005F81DB /* LLBehaveMonitorEye.m */; };
+		699BDDB7219788B200336083 /* LLShaders.metal in Sources */ = {isa = PBXBuildFile; fileRef = 699BDDB6219788B200336083 /* LLShaders.metal */; };
+		699BDDB9219891BB00336083 /* LLFixTarget.m in Sources */ = {isa = PBXBuildFile; fileRef = 69B6B1A6206344B40091C4EA /* LLFixTarget.m */; };
+		699C65DB26D872D500DB37C9 /* LLMatlabController.h in Headers */ = {isa = PBXBuildFile; fileRef = 699C65D926D872D500DB37C9 /* LLMatlabController.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		699C65DC26D872D500DB37C9 /* LLMatlabController.m in Sources */ = {isa = PBXBuildFile; fileRef = 699C65DA26D872D500DB37C9 /* LLMatlabController.m */; };
+		699D9F2A2823416100083FDF /* LLVisualStimParams.h in Headers */ = {isa = PBXBuildFile; fileRef = 699D9F292823416100083FDF /* LLVisualStimParams.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		699D9F2C2823417600083FDF /* LLVisualStimParams.m in Sources */ = {isa = PBXBuildFile; fileRef = 699D9F2B2823417600083FDF /* LLVisualStimParams.m */; };
+		699F6D47245A239000673899 /* RedBackground.tif in Resources */ = {isa = PBXBuildFile; fileRef = 699F6D46245A239000673899 /* RedBackground.tif */; };
+		69A9802A2B02A5BD00B811A1 /* LLRDKUniform.xib in Resources */ = {isa = PBXBuildFile; fileRef = 69A980292B02A5BD00B811A1 /* LLRDKUniform.xib */; };
+		69A9802C2B02A5CF00B811A1 /* LLRDKBand.xib in Resources */ = {isa = PBXBuildFile; fileRef = 69A9802B2B02A5CF00B811A1 /* LLRDKBand.xib */; };
+		69ACF859277129CE0007D05C /* LLSummaryController.m in Sources */ = {isa = PBXBuildFile; fileRef = 69ACF857277129CE0007D05C /* LLSummaryController.m */; };
+		69ACF85A277129CE0007D05C /* LLSummaryController.h in Headers */ = {isa = PBXBuildFile; fileRef = 69ACF858277129CE0007D05C /* LLSummaryController.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		69ACF85C2771327E0007D05C /* LLSummaryController.xib in Resources */ = {isa = PBXBuildFile; fileRef = 69ACF85B2771327E0007D05C /* LLSummaryController.xib */; };
+		69ADE569288347E100B81886 /* LLStairCase.h in Headers */ = {isa = PBXBuildFile; fileRef = 69ADE568288347E100B81886 /* LLStairCase.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		69ADE56B288347F100B81886 /* LLStaircase.m in Sources */ = {isa = PBXBuildFile; fileRef = 69ADE56A288347F100B81886 /* LLStaircase.m */; };
+		69B6B07720632D6B0091C4EA /* LLFilterExp.m in Sources */ = {isa = PBXBuildFile; fileRef = 69B6B05920632D6A0091C4EA /* LLFilterExp.m */; };
+		69B6B07820632D6B0091C4EA /* LLEyeCalibrator.m in Sources */ = {isa = PBXBuildFile; fileRef = 69B6B05A20632D6A0091C4EA /* LLEyeCalibrator.m */; };
+		69B6B07920632D6B0091C4EA /* LLLaserCalibrator.m in Sources */ = {isa = PBXBuildFile; fileRef = 69B6B05B20632D6A0091C4EA /* LLLaserCalibrator.m */; };
+		69B6B07A20632D6B0091C4EA /* LLStandardFileNames.m in Sources */ = {isa = PBXBuildFile; fileRef = 69B6B05C20632D6A0091C4EA /* LLStandardFileNames.m */; };
+		69B6B07B20632D6B0091C4EA /* LLDataDoc.h in Headers */ = {isa = PBXBuildFile; fileRef = 69B6B05D20632D6A0091C4EA /* LLDataDoc.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		69B6B07D20632D6B0091C4EA /* LLDataFileReader.m in Sources */ = {isa = PBXBuildFile; fileRef = 69B6B05F20632D6A0091C4EA /* LLDataFileReader.m */; };
+		69B6B07E20632D6B0091C4EA /* LLStandardDataEvents.m in Sources */ = {isa = PBXBuildFile; fileRef = 69B6B06020632D6A0091C4EA /* LLStandardDataEvents.m */; };
+		69B6B07F20632D6B0091C4EA /* LLSynthSaccade.h in Headers */ = {isa = PBXBuildFile; fileRef = 69B6B06120632D6A0091C4EA /* LLSynthSaccade.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		69B6B08020632D6B0091C4EA /* LLBinocCalibrator.m in Sources */ = {isa = PBXBuildFile; fileRef = 69B6B06220632D6A0091C4EA /* LLBinocCalibrator.m */; };
+		69B6B08120632D6B0091C4EA /* LLEyeWindow.h in Headers */ = {isa = PBXBuildFile; fileRef = 69B6B06320632D6A0091C4EA /* LLEyeWindow.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		69B6B08220632D6B0091C4EA /* LLPowerCalibrator.m in Sources */ = {isa = PBXBuildFile; fileRef = 69B6B06420632D6A0091C4EA /* LLPowerCalibrator.m */; };
+		69B6B08320632D6B0091C4EA /* LLSynthBinocSaccade.h in Headers */ = {isa = PBXBuildFile; fileRef = 69B6B06520632D6A0091C4EA /* LLSynthBinocSaccade.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		69B6B08420632D6B0091C4EA /* LLDataEventDef.h in Headers */ = {isa = PBXBuildFile; fileRef = 69B6B06620632D6A0091C4EA /* LLDataEventDef.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		69B6B08520632D6B0091C4EA /* LLDataUtil.h in Headers */ = {isa = PBXBuildFile; fileRef = 69B6B06720632D6A0091C4EA /* LLDataUtil.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		69B6B08620632D6B0091C4EA /* LLStandardFileNames.h in Headers */ = {isa = PBXBuildFile; fileRef = 69B6B06820632D6A0091C4EA /* LLStandardFileNames.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		69B6B08720632D6B0091C4EA /* LLLaserCalibrator.h in Headers */ = {isa = PBXBuildFile; fileRef = 69B6B06920632D6A0091C4EA /* LLLaserCalibrator.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		69B6B08820632D6B0091C4EA /* LLEyeCalibrator.h in Headers */ = {isa = PBXBuildFile; fileRef = 69B6B06A20632D6A0091C4EA /* LLEyeCalibrator.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		69B6B08920632D6B0091C4EA /* LLFilterExp.h in Headers */ = {isa = PBXBuildFile; fileRef = 69B6B06B20632D6A0091C4EA /* LLFilterExp.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		69B6B08A20632D6B0091C4EA /* LLDataFileReader.h in Headers */ = {isa = PBXBuildFile; fileRef = 69B6B06C20632D6A0091C4EA /* LLDataFileReader.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		69B6B08C20632D6B0091C4EA /* LLDataDoc.m in Sources */ = {isa = PBXBuildFile; fileRef = 69B6B06E20632D6A0091C4EA /* LLDataDoc.m */; };
+		69B6B08D20632D6B0091C4EA /* LLBinocCalibrator.h in Headers */ = {isa = PBXBuildFile; fileRef = 69B6B06F20632D6A0091C4EA /* LLBinocCalibrator.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		69B6B08E20632D6B0091C4EA /* LLSynthSaccade.m in Sources */ = {isa = PBXBuildFile; fileRef = 69B6B07020632D6A0091C4EA /* LLSynthSaccade.m */; };
+		69B6B08F20632D6B0091C4EA /* LLStandardDataEvents.h in Headers */ = {isa = PBXBuildFile; fileRef = 69B6B07120632D6A0091C4EA /* LLStandardDataEvents.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		69B6B09020632D6B0091C4EA /* LLDataUtil.m in Sources */ = {isa = PBXBuildFile; fileRef = 69B6B07220632D6A0091C4EA /* LLDataUtil.m */; };
+		69B6B09120632D6B0091C4EA /* LLDataEventDef.m in Sources */ = {isa = PBXBuildFile; fileRef = 69B6B07320632D6A0091C4EA /* LLDataEventDef.m */; };
+		69B6B09220632D6B0091C4EA /* LLSynthBinocSaccade.m in Sources */ = {isa = PBXBuildFile; fileRef = 69B6B07420632D6A0091C4EA /* LLSynthBinocSaccade.m */; };
+		69B6B09320632D6B0091C4EA /* LLPowerCalibrator.h in Headers */ = {isa = PBXBuildFile; fileRef = 69B6B07520632D6A0091C4EA /* LLPowerCalibrator.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		69B6B09420632D6B0091C4EA /* LLEyeWindow.m in Sources */ = {isa = PBXBuildFile; fileRef = 69B6B07620632D6A0091C4EA /* LLEyeWindow.m */; };
+		69B6B09C20632EB50091C4EA /* LLPluginController.m in Sources */ = {isa = PBXBuildFile; fileRef = 69B6B09620632EB40091C4EA /* LLPluginController.m */; };
+		69B6B09D20632EB50091C4EA /* LLTaskPlugIn.h in Headers */ = {isa = PBXBuildFile; fileRef = 69B6B09720632EB40091C4EA /* LLTaskPlugIn.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		69B6B09F20632EB50091C4EA /* LLPluginController.h in Headers */ = {isa = PBXBuildFile; fileRef = 69B6B09920632EB40091C4EA /* LLPluginController.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		69B6B0A020632EB50091C4EA /* LLTaskPlugIn.m in Sources */ = {isa = PBXBuildFile; fileRef = 69B6B09A20632EB40091C4EA /* LLTaskPlugIn.m */; };
+		69B6B0B920632F490091C4EA /* LLIntervalMonitorSettings.m in Sources */ = {isa = PBXBuildFile; fileRef = 69B6B0A320632F480091C4EA /* LLIntervalMonitorSettings.m */; };
+		69B6B0BA20632F490091C4EA /* LLMonitorController.m in Sources */ = {isa = PBXBuildFile; fileRef = 69B6B0A420632F480091C4EA /* LLMonitorController.m */; };
+		69B6B0BB20632F490091C4EA /* LLSockets.m in Sources */ = {isa = PBXBuildFile; fileRef = 69B6B0A520632F480091C4EA /* LLSockets.m */; };
+		69B6B0BC20632F490091C4EA /* LLState.m in Sources */ = {isa = PBXBuildFile; fileRef = 69B6B0A620632F480091C4EA /* LLState.m */; };
+		69B6B0BD20632F490091C4EA /* LLTaskMode.m in Sources */ = {isa = PBXBuildFile; fileRef = 69B6B0A720632F480091C4EA /* LLTaskMode.m */; };
+		69B6B0BF20632F490091C4EA /* LLIntervalMonitor.h in Headers */ = {isa = PBXBuildFile; fileRef = 69B6B0A920632F480091C4EA /* LLIntervalMonitor.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		69B6B0C020632F490091C4EA /* LLStateSystemController.h in Headers */ = {isa = PBXBuildFile; fileRef = 69B6B0AA20632F480091C4EA /* LLStateSystemController.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		69B6B0C120632F490091C4EA /* LLTaskStatus.h in Headers */ = {isa = PBXBuildFile; fileRef = 69B6B0AB20632F480091C4EA /* LLTaskStatus.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		69B6B0C220632F490091C4EA /* LLStateSystem.h in Headers */ = {isa = PBXBuildFile; fileRef = 69B6B0AC20632F480091C4EA /* LLStateSystem.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		69B6B0C420632F490091C4EA /* LLSockets.h in Headers */ = {isa = PBXBuildFile; fileRef = 69B6B0AE20632F480091C4EA /* LLSockets.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		69B6B0C520632F490091C4EA /* LLMonitorController.h in Headers */ = {isa = PBXBuildFile; fileRef = 69B6B0AF20632F480091C4EA /* LLMonitorController.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		69B6B0C620632F490091C4EA /* LLIntervalMonitorSettings.h in Headers */ = {isa = PBXBuildFile; fileRef = 69B6B0B020632F480091C4EA /* LLIntervalMonitorSettings.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		69B6B0C720632F490091C4EA /* LLStateSystemController.m in Sources */ = {isa = PBXBuildFile; fileRef = 69B6B0B120632F480091C4EA /* LLStateSystemController.m */; };
+		69B6B0C920632F490091C4EA /* LLIntervalMonitor.m in Sources */ = {isa = PBXBuildFile; fileRef = 69B6B0B320632F480091C4EA /* LLIntervalMonitor.m */; };
+		69B6B0CA20632F490091C4EA /* LLTaskMode.h in Headers */ = {isa = PBXBuildFile; fileRef = 69B6B0B420632F480091C4EA /* LLTaskMode.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		69B6B0CB20632F490091C4EA /* LLState.h in Headers */ = {isa = PBXBuildFile; fileRef = 69B6B0B520632F480091C4EA /* LLState.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		69B6B0CC20632F490091C4EA /* LLTaskStatus.m in Sources */ = {isa = PBXBuildFile; fileRef = 69B6B0B620632F480091C4EA /* LLTaskStatus.m */; };
+		69B6B0CE20632F490091C4EA /* LLStateSystem.m in Sources */ = {isa = PBXBuildFile; fileRef = 69B6B0B820632F480091C4EA /* LLStateSystem.m */; };
+		69B6B0E0206330C30091C4EA /* LLMultiplierTransformer.m in Sources */ = {isa = PBXBuildFile; fileRef = 69B6B0D0206330C30091C4EA /* LLMultiplierTransformer.m */; };
+		69B6B0E1206330C30091C4EA /* LLNumberNonMatchTransformer.m in Sources */ = {isa = PBXBuildFile; fileRef = 69B6B0D1206330C30091C4EA /* LLNumberNonMatchTransformer.m */; };
+		69B6B0E2206330C30091C4EA /* LLTaskStatusTitleTransformer.h in Headers */ = {isa = PBXBuildFile; fileRef = 69B6B0D2206330C30091C4EA /* LLTaskStatusTitleTransformer.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		69B6B0E3206330C30091C4EA /* LLFactorToOctaveStepTransformer.m in Sources */ = {isa = PBXBuildFile; fileRef = 69B6B0D3206330C30091C4EA /* LLFactorToOctaveStepTransformer.m */; };
+		69B6B0E5206330C30091C4EA /* LLTaskStatusTransformer.h in Headers */ = {isa = PBXBuildFile; fileRef = 69B6B0D5206330C30091C4EA /* LLTaskStatusTransformer.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		69B6B0E6206330C30091C4EA /* LLTaskStatusImageTransformer.h in Headers */ = {isa = PBXBuildFile; fileRef = 69B6B0D6206330C30091C4EA /* LLTaskStatusImageTransformer.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		69B6B0E7206330C30091C4EA /* LLNumberMatchTransformer.m in Sources */ = {isa = PBXBuildFile; fileRef = 69B6B0D7206330C30091C4EA /* LLNumberMatchTransformer.m */; };
+		69B6B0E8206330C30091C4EA /* LLFactorToOctaveStepTransformer.h in Headers */ = {isa = PBXBuildFile; fileRef = 69B6B0D8206330C30091C4EA /* LLFactorToOctaveStepTransformer.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		69B6B0E9206330C30091C4EA /* LLTaskStatusTitleTransformer.m in Sources */ = {isa = PBXBuildFile; fileRef = 69B6B0D9206330C30091C4EA /* LLTaskStatusTitleTransformer.m */; };
+		69B6B0EA206330C30091C4EA /* LLNumberNonMatchTransformer.h in Headers */ = {isa = PBXBuildFile; fileRef = 69B6B0DA206330C30091C4EA /* LLNumberNonMatchTransformer.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		69B6B0EB206330C30091C4EA /* LLMultiplierTransformer.h in Headers */ = {isa = PBXBuildFile; fileRef = 69B6B0DB206330C30091C4EA /* LLMultiplierTransformer.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		69B6B0ED206330C40091C4EA /* LLNumberMatchTransformer.h in Headers */ = {isa = PBXBuildFile; fileRef = 69B6B0DD206330C30091C4EA /* LLNumberMatchTransformer.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		69B6B0EE206330C40091C4EA /* LLTaskStatusImageTransformer.m in Sources */ = {isa = PBXBuildFile; fileRef = 69B6B0DE206330C30091C4EA /* LLTaskStatusImageTransformer.m */; };
+		69B6B0EF206330C40091C4EA /* LLTaskStatusTransformer.m in Sources */ = {isa = PBXBuildFile; fileRef = 69B6B0DF206330C30091C4EA /* LLTaskStatusTransformer.m */; };
+		69B6B0F7206331900091C4EA /* LLPointDist.h in Headers */ = {isa = PBXBuildFile; fileRef = 69B6B0F1206331900091C4EA /* LLPointDist.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		69B6B0F8206331900091C4EA /* LLBinomDist.h in Headers */ = {isa = PBXBuildFile; fileRef = 69B6B0F2206331900091C4EA /* LLBinomDist.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		69B6B0F9206331900091C4EA /* LLNormDist.m in Sources */ = {isa = PBXBuildFile; fileRef = 69B6B0F3206331900091C4EA /* LLNormDist.m */; };
+		69B6B0FA206331900091C4EA /* LLBinomDist.m in Sources */ = {isa = PBXBuildFile; fileRef = 69B6B0F4206331900091C4EA /* LLBinomDist.m */; };
+		69B6B0FB206331900091C4EA /* LLPointDist.m in Sources */ = {isa = PBXBuildFile; fileRef = 69B6B0F5206331900091C4EA /* LLPointDist.m */; };
+		69B6B0FC206331900091C4EA /* LLNormDist.h in Headers */ = {isa = PBXBuildFile; fileRef = 69B6B0F6206331900091C4EA /* LLNormDist.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		69B6B11C206332530091C4EA /* LLSettingsController.h in Headers */ = {isa = PBXBuildFile; fileRef = 69B6B0FE206332510091C4EA /* LLSettingsController.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		69B6B11F206332530091C4EA /* LLSounds.m in Sources */ = {isa = PBXBuildFile; fileRef = 69B6B101206332510091C4EA /* LLSounds.m */; };
+		69B6B120206332530091C4EA /* LLSystemUtil.h in Headers */ = {isa = PBXBuildFile; fileRef = 69B6B102206332510091C4EA /* LLSystemUtil.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		69B6B121206332530091C4EA /* LLGitController.m in Sources */ = {isa = PBXBuildFile; fileRef = 69B6B103206332510091C4EA /* LLGitController.m */; };
+		69B6B122206332530091C4EA /* LLTextUtil.m in Sources */ = {isa = PBXBuildFile; fileRef = 69B6B104206332510091C4EA /* LLTextUtil.m */; };
+		69B6B125206332530091C4EA /* LLObserverKeys.h in Headers */ = {isa = PBXBuildFile; fileRef = 69B6B107206332510091C4EA /* LLObserverKeys.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		69B6B126206332530091C4EA /* LLMathUtil.h in Headers */ = {isa = PBXBuildFile; fileRef = 69B6B108206332510091C4EA /* LLMathUtil.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		69B6B127206332530091C4EA /* LLProgressIndicator.m in Sources */ = {isa = PBXBuildFile; fileRef = 69B6B109206332510091C4EA /* LLProgressIndicator.m */; };
+		69B6B128206332530091C4EA /* LLSmoothHist.h in Headers */ = {isa = PBXBuildFile; fileRef = 69B6B10A206332510091C4EA /* LLSmoothHist.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		69B6B12A206332530091C4EA /* LLSVDSolver.h in Headers */ = {isa = PBXBuildFile; fileRef = 69B6B10C206332510091C4EA /* LLSVDSolver.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		69B6B12B206332530091C4EA /* LLSystemUtil.m in Sources */ = {isa = PBXBuildFile; fileRef = 69B6B10D206332510091C4EA /* LLSystemUtil.m */; };
+		69B6B12C206332530091C4EA /* LLSounds.h in Headers */ = {isa = PBXBuildFile; fileRef = 69B6B10E206332510091C4EA /* LLSounds.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		69B6B12F206332530091C4EA /* LLSettingsController.m in Sources */ = {isa = PBXBuildFile; fileRef = 69B6B111206332510091C4EA /* LLSettingsController.m */; };
+		69B6B132206332530091C4EA /* LLGitController.h in Headers */ = {isa = PBXBuildFile; fileRef = 69B6B114206332510091C4EA /* LLGitController.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		69B6B133206332530091C4EA /* LLTextUtil.h in Headers */ = {isa = PBXBuildFile; fileRef = 69B6B115206332510091C4EA /* LLTextUtil.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		69B6B134206332530091C4EA /* LLProgressIndicator.h in Headers */ = {isa = PBXBuildFile; fileRef = 69B6B116206332510091C4EA /* LLProgressIndicator.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		69B6B135206332530091C4EA /* LLMathUtil.m in Sources */ = {isa = PBXBuildFile; fileRef = 69B6B117206332510091C4EA /* LLMathUtil.m */; };
+		69B6B136206332530091C4EA /* LLObserverKeys.m in Sources */ = {isa = PBXBuildFile; fileRef = 69B6B118206332510091C4EA /* LLObserverKeys.m */; };
+		69B6B137206332530091C4EA /* LLSVDSolver.m in Sources */ = {isa = PBXBuildFile; fileRef = 69B6B119206332510091C4EA /* LLSVDSolver.m */; };
+		69B6B139206332530091C4EA /* LLSmoothHist.m in Sources */ = {isa = PBXBuildFile; fileRef = 69B6B11B206332520091C4EA /* LLSmoothHist.m */; };
+		69B6B16C206333F00091C4EA /* LLPlotView.h in Headers */ = {isa = PBXBuildFile; fileRef = 69B6B13B206333F00091C4EA /* LLPlotView.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		69B6B16D206333F00091C4EA /* LLScrollZoomWindow.h in Headers */ = {isa = PBXBuildFile; fileRef = 69B6B13C206333F00091C4EA /* LLScrollZoomWindow.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		69B6B16E206333F00091C4EA /* LLHeatMapView.m in Sources */ = {isa = PBXBuildFile; fileRef = 69B6B13D206333F00091C4EA /* LLHeatMapView.m */; };
+		69B6B16F206333F00091C4EA /* LLSymbolView.m in Sources */ = {isa = PBXBuildFile; fileRef = 69B6B13E206333F00091C4EA /* LLSymbolView.m */; };
+		69B6B171206333F00091C4EA /* LLEOTHistoryView.m in Sources */ = {isa = PBXBuildFile; fileRef = 69B6B140206333F00091C4EA /* LLEOTHistoryView.m */; };
+		69B6B172206333F00091C4EA /* LLControlPanel.h in Headers */ = {isa = PBXBuildFile; fileRef = 69B6B141206333F00091C4EA /* LLControlPanel.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		69B6B174206333F00091C4EA /* LLViewScale.h in Headers */ = {isa = PBXBuildFile; fileRef = 69B6B143206333F00091C4EA /* LLViewScale.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		69B6B175206333F00091C4EA /* LLEyeXYView.m in Sources */ = {isa = PBXBuildFile; fileRef = 69B6B144206333F00091C4EA /* LLEyeXYView.m */; };
+		69B6B176206333F00091C4EA /* LLPlotColors.h in Headers */ = {isa = PBXBuildFile; fileRef = 69B6B145206333F00091C4EA /* LLPlotColors.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		69B6B177206333F00091C4EA /* LLHistView.m in Sources */ = {isa = PBXBuildFile; fileRef = 69B6B146206333F00091C4EA /* LLHistView.m */; };
+		69B6B178206333F00091C4EA /* LLViewUtilities.m in Sources */ = {isa = PBXBuildFile; fileRef = 69B6B147206333F00091C4EA /* LLViewUtilities.m */; };
+		69B6B18A206333F00091C4EA /* LLPlotAxes.m in Sources */ = {isa = PBXBuildFile; fileRef = 69B6B15B206333F00091C4EA /* LLPlotAxes.m */; };
+		69B6B18B206333F00091C4EA /* LLEOTView.m in Sources */ = {isa = PBXBuildFile; fileRef = 69B6B15C206333F00091C4EA /* LLEOTView.m */; };
+		69B6B18C206333F00091C4EA /* LLHeatMapView.h in Headers */ = {isa = PBXBuildFile; fileRef = 69B6B15D206333F00091C4EA /* LLHeatMapView.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		69B6B18D206333F00091C4EA /* LLScrollZoomWindow.m in Sources */ = {isa = PBXBuildFile; fileRef = 69B6B15E206333F00091C4EA /* LLScrollZoomWindow.m */; };
+		69B6B18E206333F00091C4EA /* LLPlotView.m in Sources */ = {isa = PBXBuildFile; fileRef = 69B6B15F206333F00091C4EA /* LLPlotView.m */; };
+		69B6B190206333F00091C4EA /* LLViewScale.m in Sources */ = {isa = PBXBuildFile; fileRef = 69B6B161206333F00091C4EA /* LLViewScale.m */; };
+		69B6B191206333F00091C4EA /* LLControlPanel.m in Sources */ = {isa = PBXBuildFile; fileRef = 69B6B162206333F00091C4EA /* LLControlPanel.m */; };
+		69B6B192206333F00091C4EA /* LLEOTHistoryView.h in Headers */ = {isa = PBXBuildFile; fileRef = 69B6B163206333F00091C4EA /* LLEOTHistoryView.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		69B6B193206333F00091C4EA /* LLSymbolView.h in Headers */ = {isa = PBXBuildFile; fileRef = 69B6B164206333F00091C4EA /* LLSymbolView.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		69B6B195206333F00091C4EA /* LLHistView.h in Headers */ = {isa = PBXBuildFile; fileRef = 69B6B166206333F00091C4EA /* LLHistView.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		69B6B196206333F00091C4EA /* LLViewUtilities.h in Headers */ = {isa = PBXBuildFile; fileRef = 69B6B167206333F00091C4EA /* LLViewUtilities.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		69B6B197206333F00091C4EA /* LLPlotColors.m in Sources */ = {isa = PBXBuildFile; fileRef = 69B6B168206333F00091C4EA /* LLPlotColors.m */; };
+		69B6B198206333F00091C4EA /* LLEyeXYView.h in Headers */ = {isa = PBXBuildFile; fileRef = 69B6B169206333F00091C4EA /* LLEyeXYView.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		69B6B199206333F00091C4EA /* LLEOTView.h in Headers */ = {isa = PBXBuildFile; fileRef = 69B6B16A206333F00091C4EA /* LLEOTView.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		69B6B19A206333F00091C4EA /* LLPlotAxes.h in Headers */ = {isa = PBXBuildFile; fileRef = 69B6B16B206333F00091C4EA /* LLPlotAxes.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		69B6B1B2206344B40091C4EA /* LLGabor.h in Headers */ = {isa = PBXBuildFile; fileRef = 69B6B1A3206344B40091C4EA /* LLGabor.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		69B6B1B7206344B40091C4EA /* LLVisualStimulus.m in Sources */ = {isa = PBXBuildFile; fileRef = 69B6B1A8206344B40091C4EA /* LLVisualStimulus.m */; };
+		69B6B1BA206344B40091C4EA /* LLGabor.m in Sources */ = {isa = PBXBuildFile; fileRef = 69B6B1AB206344B40091C4EA /* LLGabor.m */; };
+		69B6B1BB206344B40091C4EA /* LLVisualStimulus.h in Headers */ = {isa = PBXBuildFile; fileRef = 69B6B1AC206344B40091C4EA /* LLVisualStimulus.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		69B6B1BE206344B40091C4EA /* LLFixTarget.h in Headers */ = {isa = PBXBuildFile; fileRef = 69B6B1AF206344B40091C4EA /* LLFixTarget.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		69B6B1C8206345770091C4EA /* LLStimTrainDevice.h in Headers */ = {isa = PBXBuildFile; fileRef = 69B6B1C2206345760091C4EA /* LLStimTrainDevice.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		69B6B1C9206345770091C4EA /* LLPulseTrainDevice.h in Headers */ = {isa = PBXBuildFile; fileRef = 69B6B1C3206345760091C4EA /* LLPulseTrainDevice.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		69B6B1CA206345770091C4EA /* LLDistribution.h in Headers */ = {isa = PBXBuildFile; fileRef = 69B6B1C4206345760091C4EA /* LLDistribution.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		69B6B1CB206345770091C4EA /* LLMonitor.h in Headers */ = {isa = PBXBuildFile; fileRef = 69B6B1C5206345760091C4EA /* LLMonitor.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		69B6B1CC206345770091C4EA /* LLDataReader.h in Headers */ = {isa = PBXBuildFile; fileRef = 69B6B1C6206345760091C4EA /* LLDataReader.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		69B6B1CD206345770091C4EA /* LLDrawable.h in Headers */ = {isa = PBXBuildFile; fileRef = 69B6B1C7206345760091C4EA /* LLDrawable.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		69B6B1CF206345BF0091C4EA /* LLXTPlot.h in Headers */ = {isa = PBXBuildFile; fileRef = 69B6B1CE206345BF0091C4EA /* LLXTPlot.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		69B6B1DB206346210091C4EA /* LLXTView.m in Sources */ = {isa = PBXBuildFile; fileRef = 69B6B1D1206346210091C4EA /* LLXTView.m */; };
+		69B6B1DC206346210091C4EA /* LLXTSpikePlot.h in Headers */ = {isa = PBXBuildFile; fileRef = 69B6B1D2206346210091C4EA /* LLXTSpikePlot.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		69B6B1DD206346210091C4EA /* LLXTEventPlot.h in Headers */ = {isa = PBXBuildFile; fileRef = 69B6B1D3206346210091C4EA /* LLXTEventPlot.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		69B6B1DE206346210091C4EA /* LLXTEyePlot.m in Sources */ = {isa = PBXBuildFile; fileRef = 69B6B1D4206346210091C4EA /* LLXTEyePlot.m */; };
+		69B6B1DF206346210091C4EA /* LLXTStimPlot.h in Headers */ = {isa = PBXBuildFile; fileRef = 69B6B1D5206346210091C4EA /* LLXTStimPlot.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		69B6B1E0206346210091C4EA /* LLXTSpikePlot.m in Sources */ = {isa = PBXBuildFile; fileRef = 69B6B1D6206346210091C4EA /* LLXTSpikePlot.m */; };
+		69B6B1E1206346210091C4EA /* LLXTView.h in Headers */ = {isa = PBXBuildFile; fileRef = 69B6B1D7206346210091C4EA /* LLXTView.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		69B6B1E2206346210091C4EA /* LLXTEyePlot.h in Headers */ = {isa = PBXBuildFile; fileRef = 69B6B1D8206346210091C4EA /* LLXTEyePlot.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		69B6B1E3206346210091C4EA /* LLXTEventPlot.m in Sources */ = {isa = PBXBuildFile; fileRef = 69B6B1D9206346210091C4EA /* LLXTEventPlot.m */; };
+		69B6B1E4206346210091C4EA /* LLXTStimPlot.m in Sources */ = {isa = PBXBuildFile; fileRef = 69B6B1DA206346210091C4EA /* LLXTStimPlot.m */; };
+		69B6B1EE206347310091C4EA /* LLBinocCalibrator.plist in Resources */ = {isa = PBXBuildFile; fileRef = 69B6B1E6206347310091C4EA /* LLBinocCalibrator.plist */; };
+		69B6B1F0206347310091C4EA /* LLMouseDataDevice.plist in Resources */ = {isa = PBXBuildFile; fileRef = 69B6B1E8206347310091C4EA /* LLMouseDataDevice.plist */; };
+		69B6B1F1206347310091C4EA /* LLEyeCalibrator.plist in Resources */ = {isa = PBXBuildFile; fileRef = 69B6B1E9206347310091C4EA /* LLEyeCalibrator.plist */; };
+		69B6B1F2206347310091C4EA /* LLPulseTrain.plist in Resources */ = {isa = PBXBuildFile; fileRef = 69B6B1EA206347310091C4EA /* LLPulseTrain.plist */; };
+		69B6B1F4206347310091C4EA /* LLLaserCalibrator.plist in Resources */ = {isa = PBXBuildFile; fileRef = 69B6B1EC206347310091C4EA /* LLLaserCalibrator.plist */; };
+		69B6B1F5206347310091C4EA /* LLSynthDataDevice.plist in Resources */ = {isa = PBXBuildFile; fileRef = 69B6B1ED206347310091C4EA /* LLSynthDataDevice.plist */; };
+		69B6B215206347F40091C4EA /* LLProgressIndicator.xib in Resources */ = {isa = PBXBuildFile; fileRef = 69B6B1FA206347F30091C4EA /* LLProgressIndicator.xib */; };
+		69B6B216206347F40091C4EA /* LLMonitorView.xib in Resources */ = {isa = PBXBuildFile; fileRef = 69B6B1FB206347F30091C4EA /* LLMonitorView.xib */; };
+		69B6B217206347F40091C4EA /* LLIntervalMonitorSettings.xib in Resources */ = {isa = PBXBuildFile; fileRef = 69B6B1FC206347F30091C4EA /* LLIntervalMonitorSettings.xib */; };
+		69B6B218206347F40091C4EA /* LLSettingsController.xib in Resources */ = {isa = PBXBuildFile; fileRef = 69B6B1FD206347F30091C4EA /* LLSettingsController.xib */; };
+		69B6B219206347F40091C4EA /* LLPlaid.xib in Resources */ = {isa = PBXBuildFile; fileRef = 69B6B1FE206347F30091C4EA /* LLPlaid.xib */; };
+		69B6B21A206347F40091C4EA /* LLStimulusTrain.xib in Resources */ = {isa = PBXBuildFile; fileRef = 69B6B1FF206347F30091C4EA /* LLStimulusTrain.xib */; };
+		69B6B21B206347F40091C4EA /* LLPulseTrain.xib in Resources */ = {isa = PBXBuildFile; fileRef = 69B6B200206347F30091C4EA /* LLPulseTrain.xib */; };
+		69B6B21C206347F40091C4EA /* LLDataDeviceController.xib in Resources */ = {isa = PBXBuildFile; fileRef = 69B6B201206347F30091C4EA /* LLDataDeviceController.xib */; };
+		69B6B21D206347F40091C4EA /* LLPluginController.xib in Resources */ = {isa = PBXBuildFile; fileRef = 69B6B202206347F30091C4EA /* LLPluginController.xib */; };
+		69B6B21F206347F40091C4EA /* LLDataDoc.xib in Resources */ = {isa = PBXBuildFile; fileRef = 69B6B204206347F30091C4EA /* LLDataDoc.xib */; };
+		69B6B220206347F40091C4EA /* LLEyeCalibrator.xib in Resources */ = {isa = PBXBuildFile; fileRef = 69B6B205206347F30091C4EA /* LLEyeCalibrator.xib */; };
+		69B6B221206347F40091C4EA /* LLDisplaySettings.xib in Resources */ = {isa = PBXBuildFile; fileRef = 69B6B206206347F30091C4EA /* LLDisplaySettings.xib */; };
+		69B6B222206347F40091C4EA /* LLSockets.xib in Resources */ = {isa = PBXBuildFile; fileRef = 69B6B207206347F30091C4EA /* LLSockets.xib */; };
+		69B6B224206347F40091C4EA /* LLVisualStimulus.xib in Resources */ = {isa = PBXBuildFile; fileRef = 69B6B209206347F30091C4EA /* LLVisualStimulus.xib */; };
+		69B6B225206347F40091C4EA /* LLNE500Pump.xib in Resources */ = {isa = PBXBuildFile; fileRef = 69B6B20A206347F30091C4EA /* LLNE500Pump.xib */; };
+		69B6B227206347F40091C4EA /* LLRandomDots.xib in Resources */ = {isa = PBXBuildFile; fileRef = 69B6B20C206347F30091C4EA /* LLRandomDots.xib */; };
+		69B6B228206347F40091C4EA /* LLLaserCalibrator.xib in Resources */ = {isa = PBXBuildFile; fileRef = 69B6B20D206347F30091C4EA /* LLLaserCalibrator.xib */; };
+		69B6B229206347F40091C4EA /* LLMonitorController.xib in Resources */ = {isa = PBXBuildFile; fileRef = 69B6B20E206347F30091C4EA /* LLMonitorController.xib */; };
+		69B6B22A206347F40091C4EA /* LLGabor.xib in Resources */ = {isa = PBXBuildFile; fileRef = 69B6B20F206347F30091C4EA /* LLGabor.xib */; };
+		69B6B22B206347F40091C4EA /* LLSynthDataSettings.xib in Resources */ = {isa = PBXBuildFile; fileRef = 69B6B210206347F30091C4EA /* LLSynthDataSettings.xib */; };
+		69B6B22C206347F40091C4EA /* LLFixTarget.xib in Resources */ = {isa = PBXBuildFile; fileRef = 69B6B211206347F30091C4EA /* LLFixTarget.xib */; };
+		69B6B232206349050091C4EA /* NSString+ShellExecution.h in Headers */ = {isa = PBXBuildFile; fileRef = 69B6B230206349050091C4EA /* NSString+ShellExecution.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		69B6B233206349050091C4EA /* NSString+ShellExecution.m in Sources */ = {isa = PBXBuildFile; fileRef = 69B6B231206349050091C4EA /* NSString+ShellExecution.m */; };
+		69B6B23B20634A160091C4EA /* LLDisplayPhysical.h in Headers */ = {isa = PBXBuildFile; fileRef = 69B6B23520634A150091C4EA /* LLDisplayPhysical.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		69B6B23C20634A160091C4EA /* LLDisplays.m in Sources */ = {isa = PBXBuildFile; fileRef = 69B6B23620634A150091C4EA /* LLDisplays.m */; };
+		69B6B23D20634A160091C4EA /* LLDisplayUtilities.h in Headers */ = {isa = PBXBuildFile; fileRef = 69B6B23720634A150091C4EA /* LLDisplayUtilities.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		69B6B23E20634A160091C4EA /* LLDisplayPhysical.m in Sources */ = {isa = PBXBuildFile; fileRef = 69B6B23820634A150091C4EA /* LLDisplayPhysical.m */; };
+		69B6B23F20634A160091C4EA /* LLDisplays.h in Headers */ = {isa = PBXBuildFile; fileRef = 69B6B23920634A150091C4EA /* LLDisplays.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		69B6B24020634A160091C4EA /* LLDisplayUtilities.c in Sources */ = {isa = PBXBuildFile; fileRef = 69B6B23A20634A150091C4EA /* LLDisplayUtilities.c */; };
+		69BCCF7422F780B20060740F /* LLInchToCMTransformer.m in Sources */ = {isa = PBXBuildFile; fileRef = 69BCCF7322F780B20060740F /* LLInchToCMTransformer.m */; };
+		69BCCF7622F780C30060740F /* LLInchToCMTransformer.h in Headers */ = {isa = PBXBuildFile; fileRef = 69BCCF7522F780C30060740F /* LLInchToCMTransformer.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		69C42D3A21CE9AED000314E8 /* LLIntToTextTransformer.h in Headers */ = {isa = PBXBuildFile; fileRef = 69C42D3521CE9AEC000314E8 /* LLIntToTextTransformer.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		69C42D3B21CE9AED000314E8 /* LLIntToTextTransformer.m in Sources */ = {isa = PBXBuildFile; fileRef = 69C42D3721CE9AED000314E8 /* LLIntToTextTransformer.m */; };
+		69C42D3C21CE9AED000314E8 /* LLGETransformer.h in Headers */ = {isa = PBXBuildFile; fileRef = 69C42D3821CE9AED000314E8 /* LLGETransformer.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		69C42D3D21CE9AED000314E8 /* LLGETransformer.m in Sources */ = {isa = PBXBuildFile; fileRef = 69C42D3921CE9AED000314E8 /* LLGETransformer.m */; };
+		69CFF202215860A30014ADFA /* LLRewardCompute.xib in Resources */ = {isa = PBXBuildFile; fileRef = 69CFF201215860A30014ADFA /* LLRewardCompute.xib */; };
+		69D2332E2DFDF4CB00C52AB6 /* LLOptoTrain.h in Headers */ = {isa = PBXBuildFile; fileRef = 69D2332D2DFDF4CB00C52AB6 /* LLOptoTrain.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		69D233302DFDF4CF00C52AB6 /* LLOptoTrain.m in Sources */ = {isa = PBXBuildFile; fileRef = 69D2332F2DFDF4CF00C52AB6 /* LLOptoTrain.m */; };
+		69D233342DFDF96F00C52AB6 /* LLOptoTrain.xib in Resources */ = {isa = PBXBuildFile; fileRef = 69D233332DFDF96F00C52AB6 /* LLOptoTrain.xib */; };
+		69D3F28220D46B0600915A33 /* LLDiodeStimulus.h in Headers */ = {isa = PBXBuildFile; fileRef = 69D3F28120D46B0600915A33 /* LLDiodeStimulus.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		69DC3C7429E3755D0085C4CD /* LLWindowController.h in Headers */ = {isa = PBXBuildFile; fileRef = 69DC3C7329E3755D0085C4CD /* LLWindowController.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		69DC3C7629E3756A0085C4CD /* LLWindowController.m in Sources */ = {isa = PBXBuildFile; fileRef = 69DC3C7529E3756A0085C4CD /* LLWindowController.m */; };
+		69DF269A2EAD70540041FD26 /* module.modulemap in Copy Modules */ = {isa = PBXBuildFile; fileRef = 69DF26972EAD6FFA0041FD26 /* module.modulemap */; settings = {ATTRIBUTES = (CodeSignOnCopy, ); }; };
+		69E52FFD26E5282400BB084E /* LLBar.m in Sources */ = {isa = PBXBuildFile; fileRef = 69E52FFC26E5282400BB084E /* LLBar.m */; };
+		69E5301226E52F6500BB084E /* LLPhotodiodeTest.m in Sources */ = {isa = PBXBuildFile; fileRef = 69E5301026E52F6400BB084E /* LLPhotodiodeTest.m */; };
+		69E5301326E52F6500BB084E /* LLPhotodiodeTest.h in Headers */ = {isa = PBXBuildFile; fileRef = 69E5301126E52F6400BB084E /* LLPhotodiodeTest.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		69E612C0257D978A0071338E /* LLBehaveMonitorLever.m in Sources */ = {isa = PBXBuildFile; fileRef = 69E612BF257D978A0071338E /* LLBehaveMonitorLever.m */; };
+		69E612C4257D982A0071338E /* LLBehaveMonitorLever.h in Headers */ = {isa = PBXBuildFile; fileRef = 69E612C2257D97AA0071338E /* LLBehaveMonitorLever.h */; };
+		69EA529D21A0C02100714774 /* LLPlaid.h in Headers */ = {isa = PBXBuildFile; fileRef = 69EA529C21A0C02100714774 /* LLPlaid.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		69EA529F21A0C03000714774 /* LLPlaid.m in Sources */ = {isa = PBXBuildFile; fileRef = 69EA529E21A0C03000714774 /* LLPlaid.m */; };
+		69EA52A121A20DB600714774 /* LLBar.h in Headers */ = {isa = PBXBuildFile; fileRef = 69EA52A021A20DB600714774 /* LLBar.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		69EA52A421A219B400714774 /* LLShaderTypes.h in Headers */ = {isa = PBXBuildFile; fileRef = 699BDDB521977E3A00336083 /* LLShaderTypes.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		69EC710425962FDF002F5E83 /* LLBehaveMonitorController.h in Headers */ = {isa = PBXBuildFile; fileRef = 69EC710225962FDF002F5E83 /* LLBehaveMonitorController.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		69EC710525962FDF002F5E83 /* LLBehaveMonitorController.m in Sources */ = {isa = PBXBuildFile; fileRef = 69EC710325962FDF002F5E83 /* LLBehaveMonitorController.m */; };
+		69F36CA70567EA5D009AED51 /* Lablib.h in Headers */ = {isa = PBXBuildFile; fileRef = 69C8966703E82C5F00A80164 /* Lablib.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		69F36D0E0567EA9E009AED51 /* AppKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 0867D6A5FE840307C02AAC07 /* AppKit.framework */; };
+		69F36D0F0567EA9E009AED51 /* Carbon.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 698E35CF048F958700F95509 /* Carbon.framework */; };
+		69F36D100567EA9E009AED51 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 0867D69BFE84028FC02AAC07 /* Foundation.framework */; };
+		69F36D110567EA9E009AED51 /* IOKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 69F2BB3204D3203700F95507 /* IOKit.framework */; };
+		69F4FFBC21DAD61000E0458A /* LLDisplayGrid.h in Headers */ = {isa = PBXBuildFile; fileRef = 69F4FFBB21DAD61000E0458A /* LLDisplayGrid.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		69F4FFBE21DAD62100E0458A /* LLDisplayGrid.m in Sources */ = {isa = PBXBuildFile; fileRef = 69F4FFBD21DAD62100E0458A /* LLDisplayGrid.m */; };
+		69F4FFC021DAD7C600E0458A /* LLDisplayGrid.xib in Resources */ = {isa = PBXBuildFile; fileRef = 69F4FFBF21DAD7C600E0458A /* LLDisplayGrid.xib */; };
+		69F779C8270A30500053BF31 /* LLBinocCalibrator.xib in Resources */ = {isa = PBXBuildFile; fileRef = 69B6B20B206347F30091C4EA /* LLBinocCalibrator.xib */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		69DF26992EAD704D0041FD26 /* Copy Modules */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 7;
+			files = (
+				69DF269A2EAD70540041FD26 /* module.modulemap in Copy Modules */,
+			);
+			name = "Copy Modules";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		0867D69BFE84028FC02AAC07 /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = /System/Library/Frameworks/Foundation.framework; sourceTree = "<absolute>"; };
+		0867D6A5FE840307C02AAC07 /* AppKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = AppKit.framework; path = /System/Library/Frameworks/AppKit.framework; sourceTree = "<absolute>"; };
+		1058C7B1FEA5585E11CA2CBB /* Cocoa.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Cocoa.framework; path = /System/Library/Frameworks/Cocoa.framework; sourceTree = "<absolute>"; };
+		3FA9CA582ABF9A0D004E4BD8 /* Common Native.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; name = "Common Native.xcconfig"; path = "../../Configurations/Common Native.xcconfig"; sourceTree = "<group>"; };
+		3FA9CA592ABF9A36004E4BD8 /* Lablib Native.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; name = "Lablib Native.xcconfig"; path = "../../Configurations/Lablib Native.xcconfig"; sourceTree = "<group>"; };
+		6918AEAB2598F53B00DBABFE /* LLRewardCompute.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = LLRewardCompute.h; sourceTree = "<group>"; };
+		6918AEAE2598F54700DBABFE /* LLRewardCompute.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = LLRewardCompute.m; sourceTree = "<group>"; };
+		6920D7F92A93DF1F004DCB16 /* Common Universal.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; name = "Common Universal.xcconfig"; path = "../../Configurations/Common Universal.xcconfig"; sourceTree = "<group>"; };
+		6920D7FA2A93DF41004DCB16 /* Lablib Universal.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; name = "Lablib Universal.xcconfig"; path = "../../Configurations/Lablib Universal.xcconfig"; sourceTree = "<group>"; };
+		692CBB152194EE5B008BA0E6 /* LLVisualStimController.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = LLVisualStimController.h; sourceTree = "<group>"; };
+		692CBB172194EE69008BA0E6 /* LLVisualStimController.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = LLVisualStimController.m; sourceTree = "<group>"; };
+		692CBB192194F0E5008BA0E6 /* LLStimController.xib */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.xib; path = LLStimController.xib; sourceTree = "<group>"; };
+		692CBB1B21951569008BA0E6 /* MetalKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = MetalKit.framework; path = System/Library/Frameworks/MetalKit.framework; sourceTree = SDKROOT; };
+		692CBB1D21951725008BA0E6 /* Metal.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Metal.framework; path = System/Library/Frameworks/Metal.framework; sourceTree = SDKROOT; };
+		693404F006264E290062C155 /* Lablib.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Lablib.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		69366664139E66B9000508B6 /* ResetButton.tif */ = {isa = PBXFileReference; lastKnownFileType = image.tiff; name = ResetButton.tif; path = Resources/ResetButton.tif; sourceTree = SOURCE_ROOT; };
+		6939D785274E969D00A71852 /* LLBar.xib */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.xib; path = LLBar.xib; sourceTree = "<group>"; };
+		693B3C8126F6785800F7F758 /* LLControlPanel.xib */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.xib; path = LLControlPanel.xib; sourceTree = "<group>"; };
+		693B3C8326F6787A00F7F758 /* LLBehaveMonitorController.xib */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.xib; path = LLBehaveMonitorController.xib; sourceTree = "<group>"; };
+		6945D6F22364BCC300A66542 /* LLDataToColorTransformer.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = LLDataToColorTransformer.h; sourceTree = "<group>"; };
+		6945D6F42364BCD700A66542 /* LLDataToColorTransformer.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = LLDataToColorTransformer.m; sourceTree = "<group>"; };
+		6946025F25A2877A002E810F /* LLBehaveMonitor.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = LLBehaveMonitor.h; sourceTree = "<group>"; };
+		6946026325A28A35002E810F /* LLBehaveMonitor.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = LLBehaveMonitor.m; sourceTree = "<group>"; };
+		6946027625A299CA002E810F /* LLBehaveMonitorKey.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = LLBehaveMonitorKey.h; sourceTree = "<group>"; };
+		6946027A25A299D9002E810F /* LLBehaveMonitorKey.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = LLBehaveMonitorKey.m; sourceTree = "<group>"; };
+		69476826092BE72B00841167 /* PlayButton.tif */ = {isa = PBXFileReference; lastKnownFileType = image.tiff; name = PlayButton.tif; path = Resources/PlayButton.tif; sourceTree = SOURCE_ROOT; };
+		69476827092BE72B00841167 /* StopButton.tif */ = {isa = PBXFileReference; lastKnownFileType = image.tiff; name = StopButton.tif; path = Resources/StopButton.tif; sourceTree = SOURCE_ROOT; };
+		69476828092BE72B00841167 /* StoppingButton.tif */ = {isa = PBXFileReference; lastKnownFileType = image.tiff; name = StoppingButton.tif; path = Resources/StoppingButton.tif; sourceTree = SOURCE_ROOT; };
+		69499B5B21EBA89E00A61697 /* LLNullStimulus.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = LLNullStimulus.h; sourceTree = "<group>"; };
+		69499B5D21EBA8B200A61697 /* LLNullStimulus.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = LLNullStimulus.m; sourceTree = "<group>"; };
+		694D586523272C0B0056621B /* LLNoiseProfile.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = LLNoiseProfile.h; sourceTree = "<group>"; };
+		694D586723272C1B0056621B /* LLNoiseProfile.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = LLNoiseProfile.m; sourceTree = "<group>"; };
+		69512C7427502F9500C864A8 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = SOURCE_ROOT; };
+		6955D26D27485132006014FB /* LLPhotodiodeTest.xib */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.xib; path = LLPhotodiodeTest.xib; sourceTree = "<group>"; };
+		695C88132C72936100432EE7 /* LLText.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = LLText.m; sourceTree = "<group>"; };
+		695C88142C72936100432EE7 /* LLText.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = LLText.h; sourceTree = "<group>"; };
+		695C88302C74056F00432EE7 /* LLTextMesh.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = LLTextMesh.h; sourceTree = "<group>"; };
+		695C88312C74056F00432EE7 /* LLTextMesh.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = LLTextMesh.m; sourceTree = "<group>"; };
+		695C88362C7405EE00432EE7 /* LLTextTypes.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = LLTextTypes.m; sourceTree = "<group>"; };
+		695C88372C7405EE00432EE7 /* LLTextTypes.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = LLTextTypes.h; sourceTree = "<group>"; };
+		695C88742C7408E500432EE7 /* tesselator.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; name = tesselator.h; path = libtess/include/tesselator.h; sourceTree = SOURCE_ROOT; };
+		695C88762C7408F500432EE7 /* priorityq.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = priorityq.c; path = libtess/source/priorityq.c; sourceTree = SOURCE_ROOT; };
+		695C88772C7408F500432EE7 /* bucketalloc.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; name = bucketalloc.h; path = libtess/source/bucketalloc.h; sourceTree = SOURCE_ROOT; };
+		695C88782C7408F500432EE7 /* bucketalloc.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = bucketalloc.c; path = libtess/source/bucketalloc.c; sourceTree = SOURCE_ROOT; };
+		695C88792C7408F500432EE7 /* geom.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; name = geom.h; path = libtess/source/geom.h; sourceTree = SOURCE_ROOT; };
+		695C887A2C7408F500432EE7 /* tess.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; name = tess.h; path = libtess/source/tess.h; sourceTree = SOURCE_ROOT; };
+		695C887B2C7408F600432EE7 /* tess.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = tess.c; path = libtess/source/tess.c; sourceTree = SOURCE_ROOT; };
+		695C887C2C7408F600432EE7 /* priorityq.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; name = priorityq.h; path = libtess/source/priorityq.h; sourceTree = SOURCE_ROOT; };
+		695C887D2C7408F600432EE7 /* dict.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; name = dict.h; path = libtess/source/dict.h; sourceTree = SOURCE_ROOT; };
+		695C887E2C7408F600432EE7 /* sweep.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; name = sweep.h; path = libtess/source/sweep.h; sourceTree = SOURCE_ROOT; };
+		695C887F2C7408F600432EE7 /* sweep.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = sweep.c; path = libtess/source/sweep.c; sourceTree = SOURCE_ROOT; };
+		695C88802C7408F600432EE7 /* dict.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = dict.c; path = libtess/source/dict.c; sourceTree = SOURCE_ROOT; };
+		695C88812C7408F600432EE7 /* mesh.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; name = mesh.h; path = libtess/source/mesh.h; sourceTree = SOURCE_ROOT; };
+		695C88822C7408F600432EE7 /* mesh.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = mesh.c; path = libtess/source/mesh.c; sourceTree = SOURCE_ROOT; };
+		695C88832C7408F600432EE7 /* geom.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = geom.c; path = libtess/source/geom.c; sourceTree = SOURCE_ROOT; };
+		695CB30A2767D7E100D7F097 /* Common Intel.xcconfig */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.xcconfig; name = "Common Intel.xcconfig"; path = "../../Configurations/Common Intel.xcconfig"; sourceTree = "<group>"; };
+		695CB30B2767D7E100D7F097 /* Lablib Intel.xcconfig */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.xcconfig; name = "Lablib Intel.xcconfig"; path = "../../Configurations/Lablib Intel.xcconfig"; sourceTree = "<group>"; };
+		6962556E2AE5BAAD0041AF56 /* LLEyeXYController.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = LLEyeXYController.h; sourceTree = "<group>"; };
+		6962556F2AE5BAAD0041AF56 /* LLEyeXYController.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = LLEyeXYController.m; sourceTree = "<group>"; };
+		696497362E9DAF9C003FC969 /* LLRDKMixture.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = LLRDKMixture.xib; sourceTree = "<group>"; };
+		6964F9422A576BA1009225E5 /* LLChoiceBias.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = LLChoiceBias.h; sourceTree = "<group>"; };
+		6964F9442A576BAD009225E5 /* LLChoiceBias.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = LLChoiceBias.m; sourceTree = "<group>"; };
+		696BB4E52AE5C50B00EFA412 /* LLEyeXYController.xib */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.xib; path = LLEyeXYController.xib; sourceTree = "<group>"; };
+		6974A2A32CA3A05900C19496 /* LLMatlabEngine.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = LLMatlabEngine.h; path = ../LablibMatlab/LLMatlabEngine.h; sourceTree = SOURCE_ROOT; };
+		697654FF21A8E08900AB9E59 /* LLVisualStimOwner.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = LLVisualStimOwner.h; sourceTree = "<group>"; };
+		6978630825A67FF10086299B /* LLBehaveStates.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = LLBehaveStates.h; sourceTree = "<group>"; };
+		697DB5E925A7C803001DFE7D /* LLBehaveMonitorLick.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = LLBehaveMonitorLick.m; sourceTree = "<group>"; };
+		697DB5EC25A7C816001DFE7D /* LLBehaveMonitorLick.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = LLBehaveMonitorLick.h; sourceTree = "<group>"; };
+		6983F814206D241300AACA1E /* LLDataEvent.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = LLDataEvent.h; sourceTree = "<group>"; };
+		6983F815206D241300AACA1E /* LLDataEvent.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = LLDataEvent.m; sourceTree = "<group>"; };
+		698513A922D28C4A00177552 /* LLDigitalOut.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = LLDigitalOut.h; sourceTree = "<group>"; };
+		698513AB22D28C5400177552 /* LLDigitalOut.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = LLDigitalOut.m; sourceTree = "<group>"; };
+		69874EB621A4C36000448261 /* LLDiodeStimulus.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = LLDiodeStimulus.m; sourceTree = "<group>"; };
+		698B51862DECFD6D0027E020 /* LLForceToFrameTransformer.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = LLForceToFrameTransformer.m; sourceTree = "<group>"; };
+		698B51882DECFD710027E020 /* LLForceToFrameTransformer.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = LLForceToFrameTransformer.h; sourceTree = "<group>"; };
+		698E35CF048F958700F95509 /* Carbon.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Carbon.framework; path = /System/Library/Frameworks/Carbon.framework; sourceTree = "<absolute>"; };
+		69996359205DB83F0094B012 /* LLDataDevice.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = LLDataDevice.m; sourceTree = "<group>"; };
+		6999635A205DB83F0094B012 /* LLNIDAQTask.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = LLNIDAQTask.h; sourceTree = "<group>"; };
+		6999635B205DB83F0094B012 /* LLSynthDataSettings.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = LLSynthDataSettings.h; sourceTree = "<group>"; };
+		6999635D205DB83F0094B012 /* LLNullDataDevice.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = LLNullDataDevice.m; sourceTree = "<group>"; };
+		6999635E205DB83F0094B012 /* LLStimulusTrain.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = LLStimulusTrain.h; sourceTree = "<group>"; };
+		69996360205DB83F0094B012 /* LLSynthDataDevice.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = LLSynthDataDevice.h; sourceTree = "<group>"; };
+		69996361205DB83F0094B012 /* LLNE500Pump.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = LLNE500Pump.m; sourceTree = "<group>"; };
+		69996363205DB83F0094B012 /* LLDataAssignment.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = LLDataAssignment.h; sourceTree = "<group>"; };
+		69996364205DB83F0094B012 /* LLDataDeviceController.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = LLDataDeviceController.h; sourceTree = "<group>"; };
+		69996365205DB83F0094B012 /* LLPulseTrain.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = LLPulseTrain.m; sourceTree = "<group>"; };
+		69996366205DB83F0094B012 /* LLSynthDataSettings.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = LLSynthDataSettings.m; sourceTree = "<group>"; };
+		69996367205DB83F0094B012 /* LLNIDAQTask.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = LLNIDAQTask.m; sourceTree = "<group>"; };
+		69996368205DB83F0094B012 /* LLDataDevice.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = LLDataDevice.h; sourceTree = "<group>"; };
+		69996369205DB83F0094B012 /* LLNE500Pump.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = LLNE500Pump.h; sourceTree = "<group>"; };
+		6999636A205DB83F0094B012 /* LLSynthDataDevice.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = LLSynthDataDevice.m; sourceTree = "<group>"; };
+		6999636C205DB83F0094B012 /* LLStimulusTrain.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = LLStimulusTrain.m; sourceTree = "<group>"; };
+		6999636D205DB83F0094B012 /* LLNullDataDevice.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = LLNullDataDevice.h; sourceTree = "<group>"; };
+		69996370205DB83F0094B012 /* LLPulseTrain.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = LLPulseTrain.h; sourceTree = "<group>"; };
+		69996371205DB83F0094B012 /* LLDataDeviceController.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = LLDataDeviceController.m; sourceTree = "<group>"; };
+		69996372205DB83F0094B012 /* LLDataAssignment.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = LLDataAssignment.m; sourceTree = "<group>"; };
+		6999638D205DB9210094B012 /* LLPulseProfile.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = LLPulseProfile.m; sourceTree = "<group>"; };
+		6999638E205DB9220094B012 /* LLPulseProfile.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = LLPulseProfile.h; sourceTree = "<group>"; };
+		6999AB2F26603730005F81DB /* LLBehaveMonitorEye.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = LLBehaveMonitorEye.h; sourceTree = "<group>"; };
+		6999AB312660373E005F81DB /* LLBehaveMonitorEye.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = LLBehaveMonitorEye.m; sourceTree = "<group>"; };
+		699BDDB521977E3A00336083 /* LLShaderTypes.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = LLShaderTypes.h; sourceTree = "<group>"; };
+		699BDDB6219788B200336083 /* LLShaders.metal */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.metal; path = LLShaders.metal; sourceTree = "<group>"; };
+		699C65D926D872D500DB37C9 /* LLMatlabController.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = LLMatlabController.h; sourceTree = "<group>"; };
+		699C65DA26D872D500DB37C9 /* LLMatlabController.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = LLMatlabController.m; sourceTree = "<group>"; };
+		699D9F292823416100083FDF /* LLVisualStimParams.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = LLVisualStimParams.h; sourceTree = "<group>"; };
+		699D9F2B2823417600083FDF /* LLVisualStimParams.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = LLVisualStimParams.m; sourceTree = "<group>"; };
+		699F6D46245A239000673899 /* RedBackground.tif */ = {isa = PBXFileReference; lastKnownFileType = image.tiff; path = RedBackground.tif; sourceTree = "<group>"; };
+		69A980292B02A5BD00B811A1 /* LLRDKUniform.xib */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.xib; path = LLRDKUniform.xib; sourceTree = "<group>"; };
+		69A9802B2B02A5CF00B811A1 /* LLRDKBand.xib */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.xib; path = LLRDKBand.xib; sourceTree = "<group>"; };
+		69ACF857277129CE0007D05C /* LLSummaryController.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = LLSummaryController.m; sourceTree = "<group>"; };
+		69ACF858277129CE0007D05C /* LLSummaryController.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = LLSummaryController.h; sourceTree = "<group>"; };
+		69ACF85B2771327E0007D05C /* LLSummaryController.xib */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.xib; path = LLSummaryController.xib; sourceTree = "<group>"; };
+		69ADE568288347E100B81886 /* LLStairCase.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = LLStairCase.h; sourceTree = "<group>"; };
+		69ADE56A288347F100B81886 /* LLStaircase.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = LLStaircase.m; sourceTree = "<group>"; };
+		69B6B05920632D6A0091C4EA /* LLFilterExp.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = LLFilterExp.m; sourceTree = "<group>"; };
+		69B6B05A20632D6A0091C4EA /* LLEyeCalibrator.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = LLEyeCalibrator.m; sourceTree = "<group>"; };
+		69B6B05B20632D6A0091C4EA /* LLLaserCalibrator.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = LLLaserCalibrator.m; sourceTree = "<group>"; };
+		69B6B05C20632D6A0091C4EA /* LLStandardFileNames.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = LLStandardFileNames.m; sourceTree = "<group>"; };
+		69B6B05D20632D6A0091C4EA /* LLDataDoc.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = LLDataDoc.h; sourceTree = "<group>"; };
+		69B6B05F20632D6A0091C4EA /* LLDataFileReader.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = LLDataFileReader.m; sourceTree = "<group>"; };
+		69B6B06020632D6A0091C4EA /* LLStandardDataEvents.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = LLStandardDataEvents.m; sourceTree = "<group>"; xcLanguageSpecificationIdentifier = xcode.lang.c; };
+		69B6B06120632D6A0091C4EA /* LLSynthSaccade.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = LLSynthSaccade.h; sourceTree = "<group>"; };
+		69B6B06220632D6A0091C4EA /* LLBinocCalibrator.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = LLBinocCalibrator.m; sourceTree = "<group>"; };
+		69B6B06320632D6A0091C4EA /* LLEyeWindow.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = LLEyeWindow.h; sourceTree = "<group>"; };
+		69B6B06420632D6A0091C4EA /* LLPowerCalibrator.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = LLPowerCalibrator.m; sourceTree = "<group>"; };
+		69B6B06520632D6A0091C4EA /* LLSynthBinocSaccade.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = LLSynthBinocSaccade.h; sourceTree = "<group>"; };
+		69B6B06620632D6A0091C4EA /* LLDataEventDef.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = LLDataEventDef.h; sourceTree = "<group>"; };
+		69B6B06720632D6A0091C4EA /* LLDataUtil.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = LLDataUtil.h; sourceTree = "<group>"; };
+		69B6B06820632D6A0091C4EA /* LLStandardFileNames.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = LLStandardFileNames.h; sourceTree = "<group>"; };
+		69B6B06920632D6A0091C4EA /* LLLaserCalibrator.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = LLLaserCalibrator.h; sourceTree = "<group>"; };
+		69B6B06A20632D6A0091C4EA /* LLEyeCalibrator.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = LLEyeCalibrator.h; sourceTree = "<group>"; };
+		69B6B06B20632D6A0091C4EA /* LLFilterExp.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = LLFilterExp.h; sourceTree = "<group>"; };
+		69B6B06C20632D6A0091C4EA /* LLDataFileReader.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = LLDataFileReader.h; sourceTree = "<group>"; };
+		69B6B06E20632D6A0091C4EA /* LLDataDoc.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = LLDataDoc.m; sourceTree = "<group>"; };
+		69B6B06F20632D6A0091C4EA /* LLBinocCalibrator.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = LLBinocCalibrator.h; sourceTree = "<group>"; };
+		69B6B07020632D6A0091C4EA /* LLSynthSaccade.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = LLSynthSaccade.m; sourceTree = "<group>"; };
+		69B6B07120632D6A0091C4EA /* LLStandardDataEvents.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = LLStandardDataEvents.h; sourceTree = "<group>"; };
+		69B6B07220632D6A0091C4EA /* LLDataUtil.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = LLDataUtil.m; sourceTree = "<group>"; };
+		69B6B07320632D6A0091C4EA /* LLDataEventDef.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = LLDataEventDef.m; sourceTree = "<group>"; };
+		69B6B07420632D6A0091C4EA /* LLSynthBinocSaccade.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = LLSynthBinocSaccade.m; sourceTree = "<group>"; };
+		69B6B07520632D6A0091C4EA /* LLPowerCalibrator.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = LLPowerCalibrator.h; sourceTree = "<group>"; };
+		69B6B07620632D6A0091C4EA /* LLEyeWindow.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = LLEyeWindow.m; sourceTree = "<group>"; };
+		69B6B09620632EB40091C4EA /* LLPluginController.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = LLPluginController.m; sourceTree = "<group>"; };
+		69B6B09720632EB40091C4EA /* LLTaskPlugIn.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = LLTaskPlugIn.h; sourceTree = "<group>"; };
+		69B6B09920632EB40091C4EA /* LLPluginController.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = LLPluginController.h; sourceTree = "<group>"; };
+		69B6B09A20632EB40091C4EA /* LLTaskPlugIn.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = LLTaskPlugIn.m; sourceTree = "<group>"; };
+		69B6B0A320632F480091C4EA /* LLIntervalMonitorSettings.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = LLIntervalMonitorSettings.m; sourceTree = "<group>"; };
+		69B6B0A420632F480091C4EA /* LLMonitorController.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = LLMonitorController.m; sourceTree = "<group>"; };
+		69B6B0A520632F480091C4EA /* LLSockets.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = LLSockets.m; sourceTree = "<group>"; };
+		69B6B0A620632F480091C4EA /* LLState.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = LLState.m; sourceTree = "<group>"; };
+		69B6B0A720632F480091C4EA /* LLTaskMode.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = LLTaskMode.m; sourceTree = "<group>"; };
+		69B6B0A920632F480091C4EA /* LLIntervalMonitor.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = LLIntervalMonitor.h; sourceTree = "<group>"; };
+		69B6B0AA20632F480091C4EA /* LLStateSystemController.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = LLStateSystemController.h; sourceTree = "<group>"; };
+		69B6B0AB20632F480091C4EA /* LLTaskStatus.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = LLTaskStatus.h; sourceTree = "<group>"; };
+		69B6B0AC20632F480091C4EA /* LLStateSystem.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = LLStateSystem.h; sourceTree = "<group>"; };
+		69B6B0AE20632F480091C4EA /* LLSockets.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = LLSockets.h; sourceTree = "<group>"; };
+		69B6B0AF20632F480091C4EA /* LLMonitorController.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = LLMonitorController.h; sourceTree = "<group>"; };
+		69B6B0B020632F480091C4EA /* LLIntervalMonitorSettings.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = LLIntervalMonitorSettings.h; sourceTree = "<group>"; };
+		69B6B0B120632F480091C4EA /* LLStateSystemController.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = LLStateSystemController.m; sourceTree = "<group>"; };
+		69B6B0B320632F480091C4EA /* LLIntervalMonitor.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = LLIntervalMonitor.m; sourceTree = "<group>"; };
+		69B6B0B420632F480091C4EA /* LLTaskMode.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = LLTaskMode.h; sourceTree = "<group>"; };
+		69B6B0B520632F480091C4EA /* LLState.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = LLState.h; sourceTree = "<group>"; };
+		69B6B0B620632F480091C4EA /* LLTaskStatus.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = LLTaskStatus.m; sourceTree = "<group>"; };
+		69B6B0B820632F480091C4EA /* LLStateSystem.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = LLStateSystem.m; sourceTree = "<group>"; };
+		69B6B0D0206330C30091C4EA /* LLMultiplierTransformer.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = LLMultiplierTransformer.m; sourceTree = "<group>"; };
+		69B6B0D1206330C30091C4EA /* LLNumberNonMatchTransformer.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = LLNumberNonMatchTransformer.m; sourceTree = "<group>"; };
+		69B6B0D2206330C30091C4EA /* LLTaskStatusTitleTransformer.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = LLTaskStatusTitleTransformer.h; sourceTree = "<group>"; };
+		69B6B0D3206330C30091C4EA /* LLFactorToOctaveStepTransformer.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = LLFactorToOctaveStepTransformer.m; sourceTree = "<group>"; };
+		69B6B0D5206330C30091C4EA /* LLTaskStatusTransformer.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = LLTaskStatusTransformer.h; sourceTree = "<group>"; };
+		69B6B0D6206330C30091C4EA /* LLTaskStatusImageTransformer.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = LLTaskStatusImageTransformer.h; sourceTree = "<group>"; };
+		69B6B0D7206330C30091C4EA /* LLNumberMatchTransformer.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = LLNumberMatchTransformer.m; sourceTree = "<group>"; };
+		69B6B0D8206330C30091C4EA /* LLFactorToOctaveStepTransformer.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = LLFactorToOctaveStepTransformer.h; sourceTree = "<group>"; };
+		69B6B0D9206330C30091C4EA /* LLTaskStatusTitleTransformer.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = LLTaskStatusTitleTransformer.m; sourceTree = "<group>"; };
+		69B6B0DA206330C30091C4EA /* LLNumberNonMatchTransformer.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = LLNumberNonMatchTransformer.h; sourceTree = "<group>"; };
+		69B6B0DB206330C30091C4EA /* LLMultiplierTransformer.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = LLMultiplierTransformer.h; sourceTree = "<group>"; };
+		69B6B0DD206330C30091C4EA /* LLNumberMatchTransformer.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = LLNumberMatchTransformer.h; sourceTree = "<group>"; };
+		69B6B0DE206330C30091C4EA /* LLTaskStatusImageTransformer.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = LLTaskStatusImageTransformer.m; sourceTree = "<group>"; };
+		69B6B0DF206330C30091C4EA /* LLTaskStatusTransformer.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = LLTaskStatusTransformer.m; sourceTree = "<group>"; };
+		69B6B0F1206331900091C4EA /* LLPointDist.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = LLPointDist.h; sourceTree = "<group>"; };
+		69B6B0F2206331900091C4EA /* LLBinomDist.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = LLBinomDist.h; sourceTree = "<group>"; };
+		69B6B0F3206331900091C4EA /* LLNormDist.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = LLNormDist.m; sourceTree = "<group>"; };
+		69B6B0F4206331900091C4EA /* LLBinomDist.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = LLBinomDist.m; sourceTree = "<group>"; };
+		69B6B0F5206331900091C4EA /* LLPointDist.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = LLPointDist.m; sourceTree = "<group>"; };
+		69B6B0F6206331900091C4EA /* LLNormDist.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = LLNormDist.h; sourceTree = "<group>"; };
+		69B6B0FE206332510091C4EA /* LLSettingsController.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = LLSettingsController.h; sourceTree = "<group>"; };
+		69B6B101206332510091C4EA /* LLSounds.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = LLSounds.m; sourceTree = "<group>"; };
+		69B6B102206332510091C4EA /* LLSystemUtil.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = LLSystemUtil.h; sourceTree = "<group>"; };
+		69B6B103206332510091C4EA /* LLGitController.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = LLGitController.m; sourceTree = "<group>"; };
+		69B6B104206332510091C4EA /* LLTextUtil.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = LLTextUtil.m; sourceTree = "<group>"; };
+		69B6B107206332510091C4EA /* LLObserverKeys.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = LLObserverKeys.h; sourceTree = "<group>"; };
+		69B6B108206332510091C4EA /* LLMathUtil.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = LLMathUtil.h; sourceTree = "<group>"; };
+		69B6B109206332510091C4EA /* LLProgressIndicator.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = LLProgressIndicator.m; sourceTree = "<group>"; };
+		69B6B10A206332510091C4EA /* LLSmoothHist.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = LLSmoothHist.h; sourceTree = "<group>"; };
+		69B6B10C206332510091C4EA /* LLSVDSolver.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = LLSVDSolver.h; sourceTree = "<group>"; };
+		69B6B10D206332510091C4EA /* LLSystemUtil.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = LLSystemUtil.m; sourceTree = "<group>"; };
+		69B6B10E206332510091C4EA /* LLSounds.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = LLSounds.h; sourceTree = "<group>"; };
+		69B6B111206332510091C4EA /* LLSettingsController.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = LLSettingsController.m; sourceTree = "<group>"; };
+		69B6B114206332510091C4EA /* LLGitController.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = LLGitController.h; sourceTree = "<group>"; };
+		69B6B115206332510091C4EA /* LLTextUtil.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = LLTextUtil.h; sourceTree = "<group>"; };
+		69B6B116206332510091C4EA /* LLProgressIndicator.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = LLProgressIndicator.h; sourceTree = "<group>"; };
+		69B6B117206332510091C4EA /* LLMathUtil.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = LLMathUtil.m; sourceTree = "<group>"; };
+		69B6B118206332510091C4EA /* LLObserverKeys.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = LLObserverKeys.m; sourceTree = "<group>"; };
+		69B6B119206332510091C4EA /* LLSVDSolver.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = LLSVDSolver.m; sourceTree = "<group>"; };
+		69B6B11B206332520091C4EA /* LLSmoothHist.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = LLSmoothHist.m; sourceTree = "<group>"; };
+		69B6B13B206333F00091C4EA /* LLPlotView.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = LLPlotView.h; sourceTree = "<group>"; };
+		69B6B13C206333F00091C4EA /* LLScrollZoomWindow.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = LLScrollZoomWindow.h; sourceTree = "<group>"; };
+		69B6B13D206333F00091C4EA /* LLHeatMapView.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = LLHeatMapView.m; sourceTree = "<group>"; };
+		69B6B13E206333F00091C4EA /* LLSymbolView.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = LLSymbolView.m; sourceTree = "<group>"; };
+		69B6B140206333F00091C4EA /* LLEOTHistoryView.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = LLEOTHistoryView.m; sourceTree = "<group>"; };
+		69B6B141206333F00091C4EA /* LLControlPanel.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = LLControlPanel.h; sourceTree = "<group>"; };
+		69B6B143206333F00091C4EA /* LLViewScale.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = LLViewScale.h; sourceTree = "<group>"; };
+		69B6B144206333F00091C4EA /* LLEyeXYView.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = LLEyeXYView.m; sourceTree = "<group>"; };
+		69B6B145206333F00091C4EA /* LLPlotColors.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = LLPlotColors.h; sourceTree = "<group>"; };
+		69B6B146206333F00091C4EA /* LLHistView.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = LLHistView.m; sourceTree = "<group>"; };
+		69B6B147206333F00091C4EA /* LLViewUtilities.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = LLViewUtilities.m; sourceTree = "<group>"; };
+		69B6B15B206333F00091C4EA /* LLPlotAxes.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = LLPlotAxes.m; sourceTree = "<group>"; };
+		69B6B15C206333F00091C4EA /* LLEOTView.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = LLEOTView.m; sourceTree = "<group>"; };
+		69B6B15D206333F00091C4EA /* LLHeatMapView.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = LLHeatMapView.h; sourceTree = "<group>"; };
+		69B6B15E206333F00091C4EA /* LLScrollZoomWindow.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = LLScrollZoomWindow.m; sourceTree = "<group>"; };
+		69B6B15F206333F00091C4EA /* LLPlotView.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = LLPlotView.m; sourceTree = "<group>"; };
+		69B6B161206333F00091C4EA /* LLViewScale.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = LLViewScale.m; sourceTree = "<group>"; };
+		69B6B162206333F00091C4EA /* LLControlPanel.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = LLControlPanel.m; sourceTree = "<group>"; };
+		69B6B163206333F00091C4EA /* LLEOTHistoryView.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = LLEOTHistoryView.h; sourceTree = "<group>"; };
+		69B6B164206333F00091C4EA /* LLSymbolView.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = LLSymbolView.h; sourceTree = "<group>"; };
+		69B6B166206333F00091C4EA /* LLHistView.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = LLHistView.h; sourceTree = "<group>"; };
+		69B6B167206333F00091C4EA /* LLViewUtilities.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = LLViewUtilities.h; sourceTree = "<group>"; };
+		69B6B168206333F00091C4EA /* LLPlotColors.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = LLPlotColors.m; sourceTree = "<group>"; };
+		69B6B169206333F00091C4EA /* LLEyeXYView.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = LLEyeXYView.h; sourceTree = "<group>"; };
+		69B6B16A206333F00091C4EA /* LLEOTView.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = LLEOTView.h; sourceTree = "<group>"; };
+		69B6B16B206333F00091C4EA /* LLPlotAxes.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = LLPlotAxes.h; sourceTree = "<group>"; };
+		69B6B1A3206344B40091C4EA /* LLGabor.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = LLGabor.h; sourceTree = "<group>"; };
+		69B6B1A6206344B40091C4EA /* LLFixTarget.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = LLFixTarget.m; sourceTree = "<group>"; };
+		69B6B1A8206344B40091C4EA /* LLVisualStimulus.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = LLVisualStimulus.m; sourceTree = "<group>"; };
+		69B6B1AB206344B40091C4EA /* LLGabor.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = LLGabor.m; sourceTree = "<group>"; };
+		69B6B1AC206344B40091C4EA /* LLVisualStimulus.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = LLVisualStimulus.h; sourceTree = "<group>"; };
+		69B6B1AF206344B40091C4EA /* LLFixTarget.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = LLFixTarget.h; sourceTree = "<group>"; };
+		69B6B1C2206345760091C4EA /* LLStimTrainDevice.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = LLStimTrainDevice.h; sourceTree = "<group>"; };
+		69B6B1C3206345760091C4EA /* LLPulseTrainDevice.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = LLPulseTrainDevice.h; sourceTree = "<group>"; };
+		69B6B1C4206345760091C4EA /* LLDistribution.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = LLDistribution.h; sourceTree = "<group>"; };
+		69B6B1C5206345760091C4EA /* LLMonitor.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = LLMonitor.h; sourceTree = "<group>"; };
+		69B6B1C6206345760091C4EA /* LLDataReader.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = LLDataReader.h; sourceTree = "<group>"; };
+		69B6B1C7206345760091C4EA /* LLDrawable.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = LLDrawable.h; sourceTree = "<group>"; };
+		69B6B1CE206345BF0091C4EA /* LLXTPlot.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = LLXTPlot.h; sourceTree = "<group>"; };
+		69B6B1D1206346210091C4EA /* LLXTView.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = LLXTView.m; sourceTree = "<group>"; };
+		69B6B1D2206346210091C4EA /* LLXTSpikePlot.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = LLXTSpikePlot.h; sourceTree = "<group>"; };
+		69B6B1D3206346210091C4EA /* LLXTEventPlot.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = LLXTEventPlot.h; sourceTree = "<group>"; };
+		69B6B1D4206346210091C4EA /* LLXTEyePlot.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = LLXTEyePlot.m; sourceTree = "<group>"; };
+		69B6B1D5206346210091C4EA /* LLXTStimPlot.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = LLXTStimPlot.h; sourceTree = "<group>"; };
+		69B6B1D6206346210091C4EA /* LLXTSpikePlot.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = LLXTSpikePlot.m; sourceTree = "<group>"; };
+		69B6B1D7206346210091C4EA /* LLXTView.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = LLXTView.h; sourceTree = "<group>"; };
+		69B6B1D8206346210091C4EA /* LLXTEyePlot.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = LLXTEyePlot.h; sourceTree = "<group>"; };
+		69B6B1D9206346210091C4EA /* LLXTEventPlot.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = LLXTEventPlot.m; sourceTree = "<group>"; };
+		69B6B1DA206346210091C4EA /* LLXTStimPlot.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = LLXTStimPlot.m; sourceTree = "<group>"; };
+		69B6B1E6206347310091C4EA /* LLBinocCalibrator.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; path = LLBinocCalibrator.plist; sourceTree = "<group>"; };
+		69B6B1E8206347310091C4EA /* LLMouseDataDevice.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; path = LLMouseDataDevice.plist; sourceTree = "<group>"; };
+		69B6B1E9206347310091C4EA /* LLEyeCalibrator.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; path = LLEyeCalibrator.plist; sourceTree = "<group>"; };
+		69B6B1EA206347310091C4EA /* LLPulseTrain.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; path = LLPulseTrain.plist; sourceTree = "<group>"; };
+		69B6B1EC206347310091C4EA /* LLLaserCalibrator.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; path = LLLaserCalibrator.plist; sourceTree = "<group>"; };
+		69B6B1ED206347310091C4EA /* LLSynthDataDevice.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; path = LLSynthDataDevice.plist; sourceTree = "<group>"; };
+		69B6B1FA206347F30091C4EA /* LLProgressIndicator.xib */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.xib; path = LLProgressIndicator.xib; sourceTree = "<group>"; };
+		69B6B1FB206347F30091C4EA /* LLMonitorView.xib */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.xib; path = LLMonitorView.xib; sourceTree = "<group>"; };
+		69B6B1FC206347F30091C4EA /* LLIntervalMonitorSettings.xib */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.xib; path = LLIntervalMonitorSettings.xib; sourceTree = "<group>"; };
+		69B6B1FD206347F30091C4EA /* LLSettingsController.xib */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.xib; path = LLSettingsController.xib; sourceTree = "<group>"; };
+		69B6B1FE206347F30091C4EA /* LLPlaid.xib */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.xib; path = LLPlaid.xib; sourceTree = "<group>"; };
+		69B6B1FF206347F30091C4EA /* LLStimulusTrain.xib */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.xib; path = LLStimulusTrain.xib; sourceTree = "<group>"; };
+		69B6B200206347F30091C4EA /* LLPulseTrain.xib */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.xib; path = LLPulseTrain.xib; sourceTree = "<group>"; };
+		69B6B201206347F30091C4EA /* LLDataDeviceController.xib */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.xib; path = LLDataDeviceController.xib; sourceTree = "<group>"; };
+		69B6B202206347F30091C4EA /* LLPluginController.xib */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.xib; path = LLPluginController.xib; sourceTree = "<group>"; };
+		69B6B204206347F30091C4EA /* LLDataDoc.xib */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.xib; path = LLDataDoc.xib; sourceTree = "<group>"; };
+		69B6B205206347F30091C4EA /* LLEyeCalibrator.xib */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.xib; path = LLEyeCalibrator.xib; sourceTree = "<group>"; };
+		69B6B206206347F30091C4EA /* LLDisplaySettings.xib */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.xib; path = LLDisplaySettings.xib; sourceTree = "<group>"; };
+		69B6B207206347F30091C4EA /* LLSockets.xib */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.xib; path = LLSockets.xib; sourceTree = "<group>"; };
+		69B6B209206347F30091C4EA /* LLVisualStimulus.xib */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.xib; path = LLVisualStimulus.xib; sourceTree = "<group>"; };
+		69B6B20A206347F30091C4EA /* LLNE500Pump.xib */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.xib; path = LLNE500Pump.xib; sourceTree = "<group>"; };
+		69B6B20B206347F30091C4EA /* LLBinocCalibrator.xib */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.xib; path = LLBinocCalibrator.xib; sourceTree = "<group>"; };
+		69B6B20C206347F30091C4EA /* LLRandomDots.xib */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.xib; path = LLRandomDots.xib; sourceTree = "<group>"; };
+		69B6B20D206347F30091C4EA /* LLLaserCalibrator.xib */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.xib; path = LLLaserCalibrator.xib; sourceTree = "<group>"; };
+		69B6B20E206347F30091C4EA /* LLMonitorController.xib */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.xib; path = LLMonitorController.xib; sourceTree = "<group>"; };
+		69B6B20F206347F30091C4EA /* LLGabor.xib */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.xib; path = LLGabor.xib; sourceTree = "<group>"; };
+		69B6B210206347F30091C4EA /* LLSynthDataSettings.xib */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.xib; path = LLSynthDataSettings.xib; sourceTree = "<group>"; };
+		69B6B211206347F30091C4EA /* LLFixTarget.xib */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.xib; path = LLFixTarget.xib; sourceTree = "<group>"; };
+		69B6B230206349050091C4EA /* NSString+ShellExecution.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = "NSString+ShellExecution.h"; sourceTree = "<group>"; };
+		69B6B231206349050091C4EA /* NSString+ShellExecution.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = "NSString+ShellExecution.m"; sourceTree = "<group>"; };
+		69B6B23520634A150091C4EA /* LLDisplayPhysical.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = LLDisplayPhysical.h; sourceTree = "<group>"; };
+		69B6B23620634A150091C4EA /* LLDisplays.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = LLDisplays.m; sourceTree = "<group>"; };
+		69B6B23720634A150091C4EA /* LLDisplayUtilities.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = LLDisplayUtilities.h; sourceTree = "<group>"; };
+		69B6B23820634A150091C4EA /* LLDisplayPhysical.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = LLDisplayPhysical.m; sourceTree = "<group>"; };
+		69B6B23920634A150091C4EA /* LLDisplays.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = LLDisplays.h; sourceTree = "<group>"; };
+		69B6B23A20634A150091C4EA /* LLDisplayUtilities.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = LLDisplayUtilities.c; sourceTree = "<group>"; };
+		69BCCF7322F780B20060740F /* LLInchToCMTransformer.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = LLInchToCMTransformer.m; sourceTree = "<group>"; };
+		69BCCF7522F780C30060740F /* LLInchToCMTransformer.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = LLInchToCMTransformer.h; sourceTree = "<group>"; };
+		69C42D3521CE9AEC000314E8 /* LLIntToTextTransformer.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = LLIntToTextTransformer.h; sourceTree = "<group>"; };
+		69C42D3721CE9AED000314E8 /* LLIntToTextTransformer.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = LLIntToTextTransformer.m; sourceTree = "<group>"; };
+		69C42D3821CE9AED000314E8 /* LLGETransformer.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = LLGETransformer.h; sourceTree = "<group>"; };
+		69C42D3921CE9AED000314E8 /* LLGETransformer.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = LLGETransformer.m; sourceTree = "<group>"; };
+		69C8966703E82C5F00A80164 /* Lablib.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = Lablib.h; sourceTree = "<group>"; };
+		69CFF201215860A30014ADFA /* LLRewardCompute.xib */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.xib; path = LLRewardCompute.xib; sourceTree = "<group>"; };
+		69D2332D2DFDF4CB00C52AB6 /* LLOptoTrain.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = LLOptoTrain.h; sourceTree = "<group>"; };
+		69D2332F2DFDF4CF00C52AB6 /* LLOptoTrain.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = LLOptoTrain.m; sourceTree = "<group>"; };
+		69D233332DFDF96F00C52AB6 /* LLOptoTrain.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = LLOptoTrain.xib; sourceTree = "<group>"; };
+		69D3F28120D46B0600915A33 /* LLDiodeStimulus.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = LLDiodeStimulus.h; sourceTree = "<group>"; };
+		69DC3C7329E3755D0085C4CD /* LLWindowController.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = LLWindowController.h; sourceTree = "<group>"; };
+		69DC3C7529E3756A0085C4CD /* LLWindowController.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = LLWindowController.m; sourceTree = "<group>"; };
+		69DF26972EAD6FFA0041FD26 /* module.modulemap */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.module-map"; path = module.modulemap; sourceTree = "<group>"; };
+		69E52FFC26E5282400BB084E /* LLBar.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = LLBar.m; sourceTree = "<group>"; };
+		69E5301026E52F6400BB084E /* LLPhotodiodeTest.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = LLPhotodiodeTest.m; sourceTree = "<group>"; };
+		69E5301126E52F6400BB084E /* LLPhotodiodeTest.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = LLPhotodiodeTest.h; sourceTree = "<group>"; };
+		69E612BF257D978A0071338E /* LLBehaveMonitorLever.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = LLBehaveMonitorLever.m; sourceTree = "<group>"; };
+		69E612C2257D97AA0071338E /* LLBehaveMonitorLever.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = LLBehaveMonitorLever.h; sourceTree = "<group>"; };
+		69EA529C21A0C02100714774 /* LLPlaid.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = LLPlaid.h; sourceTree = "<group>"; };
+		69EA529E21A0C03000714774 /* LLPlaid.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = LLPlaid.m; sourceTree = "<group>"; };
+		69EA52A021A20DB600714774 /* LLBar.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = LLBar.h; sourceTree = "<group>"; };
+		69EC710225962FDF002F5E83 /* LLBehaveMonitorController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = LLBehaveMonitorController.h; sourceTree = "<group>"; };
+		69EC710325962FDF002F5E83 /* LLBehaveMonitorController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = LLBehaveMonitorController.m; sourceTree = "<group>"; };
+		69F2BB3204D3203700F95507 /* IOKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = IOKit.framework; path = /System/Library/Frameworks/IOKit.framework; sourceTree = "<absolute>"; };
+		69F4FFBB21DAD61000E0458A /* LLDisplayGrid.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = LLDisplayGrid.h; sourceTree = "<group>"; };
+		69F4FFBD21DAD62100E0458A /* LLDisplayGrid.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = LLDisplayGrid.m; sourceTree = "<group>"; };
+		69F4FFBF21DAD7C600E0458A /* LLDisplayGrid.xib */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.xib; path = LLDisplayGrid.xib; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		69DF26952EAD549B0041FD26 /* PBXFileSystemSynchronizedBuildFileExceptionSet */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			publicHeaders = (
+				LLDotFuncStep.h,
+				LLDotProbDist.h,
+				LLRandomDots.h,
+				LLRDK.h,
+				LLRDKBand.h,
+				LLRDKMixture.h,
+				LLRDKUniform.h,
+			);
+			target = 69F36CA50567EA35009AED51 /* Lablib */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		69DF26942EAD54800041FD26 /* RDKs */ = {isa = PBXFileSystemSynchronizedRootGroup; exceptions = (69DF26952EAD549B0041FD26 /* PBXFileSystemSynchronizedBuildFileExceptionSet */, ); explicitFileTypes = {}; explicitFolders = (); path = RDKs; sourceTree = "<group>"; };
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		69F36CA40567EA35009AED51 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				69F36D0E0567EA9E009AED51 /* AppKit.framework in Frameworks */,
+				69F36D0F0567EA9E009AED51 /* Carbon.framework in Frameworks */,
+				69F36D100567EA9E009AED51 /* Foundation.framework in Frameworks */,
+				69F36D110567EA9E009AED51 /* IOKit.framework in Frameworks */,
+				692CBB1E21951725008BA0E6 /* Metal.framework in Frameworks */,
+				692CBB1C21951569008BA0E6 /* MetalKit.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		034768DFFF38A50411DB9C8B /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				693404F006264E290062C155 /* Lablib.framework */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		0867D691FE84028FC02AAC07 /* Lablib Framework */ = {
+			isa = PBXGroup;
+			children = (
+				6970BC271F9508170058CE60 /* xcconfig */,
+				08FB77AEFE84172EC02AAC07 /* Classes */,
+				0867D69AFE84028FC02AAC07 /* Frameworks */,
+				32C88DFF0371C24200C91783 /* Headers */,
+				69DF26962EAD6FE60041FD26 /* Modules */,
+				69B6B1E5206347310091C4EA /* Plists */,
+				69B6B1C1206345760091C4EA /* Protocols */,
+				69B6B1F8206347F30091C4EA /* Resources */,
+				034768DFFF38A50411DB9C8B /* Products */,
+			);
+			name = "Lablib Framework";
+			sourceTree = "<group>";
+		};
+		0867D69AFE84028FC02AAC07 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				692CBB1D21951725008BA0E6 /* Metal.framework */,
+				692CBB1B21951569008BA0E6 /* MetalKit.framework */,
+				0867D6A5FE840307C02AAC07 /* AppKit.framework */,
+				698E35CF048F958700F95509 /* Carbon.framework */,
+				1058C7B1FEA5585E11CA2CBB /* Cocoa.framework */,
+				0867D69BFE84028FC02AAC07 /* Foundation.framework */,
+				69F2BB3204D3203700F95507 /* IOKit.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		08FB77AEFE84172EC02AAC07 /* Classes */ = {
+			isa = PBXGroup;
+			children = (
+				6946025E25A28747002E810F /* Behavior Monitors */,
+				69B6B22F206349050091C4EA /* Categories */,
+				69996358205DB83F0094B012 /* Data Devices */,
+				69B6B05820632D6A0091C4EA /* Data Utilities */,
+				69B6B23420634A150091C4EA /* Displays */,
+				69B6B0F0206331900091C4EA /* Distributions */,
+				69C50F8A236B88530040926C /* Hardware Support */,
+				699C65D826D86B1600DB37C9 /* Matlab */,
+				69B6B09520632EB40091C4EA /* Plugins */,
+				69B6B0A220632F480091C4EA /* Real Time */,
+				69B6B0CF206330C30091C4EA /* Transformers */,
+				69B6B0FD206332510091C4EA /* Utilities */,
+				69B6B13A206333F00091C4EA /* Views */,
+				69B6B1D0206346210091C4EA /* Views XT */,
+				69B6B1A2206344B40091C4EA /* Visual Stimuli */,
+			);
+			name = Classes;
+			sourceTree = "<group>";
+		};
+		32C88DFF0371C24200C91783 /* Headers */ = {
+			isa = PBXGroup;
+			children = (
+				6974A2A32CA3A05900C19496 /* LLMatlabEngine.h */,
+				69C8966703E82C5F00A80164 /* Lablib.h */,
+			);
+			name = Headers;
+			sourceTree = "<group>";
+		};
+		6946025E25A28747002E810F /* Behavior Monitors */ = {
+			isa = PBXGroup;
+			children = (
+				6978630825A67FF10086299B /* LLBehaveStates.h */,
+				6946025F25A2877A002E810F /* LLBehaveMonitor.h */,
+				6946026325A28A35002E810F /* LLBehaveMonitor.m */,
+				69EC710225962FDF002F5E83 /* LLBehaveMonitorController.h */,
+				69EC710325962FDF002F5E83 /* LLBehaveMonitorController.m */,
+				6999AB2F26603730005F81DB /* LLBehaveMonitorEye.h */,
+				6999AB312660373E005F81DB /* LLBehaveMonitorEye.m */,
+				6946027625A299CA002E810F /* LLBehaveMonitorKey.h */,
+				6946027A25A299D9002E810F /* LLBehaveMonitorKey.m */,
+				69E612C2257D97AA0071338E /* LLBehaveMonitorLever.h */,
+				69E612BF257D978A0071338E /* LLBehaveMonitorLever.m */,
+				697DB5EC25A7C816001DFE7D /* LLBehaveMonitorLick.h */,
+				697DB5E925A7C803001DFE7D /* LLBehaveMonitorLick.m */,
+				6964F9422A576BA1009225E5 /* LLChoiceBias.h */,
+				6964F9442A576BAD009225E5 /* LLChoiceBias.m */,
+			);
+			path = "Behavior Monitors";
+			sourceTree = "<group>";
+		};
+		695C88712C7408B000432EE7 /* libtess */ = {
+			isa = PBXGroup;
+			children = (
+				695C88732C7408CD00432EE7 /* source */,
+				695C88722C7408C200432EE7 /* include */,
+			);
+			path = libtess;
+			sourceTree = "<group>";
+		};
+		695C88722C7408C200432EE7 /* include */ = {
+			isa = PBXGroup;
+			children = (
+				695C88742C7408E500432EE7 /* tesselator.h */,
+			);
+			path = include;
+			sourceTree = "<group>";
+		};
+		695C88732C7408CD00432EE7 /* source */ = {
+			isa = PBXGroup;
+			children = (
+				695C88782C7408F500432EE7 /* bucketalloc.c */,
+				695C88772C7408F500432EE7 /* bucketalloc.h */,
+				695C88802C7408F600432EE7 /* dict.c */,
+				695C887D2C7408F600432EE7 /* dict.h */,
+				695C88832C7408F600432EE7 /* geom.c */,
+				695C88792C7408F500432EE7 /* geom.h */,
+				695C88822C7408F600432EE7 /* mesh.c */,
+				695C88812C7408F600432EE7 /* mesh.h */,
+				695C88762C7408F500432EE7 /* priorityq.c */,
+				695C887C2C7408F600432EE7 /* priorityq.h */,
+				695C887F2C7408F600432EE7 /* sweep.c */,
+				695C887E2C7408F600432EE7 /* sweep.h */,
+				695C887B2C7408F600432EE7 /* tess.c */,
+				695C887A2C7408F500432EE7 /* tess.h */,
+			);
+			path = source;
+			sourceTree = "<group>";
+		};
+		6970BC271F9508170058CE60 /* xcconfig */ = {
+			isa = PBXGroup;
+			children = (
+				695CB30A2767D7E100D7F097 /* Common Intel.xcconfig */,
+				6920D7F92A93DF1F004DCB16 /* Common Universal.xcconfig */,
+				3FA9CA582ABF9A0D004E4BD8 /* Common Native.xcconfig */,
+				695CB30B2767D7E100D7F097 /* Lablib Intel.xcconfig */,
+				3FA9CA592ABF9A36004E4BD8 /* Lablib Native.xcconfig */,
+				6920D7FA2A93DF41004DCB16 /* Lablib Universal.xcconfig */,
+			);
+			name = xcconfig;
+			sourceTree = "<group>";
+		};
+		69996358205DB83F0094B012 /* Data Devices */ = {
+			isa = PBXGroup;
+			children = (
+				69996363205DB83F0094B012 /* LLDataAssignment.h */,
+				69996372205DB83F0094B012 /* LLDataAssignment.m */,
+				69996368205DB83F0094B012 /* LLDataDevice.h */,
+				69996359205DB83F0094B012 /* LLDataDevice.m */,
+				69996364205DB83F0094B012 /* LLDataDeviceController.h */,
+				69996371205DB83F0094B012 /* LLDataDeviceController.m */,
+				6999636D205DB83F0094B012 /* LLNullDataDevice.h */,
+				6999635D205DB83F0094B012 /* LLNullDataDevice.m */,
+				69996360205DB83F0094B012 /* LLSynthDataDevice.h */,
+				6999636A205DB83F0094B012 /* LLSynthDataDevice.m */,
+				6999635B205DB83F0094B012 /* LLSynthDataSettings.h */,
+				69996366205DB83F0094B012 /* LLSynthDataSettings.m */,
+			);
+			path = "Data Devices";
+			sourceTree = "<group>";
+		};
+		699C65D826D86B1600DB37C9 /* Matlab */ = {
+			isa = PBXGroup;
+			children = (
+				699C65D926D872D500DB37C9 /* LLMatlabController.h */,
+				699C65DA26D872D500DB37C9 /* LLMatlabController.m */,
+			);
+			path = Matlab;
+			sourceTree = "<group>";
+		};
+		69B6B05820632D6A0091C4EA /* Data Utilities */ = {
+			isa = PBXGroup;
+			children = (
+				69B6B06F20632D6A0091C4EA /* LLBinocCalibrator.h */,
+				69B6B06220632D6A0091C4EA /* LLBinocCalibrator.m */,
+				69B6B05D20632D6A0091C4EA /* LLDataDoc.h */,
+				69B6B06E20632D6A0091C4EA /* LLDataDoc.m */,
+				6983F814206D241300AACA1E /* LLDataEvent.h */,
+				6983F815206D241300AACA1E /* LLDataEvent.m */,
+				69B6B06620632D6A0091C4EA /* LLDataEventDef.h */,
+				69B6B07320632D6A0091C4EA /* LLDataEventDef.m */,
+				69B6B06C20632D6A0091C4EA /* LLDataFileReader.h */,
+				69B6B05F20632D6A0091C4EA /* LLDataFileReader.m */,
+				69B6B06720632D6A0091C4EA /* LLDataUtil.h */,
+				69B6B07220632D6A0091C4EA /* LLDataUtil.m */,
+				698513A922D28C4A00177552 /* LLDigitalOut.h */,
+				698513AB22D28C5400177552 /* LLDigitalOut.m */,
+				69B6B06A20632D6A0091C4EA /* LLEyeCalibrator.h */,
+				69B6B05A20632D6A0091C4EA /* LLEyeCalibrator.m */,
+				69B6B06320632D6A0091C4EA /* LLEyeWindow.h */,
+				69B6B07620632D6A0091C4EA /* LLEyeWindow.m */,
+				69B6B06B20632D6A0091C4EA /* LLFilterExp.h */,
+				69B6B05920632D6A0091C4EA /* LLFilterExp.m */,
+				69B6B06920632D6A0091C4EA /* LLLaserCalibrator.h */,
+				69B6B05B20632D6A0091C4EA /* LLLaserCalibrator.m */,
+				69B6B07520632D6A0091C4EA /* LLPowerCalibrator.h */,
+				69B6B06420632D6A0091C4EA /* LLPowerCalibrator.m */,
+				69ADE568288347E100B81886 /* LLStairCase.h */,
+				69ADE56A288347F100B81886 /* LLStaircase.m */,
+				69B6B07120632D6A0091C4EA /* LLStandardDataEvents.h */,
+				69B6B06020632D6A0091C4EA /* LLStandardDataEvents.m */,
+				69B6B06820632D6A0091C4EA /* LLStandardFileNames.h */,
+				69B6B05C20632D6A0091C4EA /* LLStandardFileNames.m */,
+				69B6B06520632D6A0091C4EA /* LLSynthBinocSaccade.h */,
+				69B6B07420632D6A0091C4EA /* LLSynthBinocSaccade.m */,
+				69B6B06120632D6A0091C4EA /* LLSynthSaccade.h */,
+				69B6B07020632D6A0091C4EA /* LLSynthSaccade.m */,
+			);
+			path = "Data Utilities";
+			sourceTree = "<group>";
+		};
+		69B6B09520632EB40091C4EA /* Plugins */ = {
+			isa = PBXGroup;
+			children = (
+				69B6B09920632EB40091C4EA /* LLPluginController.h */,
+				69B6B09620632EB40091C4EA /* LLPluginController.m */,
+				69B6B09720632EB40091C4EA /* LLTaskPlugIn.h */,
+				69B6B09A20632EB40091C4EA /* LLTaskPlugIn.m */,
+			);
+			path = Plugins;
+			sourceTree = "<group>";
+		};
+		69B6B0A220632F480091C4EA /* Real Time */ = {
+			isa = PBXGroup;
+			children = (
+				69B6B0A920632F480091C4EA /* LLIntervalMonitor.h */,
+				69B6B0B320632F480091C4EA /* LLIntervalMonitor.m */,
+				69B6B0B020632F480091C4EA /* LLIntervalMonitorSettings.h */,
+				69B6B0A320632F480091C4EA /* LLIntervalMonitorSettings.m */,
+				69B6B0AF20632F480091C4EA /* LLMonitorController.h */,
+				69B6B0A420632F480091C4EA /* LLMonitorController.m */,
+				6918AEAB2598F53B00DBABFE /* LLRewardCompute.h */,
+				6918AEAE2598F54700DBABFE /* LLRewardCompute.m */,
+				69B6B0B520632F480091C4EA /* LLState.h */,
+				69B6B0A620632F480091C4EA /* LLState.m */,
+				69B6B0AC20632F480091C4EA /* LLStateSystem.h */,
+				69B6B0B820632F480091C4EA /* LLStateSystem.m */,
+				69B6B0AA20632F480091C4EA /* LLStateSystemController.h */,
+				69B6B0B120632F480091C4EA /* LLStateSystemController.m */,
+				69B6B0B420632F480091C4EA /* LLTaskMode.h */,
+				69B6B0A720632F480091C4EA /* LLTaskMode.m */,
+				69B6B0AB20632F480091C4EA /* LLTaskStatus.h */,
+				69B6B0B620632F480091C4EA /* LLTaskStatus.m */,
+			);
+			path = "Real Time";
+			sourceTree = "<group>";
+		};
+		69B6B0CF206330C30091C4EA /* Transformers */ = {
+			isa = PBXGroup;
+			children = (
+				6945D6F22364BCC300A66542 /* LLDataToColorTransformer.h */,
+				6945D6F42364BCD700A66542 /* LLDataToColorTransformer.m */,
+				69B6B0D8206330C30091C4EA /* LLFactorToOctaveStepTransformer.h */,
+				69B6B0D3206330C30091C4EA /* LLFactorToOctaveStepTransformer.m */,
+				698B51882DECFD710027E020 /* LLForceToFrameTransformer.h */,
+				698B51862DECFD6D0027E020 /* LLForceToFrameTransformer.m */,
+				69C42D3821CE9AED000314E8 /* LLGETransformer.h */,
+				69C42D3921CE9AED000314E8 /* LLGETransformer.m */,
+				69BCCF7522F780C30060740F /* LLInchToCMTransformer.h */,
+				69BCCF7322F780B20060740F /* LLInchToCMTransformer.m */,
+				69C42D3521CE9AEC000314E8 /* LLIntToTextTransformer.h */,
+				69C42D3721CE9AED000314E8 /* LLIntToTextTransformer.m */,
+				69B6B0DB206330C30091C4EA /* LLMultiplierTransformer.h */,
+				69B6B0D0206330C30091C4EA /* LLMultiplierTransformer.m */,
+				69B6B0DD206330C30091C4EA /* LLNumberMatchTransformer.h */,
+				69B6B0D7206330C30091C4EA /* LLNumberMatchTransformer.m */,
+				69B6B0DA206330C30091C4EA /* LLNumberNonMatchTransformer.h */,
+				69B6B0D1206330C30091C4EA /* LLNumberNonMatchTransformer.m */,
+				69B6B0D6206330C30091C4EA /* LLTaskStatusImageTransformer.h */,
+				69B6B0DE206330C30091C4EA /* LLTaskStatusImageTransformer.m */,
+				69B6B0D2206330C30091C4EA /* LLTaskStatusTitleTransformer.h */,
+				69B6B0D9206330C30091C4EA /* LLTaskStatusTitleTransformer.m */,
+				69B6B0D5206330C30091C4EA /* LLTaskStatusTransformer.h */,
+				69B6B0DF206330C30091C4EA /* LLTaskStatusTransformer.m */,
+			);
+			path = Transformers;
+			sourceTree = "<group>";
+		};
+		69B6B0F0206331900091C4EA /* Distributions */ = {
+			isa = PBXGroup;
+			children = (
+				69B6B0F2206331900091C4EA /* LLBinomDist.h */,
+				69B6B0F4206331900091C4EA /* LLBinomDist.m */,
+				69B6B0F6206331900091C4EA /* LLNormDist.h */,
+				69B6B0F3206331900091C4EA /* LLNormDist.m */,
+				69B6B0F1206331900091C4EA /* LLPointDist.h */,
+				69B6B0F5206331900091C4EA /* LLPointDist.m */,
+			);
+			path = Distributions;
+			sourceTree = "<group>";
+		};
+		69B6B0FD206332510091C4EA /* Utilities */ = {
+			isa = PBXGroup;
+			children = (
+				69B6B114206332510091C4EA /* LLGitController.h */,
+				69B6B103206332510091C4EA /* LLGitController.m */,
+				69B6B108206332510091C4EA /* LLMathUtil.h */,
+				69B6B117206332510091C4EA /* LLMathUtil.m */,
+				69B6B107206332510091C4EA /* LLObserverKeys.h */,
+				69B6B118206332510091C4EA /* LLObserverKeys.m */,
+				69B6B116206332510091C4EA /* LLProgressIndicator.h */,
+				69B6B109206332510091C4EA /* LLProgressIndicator.m */,
+				69B6B0FE206332510091C4EA /* LLSettingsController.h */,
+				69B6B111206332510091C4EA /* LLSettingsController.m */,
+				69B6B10A206332510091C4EA /* LLSmoothHist.h */,
+				69B6B11B206332520091C4EA /* LLSmoothHist.m */,
+				69B6B10E206332510091C4EA /* LLSounds.h */,
+				69B6B101206332510091C4EA /* LLSounds.m */,
+				69B6B10C206332510091C4EA /* LLSVDSolver.h */,
+				69B6B119206332510091C4EA /* LLSVDSolver.m */,
+				69B6B102206332510091C4EA /* LLSystemUtil.h */,
+				69B6B10D206332510091C4EA /* LLSystemUtil.m */,
+				69B6B115206332510091C4EA /* LLTextUtil.h */,
+				69B6B104206332510091C4EA /* LLTextUtil.m */,
+			);
+			path = Utilities;
+			sourceTree = "<group>";
+		};
+		69B6B13A206333F00091C4EA /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				69B6B141206333F00091C4EA /* LLControlPanel.h */,
+				69B6B162206333F00091C4EA /* LLControlPanel.m */,
+				69B6B163206333F00091C4EA /* LLEOTHistoryView.h */,
+				69B6B140206333F00091C4EA /* LLEOTHistoryView.m */,
+				69B6B16A206333F00091C4EA /* LLEOTView.h */,
+				69B6B15C206333F00091C4EA /* LLEOTView.m */,
+				6962556E2AE5BAAD0041AF56 /* LLEyeXYController.h */,
+				6962556F2AE5BAAD0041AF56 /* LLEyeXYController.m */,
+				69B6B169206333F00091C4EA /* LLEyeXYView.h */,
+				69B6B144206333F00091C4EA /* LLEyeXYView.m */,
+				69B6B15D206333F00091C4EA /* LLHeatMapView.h */,
+				69B6B13D206333F00091C4EA /* LLHeatMapView.m */,
+				69B6B166206333F00091C4EA /* LLHistView.h */,
+				69B6B146206333F00091C4EA /* LLHistView.m */,
+				69B6B16B206333F00091C4EA /* LLPlotAxes.h */,
+				69B6B15B206333F00091C4EA /* LLPlotAxes.m */,
+				69B6B145206333F00091C4EA /* LLPlotColors.h */,
+				69B6B168206333F00091C4EA /* LLPlotColors.m */,
+				69B6B13B206333F00091C4EA /* LLPlotView.h */,
+				69B6B15F206333F00091C4EA /* LLPlotView.m */,
+				69B6B13C206333F00091C4EA /* LLScrollZoomWindow.h */,
+				69B6B15E206333F00091C4EA /* LLScrollZoomWindow.m */,
+				69ACF858277129CE0007D05C /* LLSummaryController.h */,
+				69ACF857277129CE0007D05C /* LLSummaryController.m */,
+				69B6B164206333F00091C4EA /* LLSymbolView.h */,
+				69B6B13E206333F00091C4EA /* LLSymbolView.m */,
+				69B6B143206333F00091C4EA /* LLViewScale.h */,
+				69B6B161206333F00091C4EA /* LLViewScale.m */,
+				69B6B167206333F00091C4EA /* LLViewUtilities.h */,
+				69B6B147206333F00091C4EA /* LLViewUtilities.m */,
+				69DC3C7329E3755D0085C4CD /* LLWindowController.h */,
+				69DC3C7529E3756A0085C4CD /* LLWindowController.m */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		69B6B1A2206344B40091C4EA /* Visual Stimuli */ = {
+			isa = PBXGroup;
+			children = (
+				69DF26942EAD54800041FD26 /* RDKs */,
+				695C88712C7408B000432EE7 /* libtess */,
+				699BDDB6219788B200336083 /* LLShaders.metal */,
+				699BDDB521977E3A00336083 /* LLShaderTypes.h */,
+				692CBB152194EE5B008BA0E6 /* LLVisualStimController.h */,
+				692CBB172194EE69008BA0E6 /* LLVisualStimController.m */,
+				69B6B1AC206344B40091C4EA /* LLVisualStimulus.h */,
+				69B6B1A8206344B40091C4EA /* LLVisualStimulus.m */,
+				699D9F292823416100083FDF /* LLVisualStimParams.h */,
+				699D9F2B2823417600083FDF /* LLVisualStimParams.m */,
+				69EA52A021A20DB600714774 /* LLBar.h */,
+				69E52FFC26E5282400BB084E /* LLBar.m */,
+				69D3F28120D46B0600915A33 /* LLDiodeStimulus.h */,
+				69874EB621A4C36000448261 /* LLDiodeStimulus.m */,
+				69F4FFBB21DAD61000E0458A /* LLDisplayGrid.h */,
+				69F4FFBD21DAD62100E0458A /* LLDisplayGrid.m */,
+				69B6B1AF206344B40091C4EA /* LLFixTarget.h */,
+				69B6B1A6206344B40091C4EA /* LLFixTarget.m */,
+				69B6B1A3206344B40091C4EA /* LLGabor.h */,
+				69B6B1AB206344B40091C4EA /* LLGabor.m */,
+				69499B5B21EBA89E00A61697 /* LLNullStimulus.h */,
+				69499B5D21EBA8B200A61697 /* LLNullStimulus.m */,
+				69EA529C21A0C02100714774 /* LLPlaid.h */,
+				69EA529E21A0C03000714774 /* LLPlaid.m */,
+				695C88142C72936100432EE7 /* LLText.h */,
+				695C88132C72936100432EE7 /* LLText.m */,
+				695C88302C74056F00432EE7 /* LLTextMesh.h */,
+				695C88312C74056F00432EE7 /* LLTextMesh.m */,
+				695C88372C7405EE00432EE7 /* LLTextTypes.h */,
+				695C88362C7405EE00432EE7 /* LLTextTypes.m */,
+			);
+			path = "Visual Stimuli";
+			sourceTree = "<group>";
+		};
+		69B6B1C1206345760091C4EA /* Protocols */ = {
+			isa = PBXGroup;
+			children = (
+				69B6B1C6206345760091C4EA /* LLDataReader.h */,
+				69B6B1C4206345760091C4EA /* LLDistribution.h */,
+				69B6B1C7206345760091C4EA /* LLDrawable.h */,
+				69B6B1C5206345760091C4EA /* LLMonitor.h */,
+				69B6B1C3206345760091C4EA /* LLPulseTrainDevice.h */,
+				69B6B1C2206345760091C4EA /* LLStimTrainDevice.h */,
+				69B6B1CE206345BF0091C4EA /* LLXTPlot.h */,
+				697654FF21A8E08900AB9E59 /* LLVisualStimOwner.h */,
+			);
+			path = Protocols;
+			sourceTree = "<group>";
+		};
+		69B6B1D0206346210091C4EA /* Views XT */ = {
+			isa = PBXGroup;
+			children = (
+				69B6B1D3206346210091C4EA /* LLXTEventPlot.h */,
+				69B6B1D9206346210091C4EA /* LLXTEventPlot.m */,
+				69B6B1D8206346210091C4EA /* LLXTEyePlot.h */,
+				69B6B1D4206346210091C4EA /* LLXTEyePlot.m */,
+				69B6B1D2206346210091C4EA /* LLXTSpikePlot.h */,
+				69B6B1D6206346210091C4EA /* LLXTSpikePlot.m */,
+				69B6B1D5206346210091C4EA /* LLXTStimPlot.h */,
+				69B6B1DA206346210091C4EA /* LLXTStimPlot.m */,
+				69B6B1D7206346210091C4EA /* LLXTView.h */,
+				69B6B1D1206346210091C4EA /* LLXTView.m */,
+			);
+			path = "Views XT";
+			sourceTree = "<group>";
+		};
+		69B6B1E5206347310091C4EA /* Plists */ = {
+			isa = PBXGroup;
+			children = (
+				69512C7427502F9500C864A8 /* Info.plist */,
+				69B6B1E6206347310091C4EA /* LLBinocCalibrator.plist */,
+				69B6B1E8206347310091C4EA /* LLMouseDataDevice.plist */,
+				69B6B1E9206347310091C4EA /* LLEyeCalibrator.plist */,
+				69B6B1EA206347310091C4EA /* LLPulseTrain.plist */,
+				69B6B1EC206347310091C4EA /* LLLaserCalibrator.plist */,
+				69B6B1ED206347310091C4EA /* LLSynthDataDevice.plist */,
+			);
+			path = Plists;
+			sourceTree = "<group>";
+		};
+		69B6B1F8206347F30091C4EA /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				6939D785274E969D00A71852 /* LLBar.xib */,
+				693B3C8326F6787A00F7F758 /* LLBehaveMonitorController.xib */,
+				69B6B20B206347F30091C4EA /* LLBinocCalibrator.xib */,
+				693B3C8126F6785800F7F758 /* LLControlPanel.xib */,
+				69B6B201206347F30091C4EA /* LLDataDeviceController.xib */,
+				69B6B204206347F30091C4EA /* LLDataDoc.xib */,
+				69F4FFBF21DAD7C600E0458A /* LLDisplayGrid.xib */,
+				69B6B206206347F30091C4EA /* LLDisplaySettings.xib */,
+				69B6B205206347F30091C4EA /* LLEyeCalibrator.xib */,
+				696BB4E52AE5C50B00EFA412 /* LLEyeXYController.xib */,
+				69B6B211206347F30091C4EA /* LLFixTarget.xib */,
+				69B6B20F206347F30091C4EA /* LLGabor.xib */,
+				69B6B1FC206347F30091C4EA /* LLIntervalMonitorSettings.xib */,
+				69B6B20D206347F30091C4EA /* LLLaserCalibrator.xib */,
+				69B6B20E206347F30091C4EA /* LLMonitorController.xib */,
+				69B6B1FB206347F30091C4EA /* LLMonitorView.xib */,
+				69B6B20A206347F30091C4EA /* LLNE500Pump.xib */,
+				6955D26D27485132006014FB /* LLPhotodiodeTest.xib */,
+				69B6B1FE206347F30091C4EA /* LLPlaid.xib */,
+				69B6B202206347F30091C4EA /* LLPluginController.xib */,
+				69B6B1FA206347F30091C4EA /* LLProgressIndicator.xib */,
+				69D233332DFDF96F00C52AB6 /* LLOptoTrain.xib */,
+				69B6B200206347F30091C4EA /* LLPulseTrain.xib */,
+				69B6B20C206347F30091C4EA /* LLRandomDots.xib */,
+				69A9802B2B02A5CF00B811A1 /* LLRDKBand.xib */,
+				696497362E9DAF9C003FC969 /* LLRDKMixture.xib */,
+				69A980292B02A5BD00B811A1 /* LLRDKUniform.xib */,
+				69CFF201215860A30014ADFA /* LLRewardCompute.xib */,
+				69B6B1FD206347F30091C4EA /* LLSettingsController.xib */,
+				69B6B207206347F30091C4EA /* LLSockets.xib */,
+				69B6B1FF206347F30091C4EA /* LLStimulusTrain.xib */,
+				692CBB192194F0E5008BA0E6 /* LLStimController.xib */,
+				69ACF85B2771327E0007D05C /* LLSummaryController.xib */,
+				69B6B210206347F30091C4EA /* LLSynthDataSettings.xib */,
+				69B6B209206347F30091C4EA /* LLVisualStimulus.xib */,
+				69476826092BE72B00841167 /* PlayButton.tif */,
+				69366664139E66B9000508B6 /* ResetButton.tif */,
+				69476827092BE72B00841167 /* StopButton.tif */,
+				69476828092BE72B00841167 /* StoppingButton.tif */,
+				699F6D46245A239000673899 /* RedBackground.tif */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		69B6B22F206349050091C4EA /* Categories */ = {
+			isa = PBXGroup;
+			children = (
+				69B6B230206349050091C4EA /* NSString+ShellExecution.h */,
+				69B6B231206349050091C4EA /* NSString+ShellExecution.m */,
+			);
+			path = Categories;
+			sourceTree = "<group>";
+		};
+		69B6B23420634A150091C4EA /* Displays */ = {
+			isa = PBXGroup;
+			children = (
+				69B6B23520634A150091C4EA /* LLDisplayPhysical.h */,
+				69B6B23820634A150091C4EA /* LLDisplayPhysical.m */,
+				69B6B23920634A150091C4EA /* LLDisplays.h */,
+				69B6B23620634A150091C4EA /* LLDisplays.m */,
+				69B6B23720634A150091C4EA /* LLDisplayUtilities.h */,
+				69B6B23A20634A150091C4EA /* LLDisplayUtilities.c */,
+			);
+			path = Displays;
+			sourceTree = "<group>";
+		};
+		69C50F8A236B88530040926C /* Hardware Support */ = {
+			isa = PBXGroup;
+			children = (
+				69996369205DB83F0094B012 /* LLNE500Pump.h */,
+				69996361205DB83F0094B012 /* LLNE500Pump.m */,
+				6999635A205DB83F0094B012 /* LLNIDAQTask.h */,
+				69996367205DB83F0094B012 /* LLNIDAQTask.m */,
+				694D586523272C0B0056621B /* LLNoiseProfile.h */,
+				694D586723272C1B0056621B /* LLNoiseProfile.m */,
+				69D2332D2DFDF4CB00C52AB6 /* LLOptoTrain.h */,
+				69D2332F2DFDF4CF00C52AB6 /* LLOptoTrain.m */,
+				69E5301126E52F6400BB084E /* LLPhotodiodeTest.h */,
+				69E5301026E52F6400BB084E /* LLPhotodiodeTest.m */,
+				6999638E205DB9220094B012 /* LLPulseProfile.h */,
+				6999638D205DB9210094B012 /* LLPulseProfile.m */,
+				69996370205DB83F0094B012 /* LLPulseTrain.h */,
+				69996365205DB83F0094B012 /* LLPulseTrain.m */,
+				69B6B0AE20632F480091C4EA /* LLSockets.h */,
+				69B6B0A520632F480091C4EA /* LLSockets.m */,
+				6999635E205DB83F0094B012 /* LLStimulusTrain.h */,
+				6999636C205DB83F0094B012 /* LLStimulusTrain.m */,
+			);
+			path = "Hardware Support";
+			sourceTree = "<group>";
+		};
+		69DF26962EAD6FE60041FD26 /* Modules */ = {
+			isa = PBXGroup;
+			children = (
+				69DF26972EAD6FFA0041FD26 /* module.modulemap */,
+			);
+			path = Modules;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXHeadersBuildPhase section */
+		69F36CA10567EA35009AED51 /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				695C88872C7408F600432EE7 /* geom.h in Headers */,
+				69F36CA70567EA5D009AED51 /* Lablib.h in Headers */,
+				6978630925A67FF10086299B /* LLBehaveStates.h in Headers */,
+				69B6B08D20632D6B0091C4EA /* LLBinocCalibrator.h in Headers */,
+				69B6B172206333F00091C4EA /* LLControlPanel.h in Headers */,
+				695C88852C7408F600432EE7 /* bucketalloc.h in Headers */,
+				69B6B07B20632D6B0091C4EA /* LLDataDoc.h in Headers */,
+				69B6B08A20632D6B0091C4EA /* LLDataFileReader.h in Headers */,
+				6964F9432A576BA1009225E5 /* LLChoiceBias.h in Headers */,
+				69B6B08520632D6B0091C4EA /* LLDataUtil.h in Headers */,
+				695C88162C72936100432EE7 /* LLText.h in Headers */,
+				69F4FFBC21DAD61000E0458A /* LLDisplayGrid.h in Headers */,
+				69B6B23D20634A160091C4EA /* LLDisplayUtilities.h in Headers */,
+				69B6B199206333F00091C4EA /* LLEOTView.h in Headers */,
+				69B6B08820632D6B0091C4EA /* LLEyeCalibrator.h in Headers */,
+				69B6B08920632D6B0091C4EA /* LLFilterExp.h in Headers */,
+				69B6B18C206333F00091C4EA /* LLHeatMapView.h in Headers */,
+				69B6B195206333F00091C4EA /* LLHistView.h in Headers */,
+				69C42D3A21CE9AED000314E8 /* LLIntToTextTransformer.h in Headers */,
+				69B6B1CB206345770091C4EA /* LLMonitor.h in Headers */,
+				69996383205DB8400094B012 /* LLNE500Pump.h in Headers */,
+				694D586623272C0B0056621B /* LLNoiseProfile.h in Headers */,
+				69499B5C21EBA89E00A61697 /* LLNullStimulus.h in Headers */,
+				6999638A205DB8400094B012 /* LLPulseTrain.h in Headers */,
+				695C888A2C7408F600432EE7 /* priorityq.h in Headers */,
+				69B6B0C420632F490091C4EA /* LLSockets.h in Headers */,
+				69B6B12C206332530091C4EA /* LLSounds.h in Headers */,
+				69B6B08620632D6B0091C4EA /* LLStandardFileNames.h in Headers */,
+				69B6B0CB20632F490091C4EA /* LLState.h in Headers */,
+				69B6B12A206332530091C4EA /* LLSVDSolver.h in Headers */,
+				69B6B193206333F00091C4EA /* LLSymbolView.h in Headers */,
+				69B6B08320632D6B0091C4EA /* LLSynthBinocSaccade.h in Headers */,
+				6999637A205DB8400094B012 /* LLSynthDataDevice.h in Headers */,
+				69B6B120206332530091C4EA /* LLSystemUtil.h in Headers */,
+				69B6B0E6206330C30091C4EA /* LLTaskStatusImageTransformer.h in Headers */,
+				69B6B174206333F00091C4EA /* LLViewScale.h in Headers */,
+				6999AB3026603730005F81DB /* LLBehaveMonitorEye.h in Headers */,
+				69E612C4257D982A0071338E /* LLBehaveMonitorLever.h in Headers */,
+				695C888B2C7408F600432EE7 /* dict.h in Headers */,
+				692CBB162194EE5B008BA0E6 /* LLVisualStimController.h in Headers */,
+				6976550021A8E08900AB9E59 /* LLVisualStimOwner.h in Headers */,
+				69B6B0C620632F490091C4EA /* LLIntervalMonitorSettings.h in Headers */,
+				695C888C2C7408F600432EE7 /* sweep.h in Headers */,
+				69B6B0EB206330C30091C4EA /* LLMultiplierTransformer.h in Headers */,
+				69EA529D21A0C02100714774 /* LLPlaid.h in Headers */,
+				69B6B196206333F00091C4EA /* LLViewUtilities.h in Headers */,
+				695C88322C74056F00432EE7 /* LLTextMesh.h in Headers */,
+				69B6B23F20634A160091C4EA /* LLDisplays.h in Headers */,
+				696255702AE5BAAD0041AF56 /* LLEyeXYController.h in Headers */,
+				69B6B1C9206345770091C4EA /* LLPulseTrainDevice.h in Headers */,
+				69B6B1CC206345770091C4EA /* LLDataReader.h in Headers */,
+				69B6B07F20632D6B0091C4EA /* LLSynthSaccade.h in Headers */,
+				695C88392C7405EF00432EE7 /* LLTextTypes.h in Headers */,
+				69B6B126206332530091C4EA /* LLMathUtil.h in Headers */,
+				69B6B23B20634A160091C4EA /* LLDisplayPhysical.h in Headers */,
+				69996378205DB8400094B012 /* LLStimulusTrain.h in Headers */,
+				698513AA22D28C4B00177552 /* LLDigitalOut.h in Headers */,
+				69B6B09F20632EB50091C4EA /* LLPluginController.h in Headers */,
+				69B6B0CA20632F490091C4EA /* LLTaskMode.h in Headers */,
+				69B6B192206333F00091C4EA /* LLEOTHistoryView.h in Headers */,
+				69B6B133206332530091C4EA /* LLTextUtil.h in Headers */,
+				69B6B1CA206345770091C4EA /* LLDistribution.h in Headers */,
+				69B6B08420632D6B0091C4EA /* LLDataEventDef.h in Headers */,
+				69B6B0F7206331900091C4EA /* LLPointDist.h in Headers */,
+				69B6B09D20632EB50091C4EA /* LLTaskPlugIn.h in Headers */,
+				69B6B0F8206331900091C4EA /* LLBinomDist.h in Headers */,
+				6946026025A2877A002E810F /* LLBehaveMonitor.h in Headers */,
+				69B6B0ED206330C40091C4EA /* LLNumberMatchTransformer.h in Headers */,
+				69B6B1BB206344B40091C4EA /* LLVisualStimulus.h in Headers */,
+				69B6B1DF206346210091C4EA /* LLXTStimPlot.h in Headers */,
+				69ACF85A277129CE0007D05C /* LLSummaryController.h in Headers */,
+				69B6B0C520632F490091C4EA /* LLMonitorController.h in Headers */,
+				69B6B0EA206330C30091C4EA /* LLNumberNonMatchTransformer.h in Headers */,
+				6999637D205DB8400094B012 /* LLDataAssignment.h in Headers */,
+				69B6B128206332530091C4EA /* LLSmoothHist.h in Headers */,
+				69B6B16C206333F00091C4EA /* LLPlotView.h in Headers */,
+				69B6B125206332530091C4EA /* LLObserverKeys.h in Headers */,
+				69D3F28220D46B0600915A33 /* LLDiodeStimulus.h in Headers */,
+				69ADE569288347E100B81886 /* LLStairCase.h in Headers */,
+				69B6B1E1206346210091C4EA /* LLXTView.h in Headers */,
+				69B6B1DD206346210091C4EA /* LLXTEventPlot.h in Headers */,
+				69B6B0E2206330C30091C4EA /* LLTaskStatusTitleTransformer.h in Headers */,
+				69B6B1E2206346210091C4EA /* LLXTEyePlot.h in Headers */,
+				69B6B176206333F00091C4EA /* LLPlotColors.h in Headers */,
+				69EA52A421A219B400714774 /* LLShaderTypes.h in Headers */,
+				69B6B11C206332530091C4EA /* LLSettingsController.h in Headers */,
+				69B6B1B2206344B40091C4EA /* LLGabor.h in Headers */,
+				69B6B08F20632D6B0091C4EA /* LLStandardDataEvents.h in Headers */,
+				69B6B198206333F00091C4EA /* LLEyeXYView.h in Headers */,
+				6983F816206D241300AACA1E /* LLDataEvent.h in Headers */,
+				69B6B134206332530091C4EA /* LLProgressIndicator.h in Headers */,
+				6999637E205DB8400094B012 /* LLDataDeviceController.h in Headers */,
+				69B6B0C220632F490091C4EA /* LLStateSystem.h in Headers */,
+				69B6B0E5206330C30091C4EA /* LLTaskStatusTransformer.h in Headers */,
+				698B51892DECFD710027E020 /* LLForceToFrameTransformer.h in Headers */,
+				695C88882C7408F600432EE7 /* tess.h in Headers */,
+				69B6B0C120632F490091C4EA /* LLTaskStatus.h in Headers */,
+				69B6B0FC206331900091C4EA /* LLNormDist.h in Headers */,
+				69996390205DB9220094B012 /* LLPulseProfile.h in Headers */,
+				69BCCF7622F780C30060740F /* LLInchToCMTransformer.h in Headers */,
+				69B6B08720632D6B0091C4EA /* LLLaserCalibrator.h in Headers */,
+				69996374205DB8400094B012 /* LLNIDAQTask.h in Headers */,
+				695C888F2C7408F600432EE7 /* mesh.h in Headers */,
+				69B6B132206332530091C4EA /* LLGitController.h in Headers */,
+				69B6B0E8206330C30091C4EA /* LLFactorToOctaveStepTransformer.h in Headers */,
+				6945D6F32364BCC300A66542 /* LLDataToColorTransformer.h in Headers */,
+				69B6B0C020632F490091C4EA /* LLStateSystemController.h in Headers */,
+				69B6B1CD206345770091C4EA /* LLDrawable.h in Headers */,
+				69996387205DB8400094B012 /* LLNullDataDevice.h in Headers */,
+				69B6B0BF20632F490091C4EA /* LLIntervalMonitor.h in Headers */,
+				699C65DB26D872D500DB37C9 /* LLMatlabController.h in Headers */,
+				69E5301326E52F6500BB084E /* LLPhotodiodeTest.h in Headers */,
+				69B6B08120632D6B0091C4EA /* LLEyeWindow.h in Headers */,
+				69B6B1DC206346210091C4EA /* LLXTSpikePlot.h in Headers */,
+				69C42D3C21CE9AED000314E8 /* LLGETransformer.h in Headers */,
+				69996382205DB8400094B012 /* LLDataDevice.h in Headers */,
+				69B6B09320632D6B0091C4EA /* LLPowerCalibrator.h in Headers */,
+				6918AEAC2598F53B00DBABFE /* LLRewardCompute.h in Headers */,
+				6974A2A42CA3A05900C19496 /* LLMatlabEngine.h in Headers */,
+				69B6B16D206333F00091C4EA /* LLScrollZoomWindow.h in Headers */,
+				69996375205DB8400094B012 /* LLSynthDataSettings.h in Headers */,
+				697DB5ED25A7C816001DFE7D /* LLBehaveMonitorLick.h in Headers */,
+				695C88752C7408E600432EE7 /* tesselator.h in Headers */,
+				6946027725A299CA002E810F /* LLBehaveMonitorKey.h in Headers */,
+				69B6B1C8206345770091C4EA /* LLStimTrainDevice.h in Headers */,
+				69EC710425962FDF002F5E83 /* LLBehaveMonitorController.h in Headers */,
+				69B6B232206349050091C4EA /* NSString+ShellExecution.h in Headers */,
+				69B6B1BE206344B40091C4EA /* LLFixTarget.h in Headers */,
+				69B6B1CF206345BF0091C4EA /* LLXTPlot.h in Headers */,
+				69D2332E2DFDF4CB00C52AB6 /* LLOptoTrain.h in Headers */,
+				69EA52A121A20DB600714774 /* LLBar.h in Headers */,
+				69DC3C7429E3755D0085C4CD /* LLWindowController.h in Headers */,
+				699D9F2A2823416100083FDF /* LLVisualStimParams.h in Headers */,
+				69B6B19A206333F00091C4EA /* LLPlotAxes.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXHeadersBuildPhase section */
+
+/* Begin PBXNativeTarget section */
+		69F36CA50567EA35009AED51 /* Lablib */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 69CA1DDD088DA53700D7ADEE /* Build configuration list for PBXNativeTarget "Lablib" */;
+			buildPhases = (
+				69DF26992EAD704D0041FD26 /* Copy Modules */,
+				69F36CA10567EA35009AED51 /* Headers */,
+				69F36CA20567EA35009AED51 /* Resources */,
+				69F36CA30567EA35009AED51 /* Sources */,
+				69F36CA40567EA35009AED51 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				69DF26942EAD54800041FD26 /* RDKs */,
+			);
+			name = Lablib;
+			productName = Lablib;
+			productReference = 693404F006264E290062C155 /* Lablib.framework */;
+			productType = "com.apple.product-type.framework";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		0867D690FE84028FC02AAC07 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 2620;
+			};
+			buildConfigurationList = 69CA1DE1088DA53700D7ADEE /* Build configuration list for PBXProject "Lablib" */;
+			compatibilityVersion = "Xcode 10.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 1;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 0867D691FE84028FC02AAC07 /* Lablib Framework */;
+			productRefGroup = 034768DFFF38A50411DB9C8B /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				69F36CA50567EA35009AED51 /* Lablib */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		69F36CA20567EA35009AED51 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				696BB4E62AE5C50B00EFA412 /* LLEyeXYController.xib in Resources */,
+				693B3C8426F6787A00F7F758 /* LLBehaveMonitorController.xib in Resources */,
+				69F779C8270A30500053BF31 /* LLBinocCalibrator.xib in Resources */,
+				693B3C8226F6785800F7F758 /* LLControlPanel.xib in Resources */,
+				69B6B21C206347F40091C4EA /* LLDataDeviceController.xib in Resources */,
+				69B6B21F206347F40091C4EA /* LLDataDoc.xib in Resources */,
+				69A9802A2B02A5BD00B811A1 /* LLRDKUniform.xib in Resources */,
+				69F4FFC021DAD7C600E0458A /* LLDisplayGrid.xib in Resources */,
+				69B6B221206347F40091C4EA /* LLDisplaySettings.xib in Resources */,
+				6955D26E27485132006014FB /* LLPhotodiodeTest.xib in Resources */,
+				69B6B217206347F40091C4EA /* LLIntervalMonitorSettings.xib in Resources */,
+				69B6B220206347F40091C4EA /* LLEyeCalibrator.xib in Resources */,
+				6939D786274E969D00A71852 /* LLBar.xib in Resources */,
+				69B6B22C206347F40091C4EA /* LLFixTarget.xib in Resources */,
+				69B6B22A206347F40091C4EA /* LLGabor.xib in Resources */,
+				69B6B228206347F40091C4EA /* LLLaserCalibrator.xib in Resources */,
+				69B6B229206347F40091C4EA /* LLMonitorController.xib in Resources */,
+				69B6B216206347F40091C4EA /* LLMonitorView.xib in Resources */,
+				69B6B225206347F40091C4EA /* LLNE500Pump.xib in Resources */,
+				69B6B219206347F40091C4EA /* LLPlaid.xib in Resources */,
+				69B6B21D206347F40091C4EA /* LLPluginController.xib in Resources */,
+				69B6B215206347F40091C4EA /* LLProgressIndicator.xib in Resources */,
+				69B6B21B206347F40091C4EA /* LLPulseTrain.xib in Resources */,
+				69B6B227206347F40091C4EA /* LLRandomDots.xib in Resources */,
+				69CFF202215860A30014ADFA /* LLRewardCompute.xib in Resources */,
+				69B6B218206347F40091C4EA /* LLSettingsController.xib in Resources */,
+				696497372E9DAF9C003FC969 /* LLRDKMixture.xib in Resources */,
+				69B6B222206347F40091C4EA /* LLSockets.xib in Resources */,
+				692CBB1A2194F0E5008BA0E6 /* LLStimController.xib in Resources */,
+				69D233342DFDF96F00C52AB6 /* LLOptoTrain.xib in Resources */,
+				69B6B21A206347F40091C4EA /* LLStimulusTrain.xib in Resources */,
+				69ACF85C2771327E0007D05C /* LLSummaryController.xib in Resources */,
+				69B6B22B206347F40091C4EA /* LLSynthDataSettings.xib in Resources */,
+				69B6B224206347F40091C4EA /* LLVisualStimulus.xib in Resources */,
+				69B6B1EE206347310091C4EA /* LLBinocCalibrator.plist in Resources */,
+				69B6B1F1206347310091C4EA /* LLEyeCalibrator.plist in Resources */,
+				69B6B1F4206347310091C4EA /* LLLaserCalibrator.plist in Resources */,
+				69B6B1F0206347310091C4EA /* LLMouseDataDevice.plist in Resources */,
+				69B6B1F2206347310091C4EA /* LLPulseTrain.plist in Resources */,
+				69A9802C2B02A5CF00B811A1 /* LLRDKBand.xib in Resources */,
+				69B6B1F5206347310091C4EA /* LLSynthDataDevice.plist in Resources */,
+				69476829092BE72B00841167 /* PlayButton.tif in Resources */,
+				699F6D47245A239000673899 /* RedBackground.tif in Resources */,
+				69366665139E66B9000508B6 /* ResetButton.tif in Resources */,
+				6947682A092BE72B00841167 /* StopButton.tif in Resources */,
+				6947682B092BE72B00841167 /* StoppingButton.tif in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		69F36CA30567EA35009AED51 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				695C88902C7408F600432EE7 /* mesh.c in Sources */,
+				69B6B233206349050091C4EA /* NSString+ShellExecution.m in Sources */,
+				6999AB322660373E005F81DB /* LLBehaveMonitorEye.m in Sources */,
+				69B6B08020632D6B0091C4EA /* LLBinocCalibrator.m in Sources */,
+				69B6B0FA206331900091C4EA /* LLBinomDist.m in Sources */,
+				69B6B191206333F00091C4EA /* LLControlPanel.m in Sources */,
+				696255712AE5BAAD0041AF56 /* LLEyeXYController.m in Sources */,
+				6999638C205DB8400094B012 /* LLDataAssignment.m in Sources */,
+				697CD13E2487470D008EAB73 /* LLDataDevice.m in Sources */,
+				6999638B205DB8400094B012 /* LLDataDeviceController.m in Sources */,
+				69B6B08C20632D6B0091C4EA /* LLDataDoc.m in Sources */,
+				6983F817206D241300AACA1E /* LLDataEvent.m in Sources */,
+				69B6B09120632D6B0091C4EA /* LLDataEventDef.m in Sources */,
+				69B6B07D20632D6B0091C4EA /* LLDataFileReader.m in Sources */,
+				69874EB721A4C55100448261 /* LLDiodeStimulus.m in Sources */,
+				69B6B09020632D6B0091C4EA /* LLDataUtil.m in Sources */,
+				698513AC22D28C5500177552 /* LLDigitalOut.m in Sources */,
+				69B6B24020634A160091C4EA /* LLDisplayUtilities.c in Sources */,
+				69B6B23E20634A160091C4EA /* LLDisplayPhysical.m in Sources */,
+				69B6B23C20634A160091C4EA /* LLDisplays.m in Sources */,
+				69EA529F21A0C03000714774 /* LLPlaid.m in Sources */,
+				69B6B171206333F00091C4EA /* LLEOTHistoryView.m in Sources */,
+				69ADE56B288347F100B81886 /* LLStaircase.m in Sources */,
+				695C88382C7405EF00432EE7 /* LLTextTypes.m in Sources */,
+				69C42D3D21CE9AED000314E8 /* LLGETransformer.m in Sources */,
+				69B6B18B206333F00091C4EA /* LLEOTView.m in Sources */,
+				69DC3C7629E3756A0085C4CD /* LLWindowController.m in Sources */,
+				699D9F2C2823417600083FDF /* LLVisualStimParams.m in Sources */,
+				69ACF859277129CE0007D05C /* LLSummaryController.m in Sources */,
+				69B6B07820632D6B0091C4EA /* LLEyeCalibrator.m in Sources */,
+				69B6B09420632D6B0091C4EA /* LLEyeWindow.m in Sources */,
+				69B6B175206333F00091C4EA /* LLEyeXYView.m in Sources */,
+				695C88862C7408F600432EE7 /* bucketalloc.c in Sources */,
+				69B6B0E3206330C30091C4EA /* LLFactorToOctaveStepTransformer.m in Sources */,
+				6946027B25A299D9002E810F /* LLBehaveMonitorKey.m in Sources */,
+				69B6B07720632D6B0091C4EA /* LLFilterExp.m in Sources */,
+				699BDDB7219788B200336083 /* LLShaders.metal in Sources */,
+				69B6B1BA206344B40091C4EA /* LLGabor.m in Sources */,
+				695C88152C72936100432EE7 /* LLText.m in Sources */,
+				69E52FFD26E5282400BB084E /* LLBar.m in Sources */,
+				69B6B121206332530091C4EA /* LLGitController.m in Sources */,
+				695C88912C7408F600432EE7 /* geom.c in Sources */,
+				69B6B16E206333F00091C4EA /* LLHeatMapView.m in Sources */,
+				69B6B177206333F00091C4EA /* LLHistView.m in Sources */,
+				69E612C0257D978A0071338E /* LLBehaveMonitorLever.m in Sources */,
+				69499B5E21EBA8B200A61697 /* LLNullStimulus.m in Sources */,
+				69B6B0C920632F490091C4EA /* LLIntervalMonitor.m in Sources */,
+				6945D6F52364BCD700A66542 /* LLDataToColorTransformer.m in Sources */,
+				6918AEAF2598F54700DBABFE /* LLRewardCompute.m in Sources */,
+				69B6B0B920632F490091C4EA /* LLIntervalMonitorSettings.m in Sources */,
+				6964F9452A576BAD009225E5 /* LLChoiceBias.m in Sources */,
+				69B6B07920632D6B0091C4EA /* LLLaserCalibrator.m in Sources */,
+				69EC710525962FDF002F5E83 /* LLBehaveMonitorController.m in Sources */,
+				69B6B135206332530091C4EA /* LLMathUtil.m in Sources */,
+				69B6B0BA20632F490091C4EA /* LLMonitorController.m in Sources */,
+				69B6B0E0206330C30091C4EA /* LLMultiplierTransformer.m in Sources */,
+				6999637B205DB8400094B012 /* LLNE500Pump.m in Sources */,
+				697DB5EA25A7C803001DFE7D /* LLBehaveMonitorLick.m in Sources */,
+				69996381205DB8400094B012 /* LLNIDAQTask.m in Sources */,
+				695C888E2C7408F600432EE7 /* dict.c in Sources */,
+				69996377205DB8400094B012 /* LLNullDataDevice.m in Sources */,
+				69B6B0F9206331900091C4EA /* LLNormDist.m in Sources */,
+				69B6B0E7206330C30091C4EA /* LLNumberMatchTransformer.m in Sources */,
+				695C888D2C7408F600432EE7 /* sweep.c in Sources */,
+				69B6B0E1206330C30091C4EA /* LLNumberNonMatchTransformer.m in Sources */,
+				699C65DC26D872D500DB37C9 /* LLMatlabController.m in Sources */,
+				69B6B136206332530091C4EA /* LLObserverKeys.m in Sources */,
+				698B51872DECFD6D0027E020 /* LLForceToFrameTransformer.m in Sources */,
+				69BCCF7422F780B20060740F /* LLInchToCMTransformer.m in Sources */,
+				69F4FFBE21DAD62100E0458A /* LLDisplayGrid.m in Sources */,
+				69B6B18A206333F00091C4EA /* LLPlotAxes.m in Sources */,
+				69B6B197206333F00091C4EA /* LLPlotColors.m in Sources */,
+				69B6B18E206333F00091C4EA /* LLPlotView.m in Sources */,
+				69B6B09C20632EB50091C4EA /* LLPluginController.m in Sources */,
+				69B6B0FB206331900091C4EA /* LLPointDist.m in Sources */,
+				69B6B08220632D6B0091C4EA /* LLPowerCalibrator.m in Sources */,
+				69B6B127206332530091C4EA /* LLProgressIndicator.m in Sources */,
+				6999638F205DB9220094B012 /* LLPulseProfile.m in Sources */,
+				6999637F205DB8400094B012 /* LLPulseTrain.m in Sources */,
+				69B6B12F206332530091C4EA /* LLSettingsController.m in Sources */,
+				695C88842C7408F600432EE7 /* priorityq.c in Sources */,
+				69B6B18D206333F00091C4EA /* LLScrollZoomWindow.m in Sources */,
+				69B6B139206332530091C4EA /* LLSmoothHist.m in Sources */,
+				69B6B0BB20632F490091C4EA /* LLSockets.m in Sources */,
+				69B6B11F206332530091C4EA /* LLSounds.m in Sources */,
+				695C88332C74056F00432EE7 /* LLTextMesh.m in Sources */,
+				69B6B07E20632D6B0091C4EA /* LLStandardDataEvents.m in Sources */,
+				699BDDB9219891BB00336083 /* LLFixTarget.m in Sources */,
+				69B6B07A20632D6B0091C4EA /* LLStandardFileNames.m in Sources */,
+				695C88892C7408F600432EE7 /* tess.c in Sources */,
+				69B6B0BC20632F490091C4EA /* LLState.m in Sources */,
+				69B6B0CE20632F490091C4EA /* LLStateSystem.m in Sources */,
+				69B6B0C720632F490091C4EA /* LLStateSystemController.m in Sources */,
+				69996386205DB8400094B012 /* LLStimulusTrain.m in Sources */,
+				69E5301226E52F6500BB084E /* LLPhotodiodeTest.m in Sources */,
+				69B6B137206332530091C4EA /* LLSVDSolver.m in Sources */,
+				69B6B16F206333F00091C4EA /* LLSymbolView.m in Sources */,
+				69B6B09220632D6B0091C4EA /* LLSynthBinocSaccade.m in Sources */,
+				694D586823272C1B0056621B /* LLNoiseProfile.m in Sources */,
+				69D233302DFDF4CF00C52AB6 /* LLOptoTrain.m in Sources */,
+				69996384205DB8400094B012 /* LLSynthDataDevice.m in Sources */,
+				69996380205DB8400094B012 /* LLSynthDataSettings.m in Sources */,
+				69B6B08E20632D6B0091C4EA /* LLSynthSaccade.m in Sources */,
+				69B6B12B206332530091C4EA /* LLSystemUtil.m in Sources */,
+				69B6B0BD20632F490091C4EA /* LLTaskMode.m in Sources */,
+				6946026425A28A35002E810F /* LLBehaveMonitor.m in Sources */,
+				69B6B0A020632EB50091C4EA /* LLTaskPlugIn.m in Sources */,
+				69B6B0CC20632F490091C4EA /* LLTaskStatus.m in Sources */,
+				69B6B0EE206330C40091C4EA /* LLTaskStatusImageTransformer.m in Sources */,
+				69B6B0E9206330C30091C4EA /* LLTaskStatusTitleTransformer.m in Sources */,
+				69B6B0EF206330C40091C4EA /* LLTaskStatusTransformer.m in Sources */,
+				69B6B122206332530091C4EA /* LLTextUtil.m in Sources */,
+				69B6B190206333F00091C4EA /* LLViewScale.m in Sources */,
+				69B6B178206333F00091C4EA /* LLViewUtilities.m in Sources */,
+				69C42D3B21CE9AED000314E8 /* LLIntToTextTransformer.m in Sources */,
+				69B6B1B7206344B40091C4EA /* LLVisualStimulus.m in Sources */,
+				69B6B1E3206346210091C4EA /* LLXTEventPlot.m in Sources */,
+				69B6B1DE206346210091C4EA /* LLXTEyePlot.m in Sources */,
+				69B6B1E0206346210091C4EA /* LLXTSpikePlot.m in Sources */,
+				69B6B1E4206346210091C4EA /* LLXTStimPlot.m in Sources */,
+				69B6B1DB206346210091C4EA /* LLXTView.m in Sources */,
+				692CBB182194EE69008BA0E6 /* LLVisualStimController.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		3FA9CA5A2ABF9AB1004E4BD8 /* Release Native */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 3FA9CA592ABF9A36004E4BD8 /* Lablib Native.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = "";
+				DEAD_CODE_STRIPPING = YES;
+				DEFINES_MODULE = YES;
+				DEVELOPMENT_TEAM = W4RPRA3D57;
+				ENABLE_MODULE_VERIFIER = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				INFOPLIST_FILE = "";
+				INFOPLIST_KEY_NSSupportsLiveActivities = NO;
+				INFOPLIST_KEY_NSSupportsLiveActivitiesFrequentUpdates = NO;
+				MODULE_VERIFIER_SUPPORTED_LANGUAGE_STANDARDS = "gnu17 gnu++14";
+				PRECOMPS_INCLUDE_HEADERS_FROM_BUILT_PRODUCTS_DIR = NO;
+				PRODUCT_NAME = Lablib;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+			};
+			name = "Release Native";
+		};
+		3FA9CA5B2ABF9AB1004E4BD8 /* Release Native */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_IDENTITY = "";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 5.0;
+				DEAD_CODE_STRIPPING = YES;
+				DEVELOPMENT_TEAM = E54G4AFC7H;
+				FRAMEWORK_SEARCH_PATHS = "";
+				INFOPLIST_FILE = Info.plist;
+				MARKETING_VERSION = "";
+				PRODUCT_BUNDLE_IDENTIFIER = org.lablib.lablib;
+				PROVISIONING_PROFILE_SPECIFIER = "";
+			};
+			name = "Release Native";
+		};
+		6920D7F72A93DED8004DCB16 /* Release Universal */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 6920D7FA2A93DF41004DCB16 /* Lablib Universal.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = "";
+				"CODE_SIGN_IDENTITY[sdk=macosx*]" = "Mac Developer";
+				DEAD_CODE_STRIPPING = YES;
+				DEFINES_MODULE = YES;
+				DEVELOPMENT_TEAM = W4RPRA3D57;
+				ENABLE_MODULE_VERIFIER = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				INFOPLIST_FILE = "";
+				INFOPLIST_KEY_NSSupportsLiveActivities = NO;
+				INFOPLIST_KEY_NSSupportsLiveActivitiesFrequentUpdates = NO;
+				MODULE_VERIFIER_SUPPORTED_LANGUAGE_STANDARDS = "gnu17 gnu++14";
+				PRECOMPS_INCLUDE_HEADERS_FROM_BUILT_PRODUCTS_DIR = NO;
+				PRODUCT_NAME = Lablib;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+			};
+			name = "Release Universal";
+		};
+		6920D7F82A93DED8004DCB16 /* Release Universal */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_IDENTITY = "";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 5.0;
+				DEAD_CODE_STRIPPING = YES;
+				DEVELOPMENT_TEAM = E54G4AFC7H;
+				FRAMEWORK_SEARCH_PATHS = "";
+				INFOPLIST_FILE = Info.plist;
+				MARKETING_VERSION = "";
+				PRODUCT_BUNDLE_IDENTIFIER = org.lablib.lablib;
+				PROVISIONING_PROFILE_SPECIFIER = "";
+			};
+			name = "Release Universal";
+		};
+		69CA1DDE088DA53700D7ADEE /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_IDENTITY = "";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 5.0;
+				DEAD_CODE_STRIPPING = YES;
+				DEVELOPMENT_TEAM = E54G4AFC7H;
+				FRAMEWORK_SEARCH_PATHS = "";
+				INFOPLIST_FILE = Info.plist;
+				MARKETING_VERSION = "";
+				PRODUCT_BUNDLE_IDENTIFIER = org.lablib.lablib;
+				PROVISIONING_PROFILE_SPECIFIER = "";
+			};
+			name = Debug;
+		};
+		69CA1DDF088DA53700D7ADEE /* Release Intel */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_IDENTITY = "";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 5.0;
+				DEAD_CODE_STRIPPING = YES;
+				DEVELOPMENT_TEAM = E54G4AFC7H;
+				FRAMEWORK_SEARCH_PATHS = "";
+				INFOPLIST_FILE = Info.plist;
+				MARKETING_VERSION = "";
+				PRODUCT_BUNDLE_IDENTIFIER = org.lablib.lablib;
+				PROVISIONING_PROFILE_SPECIFIER = "";
+			};
+			name = "Release Intel";
+		};
+		69CA1DE2088DA53700D7ADEE /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 3FA9CA592ABF9A36004E4BD8 /* Lablib Native.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = "";
+				DEAD_CODE_STRIPPING = YES;
+				DEFINES_MODULE = YES;
+				DEVELOPMENT_TEAM = W4RPRA3D57;
+				ENABLE_MODULE_VERIFIER = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				INFOPLIST_FILE = "";
+				INFOPLIST_KEY_NSSupportsLiveActivities = NO;
+				INFOPLIST_KEY_NSSupportsLiveActivitiesFrequentUpdates = NO;
+				MODULE_VERIFIER_SUPPORTED_LANGUAGE_STANDARDS = "gnu17 gnu++14";
+				ONLY_ACTIVE_ARCH = YES;
+				PRECOMPS_INCLUDE_HEADERS_FROM_BUILT_PRODUCTS_DIR = NO;
+				PRODUCT_NAME = Lablib;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+			};
+			name = Debug;
+		};
+		69CA1DE3088DA53700D7ADEE /* Release Intel */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 695CB30B2767D7E100D7F097 /* Lablib Intel.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = "";
+				DEAD_CODE_STRIPPING = YES;
+				DEFINES_MODULE = YES;
+				DEVELOPMENT_TEAM = W4RPRA3D57;
+				ENABLE_MODULE_VERIFIER = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				INFOPLIST_FILE = "";
+				INFOPLIST_KEY_NSSupportsLiveActivities = NO;
+				INFOPLIST_KEY_NSSupportsLiveActivitiesFrequentUpdates = NO;
+				MODULE_VERIFIER_SUPPORTED_LANGUAGE_STANDARDS = "gnu17 gnu++14";
+				PRECOMPS_INCLUDE_HEADERS_FROM_BUILT_PRODUCTS_DIR = NO;
+				PRODUCT_NAME = Lablib;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+			};
+			name = "Release Intel";
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		69CA1DDD088DA53700D7ADEE /* Build configuration list for PBXNativeTarget "Lablib" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				69CA1DDE088DA53700D7ADEE /* Debug */,
+				69CA1DDF088DA53700D7ADEE /* Release Intel */,
+				3FA9CA5B2ABF9AB1004E4BD8 /* Release Native */,
+				6920D7F82A93DED8004DCB16 /* Release Universal */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = "Release Native";
+		};
+		69CA1DE1088DA53700D7ADEE /* Build configuration list for PBXProject "Lablib" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				69CA1DE2088DA53700D7ADEE /* Debug */,
+				69CA1DE3088DA53700D7ADEE /* Release Intel */,
+				3FA9CA5A2ABF9AB1004E4BD8 /* Release Native */,
+				6920D7F72A93DED8004DCB16 /* Release Universal */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = "Release Native";
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 0867D690FE84028FC02AAC07 /* Project object */;
+}

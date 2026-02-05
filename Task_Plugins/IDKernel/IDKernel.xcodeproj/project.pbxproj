@@ -1,0 +1,559 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 54;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		691AB0AD2AFD4A7900CD7BC2 /* Lablib.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 691AB0AB2AFD4A5800CD7BC2 /* Lablib.framework */; };
+		692B2B0B1FB2AFCB00B01E30 /* IDKBehaviorController.xib in Resources */ = {isa = PBXBuildFile; fileRef = 692B2B021FB2AFCA00B01E30 /* IDKBehaviorController.xib */; };
+		6945A5592683B61E00AB1D86 /* Read Me.rtf in Resources */ = {isa = PBXBuildFile; fileRef = 6945A5582683B61E00AB1D86 /* Read Me.rtf */; };
+		695794F72DF27B2F008A9ED0 /* IDKKernelController.m in Sources */ = {isa = PBXBuildFile; fileRef = 695794F62DF27B2F008A9ED0 /* IDKKernelController.m */; };
+		695794FA2DF27CB8008A9ED0 /* IDKKernelController.xib in Resources */ = {isa = PBXBuildFile; fileRef = 695794F82DF27CB8008A9ED0 /* IDKKernelController.xib */; };
+		695C12F709B108880021A27D /* IDKFixateState.m in Sources */ = {isa = PBXBuildFile; fileRef = 695C12F609B108880021A27D /* IDKFixateState.m */; };
+		699A24EF1F964198008E0FC9 /* Cocoa.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 699A24EE1F964198008E0FC9 /* Cocoa.framework */; };
+		69B6D66929C2912800212FDB /* IDKernel.m in Sources */ = {isa = PBXBuildFile; fileRef = 69B6D66729C2912800212FDB /* IDKernel.m */; };
+		69B6D66C29C2930B00212FDB /* IDKernel.xib in Resources */ = {isa = PBXBuildFile; fileRef = 69B6D66A29C2930B00212FDB /* IDKernel.xib */; };
+		69BDD7C92B279F9100EDAA89 /* IDKLocBias.m in Sources */ = {isa = PBXBuildFile; fileRef = 69BDD7C82B279F9100EDAA89 /* IDKLocBias.m */; };
+		69DC3C6F29E36E830085C4CD /* IDKSpikeController.m in Sources */ = {isa = PBXBuildFile; fileRef = 69DC3C6E29E36E830085C4CD /* IDKSpikeController.m */; };
+		69DC3C7229E36F740085C4CD /* IDKSpikeController.xib in Resources */ = {isa = PBXBuildFile; fileRef = 69DC3C7029E36F740085C4CD /* IDKSpikeController.xib */; };
+		69DC9F3822629EB20084AB1B /* InfoPlist.strings in Resources */ = {isa = PBXBuildFile; fileRef = 69DC9F3622629EB10084AB1B /* InfoPlist.strings */; };
+		69E24E1E07A5C25E00DDC096 /* IDKStimuli.h in Resources */ = {isa = PBXBuildFile; fileRef = 69EAD86F04352E4F00F95509 /* IDKStimuli.h */; };
+		69E24E1F07A5C25F00DDC096 /* IDKStimuli.m in Sources */ = {isa = PBXBuildFile; fileRef = 69EAD87004352E4F00F95509 /* IDKStimuli.m */; };
+		69E24E2107A5C27000DDC096 /* IDKBehaviorController.h in Resources */ = {isa = PBXBuildFile; fileRef = 690B798D047ADA9F00A80164 /* IDKBehaviorController.h */; };
+		69E24E2207A5C27100DDC096 /* IDKBehaviorController.m in Sources */ = {isa = PBXBuildFile; fileRef = 690B798E047ADA9F00A80164 /* IDKBehaviorController.m */; };
+		69E24E2707A5C27400DDC096 /* IDKSummaryController.h in Resources */ = {isa = PBXBuildFile; fileRef = 69B9AE720482FBDD00F95509 /* IDKSummaryController.h */; };
+		69E24E2807A5C27600DDC096 /* IDKSummaryController.m in Sources */ = {isa = PBXBuildFile; fileRef = 69B9AE730482FBDD00F95509 /* IDKSummaryController.m */; };
+		69E24E2D07A5C29700DDC096 /* IDKStateSystem.h in Resources */ = {isa = PBXBuildFile; fileRef = 694879F10486AA2000FE06D7 /* IDKStateSystem.h */; };
+		69E24E2E07A5C29800DDC096 /* IDKStateSystem.m in Sources */ = {isa = PBXBuildFile; fileRef = 694879F20486AA2000FE06D7 /* IDKStateSystem.m */; };
+		69E24E3107A5C29B00DDC096 /* IDKEndtrialState.h in Resources */ = {isa = PBXBuildFile; fileRef = 69E8A0400486D3B700FE06D7 /* IDKEndtrialState.h */; };
+		69E24E3207A5C29B00DDC096 /* IDKEndtrialState.m in Sources */ = {isa = PBXBuildFile; fileRef = 69E8A0410486D3B700FE06D7 /* IDKEndtrialState.m */; };
+		69E24E3307A5C29C00DDC096 /* IDKFixonState.h in Resources */ = {isa = PBXBuildFile; fileRef = 69E8A04C0486DB1300FE06D7 /* IDKFixonState.h */; };
+		69E24E3407A5C29D00DDC096 /* IDKFixonState.m in Sources */ = {isa = PBXBuildFile; fileRef = 69E8A04D0486DB1300FE06D7 /* IDKFixonState.m */; };
+		69E24E3707A5C29F00DDC096 /* IDKIdleState.h in Resources */ = {isa = PBXBuildFile; fileRef = 694879FD0486B06A00FE06D7 /* IDKIdleState.h */; };
+		69E24E3807A5C2A000DDC096 /* IDKIdleState.m in Sources */ = {isa = PBXBuildFile; fileRef = 694879FE0486B06A00FE06D7 /* IDKIdleState.m */; };
+		69E24E3907A5C2A000DDC096 /* IDKIntertrialState.h in Resources */ = {isa = PBXBuildFile; fileRef = 6983253D0486BE9600FE06D7 /* IDKIntertrialState.h */; };
+		69E24E3A07A5C2A100DDC096 /* IDKIntertrialState.m in Sources */ = {isa = PBXBuildFile; fileRef = 6983253E0486BE9600FE06D7 /* IDKIntertrialState.m */; };
+		69E24E3B07A5C2A200DDC096 /* IDKStimulate.h in Resources */ = {isa = PBXBuildFile; fileRef = 69E8A05C0486F0A700FE06D7 /* IDKStimulate.h */; };
+		69E24E3C07A5C2A300DDC096 /* IDKStimulate.m in Sources */ = {isa = PBXBuildFile; fileRef = 69E8A05D0486F0A700FE06D7 /* IDKStimulate.m */; };
+		69E24E4507A5C2AD00DDC096 /* IDKSaccadeState.h in Resources */ = {isa = PBXBuildFile; fileRef = 69F443A305DEE56D000705E2 /* IDKSaccadeState.h */; };
+		69E24E4607A5C2AE00DDC096 /* IDKSaccadeState.m in Sources */ = {isa = PBXBuildFile; fileRef = 69F443A405DEE56D000705E2 /* IDKSaccadeState.m */; };
+		69E24E4907A5C2B000DDC096 /* IDKStarttrialState.h in Resources */ = {isa = PBXBuildFile; fileRef = 69E8A0440486D59800FE06D7 /* IDKStarttrialState.h */; };
+		69E24E4A07A5C2B000DDC096 /* IDKStarttrialState.m in Sources */ = {isa = PBXBuildFile; fileRef = 69E8A0450486D59800FE06D7 /* IDKStarttrialState.m */; };
+		69E24E4B07A5C2B100DDC096 /* IDKStopState.h in Resources */ = {isa = PBXBuildFile; fileRef = 694879F90486AF9300FE06D7 /* IDKStopState.h */; };
+		69E24E4C07A5C2B200DDC096 /* IDKStopState.m in Sources */ = {isa = PBXBuildFile; fileRef = 694879FA0486AF9300FE06D7 /* IDKStopState.m */; };
+		69E24E5007A5C2BC00DDC096 /* IDK.h in Resources */ = {isa = PBXBuildFile; fileRef = 69E247A207A5527C00DDC096 /* IDK.h */; };
+		69E24E5107A5C2BD00DDC096 /* main.m in Sources */ = {isa = PBXBuildFile; fileRef = 29B97316FDCFA39411CA2CEA /* main.m */; };
+		69E24E5C07A5C2D100DDC096 /* UserDefaults.plist in Resources */ = {isa = PBXBuildFile; fileRef = 696D8C8A075D683B0057453A /* UserDefaults.plist */; };
+		7CDAE31B172085520051D41E /* IDKUtilities.m in Sources */ = {isa = PBXBuildFile; fileRef = 7CDAE31A172085520051D41E /* IDKUtilities.m */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		29B97316FDCFA39411CA2CEA /* main.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = main.m; sourceTree = "<group>"; };
+		3FA9CA8A2ABFA8DF004E4BD8 /* TaskPlugins Intel.xcconfig */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.xcconfig; name = "TaskPlugins Intel.xcconfig"; path = "../../Configurations/TaskPlugins Intel.xcconfig"; sourceTree = "<group>"; };
+		3FA9CA8B2ABFA8DF004E4BD8 /* TaskPlugins Native.xcconfig */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.xcconfig; name = "TaskPlugins Native.xcconfig"; path = "../../Configurations/TaskPlugins Native.xcconfig"; sourceTree = "<group>"; };
+		690B798D047ADA9F00A80164 /* IDKBehaviorController.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = IDKBehaviorController.h; sourceTree = "<group>"; };
+		690B798E047ADA9F00A80164 /* IDKBehaviorController.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = IDKBehaviorController.m; sourceTree = "<group>"; };
+		691AB0AB2AFD4A5800CD7BC2 /* Lablib.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Lablib.framework; path = "../../Frameworks/Lablib/build/Release Native/Lablib.framework"; sourceTree = "<group>"; };
+		6920D8012A943DD1004DCB16 /* TaskPlugins Universal.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; name = "TaskPlugins Universal.xcconfig"; path = "../../Configurations/TaskPlugins Universal.xcconfig"; sourceTree = "<group>"; };
+		692B2B0E1FB2AFD200B01E30 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.xib; name = Base; path = Base.lproj/IDKBehaviorController.xib; sourceTree = "<group>"; };
+		6945A5582683B61E00AB1D86 /* Read Me.rtf */ = {isa = PBXFileReference; lastKnownFileType = text.rtf; path = "Read Me.rtf"; sourceTree = "<group>"; };
+		694879F10486AA2000FE06D7 /* IDKStateSystem.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = IDKStateSystem.h; sourceTree = "<group>"; };
+		694879F20486AA2000FE06D7 /* IDKStateSystem.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = IDKStateSystem.m; sourceTree = "<group>"; };
+		694879F90486AF9300FE06D7 /* IDKStopState.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = IDKStopState.h; sourceTree = "<group>"; };
+		694879FA0486AF9300FE06D7 /* IDKStopState.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = IDKStopState.m; sourceTree = "<group>"; };
+		694879FD0486B06A00FE06D7 /* IDKIdleState.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = IDKIdleState.h; sourceTree = "<group>"; };
+		694879FE0486B06A00FE06D7 /* IDKIdleState.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = IDKIdleState.m; sourceTree = "<group>"; };
+		695794F52DF27B1F008A9ED0 /* IDKKernelController.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = IDKKernelController.h; sourceTree = "<group>"; };
+		695794F62DF27B2F008A9ED0 /* IDKKernelController.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = IDKKernelController.m; sourceTree = "<group>"; };
+		695794F92DF27CB8008A9ED0 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.xib; name = Base; path = Base.lproj/IDKKernelController.xib; sourceTree = "<group>"; };
+		695C12F509B108880021A27D /* IDKFixateState.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = IDKFixateState.h; sourceTree = "<group>"; };
+		695C12F609B108880021A27D /* IDKFixateState.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = IDKFixateState.m; sourceTree = "<group>"; };
+		696D8C8A075D683B0057453A /* UserDefaults.plist */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = text.plist.xml; path = UserDefaults.plist; sourceTree = "<group>"; };
+		6983253D0486BE9600FE06D7 /* IDKIntertrialState.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = IDKIntertrialState.h; sourceTree = "<group>"; };
+		6983253E0486BE9600FE06D7 /* IDKIntertrialState.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = IDKIntertrialState.m; sourceTree = "<group>"; };
+		699A24EE1F964198008E0FC9 /* Cocoa.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Cocoa.framework; path = System/Library/Frameworks/Cocoa.framework; sourceTree = SDKROOT; };
+		69B6D66729C2912800212FDB /* IDKernel.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = IDKernel.m; sourceTree = "<group>"; };
+		69B6D66829C2912800212FDB /* IDKernel.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = IDKernel.h; sourceTree = "<group>"; };
+		69B6D66B29C2930B00212FDB /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.xib; name = Base; path = Base.lproj/IDKernel.xib; sourceTree = "<group>"; };
+		69B9AE720482FBDD00F95509 /* IDKSummaryController.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = IDKSummaryController.h; sourceTree = "<group>"; };
+		69B9AE730482FBDD00F95509 /* IDKSummaryController.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = IDKSummaryController.m; sourceTree = "<group>"; };
+		69BDD7C72B279F8000EDAA89 /* IDKLocBias.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = IDKLocBias.h; sourceTree = "<group>"; };
+		69BDD7C82B279F9100EDAA89 /* IDKLocBias.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = IDKLocBias.m; sourceTree = "<group>"; };
+		69DC3C6D29E36E750085C4CD /* IDKSpikeController.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = IDKSpikeController.h; sourceTree = "<group>"; };
+		69DC3C6E29E36E830085C4CD /* IDKSpikeController.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = IDKSpikeController.m; sourceTree = "<group>"; };
+		69DC3C7129E36F740085C4CD /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.xib; name = Base; path = Base.lproj/IDKSpikeController.xib; sourceTree = "<group>"; };
+		69DC9F3722629EB10084AB1B /* Base */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = Base; path = Base.lproj/InfoPlist.strings; sourceTree = "<group>"; };
+		69E247A207A5527C00DDC096 /* IDK.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = IDK.h; sourceTree = "<group>"; };
+		69E247A907A5529700DDC096 /* Info.plist */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		69E24E1607A5C21F00DDC096 /* IDKernel.bundle */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = IDKernel.bundle; sourceTree = BUILT_PRODUCTS_DIR; };
+		69E8A0400486D3B700FE06D7 /* IDKEndtrialState.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = IDKEndtrialState.h; sourceTree = "<group>"; };
+		69E8A0410486D3B700FE06D7 /* IDKEndtrialState.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = IDKEndtrialState.m; sourceTree = "<group>"; };
+		69E8A0440486D59800FE06D7 /* IDKStarttrialState.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = IDKStarttrialState.h; sourceTree = "<group>"; };
+		69E8A0450486D59800FE06D7 /* IDKStarttrialState.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = IDKStarttrialState.m; sourceTree = "<group>"; };
+		69E8A04C0486DB1300FE06D7 /* IDKFixonState.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = IDKFixonState.h; sourceTree = "<group>"; };
+		69E8A04D0486DB1300FE06D7 /* IDKFixonState.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = IDKFixonState.m; sourceTree = "<group>"; };
+		69E8A05C0486F0A700FE06D7 /* IDKStimulate.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = IDKStimulate.h; sourceTree = "<group>"; };
+		69E8A05D0486F0A700FE06D7 /* IDKStimulate.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = IDKStimulate.m; sourceTree = "<group>"; };
+		69EAD86F04352E4F00F95509 /* IDKStimuli.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = IDKStimuli.h; sourceTree = "<group>"; };
+		69EAD87004352E4F00F95509 /* IDKStimuli.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = IDKStimuli.m; sourceTree = "<group>"; };
+		69F443A305DEE56D000705E2 /* IDKSaccadeState.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = IDKSaccadeState.h; sourceTree = "<group>"; };
+		69F443A405DEE56D000705E2 /* IDKSaccadeState.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = IDKSaccadeState.m; sourceTree = "<group>"; };
+		7CDAE319172085520051D41E /* IDKUtilities.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = IDKUtilities.h; sourceTree = "<group>"; };
+		7CDAE31A172085520051D41E /* IDKUtilities.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = IDKUtilities.m; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		69E24E1407A5C21F00DDC096 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				691AB0AD2AFD4A7900CD7BC2 /* Lablib.framework in Frameworks */,
+				699A24EF1F964198008E0FC9 /* Cocoa.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		080E96DDFE201D6D7F000001 /* Classes */ = {
+			isa = PBXGroup;
+			children = (
+				696D3833059E19DE0018E5D5 /* Controllers */,
+				694879ED0486A83B00FE06D7 /* On-line Display */,
+				694879EE0486A85E00FE06D7 /* State System */,
+			);
+			name = Classes;
+			sourceTree = "<group>";
+		};
+		19C28FACFE9D520D11CA2CBB /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				69E24E1607A5C21F00DDC096 /* IDKernel.bundle */,
+			);
+			name = Products;
+			path = "/Library/Application Support/Knot/Plugins";
+			sourceTree = "<absolute>";
+		};
+		29B97314FDCFA39411CA2CEA /* terstes */ = {
+			isa = PBXGroup;
+			children = (
+				6945A5582683B61E00AB1D86 /* Read Me.rtf */,
+				699A24E21F963EA7008E0FC9 /* xcconfig */,
+				080E96DDFE201D6D7F000001 /* Classes */,
+				29B97315FDCFA39411CA2CEA /* Other Sources */,
+				29B97317FDCFA39411CA2CEA /* Resources */,
+				69C1CC640827E43C00A71FDE /* Plists */,
+				29B97323FDCFA39411CA2CEA /* Frameworks */,
+				19C28FACFE9D520D11CA2CBB /* Products */,
+			);
+			name = terstes;
+			sourceTree = "<group>";
+		};
+		29B97315FDCFA39411CA2CEA /* Other Sources */ = {
+			isa = PBXGroup;
+			children = (
+				69E247A207A5527C00DDC096 /* IDK.h */,
+				29B97316FDCFA39411CA2CEA /* main.m */,
+				7CDAE319172085520051D41E /* IDKUtilities.h */,
+				7CDAE31A172085520051D41E /* IDKUtilities.m */,
+			);
+			name = "Other Sources";
+			sourceTree = "<group>";
+		};
+		29B97317FDCFA39411CA2CEA /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				69DC9F3622629EB10084AB1B /* InfoPlist.strings */,
+				69B6D66A29C2930B00212FDB /* IDKernel.xib */,
+				695794F82DF27CB8008A9ED0 /* IDKKernelController.xib */,
+				692B2B021FB2AFCA00B01E30 /* IDKBehaviorController.xib */,
+				69DC3C7029E36F740085C4CD /* IDKSpikeController.xib */,
+			);
+			name = Resources;
+			sourceTree = "<group>";
+		};
+		29B97323FDCFA39411CA2CEA /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				691AB0AB2AFD4A5800CD7BC2 /* Lablib.framework */,
+				699A24EE1F964198008E0FC9 /* Cocoa.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		694879ED0486A83B00FE06D7 /* On-line Display */ = {
+			isa = PBXGroup;
+			children = (
+				690B798D047ADA9F00A80164 /* IDKBehaviorController.h */,
+				690B798E047ADA9F00A80164 /* IDKBehaviorController.m */,
+				695794F52DF27B1F008A9ED0 /* IDKKernelController.h */,
+				695794F62DF27B2F008A9ED0 /* IDKKernelController.m */,
+				69DC3C6D29E36E750085C4CD /* IDKSpikeController.h */,
+				69DC3C6E29E36E830085C4CD /* IDKSpikeController.m */,
+				69B9AE720482FBDD00F95509 /* IDKSummaryController.h */,
+				69B9AE730482FBDD00F95509 /* IDKSummaryController.m */,
+			);
+			name = "On-line Display";
+			sourceTree = "<group>";
+		};
+		694879EE0486A85E00FE06D7 /* State System */ = {
+			isa = PBXGroup;
+			children = (
+				694879F10486AA2000FE06D7 /* IDKStateSystem.h */,
+				694879F20486AA2000FE06D7 /* IDKStateSystem.m */,
+				69E8A0400486D3B700FE06D7 /* IDKEndtrialState.h */,
+				69E8A0410486D3B700FE06D7 /* IDKEndtrialState.m */,
+				695C12F509B108880021A27D /* IDKFixateState.h */,
+				695C12F609B108880021A27D /* IDKFixateState.m */,
+				69E8A04C0486DB1300FE06D7 /* IDKFixonState.h */,
+				69E8A04D0486DB1300FE06D7 /* IDKFixonState.m */,
+				694879FD0486B06A00FE06D7 /* IDKIdleState.h */,
+				694879FE0486B06A00FE06D7 /* IDKIdleState.m */,
+				6983253D0486BE9600FE06D7 /* IDKIntertrialState.h */,
+				6983253E0486BE9600FE06D7 /* IDKIntertrialState.m */,
+				69F443A305DEE56D000705E2 /* IDKSaccadeState.h */,
+				69F443A405DEE56D000705E2 /* IDKSaccadeState.m */,
+				69E8A0440486D59800FE06D7 /* IDKStarttrialState.h */,
+				69E8A0450486D59800FE06D7 /* IDKStarttrialState.m */,
+				69E8A05C0486F0A700FE06D7 /* IDKStimulate.h */,
+				69E8A05D0486F0A700FE06D7 /* IDKStimulate.m */,
+				694879F90486AF9300FE06D7 /* IDKStopState.h */,
+				694879FA0486AF9300FE06D7 /* IDKStopState.m */,
+			);
+			name = "State System";
+			sourceTree = "<group>";
+		};
+		696D3833059E19DE0018E5D5 /* Controllers */ = {
+			isa = PBXGroup;
+			children = (
+				69B6D66829C2912800212FDB /* IDKernel.h */,
+				69B6D66729C2912800212FDB /* IDKernel.m */,
+				69EAD86F04352E4F00F95509 /* IDKStimuli.h */,
+				69EAD87004352E4F00F95509 /* IDKStimuli.m */,
+				69BDD7C72B279F8000EDAA89 /* IDKLocBias.h */,
+				69BDD7C82B279F9100EDAA89 /* IDKLocBias.m */,
+			);
+			name = Controllers;
+			sourceTree = "<group>";
+		};
+		699A24E21F963EA7008E0FC9 /* xcconfig */ = {
+			isa = PBXGroup;
+			children = (
+				3FA9CA8A2ABFA8DF004E4BD8 /* TaskPlugins Intel.xcconfig */,
+				3FA9CA8B2ABFA8DF004E4BD8 /* TaskPlugins Native.xcconfig */,
+				6920D8012A943DD1004DCB16 /* TaskPlugins Universal.xcconfig */,
+			);
+			name = xcconfig;
+			sourceTree = "<group>";
+		};
+		69C1CC640827E43C00A71FDE /* Plists */ = {
+			isa = PBXGroup;
+			children = (
+				696D8C8A075D683B0057453A /* UserDefaults.plist */,
+				69E247A907A5529700DDC096 /* Info.plist */,
+			);
+			name = Plists;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		69E24E1507A5C21F00DDC096 /* IDKernel */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 69B8D0E9088DAADA002FCFD4 /* Build configuration list for PBXNativeTarget "IDKernel" */;
+			buildPhases = (
+				69E24E1207A5C21F00DDC096 /* Resources */,
+				69E24E1307A5C21F00DDC096 /* Sources */,
+				69E24E1407A5C21F00DDC096 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = IDKernel;
+			productName = OrientationChange;
+			productReference = 69E24E1607A5C21F00DDC096 /* IDKernel.bundle */;
+			productType = "com.apple.product-type.bundle";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		29B97313FDCFA39411CA2CEA /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1640;
+			};
+			buildConfigurationList = 69B8D0ED088DAADA002FCFD4 /* Build configuration list for PBXProject "IDKernel" */;
+			compatibilityVersion = "Xcode 10.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 1;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 29B97314FDCFA39411CA2CEA /* terstes */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				69E24E1507A5C21F00DDC096 /* IDKernel */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		69E24E1207A5C21F00DDC096 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				69E24E1E07A5C25E00DDC096 /* IDKStimuli.h in Resources */,
+				69E24E2107A5C27000DDC096 /* IDKBehaviorController.h in Resources */,
+				69DC3C7229E36F740085C4CD /* IDKSpikeController.xib in Resources */,
+				69E24E2707A5C27400DDC096 /* IDKSummaryController.h in Resources */,
+				69E24E2D07A5C29700DDC096 /* IDKStateSystem.h in Resources */,
+				695794FA2DF27CB8008A9ED0 /* IDKKernelController.xib in Resources */,
+				69E24E3107A5C29B00DDC096 /* IDKEndtrialState.h in Resources */,
+				69E24E3307A5C29C00DDC096 /* IDKFixonState.h in Resources */,
+				69E24E3707A5C29F00DDC096 /* IDKIdleState.h in Resources */,
+				69E24E3907A5C2A000DDC096 /* IDKIntertrialState.h in Resources */,
+				69B6D66C29C2930B00212FDB /* IDKernel.xib in Resources */,
+				69E24E3B07A5C2A200DDC096 /* IDKStimulate.h in Resources */,
+				69DC9F3822629EB20084AB1B /* InfoPlist.strings in Resources */,
+				69E24E4507A5C2AD00DDC096 /* IDKSaccadeState.h in Resources */,
+				69E24E4907A5C2B000DDC096 /* IDKStarttrialState.h in Resources */,
+				69E24E4B07A5C2B100DDC096 /* IDKStopState.h in Resources */,
+				69E24E5007A5C2BC00DDC096 /* IDK.h in Resources */,
+				692B2B0B1FB2AFCB00B01E30 /* IDKBehaviorController.xib in Resources */,
+				6945A5592683B61E00AB1D86 /* Read Me.rtf in Resources */,
+				69E24E5C07A5C2D100DDC096 /* UserDefaults.plist in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		69E24E1307A5C21F00DDC096 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				69BDD7C92B279F9100EDAA89 /* IDKLocBias.m in Sources */,
+				69E24E1F07A5C25F00DDC096 /* IDKStimuli.m in Sources */,
+				69E24E2207A5C27100DDC096 /* IDKBehaviorController.m in Sources */,
+				69E24E2807A5C27600DDC096 /* IDKSummaryController.m in Sources */,
+				69E24E2E07A5C29800DDC096 /* IDKStateSystem.m in Sources */,
+				69E24E3207A5C29B00DDC096 /* IDKEndtrialState.m in Sources */,
+				69E24E3407A5C29D00DDC096 /* IDKFixonState.m in Sources */,
+				695794F72DF27B2F008A9ED0 /* IDKKernelController.m in Sources */,
+				69E24E3807A5C2A000DDC096 /* IDKIdleState.m in Sources */,
+				69DC3C6F29E36E830085C4CD /* IDKSpikeController.m in Sources */,
+				69E24E3A07A5C2A100DDC096 /* IDKIntertrialState.m in Sources */,
+				69E24E3C07A5C2A300DDC096 /* IDKStimulate.m in Sources */,
+				69E24E4607A5C2AE00DDC096 /* IDKSaccadeState.m in Sources */,
+				69E24E4A07A5C2B000DDC096 /* IDKStarttrialState.m in Sources */,
+				69E24E4C07A5C2B200DDC096 /* IDKStopState.m in Sources */,
+				69B6D66929C2912800212FDB /* IDKernel.m in Sources */,
+				69E24E5107A5C2BD00DDC096 /* main.m in Sources */,
+				695C12F709B108880021A27D /* IDKFixateState.m in Sources */,
+				7CDAE31B172085520051D41E /* IDKUtilities.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXVariantGroup section */
+		692B2B021FB2AFCA00B01E30 /* IDKBehaviorController.xib */ = {
+			isa = PBXVariantGroup;
+			children = (
+				692B2B0E1FB2AFD200B01E30 /* Base */,
+			);
+			name = IDKBehaviorController.xib;
+			sourceTree = "<group>";
+		};
+		695794F82DF27CB8008A9ED0 /* IDKKernelController.xib */ = {
+			isa = PBXVariantGroup;
+			children = (
+				695794F92DF27CB8008A9ED0 /* Base */,
+			);
+			name = IDKKernelController.xib;
+			sourceTree = "<group>";
+		};
+		69B6D66A29C2930B00212FDB /* IDKernel.xib */ = {
+			isa = PBXVariantGroup;
+			children = (
+				69B6D66B29C2930B00212FDB /* Base */,
+			);
+			name = IDKernel.xib;
+			sourceTree = "<group>";
+		};
+		69DC3C7029E36F740085C4CD /* IDKSpikeController.xib */ = {
+			isa = PBXVariantGroup;
+			children = (
+				69DC3C7129E36F740085C4CD /* Base */,
+			);
+			name = IDKSpikeController.xib;
+			sourceTree = "<group>";
+		};
+		69DC9F3622629EB10084AB1B /* InfoPlist.strings */ = {
+			isa = PBXVariantGroup;
+			children = (
+				69DC9F3722629EB10084AB1B /* Base */,
+			);
+			name = InfoPlist.strings;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		6920D8022A943DE3004DCB16 /* Release Universal */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 6920D8012A943DD1004DCB16 /* TaskPlugins Universal.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				DEAD_CODE_STRIPPING = YES;
+				DEVELOPMENT_TEAM = E54G4AFC7H;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+			};
+			name = "Release Universal";
+		};
+		6920D8032A943DE3004DCB16 /* Release Universal */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				DEAD_CODE_STRIPPING = YES;
+				DEVELOPMENT_TEAM = E54G4AFC7H;
+				INFOPLIST_FILE = "$(SRCROOT)/Info.plist";
+				PRODUCT_BUNDLE_IDENTIFIER = org.lablib.IDKernel;
+				PRODUCT_NAME = IDKernel;
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				SECTORDER_FLAGS = "";
+			};
+			name = "Release Universal";
+		};
+		697F7EAA2AC0DC00002C1B5E /* Release Native */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 3FA9CA8B2ABFA8DF004E4BD8 /* TaskPlugins Native.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				DEAD_CODE_STRIPPING = YES;
+				DEVELOPMENT_TEAM = E54G4AFC7H;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+			};
+			name = "Release Native";
+		};
+		697F7EAB2AC0DC00002C1B5E /* Release Native */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				DEAD_CODE_STRIPPING = YES;
+				DEVELOPMENT_TEAM = E54G4AFC7H;
+				INFOPLIST_FILE = "$(SRCROOT)/Info.plist";
+				PRODUCT_BUNDLE_IDENTIFIER = org.lablib.IDKernel;
+				PRODUCT_NAME = IDKernel;
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				SECTORDER_FLAGS = "";
+			};
+			name = "Release Native";
+		};
+		69B8D0EA088DAADA002FCFD4 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				DEAD_CODE_STRIPPING = YES;
+				DEVELOPMENT_TEAM = E54G4AFC7H;
+				INFOPLIST_FILE = "$(SRCROOT)/Info.plist";
+				PRODUCT_BUNDLE_IDENTIFIER = org.lablib.IDKernel;
+				PRODUCT_NAME = IDKernel;
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				SECTORDER_FLAGS = "";
+			};
+			name = Debug;
+		};
+		69B8D0EB088DAADA002FCFD4 /* Release Intel */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				DEAD_CODE_STRIPPING = YES;
+				DEVELOPMENT_TEAM = E54G4AFC7H;
+				INFOPLIST_FILE = "$(SRCROOT)/Info.plist";
+				PRODUCT_BUNDLE_IDENTIFIER = org.lablib.IDKernel;
+				PRODUCT_NAME = IDKernel;
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				SECTORDER_FLAGS = "";
+			};
+			name = "Release Intel";
+		};
+		69B8D0EE088DAADA002FCFD4 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 3FA9CA8B2ABFA8DF004E4BD8 /* TaskPlugins Native.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				DEAD_CODE_STRIPPING = YES;
+				DEVELOPMENT_TEAM = E54G4AFC7H;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				ONLY_ACTIVE_ARCH = YES;
+			};
+			name = Debug;
+		};
+		69B8D0EF088DAADA002FCFD4 /* Release Intel */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 3FA9CA8A2ABFA8DF004E4BD8 /* TaskPlugins Intel.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				DEAD_CODE_STRIPPING = YES;
+				DEVELOPMENT_TEAM = E54G4AFC7H;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+			};
+			name = "Release Intel";
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		69B8D0E9088DAADA002FCFD4 /* Build configuration list for PBXNativeTarget "IDKernel" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				69B8D0EA088DAADA002FCFD4 /* Debug */,
+				69B8D0EB088DAADA002FCFD4 /* Release Intel */,
+				6920D8032A943DE3004DCB16 /* Release Universal */,
+				697F7EAB2AC0DC00002C1B5E /* Release Native */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = "Release Universal";
+		};
+		69B8D0ED088DAADA002FCFD4 /* Build configuration list for PBXProject "IDKernel" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				69B8D0EE088DAADA002FCFD4 /* Debug */,
+				69B8D0EF088DAADA002FCFD4 /* Release Intel */,
+				6920D8022A943DE3004DCB16 /* Release Universal */,
+				697F7EAA2AC0DC00002C1B5E /* Release Native */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = "Release Universal";
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 29B97313FDCFA39411CA2CEA /* Project object */;
+}

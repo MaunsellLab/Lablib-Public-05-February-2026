@@ -1,0 +1,7 @@
+framework module Lablib {
+    umbrella header "Lablib.h"
+
+    export *
+    module * { export * }
+}
+

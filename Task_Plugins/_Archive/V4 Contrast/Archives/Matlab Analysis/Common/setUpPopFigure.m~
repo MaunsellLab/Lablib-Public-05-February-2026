@@ -1,0 +1,6 @@
+function setUpPopFigure(f, plotSpecs, files);
+
+figure(f);
+clf;
+set(f, 'PaperPosition', ['PaperOrientation', 'portrait');
+writePopHeader(plotSpecs, files);

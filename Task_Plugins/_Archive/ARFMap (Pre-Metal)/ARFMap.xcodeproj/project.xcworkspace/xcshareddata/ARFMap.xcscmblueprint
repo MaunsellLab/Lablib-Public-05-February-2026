@@ -1,0 +1,30 @@
+{
+  "DVTSourceControlWorkspaceBlueprintPrimaryRemoteRepositoryKey" : "11C62539ED355B35D92E4F709CEC21E2114E66F2",
+  "DVTSourceControlWorkspaceBlueprintWorkingCopyRepositoryLocationsKey" : {
+
+  },
+  "DVTSourceControlWorkspaceBlueprintWorkingCopyStatesKey" : {
+    "0634CA05CF4383FAD4A0829E44B80D7692DC2E3B" : 9223372036854775807,
+    "11C62539ED355B35D92E4F709CEC21E2114E66F2" : 9223372036854775807
+  },
+  "DVTSourceControlWorkspaceBlueprintIdentifierKey" : "9DEE160F-961B-4038-AA3D-3A7441759D83",
+  "DVTSourceControlWorkspaceBlueprintWorkingCopyPathsKey" : {
+    "0634CA05CF4383FAD4A0829E44B80D7692DC2E3B" : "..\/..\/Documents\/Lablib",
+    "11C62539ED355B35D92E4F709CEC21E2114E66F2" : "Lablib-Plugins\/"
+  },
+  "DVTSourceControlWorkspaceBlueprintNameKey" : "ARFMap",
+  "DVTSourceControlWorkspaceBlueprintVersion" : 204,
+  "DVTSourceControlWorkspaceBlueprintRelativePathToProjectKey" : "ARFMap\/ARFMap.xcodeproj",
+  "DVTSourceControlWorkspaceBlueprintRemoteRepositoriesKey" : [
+    {
+      "DVTSourceControlWorkspaceBlueprintRemoteRepositoryURLKey" : "https:\/\/github.com\/MaunsellLab\/Lablib.git",
+      "DVTSourceControlWorkspaceBlueprintRemoteRepositorySystemKey" : "com.apple.dt.Xcode.sourcecontrol.Git",
+      "DVTSourceControlWorkspaceBlueprintRemoteRepositoryIdentifierKey" : "0634CA05CF4383FAD4A0829E44B80D7692DC2E3B"
+    },
+    {
+      "DVTSourceControlWorkspaceBlueprintRemoteRepositoryURLKey" : "https:\/\/github.com\/MaunsellLab\/Lablib-Plugins.git",
+      "DVTSourceControlWorkspaceBlueprintRemoteRepositorySystemKey" : "com.apple.dt.Xcode.sourcecontrol.Git",
+      "DVTSourceControlWorkspaceBlueprintRemoteRepositoryIdentifierKey" : "11C62539ED355B35D92E4F709CEC21E2114E66F2"
+    }
+  ]
+}

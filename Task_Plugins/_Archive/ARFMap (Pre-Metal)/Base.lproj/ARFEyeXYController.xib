@@ -1,0 +1,465 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.Cocoa.XIB" version="3.0" toolsVersion="15400" targetRuntime="MacOSX.Cocoa" propertyAccessControl="none" useAutolayout="YES">
+    <dependencies>
+        <deployment identifier="macosx"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.CocoaPlugin" version="15400"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <customObject id="-2" userLabel="File's Owner" customClass="ARFEyeXYController">
+            <connections>
+                <outlet property="eyePlot" destination="179" id="182"/>
+                <outlet property="optionsSheet" destination="292" id="348"/>
+                <outlet property="scrollView" destination="180" id="185"/>
+                <outlet property="slider" destination="183" id="184"/>
+                <outlet property="window" destination="76" id="167"/>
+            </connections>
+        </customObject>
+        <customObject id="-1" userLabel="First Responder" customClass="FirstResponder"/>
+        <customObject id="-3" userLabel="Application" customClass="NSObject"/>
+        <window title="Eye XY" allowsToolTipsWhenApplicationIsInactive="NO" autorecalculatesKeyViewLoop="NO" releasedWhenClosed="NO" visibleAtLaunch="NO" frameAutosaveName="ARFEyeXYWindow" animationBehavior="default" id="76" userLabel="Window">
+            <windowStyleMask key="styleMask" titled="YES" closable="YES" miniaturizable="YES" resizable="YES"/>
+            <windowPositionMask key="initialPositionMask" leftStrut="YES" rightStrut="YES" topStrut="YES" bottomStrut="YES"/>
+            <rect key="contentRect" x="418" y="306" width="475" height="382"/>
+            <rect key="screenRect" x="0.0" y="0.0" width="2560" height="1577"/>
+            <value key="minSize" type="size" width="475" height="382"/>
+            <value key="maxSize" type="size" width="1024" height="1024"/>
+            <view key="contentView" id="77">
+                <rect key="frame" x="0.0" y="0.0" width="475" height="382"/>
+                <autoresizingMask key="autoresizingMask"/>
+                <subviews>
+                    <scrollView horizontalLineScroll="10" horizontalPageScroll="10" verticalLineScroll="10" verticalPageScroll="10" usesPredominantAxisScrolling="NO" translatesAutoresizingMaskIntoConstraints="NO" id="180">
+                        <rect key="frame" x="20" y="89" width="435" height="273"/>
+                        <clipView key="contentView" id="mai-E6-qNL">
+                            <rect key="frame" x="1" y="1" width="418" height="256"/>
+                            <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                            <subviews>
+                                <customView translatesAutoresizingMaskIntoConstraints="NO" id="179" customClass="LLEyeXYView">
+                                    <rect key="frame" x="0.0" y="-17" width="8191" height="8191"/>
+                                </customView>
+                            </subviews>
+                            <constraints>
+                                <constraint firstAttribute="trailing" secondItem="179" secondAttribute="trailing" constant="-7773" id="5hd-pm-1bz"/>
+                                <constraint firstAttribute="bottom" secondItem="179" secondAttribute="bottom" constant="-17" id="BxS-yb-9Od"/>
+                                <constraint firstItem="179" firstAttribute="top" secondItem="mai-E6-qNL" secondAttribute="top" constant="-7918" id="CJO-2m-Ao5"/>
+                                <constraint firstItem="179" firstAttribute="leading" secondItem="mai-E6-qNL" secondAttribute="leading" id="JJ9-Iw-LA7"/>
+                            </constraints>
+                        </clipView>
+                        <scroller key="horizontalScroller" verticalHuggingPriority="750" horizontal="YES" id="290">
+                            <rect key="frame" x="1" y="257" width="418" height="15"/>
+                            <autoresizingMask key="autoresizingMask"/>
+                        </scroller>
+                        <scroller key="verticalScroller" verticalHuggingPriority="750" doubleValue="0.99785759294265908" horizontal="NO" id="291">
+                            <rect key="frame" x="419" y="1" width="15" height="256"/>
+                            <autoresizingMask key="autoresizingMask"/>
+                        </scroller>
+                    </scrollView>
+                    <slider toolTip="Magnification of Eye Display" verticalHuggingPriority="750" translatesAutoresizingMaskIntoConstraints="NO" id="183">
+                        <rect key="frame" x="18" y="62" width="439" height="21"/>
+                        <constraints>
+                            <constraint firstAttribute="height" constant="17" id="rzN-fI-nDR"/>
+                        </constraints>
+                        <sliderCell key="cell" continuous="YES" alignment="left" minValue="2" maxValue="32" doubleValue="25" tickMarkPosition="below" sliderType="linear" id="271">
+                            <font key="font" size="12" name="Helvetica"/>
+                        </sliderCell>
+                        <connections>
+                            <action selector="changeZoom:" target="-2" id="186"/>
+                            <binding destination="248" name="value" keyPath="values.ARFEyeXYMag" id="260"/>
+                        </connections>
+                    </slider>
+                    <button toolTip="Center Display at (0,0)" verticalHuggingPriority="750" translatesAutoresizingMaskIntoConstraints="NO" id="188">
+                        <rect key="frame" x="14" y="20" width="84" height="32"/>
+                        <constraints>
+                            <constraint firstAttribute="width" constant="72" id="Ia4-G3-au1"/>
+                        </constraints>
+                        <buttonCell key="cell" type="push" title="Center" bezelStyle="rounded" alignment="center" borderStyle="border" inset="2" id="272">
+                            <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                            <font key="font" metaFont="system"/>
+                        </buttonCell>
+                        <connections>
+                            <action selector="centerDisplay:" target="-2" id="189"/>
+                        </connections>
+                    </button>
+                    <button toolTip="Change Window Display Options" verticalHuggingPriority="750" translatesAutoresizingMaskIntoConstraints="NO" id="191">
+                        <rect key="frame" x="371" y="20" width="90" height="32"/>
+                        <constraints>
+                            <constraint firstAttribute="width" constant="78" id="XQ6-EC-LaS"/>
+                        </constraints>
+                        <buttonCell key="cell" type="push" title="Options" bezelStyle="rounded" alignment="center" borderStyle="border" inset="2" id="273">
+                            <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                            <font key="font" metaFont="system"/>
+                        </buttonCell>
+                        <connections>
+                            <action selector="doOptions:" target="-2" id="192"/>
+                        </connections>
+                    </button>
+                    <popUpButton verticalHuggingPriority="750" translatesAutoresizingMaskIntoConstraints="NO" id="358">
+                        <rect key="frame" x="260" y="24" width="109" height="25"/>
+                        <constraints>
+                            <constraint firstAttribute="width" relation="greaterThanOrEqual" constant="104" id="44n-Cr-vIw"/>
+                            <constraint firstAttribute="width" constant="104" id="86Y-Th-ZnI"/>
+                        </constraints>
+                        <popUpButtonCell key="cell" type="push" title="Left Eye" bezelStyle="rounded" alignment="left" lineBreakMode="truncatingTail" state="on" borderStyle="borderAndBezel" imageScaling="proportionallyDown" inset="2" selectedItem="365" id="361">
+                            <behavior key="behavior" lightByBackground="YES" lightByGray="YES"/>
+                            <font key="font" metaFont="menu"/>
+                            <menu key="menu" title="OtherViews" id="362">
+                                <items>
+                                    <menuItem title="Left Eye" state="on" id="365"/>
+                                    <menuItem title="Right Eye" id="364"/>
+                                    <menuItem title="Both Eyes" id="363"/>
+                                </items>
+                            </menu>
+                        </popUpButtonCell>
+                        <connections>
+                            <binding destination="248" name="selectedIndex" keyPath="values.ARFEyeToUse" id="368"/>
+                        </connections>
+                    </popUpButton>
+                    <textField verticalHuggingPriority="750" allowsCharacterPickerTouchBarItem="YES" translatesAutoresizingMaskIntoConstraints="NO" id="359">
+                        <rect key="frame" x="115" y="30" width="144" height="16"/>
+                        <textFieldCell key="cell" scrollable="YES" lineBreakMode="clipping" sendsActionOnEndEditing="YES" title="Base Performance On:" id="360">
+                            <font key="font" metaFont="system"/>
+                            <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                            <color key="backgroundColor" name="controlColor" catalog="System" colorSpace="catalog"/>
+                        </textFieldCell>
+                    </textField>
+                </subviews>
+                <constraints>
+                    <constraint firstItem="188" firstAttribute="leading" secondItem="183" secondAttribute="leading" id="20f-Vg-Aab"/>
+                    <constraint firstItem="180" firstAttribute="leading" secondItem="77" secondAttribute="leading" constant="20" symbolic="YES" id="452-RL-ChF"/>
+                    <constraint firstItem="359" firstAttribute="leading" secondItem="188" secondAttribute="trailing" constant="25" id="AEm-ee-gz0"/>
+                    <constraint firstItem="359" firstAttribute="baseline" secondItem="358" secondAttribute="baseline" id="Bwq-9D-KFt"/>
+                    <constraint firstItem="180" firstAttribute="trailing" secondItem="183" secondAttribute="trailing" id="Ph9-cS-mAJ"/>
+                    <constraint firstAttribute="bottom" secondItem="188" secondAttribute="bottom" constant="27" id="Prj-Ne-oZa"/>
+                    <constraint firstItem="191" firstAttribute="leading" secondItem="358" secondAttribute="trailing" constant="11" id="Yfq-7c-I91"/>
+                    <constraint firstItem="358" firstAttribute="leading" secondItem="359" secondAttribute="trailing" constant="5" id="a8B-cv-cy9"/>
+                    <constraint firstItem="183" firstAttribute="trailing" secondItem="191" secondAttribute="trailing" id="dvl-92-eFf"/>
+                    <constraint firstItem="358" firstAttribute="baseline" secondItem="191" secondAttribute="baseline" id="k5U-Kz-FJn"/>
+                    <constraint firstItem="183" firstAttribute="top" secondItem="180" secondAttribute="bottom" constant="8" symbolic="YES" id="kf6-xy-939"/>
+                    <constraint firstAttribute="trailing" secondItem="180" secondAttribute="trailing" constant="20" symbolic="YES" id="q9S-My-i64"/>
+                    <constraint firstItem="180" firstAttribute="leading" secondItem="183" secondAttribute="leading" id="sTP-a6-qXu"/>
+                    <constraint firstItem="188" firstAttribute="top" secondItem="183" secondAttribute="bottom" constant="16" id="w3V-Rt-rk9"/>
+                    <constraint firstItem="188" firstAttribute="baseline" secondItem="359" secondAttribute="baseline" id="wNK-0N-VDa"/>
+                    <constraint firstItem="180" firstAttribute="top" secondItem="77" secondAttribute="top" constant="20" symbolic="YES" id="zAi-n9-Z2k"/>
+                </constraints>
+            </view>
+            <connections>
+                <outlet property="delegate" destination="-2" id="168"/>
+            </connections>
+            <point key="canvasLocation" x="141" y="147"/>
+        </window>
+        <window title="Panel" allowsToolTipsWhenApplicationIsInactive="NO" autorecalculatesKeyViewLoop="NO" releasedWhenClosed="NO" visibleAtLaunch="NO" animationBehavior="default" id="292" userLabel="Options Panel" customClass="NSPanel">
+            <windowStyleMask key="styleMask" titled="YES" closable="YES"/>
+            <windowPositionMask key="initialPositionMask" leftStrut="YES" rightStrut="YES" topStrut="YES" bottomStrut="YES"/>
+            <rect key="contentRect" x="529" y="536" width="493" height="182"/>
+            <rect key="screenRect" x="0.0" y="0.0" width="2560" height="1577"/>
+            <value key="minSize" type="size" width="213" height="107"/>
+            <view key="contentView" id="293">
+                <rect key="frame" x="0.0" y="0.0" width="493" height="182"/>
+                <autoresizingMask key="autoresizingMask"/>
+                <subviews>
+                    <textField verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" allowsCharacterPickerTouchBarItem="YES" translatesAutoresizingMaskIntoConstraints="NO" id="312">
+                        <rect key="frame" x="43" y="142" width="101" height="17"/>
+                        <textFieldCell key="cell" sendsActionOnEndEditing="YES" alignment="right" title="Dot Size (deg):" id="313">
+                            <font key="font" metaFont="system"/>
+                            <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                            <color key="backgroundColor" name="controlColor" catalog="System" colorSpace="catalog"/>
+                        </textFieldCell>
+                    </textField>
+                    <textField verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" allowsCharacterPickerTouchBarItem="YES" translatesAutoresizingMaskIntoConstraints="NO" id="311">
+                        <rect key="frame" x="17" y="112" width="127" height="17"/>
+                        <textFieldCell key="cell" sendsActionOnEndEditing="YES" alignment="right" title="Samples Displayed:" id="314">
+                            <font key="font" metaFont="system"/>
+                            <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                            <color key="backgroundColor" name="controlColor" catalog="System" colorSpace="catalog"/>
+                        </textFieldCell>
+                    </textField>
+                    <textField toolTip="Size of Dots in Pixels" verticalHuggingPriority="750" allowsCharacterPickerTouchBarItem="YES" translatesAutoresizingMaskIntoConstraints="NO" id="310">
+                        <rect key="frame" x="149" y="140" width="78" height="21"/>
+                        <constraints>
+                            <constraint firstAttribute="width" constant="78" id="gU4-au-6ea"/>
+                        </constraints>
+                        <textFieldCell key="cell" scrollable="YES" lineBreakMode="clipping" selectable="YES" editable="YES" sendsActionOnEndEditing="YES" state="on" borderStyle="bezel" alignment="left" drawsBackground="YES" id="315">
+                            <numberFormatter key="formatter" formatterBehavior="10_0" positiveFormat="0.000" negativeFormat="-0.0" localizesFormat="NO" hasThousandSeparators="NO" thousandSeparator="," id="316">
+                                <attributedString key="attributedStringForZero">
+                                    <fragment content="0.000"/>
+                                </attributedString>
+                                <decimal key="minimum" value="0"/>
+                                <decimal key="maximum" value="NaN"/>
+                            </numberFormatter>
+                            <font key="font" metaFont="system"/>
+                            <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                            <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                        </textFieldCell>
+                        <connections>
+                            <binding destination="248" name="value" keyPath="values.ARFEyeXYDotSizeDeg" id="335"/>
+                        </connections>
+                    </textField>
+                    <textField toolTip="Lifetime  of Dots in Seconds" verticalHuggingPriority="750" allowsCharacterPickerTouchBarItem="YES" translatesAutoresizingMaskIntoConstraints="NO" id="309">
+                        <rect key="frame" x="149" y="110" width="78" height="21"/>
+                        <textFieldCell key="cell" scrollable="YES" lineBreakMode="clipping" selectable="YES" editable="YES" sendsActionOnEndEditing="YES" state="on" borderStyle="bezel" alignment="left" drawsBackground="YES" id="317">
+                            <numberFormatter key="formatter" formatterBehavior="10_0" positiveFormat="0.0" negativeFormat="-0.0" localizesFormat="NO" hasThousandSeparators="NO" thousandSeparator="," id="318">
+                                <attributedString key="attributedStringForZero">
+                                    <fragment content="0.0"/>
+                                </attributedString>
+                                <decimal key="minimum" value="0.1"/>
+                                <decimal key="maximum" value="NaN"/>
+                            </numberFormatter>
+                            <font key="font" metaFont="system"/>
+                            <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                            <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                        </textFieldCell>
+                        <connections>
+                            <binding destination="248" name="value" keyPath="values.ARFEyeXYSamplesToSave" id="336"/>
+                        </connections>
+                    </textField>
+                    <button toolTip="Close Dialog" verticalHuggingPriority="750" translatesAutoresizingMaskIntoConstraints="NO" id="308">
+                        <rect key="frame" x="395" y="13" width="84" height="32"/>
+                        <buttonCell key="cell" type="push" title="OK" bezelStyle="rounded" alignment="center" state="on" borderStyle="border" inset="2" id="319">
+                            <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                            <font key="font" metaFont="system"/>
+                            <string key="keyEquivalent" base64-UTF8="YES">
+DQ
+</string>
+                        </buttonCell>
+                        <connections>
+                            <action selector="endOptionSheet:" target="-2" id="355"/>
+                        </connections>
+                    </button>
+                    <textField verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" allowsCharacterPickerTouchBarItem="YES" translatesAutoresizingMaskIntoConstraints="NO" id="307">
+                        <rect key="frame" x="43" y="83" width="101" height="16"/>
+                        <textFieldCell key="cell" sendsActionOnEndEditing="YES" alignment="right" title="Plot 1 Point in:" id="320">
+                            <font key="font" metaFont="system"/>
+                            <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                            <color key="backgroundColor" name="controlColor" catalog="System" colorSpace="catalog"/>
+                        </textFieldCell>
+                    </textField>
+                    <textField toolTip="Plot Only Every Nth Dot" verticalHuggingPriority="750" allowsCharacterPickerTouchBarItem="YES" translatesAutoresizingMaskIntoConstraints="NO" id="306">
+                        <rect key="frame" x="149" y="80" width="78" height="22"/>
+                        <textFieldCell key="cell" scrollable="YES" lineBreakMode="clipping" selectable="YES" editable="YES" sendsActionOnEndEditing="YES" state="on" borderStyle="bezel" alignment="left" drawsBackground="YES" id="321">
+                            <font key="font" metaFont="system"/>
+                            <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                            <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                        </textFieldCell>
+                        <connections>
+                            <binding destination="248" name="value" keyPath="values.ARFEyeXYOneInN" id="337"/>
+                        </connections>
+                    </textField>
+                    <button toolTip="Select Whether Dots Fade with Time" translatesAutoresizingMaskIntoConstraints="NO" id="305">
+                        <rect key="frame" x="264" y="84" width="131" height="18"/>
+                        <buttonCell key="cell" type="check" title="Fade Dots" bezelStyle="regularSquare" imagePosition="left" alignment="left" inset="2" id="322">
+                            <behavior key="behavior" changeContents="YES" doesNotDimImage="YES" lightByContents="YES"/>
+                            <font key="font" metaFont="system"/>
+                        </buttonCell>
+                        <connections>
+                            <binding destination="248" name="value" keyPath="values.ARFEyeXYDoDotFade" id="357"/>
+                        </connections>
+                    </button>
+                    <colorWell toolTip="Left Eye Color" translatesAutoresizingMaskIntoConstraints="NO" id="294">
+                        <rect key="frame" x="321" y="132" width="53" height="29"/>
+                        <constraints>
+                            <constraint firstAttribute="width" constant="53" id="BWd-Me-YL0"/>
+                        </constraints>
+                        <color key="color" red="0.058130499000000002" green="0.055541898999999999" blue="1" alpha="1" colorSpace="calibratedRGB"/>
+                        <connections>
+                            <binding destination="248" name="value" keyPath="values.ARFEyeXYLEyeColor" id="qyB-Ce-SaS">
+                                <dictionary key="options">
+                                    <bool key="NSAllowsEditingMultipleValuesSelection" value="NO"/>
+                                    <string key="NSValueTransformerName">LLDataToColorTransformer</string>
+                                </dictionary>
+                            </binding>
+                        </connections>
+                    </colorWell>
+                    <textField verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" allowsCharacterPickerTouchBarItem="YES" translatesAutoresizingMaskIntoConstraints="NO" id="297">
+                        <rect key="frame" x="312" y="112" width="71" height="17"/>
+                        <textFieldCell key="cell" sendsActionOnEndEditing="YES" alignment="center" title="Left Eye" id="332">
+                            <font key="font" metaFont="system"/>
+                            <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                            <color key="backgroundColor" name="controlColor" catalog="System" colorSpace="catalog"/>
+                        </textFieldCell>
+                    </textField>
+                    <colorWell toolTip="Right Eye Color" translatesAutoresizingMaskIntoConstraints="NO" id="296">
+                        <rect key="frame" x="411" y="132" width="52" height="29"/>
+                        <constraints>
+                            <constraint firstAttribute="width" constant="52" id="UzX-Jx-Urz"/>
+                        </constraints>
+                        <color key="color" red="1" green="0.27160493829999999" blue="0.27160493829999999" alpha="1" colorSpace="calibratedRGB"/>
+                        <connections>
+                            <binding destination="248" name="value" keyPath="values.ARFEyeXYREyeColor" id="N9c-CQ-7Sq">
+                                <dictionary key="options">
+                                    <bool key="NSAllowsEditingMultipleValuesSelection" value="NO"/>
+                                    <string key="NSValueTransformerName">LLDataToColorTransformer</string>
+                                </dictionary>
+                            </binding>
+                        </connections>
+                    </colorWell>
+                    <textField verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" allowsCharacterPickerTouchBarItem="YES" translatesAutoresizingMaskIntoConstraints="NO" id="295">
+                        <rect key="frame" x="404" y="112" width="66" height="17"/>
+                        <textFieldCell key="cell" sendsActionOnEndEditing="YES" alignment="center" title="Right Eye" id="333">
+                            <font key="font" metaFont="system"/>
+                            <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                            <color key="backgroundColor" name="controlColor" catalog="System" colorSpace="catalog"/>
+                        </textFieldCell>
+                    </textField>
+                    <button translatesAutoresizingMaskIntoConstraints="NO" id="304">
+                        <rect key="frame" x="264" y="40" width="131" height="18"/>
+                        <buttonCell key="cell" type="check" title="Draw Ticks" bezelStyle="regularSquare" imagePosition="left" alignment="left" inset="2" id="323">
+                            <behavior key="behavior" changeContents="YES" doesNotDimImage="YES" lightByContents="YES"/>
+                            <font key="font" metaFont="system"/>
+                        </buttonCell>
+                        <connections>
+                            <binding destination="248" name="value" keyPath="values.ARFEyeXYDoTicks" id="342"/>
+                        </connections>
+                    </button>
+                    <textField verticalHuggingPriority="750" allowsCharacterPickerTouchBarItem="YES" translatesAutoresizingMaskIntoConstraints="NO" id="303">
+                        <rect key="frame" x="149" y="52" width="78" height="22"/>
+                        <constraints>
+                            <constraint firstAttribute="height" constant="22" id="VBP-25-5Y0"/>
+                        </constraints>
+                        <textFieldCell key="cell" scrollable="YES" lineBreakMode="clipping" selectable="YES" editable="YES" sendsActionOnEndEditing="YES" state="on" borderStyle="bezel" alignment="left" drawsBackground="YES" id="324">
+                            <numberFormatter key="formatter" formatterBehavior="10_0" positiveFormat="0.0" negativeFormat="-0.00" localizesFormat="NO" hasThousandSeparators="NO" thousandSeparator="," id="325">
+                                <attributedString key="attributedStringForZero">
+                                    <fragment content="0.0"/>
+                                </attributedString>
+                                <decimal key="minimum" value="0"/>
+                                <decimal key="maximum" value="NaN"/>
+                            </numberFormatter>
+                            <font key="font" metaFont="system"/>
+                            <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                            <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                        </textFieldCell>
+                        <connections>
+                            <binding destination="248" name="value" keyPath="values.ARFEyeXYTickDeg" id="338"/>
+                        </connections>
+                    </textField>
+                    <textField verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" allowsCharacterPickerTouchBarItem="YES" translatesAutoresizingMaskIntoConstraints="NO" id="302">
+                        <rect key="frame" x="17" y="54" width="127" height="16"/>
+                        <textFieldCell key="cell" sendsActionOnEndEditing="YES" alignment="right" title="Tick Spacing (deg):" id="326">
+                            <font key="font" metaFont="system"/>
+                            <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                            <color key="backgroundColor" name="controlColor" catalog="System" colorSpace="catalog"/>
+                        </textFieldCell>
+                    </textField>
+                    <button translatesAutoresizingMaskIntoConstraints="NO" id="301">
+                        <rect key="frame" x="264" y="18" width="131" height="18"/>
+                        <constraints>
+                            <constraint firstAttribute="width" constant="127" id="i5L-TH-IRq"/>
+                        </constraints>
+                        <buttonCell key="cell" type="check" title="Draw Grid" bezelStyle="regularSquare" imagePosition="left" alignment="left" inset="2" id="327">
+                            <behavior key="behavior" changeContents="YES" doesNotDimImage="YES" lightByContents="YES"/>
+                            <font key="font" metaFont="system"/>
+                        </buttonCell>
+                        <connections>
+                            <binding destination="248" name="value" keyPath="values.ARFEyeXYDoGrid" id="343"/>
+                        </connections>
+                    </button>
+                    <textField verticalHuggingPriority="750" allowsCharacterPickerTouchBarItem="YES" translatesAutoresizingMaskIntoConstraints="NO" id="300">
+                        <rect key="frame" x="149" y="20" width="78" height="24"/>
+                        <textFieldCell key="cell" scrollable="YES" lineBreakMode="clipping" selectable="YES" editable="YES" sendsActionOnEndEditing="YES" state="on" borderStyle="bezel" alignment="left" drawsBackground="YES" id="328">
+                            <numberFormatter key="formatter" formatterBehavior="10_0" positiveFormat="0.0" negativeFormat="-0.00" localizesFormat="NO" hasThousandSeparators="NO" thousandSeparator="," id="329">
+                                <attributedString key="attributedStringForZero">
+                                    <fragment content="0.0"/>
+                                </attributedString>
+                                <decimal key="minimum" value="0"/>
+                                <decimal key="maximum" value="NaN"/>
+                            </numberFormatter>
+                            <font key="font" metaFont="system"/>
+                            <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                            <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                        </textFieldCell>
+                        <connections>
+                            <binding destination="248" name="value" keyPath="values.ARFEyeXYGridDeg" id="339"/>
+                        </connections>
+                    </textField>
+                    <textField verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" allowsCharacterPickerTouchBarItem="YES" translatesAutoresizingMaskIntoConstraints="NO" id="299">
+                        <rect key="frame" x="17" y="23" width="127" height="18"/>
+                        <textFieldCell key="cell" sendsActionOnEndEditing="YES" alignment="right" title="Grid Spacing (deg):" id="330">
+                            <font key="font" metaFont="system"/>
+                            <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                            <color key="backgroundColor" name="controlColor" catalog="System" colorSpace="catalog"/>
+                        </textFieldCell>
+                    </textField>
+                    <button toolTip="Select Whether Dots Fade with Time" translatesAutoresizingMaskIntoConstraints="NO" id="298">
+                        <rect key="frame" x="264" y="62" width="129" height="18"/>
+                        <constraints>
+                            <constraint firstAttribute="width" constant="125" id="HDW-Zv-r4X"/>
+                        </constraints>
+                        <buttonCell key="cell" type="check" title="Show Calibration" bezelStyle="regularSquare" imagePosition="left" alignment="left" inset="2" id="331">
+                            <behavior key="behavior" changeContents="YES" doesNotDimImage="YES" lightByContents="YES"/>
+                            <font key="font" metaFont="system"/>
+                        </buttonCell>
+                        <connections>
+                            <binding destination="248" name="value" keyPath="values.ARFEyeXYDoDrawCal" id="341"/>
+                        </connections>
+                    </button>
+                </subviews>
+                <constraints>
+                    <constraint firstItem="309" firstAttribute="top" secondItem="310" secondAttribute="bottom" constant="9" id="18i-R1-Hpn"/>
+                    <constraint firstItem="302" firstAttribute="trailing" secondItem="299" secondAttribute="trailing" id="1F7-gO-WiH"/>
+                    <constraint firstItem="298" firstAttribute="leading" secondItem="304" secondAttribute="leading" id="2ue-Of-5nW"/>
+                    <constraint firstItem="297" firstAttribute="baseline" secondItem="295" secondAttribute="baseline" id="3x7-Ob-gMj"/>
+                    <constraint firstItem="305" firstAttribute="leading" secondItem="298" secondAttribute="leading" id="42k-yF-kYK"/>
+                    <constraint firstItem="311" firstAttribute="leading" secondItem="293" secondAttribute="leading" constant="19" id="47i-kr-3mF"/>
+                    <constraint firstItem="299" firstAttribute="baseline" secondItem="300" secondAttribute="baseline" id="5YV-Om-Ham"/>
+                    <constraint firstItem="312" firstAttribute="leading" secondItem="307" secondAttribute="leading" id="85K-Nu-8kl"/>
+                    <constraint firstItem="302" firstAttribute="leading" secondItem="299" secondAttribute="leading" id="9DD-Xu-023"/>
+                    <constraint firstItem="294" firstAttribute="top" secondItem="296" secondAttribute="top" id="9sP-ea-hBz"/>
+                    <constraint firstItem="305" firstAttribute="trailing" secondItem="304" secondAttribute="trailing" id="CEM-Z8-Zrb"/>
+                    <constraint firstItem="311" firstAttribute="trailing" secondItem="307" secondAttribute="trailing" id="CjV-QT-rdC"/>
+                    <constraint firstItem="306" firstAttribute="top" secondItem="309" secondAttribute="bottom" constant="8" id="D2O-Pa-QGf"/>
+                    <constraint firstItem="309" firstAttribute="baseline" secondItem="295" secondAttribute="firstBaseline" id="Ds2-wU-vGs"/>
+                    <constraint firstItem="304" firstAttribute="leading" secondItem="301" secondAttribute="leading" id="FzB-GL-9H8"/>
+                    <constraint firstItem="311" firstAttribute="baseline" secondItem="297" secondAttribute="baseline" id="Gi2-oe-Auf"/>
+                    <constraint firstItem="301" firstAttribute="top" secondItem="304" secondAttribute="bottom" constant="8" id="HjC-tr-dcg"/>
+                    <constraint firstItem="310" firstAttribute="baseline" secondItem="312" secondAttribute="firstBaseline" id="HyF-NO-tUP"/>
+                    <constraint firstItem="311" firstAttribute="firstBaseline" secondItem="309" secondAttribute="firstBaseline" id="J56-AV-gDA"/>
+                    <constraint firstItem="301" firstAttribute="bottom" secondItem="308" secondAttribute="bottom" id="LeT-8V-BXB"/>
+                    <constraint firstItem="302" firstAttribute="top" secondItem="307" secondAttribute="bottom" constant="13" id="MNx-4p-xAd"/>
+                    <constraint firstItem="303" firstAttribute="trailing" secondItem="300" secondAttribute="trailing" id="Mdx-Z8-Yov"/>
+                    <constraint firstItem="309" firstAttribute="baseline" secondItem="311" secondAttribute="firstBaseline" id="OUy-T7-r5A"/>
+                    <constraint firstItem="297" firstAttribute="leading" secondItem="309" secondAttribute="trailing" constant="87" id="PyK-0c-isK"/>
+                    <constraint firstItem="306" firstAttribute="baseline" secondItem="307" secondAttribute="firstBaseline" id="QQq-Tx-Ach"/>
+                    <constraint firstItem="310" firstAttribute="leading" secondItem="309" secondAttribute="leading" id="QoO-e1-aR6"/>
+                    <constraint firstItem="294" firstAttribute="leading" secondItem="310" secondAttribute="trailing" constant="94" id="R8e-fA-B56"/>
+                    <constraint firstItem="307" firstAttribute="baseline" secondItem="306" secondAttribute="baseline" id="RHe-Xg-rJM"/>
+                    <constraint firstItem="312" firstAttribute="trailing" secondItem="311" secondAttribute="trailing" id="SUb-gr-uz9"/>
+                    <constraint firstItem="299" firstAttribute="centerY" secondItem="300" secondAttribute="centerY" id="T4M-VR-5Qx"/>
+                    <constraint firstItem="312" firstAttribute="centerY" secondItem="310" secondAttribute="centerY" id="TtZ-DX-fG9"/>
+                    <constraint firstItem="303" firstAttribute="trailing" secondItem="306" secondAttribute="trailing" id="Uw0-2O-pc5"/>
+                    <constraint firstItem="303" firstAttribute="leading" secondItem="306" secondAttribute="leading" id="WMa-hb-qU2"/>
+                    <constraint firstItem="295" firstAttribute="centerX" secondItem="308" secondAttribute="centerX" id="ac0-k5-WVU"/>
+                    <constraint firstItem="304" firstAttribute="top" secondItem="298" secondAttribute="bottom" constant="8" id="ad8-mk-QIN"/>
+                    <constraint firstItem="299" firstAttribute="top" secondItem="308" secondAttribute="top" id="atE-Pz-umq"/>
+                    <constraint firstItem="303" firstAttribute="top" secondItem="306" secondAttribute="bottom" constant="6" id="bRu-E6-hTo"/>
+                    <constraint firstItem="298" firstAttribute="top" secondItem="305" secondAttribute="bottom" constant="8" id="bmb-EL-nKL"/>
+                    <constraint firstItem="304" firstAttribute="trailing" secondItem="301" secondAttribute="trailing" id="c4c-HQ-8fb"/>
+                    <constraint firstItem="309" firstAttribute="trailing" secondItem="306" secondAttribute="trailing" id="dZO-XD-UoO"/>
+                    <constraint firstItem="308" firstAttribute="leading" secondItem="301" secondAttribute="trailing" constant="8" symbolic="YES" id="dcw-vC-WQ9"/>
+                    <constraint firstItem="310" firstAttribute="trailing" secondItem="309" secondAttribute="trailing" id="dzP-l2-Sjw"/>
+                    <constraint firstItem="311" firstAttribute="leading" secondItem="302" secondAttribute="leading" id="e7a-HZ-hvF"/>
+                    <constraint firstItem="300" firstAttribute="baseline" secondItem="308" secondAttribute="firstBaseline" id="fZq-YT-3vE"/>
+                    <constraint firstItem="294" firstAttribute="bottom" secondItem="296" secondAttribute="bottom" id="flO-IE-fal"/>
+                    <constraint firstItem="307" firstAttribute="centerY" secondItem="306" secondAttribute="centerY" id="h7t-zW-Bd2"/>
+                    <constraint firstItem="312" firstAttribute="firstBaseline" secondItem="310" secondAttribute="firstBaseline" id="j0p-tB-uCq"/>
+                    <constraint firstItem="309" firstAttribute="leading" secondItem="306" secondAttribute="leading" id="kE5-M2-ksr"/>
+                    <constraint firstItem="310" firstAttribute="top" secondItem="294" secondAttribute="top" id="kYp-Ig-aJw"/>
+                    <constraint firstItem="307" firstAttribute="trailing" secondItem="302" secondAttribute="trailing" id="loO-mp-pJU"/>
+                    <constraint firstItem="311" firstAttribute="centerY" secondItem="309" secondAttribute="centerY" id="mUJ-kJ-bRT"/>
+                    <constraint firstItem="303" firstAttribute="leading" secondItem="300" secondAttribute="leading" id="nf7-6Y-8vd"/>
+                    <constraint firstItem="307" firstAttribute="centerY" secondItem="293" secondAttribute="centerY" id="ngm-wF-jcL"/>
+                    <constraint firstItem="296" firstAttribute="centerX" secondItem="295" secondAttribute="centerX" id="q36-kF-A4z"/>
+                    <constraint firstItem="297" firstAttribute="top" secondItem="294" secondAttribute="bottom" constant="3" id="qfx-7s-0Bz"/>
+                    <constraint firstItem="294" firstAttribute="centerX" secondItem="297" secondAttribute="centerX" id="rCS-QX-cfU"/>
+                    <constraint firstItem="309" firstAttribute="baseline" secondItem="297" secondAttribute="firstBaseline" id="rwF-tv-LEL"/>
+                    <constraint firstItem="296" firstAttribute="leading" secondItem="294" secondAttribute="trailing" constant="37" id="tSB-xd-T5w"/>
+                    <constraint firstAttribute="bottom" secondItem="300" secondAttribute="bottom" constant="20" symbolic="YES" id="vlC-xG-MRb"/>
+                    <constraint firstItem="310" firstAttribute="leading" secondItem="312" secondAttribute="trailing" constant="7" id="wFs-YY-RbQ"/>
+                    <constraint firstAttribute="trailing" secondItem="308" secondAttribute="trailing" constant="20" symbolic="YES" id="yIQ-CR-P93"/>
+                    <constraint firstItem="312" firstAttribute="leading" secondItem="293" secondAttribute="leading" constant="45" id="yX6-Zb-Z9Y"/>
+                    <constraint firstItem="305" firstAttribute="leading" secondItem="306" secondAttribute="trailing" constant="39" id="ymN-gf-xk0"/>
+                </constraints>
+            </view>
+            <point key="canvasLocation" x="57" y="-208"/>
+        </window>
+        <userDefaultsController representsSharedInstance="YES" id="248" userLabel="Shared Defaults"/>
+    </objects>
+</document>

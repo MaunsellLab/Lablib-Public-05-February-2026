@@ -1,0 +1,15 @@
+Marlene:
+
+Reconfigure dialogs (mainly stimulus)
+Assign default values to keys in UserDefaults.plist
+Create key variables in MicrostimRecord.m
+
+Add MRUAPerVKey to electrical stimulus dialog
+
+John:
+
+Stimulus selection logic and block control
+New visual stimulus presentation
+Calculations for electrical parameters
+Electical stimulus presentation -- hard code most values.
+Summary window 

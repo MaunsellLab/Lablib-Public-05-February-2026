@@ -1,0 +1,123 @@
+// Architectures
+ONLY_ACTIVE_ARCH = YES
+MACOSX_DEPLOYMENT_TARGET = 10.14
+GCC_PREPROCESSOR_DEFINITIONS = 'MAC_OS_X_VERSION_MAX_ALLOWED=MAC_OS_X_VERSION_10_15' 'MAC_OS_X_VERSION_MIN_ALLOWED=MAC_OS_X_VERSION_10_11'
+// Assets
+// Build Locations
+// Build Options
+ENABLE_TESTABILITY = YES
+// Deployment
+// Deployment location must be NO to get real product, rather than an alias
+DEPLOYMENT_LOCATION = NO
+DEPLOYMENT_POSTPROCESSING = NO
+COMBINE_HIDPI_IMAGES = YES
+//SKIP_INSTALL = YES
+COPY_PHASE_STRIP = NO
+// Headers
+// Kernel Module
+// Linking
+// Packaging
+// Search Paths
+ALWAYS_SEARCH_USER_PATHS = NO
+HEADER_SEARCH_PATHS = $(inherited) /Users/Shared/Lablib/Lablib-Core/Frameworks/LablibMatlab
+FRAMEWORK_SEARCH_PATHS = $(inherited) /Library/Frameworks /Users/Shared/Lablib/Lablib-Core/Frameworks/Lablib/build/Development
+//FRAMEWORK_SEARCH_PATHS = $(inherited) /Library/Frameworks
+// Signing
+//CODE_SIGN_IDENTITY = Mac Developer
+DEVELOPMENT_TEAM = E54G4AFC7H
+//CODE_SIGN_STYLE = AUTOMATIC
+// Testing
+// Text-Based API
+// Versioning
+CURRENT_PROJECT_VERSION = 4.4.0
+CURRENT_BUILD_NUMBER = Build 1287
+COPYRIGHT_STRING = © John Maunsell 2004-2020
+
+// Apple Clang - Address Sanitizer
+// Apple Clang - Code Generation
+GCC_NO_COMMON_BLOCKS = YES
+GCC_OPTIMIZATION_LEVEL = 0
+// Apple Clang - Custom Compiler Flags
+// Apple Clang - Language
+CLANG_ENABLE_OBJC_ARC = YES
+// Apple Clang - Language - C++
+// Apple Clang - Language - Modules
+CLANG_ENABLE_MODULES = YES
+// Apple Clang - Language - Objective-C
+// Apple Clang - Preprocessing
+ENABLE_STRICT_OBJC_MSGSEND = YES
+// Apple Clang - Undefined Behavior Sanitizer
+// Apple Clang - Warning Policies
+GCC_TREAT_WARNINGS_AS_ERRORS = YES
+// Apple Clang - Warnings - All languages
+CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES
+CLANG_WARN_EMPTY_BODY = YES
+CLANG_WARN_BOOL_CONVERSION = YES
+CLANG_WARN_CONSTANT_CONVERSION = YES
+CLANG_WARN_ENUM_CONVERSION = YES
+CLANG_WARN_INT_CONVERSION = YES
+CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES
+CLANG_WARN_INFINITE_RECURSION = YES
+CLANG_WARN_STRICT_PROTOTYPES = YES
+CLANG_WARN_COMMA = YES
+CLANG_WARN_UNREACHABLE_CODE = YES
+GCC_WARN_64_TO_32_BIT_CONVERSION = YES
+GCC_WARN_UNKNOWN_PRAGMAS = YES
+GCC_WARN_UNINITIALIZED_AUTOS = YES
+GCC_WARN_ABOUT_RETURN_TYPE = YES
+GCC_WARN_SHADOW = YES
+GCC_WARN_UNUSED_FUNCTION = YES
+GCC_WARN_UNUSED_VARIABLE = YES
+GCC_WARN_UNUSED_LABEL = YES
+GCC_WARN_UNUSED_VALUE = YES
+// Apple Clang - Warnings - C++
+CLANG_WARN_RANGE_LOOP_ANALYSIS = YES
+CLANG_WARN_SUSPICIOUS_MOVE = YES
+// Apple Clang - Warnings - Objective C
+CLANG_WARN__DUPLICATE_METHOD_MATCH = YES
+CLANG_WARN_OBJC_LITERAL_CONVERSION = YES
+GCC_WARN_UNDECLARED_SELECTOR = YES
+CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES
+// Apple Clang - Warnings - Objective C and ARC
+//:configuration = Default
+CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES
+// Interface Builder XIB Compiler - Options
+// OSACompile - Build Options
+// Static Analyzer - Issues - Analysis Policy
+// Static Analyzer - Issues - Generic Issues
+// Static Analyzer - Issues - Apple APIs
+//:configuration = Default
+CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES
+// Static Analyzer - Issues - Objective C
+// Static Analyzer - Issues - Security
+
+
+//MW_VERSION = 0.7.dev
+
+//MW_APP_SUPPORT_DIR = /Library/Application Support/MWorks
+//MW_BIN_DIR = "$(MW_BIN_DIR_UNQUOTED)"
+//MW_BIN_DIR_UNQUOTED = $(MW_DEVELOPER_DIR)/bin
+//MW_CLIENT_PLUGINS_DIR = $(MW_APP_SUPPORT_DIR)/Plugins/Client
+//MW_CONFIG_DIR = $(MW_APP_SUPPORT_DIR)/Configuration
+//MW_DEVELOPER_DIR = $(MW_APP_SUPPORT_DIR)/Developer
+//MW_EXAMPLES_DIR = "$(MW_APP_SUPPORT_DIR)/Examples"
+//MW_INCLUDE_DIR = "$(MW_INCLUDE_DIR_UNQUOTED)"
+//MW_INCLUDE_DIR_UNQUOTED = $(MW_DEVELOPER_DIR)/include
+//MW_LIB_DIR = "$(MW_LIB_DIR_UNQUOTED)"
+//MW_LIB_DIR_UNQUOTED = $(MW_DEVELOPER_DIR)/lib
+//MW_PLUGINS_DIR = $(MW_APP_SUPPORT_DIR)/Plugins/Core
+//MW_SCRIPTING_DIR = $(MW_APP_SUPPORT_DIR)/Scripting
+//MW_TESTS_DIR = $(MW_DEVELOPER_DIR)/tests
+//MW_TESTS_XML_DIR = $(MW_TESTS_DIR)/XML
+//MW_XCODE_DIR = $(MW_DEVELOPER_DIR)/Xcode
+
+// For compatibility with existing project files
+//APP_SUPPORT_DIR = $(MW_APP_SUPPORT_DIR)
+//CLIENT_PLUGINS_DIR = $(MW_CLIENT_PLUGINS_DIR)
+//CONFIG_DIR = $(MW_CONFIG_DIR)
+//EXAMPLES_DIR = $(MW_EXAMPLES_DIR)
+//PLUGINS_DIR = $(MW_PLUGINS_DIR)
+//TESTS_DIR = $(MW_TESTS_DIR)
+
+//MW_PYTHON_VERSION = 2.7
+//MW_PYTHON_DIR = $(MW_SCRIPTING_DIR)/Python

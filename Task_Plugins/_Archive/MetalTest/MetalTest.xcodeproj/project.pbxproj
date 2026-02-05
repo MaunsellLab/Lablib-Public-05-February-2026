@@ -1,0 +1,334 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 54;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		3FA9CA962ABFA909004E4BD8 /* TaskPlugins Native.xcconfig in Resources */ = {isa = PBXBuildFile; fileRef = 3FA9CA942ABFA909004E4BD8 /* TaskPlugins Native.xcconfig */; };
+		3FA9CA972ABFA909004E4BD8 /* TaskPlugins Intel.xcconfig in Resources */ = {isa = PBXBuildFile; fileRef = 3FA9CA952ABFA909004E4BD8 /* TaskPlugins Intel.xcconfig */; };
+		694D0C82077B65400025BAA4 /* MetalTest.h in Resources */ = {isa = PBXBuildFile; fileRef = 694D0C80077B65400025BAA4 /* MetalTest.h */; };
+		694D0C83077B65400025BAA4 /* MetalTest.m in Sources */ = {isa = PBXBuildFile; fileRef = 694D0C81077B65400025BAA4 /* MetalTest.m */; };
+		694D215C077D34A10025BAA4 /* UserDefaults.plist in Resources */ = {isa = PBXBuildFile; fileRef = 694D215B077D34A10025BAA4 /* UserDefaults.plist */; };
+		695EFEE41AC623AA00D9D458 /* MetalTest.xib in Resources */ = {isa = PBXBuildFile; fileRef = 695EFEE31AC623AA00D9D458 /* MetalTest.xib */; };
+		697CC99D077E01CA0025E7D2 /* MTStimuli.h in Resources */ = {isa = PBXBuildFile; fileRef = 697CC99C077E01CA0025E7D2 /* MTStimuli.h */; };
+		697CC9A1077E01E00025E7D2 /* MTStimuli.m in Sources */ = {isa = PBXBuildFile; fileRef = 697CC9A0077E01E00025E7D2 /* MTStimuli.m */; };
+		69B8D545088EB863002FCFD4 /* Lablib.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 69B8D544088EB863002FCFD4 /* Lablib.framework */; };
+		8D5B49B0048680CD000E48DA /* InfoPlist.strings in Resources */ = {isa = PBXBuildFile; fileRef = 089C167DFE841241C02AAC07 /* InfoPlist.strings */; };
+		8D5B49B4048680CD000E48DA /* Cocoa.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 1058C7ADFEA557BF11CA2CBB /* Cocoa.framework */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		089C1672FE841209C02AAC07 /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = /System/Library/Frameworks/Foundation.framework; sourceTree = "<absolute>"; };
+		089C167FFE841241C02AAC07 /* AppKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = AppKit.framework; path = /System/Library/Frameworks/AppKit.framework; sourceTree = "<absolute>"; };
+		1058C7ADFEA557BF11CA2CBB /* Cocoa.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Cocoa.framework; path = /System/Library/Frameworks/Cocoa.framework; sourceTree = "<absolute>"; };
+		3FA9CA942ABFA909004E4BD8 /* TaskPlugins Native.xcconfig */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.xcconfig; name = "TaskPlugins Native.xcconfig"; path = "../../Configurations/TaskPlugins Native.xcconfig"; sourceTree = "<group>"; };
+		3FA9CA952ABFA909004E4BD8 /* TaskPlugins Intel.xcconfig */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.xcconfig; name = "TaskPlugins Intel.xcconfig"; path = "../../Configurations/TaskPlugins Intel.xcconfig"; sourceTree = "<group>"; };
+		6920D82B2A94480C004DCB16 /* TaskPlugins Universal.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; name = "TaskPlugins Universal.xcconfig"; path = "../../Configurations/TaskPlugins Universal.xcconfig"; sourceTree = "<group>"; };
+		694D0C80077B65400025BAA4 /* MetalTest.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = MetalTest.h; sourceTree = "<group>"; };
+		694D0C81077B65400025BAA4 /* MetalTest.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = MetalTest.m; sourceTree = "<group>"; };
+		694D215B077D34A10025BAA4 /* UserDefaults.plist */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = text.plist.xml; path = UserDefaults.plist; sourceTree = "<group>"; };
+		695EFEE31AC623AA00D9D458 /* MetalTest.xib */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.xib; path = MetalTest.xib; sourceTree = "<group>"; };
+		697CC99C077E01CA0025E7D2 /* MTStimuli.h */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.h; path = MTStimuli.h; sourceTree = "<group>"; };
+		697CC9A0077E01E00025E7D2 /* MTStimuli.m */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.objc; path = MTStimuli.m; sourceTree = "<group>"; };
+		69B8D544088EB863002FCFD4 /* Lablib.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Lablib.framework; path = ../../Frameworks/Lablib/build/Development/Lablib.framework; sourceTree = SOURCE_ROOT; };
+		69FAF38D22511536003DE3BB /* en */ = {isa = PBXFileReference; fileEncoding = 10; lastKnownFileType = text.plist.strings; name = en; path = en.lproj/InfoPlist.strings; sourceTree = "<group>"; };
+		8D5B49B6048680CD000E48DA /* MetalTest.plugin */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = MetalTest.plugin; sourceTree = BUILT_PRODUCTS_DIR; };
+		8D5B49B7048680CD000E48DA /* Info.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		8D5B49B3048680CD000E48DA /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8D5B49B4048680CD000E48DA /* Cocoa.framework in Frameworks */,
+				69B8D545088EB863002FCFD4 /* Lablib.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		089C166AFE841209C02AAC07 /* MetalTestTask */ = {
+			isa = PBXGroup;
+			children = (
+				696A9CC41F954C4600C6527B /* xcconfig */,
+				08FB77AFFE84173DC02AAC07 /* Classes */,
+				089C1671FE841209C02AAC07 /* Frameworks */,
+				694D215F077D34C00025BAA4 /* Plists */,
+				089C167CFE841241C02AAC07 /* Resources */,
+				19C28FB8FE9D52D311CA2CBB /* Products */,
+			);
+			name = MetalTestTask;
+			sourceTree = "<group>";
+		};
+		089C1671FE841209C02AAC07 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				1058C7ADFEA557BF11CA2CBB /* Cocoa.framework */,
+				69B8D544088EB863002FCFD4 /* Lablib.framework */,
+				089C167FFE841241C02AAC07 /* AppKit.framework */,
+				089C1672FE841209C02AAC07 /* Foundation.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		089C167CFE841241C02AAC07 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				695EFEE31AC623AA00D9D458 /* MetalTest.xib */,
+				089C167DFE841241C02AAC07 /* InfoPlist.strings */,
+			);
+			name = Resources;
+			sourceTree = "<group>";
+		};
+		08FB77AFFE84173DC02AAC07 /* Classes */ = {
+			isa = PBXGroup;
+			children = (
+				694D0C80077B65400025BAA4 /* MetalTest.h */,
+				694D0C81077B65400025BAA4 /* MetalTest.m */,
+				697CC99C077E01CA0025E7D2 /* MTStimuli.h */,
+				697CC9A0077E01E00025E7D2 /* MTStimuli.m */,
+			);
+			name = Classes;
+			sourceTree = "<group>";
+		};
+		19C28FB8FE9D52D311CA2CBB /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				8D5B49B6048680CD000E48DA /* MetalTest.plugin */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		694D215F077D34C00025BAA4 /* Plists */ = {
+			isa = PBXGroup;
+			children = (
+				8D5B49B7048680CD000E48DA /* Info.plist */,
+				694D215B077D34A10025BAA4 /* UserDefaults.plist */,
+			);
+			name = Plists;
+			sourceTree = "<group>";
+		};
+		696A9CC41F954C4600C6527B /* xcconfig */ = {
+			isa = PBXGroup;
+			children = (
+				3FA9CA952ABFA909004E4BD8 /* TaskPlugins Intel.xcconfig */,
+				3FA9CA942ABFA909004E4BD8 /* TaskPlugins Native.xcconfig */,
+				6920D82B2A94480C004DCB16 /* TaskPlugins Universal.xcconfig */,
+			);
+			name = xcconfig;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		8D5B49AC048680CD000E48DA /* MetalTest */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 69B8D10F088DABA8002FCFD4 /* Build configuration list for PBXNativeTarget "MetalTest" */;
+			buildPhases = (
+				8D5B49AF048680CD000E48DA /* Resources */,
+				8D5B49B1048680CD000E48DA /* Sources */,
+				8D5B49B3048680CD000E48DA /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = MetalTest;
+			productInstallPath = "$(HOME)/Library/Bundles";
+			productName = MetalTestTask;
+			productReference = 8D5B49B6048680CD000E48DA /* MetalTest.plugin */;
+			productType = "com.apple.product-type.bundle";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		089C1669FE841209C02AAC07 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					8D5B49AC048680CD000E48DA = {
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 69B8D113088DABA8002FCFD4 /* Build configuration list for PBXProject "MetalTest" */;
+			compatibilityVersion = "Xcode 10.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 1;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 089C166AFE841209C02AAC07 /* MetalTestTask */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				8D5B49AC048680CD000E48DA /* MetalTest */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		8D5B49AF048680CD000E48DA /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3FA9CA962ABFA909004E4BD8 /* TaskPlugins Native.xcconfig in Resources */,
+				3FA9CA972ABFA909004E4BD8 /* TaskPlugins Intel.xcconfig in Resources */,
+				695EFEE41AC623AA00D9D458 /* MetalTest.xib in Resources */,
+				8D5B49B0048680CD000E48DA /* InfoPlist.strings in Resources */,
+				694D0C82077B65400025BAA4 /* MetalTest.h in Resources */,
+				694D215C077D34A10025BAA4 /* UserDefaults.plist in Resources */,
+				697CC99D077E01CA0025E7D2 /* MTStimuli.h in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		8D5B49B1048680CD000E48DA /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				694D0C83077B65400025BAA4 /* MetalTest.m in Sources */,
+				697CC9A1077E01E00025E7D2 /* MTStimuli.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXVariantGroup section */
+		089C167DFE841241C02AAC07 /* InfoPlist.strings */ = {
+			isa = PBXVariantGroup;
+			children = (
+				69FAF38D22511536003DE3BB /* en */,
+			);
+			name = InfoPlist.strings;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		6920D82C2A944814004DCB16 /* Release Universal */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 6920D82B2A94480C004DCB16 /* TaskPlugins Universal.xcconfig */;
+			buildSettings = {
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = NO;
+				DEAD_CODE_STRIPPING = YES;
+			};
+			name = "Release Universal";
+		};
+		6920D82D2A944814004DCB16 /* Release Universal */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				DEAD_CODE_STRIPPING = YES;
+				INFOPLIST_FILE = "$(SRCROOT)/Info.plist";
+				MARKETING_VERSION = "";
+				PRODUCT_BUNDLE_IDENTIFIER = org.lablib.MetalTest;
+				PRODUCT_NAME = MetalTest;
+			};
+			name = "Release Universal";
+		};
+		697F7EB02AC0DC1C002C1B5E /* Release Native */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 3FA9CA942ABFA909004E4BD8 /* TaskPlugins Native.xcconfig */;
+			buildSettings = {
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = NO;
+				DEAD_CODE_STRIPPING = YES;
+			};
+			name = "Release Native";
+		};
+		697F7EB12AC0DC1C002C1B5E /* Release Native */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				DEAD_CODE_STRIPPING = YES;
+				INFOPLIST_FILE = "$(SRCROOT)/Info.plist";
+				MARKETING_VERSION = "";
+				PRODUCT_BUNDLE_IDENTIFIER = org.lablib.MetalTest;
+				PRODUCT_NAME = MetalTest;
+			};
+			name = "Release Native";
+		};
+		69B8D110088DABA8002FCFD4 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				DEAD_CODE_STRIPPING = YES;
+				DEVELOPMENT_TEAM = E54G4AFC7H;
+				INFOPLIST_FILE = "$(SRCROOT)/Info.plist";
+				MARKETING_VERSION = "";
+				PRODUCT_BUNDLE_IDENTIFIER = org.lablib.MetalTest;
+				PRODUCT_NAME = MetalTest;
+			};
+			name = Debug;
+		};
+		69B8D111088DABA8002FCFD4 /* Release Intel */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				DEAD_CODE_STRIPPING = YES;
+				DEVELOPMENT_TEAM = E54G4AFC7H;
+				INFOPLIST_FILE = "$(SRCROOT)/Info.plist";
+				MARKETING_VERSION = "";
+				PRODUCT_BUNDLE_IDENTIFIER = org.lablib.MetalTest;
+				PRODUCT_NAME = MetalTest;
+			};
+			name = "Release Intel";
+		};
+		69B8D114088DABA8002FCFD4 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 3FA9CA942ABFA909004E4BD8 /* TaskPlugins Native.xcconfig */;
+			buildSettings = {
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = NO;
+				DEAD_CODE_STRIPPING = YES;
+				ONLY_ACTIVE_ARCH = YES;
+			};
+			name = Debug;
+		};
+		69B8D115088DABA8002FCFD4 /* Release Intel */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 3FA9CA952ABFA909004E4BD8 /* TaskPlugins Intel.xcconfig */;
+			buildSettings = {
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = NO;
+				DEAD_CODE_STRIPPING = YES;
+			};
+			name = "Release Intel";
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		69B8D10F088DABA8002FCFD4 /* Build configuration list for PBXNativeTarget "MetalTest" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				69B8D110088DABA8002FCFD4 /* Debug */,
+				69B8D111088DABA8002FCFD4 /* Release Intel */,
+				6920D82D2A944814004DCB16 /* Release Universal */,
+				697F7EB12AC0DC1C002C1B5E /* Release Native */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		69B8D113088DABA8002FCFD4 /* Build configuration list for PBXProject "MetalTest" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				69B8D114088DABA8002FCFD4 /* Debug */,
+				69B8D115088DABA8002FCFD4 /* Release Intel */,
+				6920D82C2A944814004DCB16 /* Release Universal */,
+				697F7EB02AC0DC1C002C1B5E /* Release Native */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 089C1669FE841209C02AAC07 /* Project object */;
+}

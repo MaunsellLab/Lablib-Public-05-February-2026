@@ -1,0 +1,42 @@
+exec > /Users/maunsell/Desktop/my_log_file.txt 2>&1
+VERSION=$(defaults read "${BUILT_PRODUCTS_DIR}/${FULL_PRODUCT_NAME}/Contents/Info" CFBundleVersion)
+echo $VERSION
+PACKAGE_NAME=`echo "$PRODUCT_NAME" | sed "s/ /_/g"`
+echo $PACKAGE_NAME
+TMP1_ARCHIVE="${BUILT_PRODUCTS_DIR}/$PACKAGE_NAME-tmp1.pkg"
+TMP2_ARCHIVE="${BUILT_PRODUCTS_DIR}/$PACKAGE_NAME-tmp2"
+TMP3_ARCHIVE="${BUILT_PRODUCTS_DIR}/$PACKAGE_NAME-tmp3.pkg"
+ARCHIVE_FILENAME="${BUILT_PRODUCTS_DIR}/${PACKAGE_NAME}.pkg"
+echo $TMP1_ARCHIVE
+echo $TMP2_ARCHIVE
+echo $TMP3_ARCHIVE
+echo $ARCHIVE_FILENAME
+echo $INSTALL_ROOT
+echo "$PWD"
+
+pkgbuild --root "${INSTALL_ROOT}" \
+   --component-plist "./Package/KnotAppComponents.plist" \
+    --scripts "./Package/Scripts" \
+    --identifier "org.lablib.pkg.Knot" \
+   --version "$VERSION" \
+    --install-location "/" \
+   "${BUILT_PRODUCTS_DIR}/Knot.pkg"
+#pkgbuild --root "${BUILT_PRODUCTS_DIR}/Helper.app" \
+#    --component-plist "./Package/HelperAppComponents.plist" \
+#    --identifier "com.test.pkg.Helper" \
+#   --version "$VERSION" \
+#    --install-location "/" \
+#    "${BUILT_PRODUCTS_DIR}/Helper.pkg"
+#productbuild --distribution "./Package/Distribution.xml"  \
+#    --package-path "${BUILT_PRODUCTS_DIR}" \
+#    --resources "./Package/Resources" \
+#"${TMP1_ARCHIVE}"
+
+#pkgutil --expand "${TMP1_ARCHIVE}" "${TMP2_ARCHIVE}"
+    
+# Patches and Workarounds
+
+#pkgutil --flatten "${TMP2_ARCHIVE}" "${TMP3_ARCHIVE}"
+
+#productsign --sign "Developer ID Installer: John Maunsell" \
+#    "${TMP3_ARCHIVE}" "${ARCHIVE_FILENAME}"

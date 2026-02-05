@@ -1,0 +1,23 @@
+180818
+
+Heka has long since stopped supporting the ITC-18, and the last drivers are from 2015.  This is a bit of a problem,
+because since OSX 10.11, Apple Security Integrity Protection (SIP) has blocked unsigned kernel extensions (kext)
+from loading.  So we can load the ITC-18 drivers.  The work around is to turn off SIP.
+
+But there are further problems.  Since OSX 10.13, Apple won't load any third-party kext until the user has enabled
+that kext in System Prefernces/Security & Privacy.  The normal mechanism is that Apple puts up a dialog annoucing
+this, but the ITC-Drivers don't seem to engage the mechanism, so there's no message, and no opportunity to
+allow the new kext.  The solution is to turn off kext consent requirements.
+
+Both issues must be addressed by re-booting in Recovery mode (command-R immediately after reboot), and then
+using the Utilities menu to get to the Terminal app.  There, you can see SIP and kext-consent status using:
+
+sudo csrutil status
+sudo spctl kext-consent status
+
+Both can be disabled using:
+
+sudo csrutil disable
+sudo spctl kext-consent disable
+
+After the next (normal) reboot, they will be disabled and the drivers for the ITC should load.

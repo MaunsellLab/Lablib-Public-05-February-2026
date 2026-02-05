@@ -1,0 +1,684 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 54;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		69058D02269228E500AB9C57 /* MTNDiagnosticsController.m in Sources */ = {isa = PBXBuildFile; fileRef = 69058D00269228E500AB9C57 /* MTNDiagnosticsController.m */; };
+		69058D07269232A600AB9C57 /* MTNDiagnosticsController.xib in Resources */ = {isa = PBXBuildFile; fileRef = 69058D05269232A600AB9C57 /* MTNDiagnosticsController.xib */; };
+		692B2B071FB2AFCB00B01E30 /* MTNAN.xib in Resources */ = {isa = PBXBuildFile; fileRef = 692B2AFA1FB2AFCA00B01E30 /* MTNAN.xib */; };
+		692B2B081FB2AFCB00B01E30 /* MTNSummaryController.xib in Resources */ = {isa = PBXBuildFile; fileRef = 692B2AFC1FB2AFCA00B01E30 /* MTNSummaryController.xib */; };
+		692B2B091FB2AFCB00B01E30 /* MTNSpikeController.xib in Resources */ = {isa = PBXBuildFile; fileRef = 692B2AFE1FB2AFCA00B01E30 /* MTNSpikeController.xib */; };
+		692B2B0A1FB2AFCB00B01E30 /* MTNEyeXYController.xib in Resources */ = {isa = PBXBuildFile; fileRef = 692B2B001FB2AFCA00B01E30 /* MTNEyeXYController.xib */; };
+		692B2B0B1FB2AFCB00B01E30 /* MTNBehaviorController.xib in Resources */ = {isa = PBXBuildFile; fileRef = 692B2B021FB2AFCA00B01E30 /* MTNBehaviorController.xib */; };
+		6945A5592683B61E00AB1D86 /* Read Me.rtf in Resources */ = {isa = PBXBuildFile; fileRef = 6945A5582683B61E00AB1D86 /* Read Me.rtf */; };
+		695C12F709B108880021A27D /* MTNFixateState.m in Sources */ = {isa = PBXBuildFile; fileRef = 695C12F609B108880021A27D /* MTNFixateState.m */; };
+		6966868C26987AF800334F74 /* q_get.m in Sources */ = {isa = PBXBuildFile; fileRef = 6966866C26987AF700334F74 /* q_get.m */; };
+		6966868D26987AF800334F74 /* q_plot.m in Sources */ = {isa = PBXBuildFile; fileRef = 6966866D26987AF700334F74 /* q_plot.m */; };
+		6966868E26987AF800334F74 /* q_response.m in Sources */ = {isa = PBXBuildFile; fileRef = 6966866E26987AF700334F74 /* q_response.m */; };
+		6966868F26987AF800334F74 /* q_variance.m in Sources */ = {isa = PBXBuildFile; fileRef = 6966866F26987AF700334F74 /* q_variance.m */; };
+		6966869026987AF800334F74 /* q_minECostN.m in Sources */ = {isa = PBXBuildFile; fileRef = 6966867026987AF700334F74 /* q_minECostN.m */; };
+		6966869126987AF800334F74 /* q_quantile.m in Sources */ = {isa = PBXBuildFile; fileRef = 6966867126987AF700334F74 /* q_quantile.m */; };
+		6966869226987AF800334F74 /* QuestOpen.m in Sources */ = {isa = PBXBuildFile; fileRef = 6966867226987AF700334F74 /* QuestOpen.m */; };
+		6966869326987AF800334F74 /* IsNan.m in Sources */ = {isa = PBXBuildFile; fileRef = 6966867326987AF700334F74 /* IsNan.m */; };
+		6966869426987AF800334F74 /* q_freeCond.m in Sources */ = {isa = PBXBuildFile; fileRef = 6966867426987AF700334F74 /* q_freeCond.m */; };
+		6966869526987AF800334F74 /* QuestClose.m in Sources */ = {isa = PBXBuildFile; fileRef = 6966867526987AF700334F74 /* QuestClose.m */; };
+		6966869626987AF800334F74 /* q_copyCond.m in Sources */ = {isa = PBXBuildFile; fileRef = 6966867626987AF700334F74 /* q_copyCond.m */; };
+		6966869726987AF800334F74 /* q_bestQuantileOrder.m in Sources */ = {isa = PBXBuildFile; fileRef = 6966867726987AF700334F74 /* q_bestQuantileOrder.m */; };
+		6966869826987AF800334F74 /* q_E.m in Sources */ = {isa = PBXBuildFile; fileRef = 6966867826987AF700334F74 /* q_E.m */; };
+		6966869A26987AF800334F74 /* q_psych.m in Sources */ = {isa = PBXBuildFile; fileRef = 6966867A26987AF700334F74 /* q_psych.m */; };
+		6966869B26987AF800334F74 /* Quest.m in Sources */ = {isa = PBXBuildFile; fileRef = 6966867B26987AF700334F74 /* Quest.m */; };
+		6966869C26987AF800334F74 /* q_makeCond.m in Sources */ = {isa = PBXBuildFile; fileRef = 6966867C26987AF700334F74 /* q_makeCond.m */; };
+		6966869D26987AF800334F74 /* q_InitialGaussian.m in Sources */ = {isa = PBXBuildFile; fileRef = 6966867D26987AF700334F74 /* q_InitialGaussian.m */; };
+		6966869E26987AF800334F74 /* q_minSweatFactor.m in Sources */ = {isa = PBXBuildFile; fileRef = 6966867E26987AF700334F74 /* q_minSweatFactor.m */; };
+		6966869F26987AF800334F74 /* q_print.m in Sources */ = {isa = PBXBuildFile; fileRef = 6966867F26987AF700334F74 /* q_print.m */; };
+		696686A026987AF800334F74 /* q_entropy.m in Sources */ = {isa = PBXBuildFile; fileRef = 6966868026987AF700334F74 /* q_entropy.m */; };
+		696686A126987AF800334F74 /* q_brent.m in Sources */ = {isa = PBXBuildFile; fileRef = 6966868126987AF700334F74 /* q_brent.m */; };
+		696686A226987AF800334F74 /* q_mean.m in Sources */ = {isa = PBXBuildFile; fileRef = 6966868226987AF700334F74 /* q_mean.m */; };
+		696686A326987AF800334F74 /* q_mode.m in Sources */ = {isa = PBXBuildFile; fileRef = 6966868326987AF700334F74 /* q_mode.m */; };
+		696686A426987AF800334F74 /* q_Weibull.m in Sources */ = {isa = PBXBuildFile; fileRef = 6966868426987AF700334F74 /* q_Weibull.m */; };
+		696686A526987AF800334F74 /* q_erralloc.m in Sources */ = {isa = PBXBuildFile; fileRef = 6966868626987AF700334F74 /* q_erralloc.m */; };
+		696686A626987AF800334F74 /* q_updateCond.m in Sources */ = {isa = PBXBuildFile; fileRef = 6966868726987AF700334F74 /* q_updateCond.m */; };
+		696686A726987AF800334F74 /* q_error.m in Sources */ = {isa = PBXBuildFile; fileRef = 6966868826987AF700334F74 /* q_error.m */; };
+		696686A926987AF800334F74 /* q_findIntensity.m in Sources */ = {isa = PBXBuildFile; fileRef = 6966868A26987AF700334F74 /* q_findIntensity.m */; };
+		699A24ED1F964137008E0FC9 /* Lablib.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 699A24EC1F964137008E0FC9 /* Lablib.framework */; };
+		699A24EF1F964198008E0FC9 /* Cocoa.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 699A24EE1F964198008E0FC9 /* Cocoa.framework */; };
+		69CF61C928EE2AA100137DDD /* MTNGaborTransformer.m in Sources */ = {isa = PBXBuildFile; fileRef = 69CF61C728EE2AA100137DDD /* MTNGaborTransformer.m */; };
+		69DC9F3822629EB20084AB1B /* InfoPlist.strings in Resources */ = {isa = PBXBuildFile; fileRef = 69DC9F3622629EB10084AB1B /* InfoPlist.strings */; };
+		69E24E1B07A5C25A00DDC096 /* MTNAN.h in Resources */ = {isa = PBXBuildFile; fileRef = 69E247C907A5562500DDC096 /* MTNAN.h */; };
+		69E24E1C07A5C25B00DDC096 /* MTNAN.m in Sources */ = {isa = PBXBuildFile; fileRef = 69E247CA07A5562500DDC096 /* MTNAN.m */; };
+		69E24E1E07A5C25E00DDC096 /* MTNStimuli.h in Resources */ = {isa = PBXBuildFile; fileRef = 69EAD86F04352E4F00F95509 /* MTNStimuli.h */; };
+		69E24E1F07A5C25F00DDC096 /* MTNStimuli.m in Sources */ = {isa = PBXBuildFile; fileRef = 69EAD87004352E4F00F95509 /* MTNStimuli.m */; };
+		69E24E2107A5C27000DDC096 /* MTNBehaviorController.h in Resources */ = {isa = PBXBuildFile; fileRef = 690B798D047ADA9F00A80164 /* MTNBehaviorController.h */; };
+		69E24E2207A5C27100DDC096 /* MTNBehaviorController.m in Sources */ = {isa = PBXBuildFile; fileRef = 690B798E047ADA9F00A80164 /* MTNBehaviorController.m */; };
+		69E24E2307A5C27200DDC096 /* MTNEyeXYController.h in Resources */ = {isa = PBXBuildFile; fileRef = 69E96F8D0472CC5C00F95509 /* MTNEyeXYController.h */; };
+		69E24E2407A5C27200DDC096 /* MTNEyeXYController.m in Sources */ = {isa = PBXBuildFile; fileRef = 69E96F8E0472CC5C00F95509 /* MTNEyeXYController.m */; };
+		69E24E2707A5C27400DDC096 /* MTNSummaryController.h in Resources */ = {isa = PBXBuildFile; fileRef = 69B9AE720482FBDD00F95509 /* MTNSummaryController.h */; };
+		69E24E2807A5C27600DDC096 /* MTNSummaryController.m in Sources */ = {isa = PBXBuildFile; fileRef = 69B9AE730482FBDD00F95509 /* MTNSummaryController.m */; };
+		69E24E2D07A5C29700DDC096 /* MTNStateSystem.h in Resources */ = {isa = PBXBuildFile; fileRef = 694879F10486AA2000FE06D7 /* MTNStateSystem.h */; };
+		69E24E2E07A5C29800DDC096 /* MTNStateSystem.m in Sources */ = {isa = PBXBuildFile; fileRef = 694879F20486AA2000FE06D7 /* MTNStateSystem.m */; };
+		69E24E3107A5C29B00DDC096 /* MTNEndtrialState.h in Resources */ = {isa = PBXBuildFile; fileRef = 69E8A0400486D3B700FE06D7 /* MTNEndtrialState.h */; };
+		69E24E3207A5C29B00DDC096 /* MTNEndtrialState.m in Sources */ = {isa = PBXBuildFile; fileRef = 69E8A0410486D3B700FE06D7 /* MTNEndtrialState.m */; };
+		69E24E3307A5C29C00DDC096 /* MTNFixonState.h in Resources */ = {isa = PBXBuildFile; fileRef = 69E8A04C0486DB1300FE06D7 /* MTNFixonState.h */; };
+		69E24E3407A5C29D00DDC096 /* MTNFixonState.m in Sources */ = {isa = PBXBuildFile; fileRef = 69E8A04D0486DB1300FE06D7 /* MTNFixonState.m */; };
+		69E24E3707A5C29F00DDC096 /* MTNIdleState.h in Resources */ = {isa = PBXBuildFile; fileRef = 694879FD0486B06A00FE06D7 /* MTNIdleState.h */; };
+		69E24E3807A5C2A000DDC096 /* MTNIdleState.m in Sources */ = {isa = PBXBuildFile; fileRef = 694879FE0486B06A00FE06D7 /* MTNIdleState.m */; };
+		69E24E3907A5C2A000DDC096 /* MTNIntertrialState.h in Resources */ = {isa = PBXBuildFile; fileRef = 6983253D0486BE9600FE06D7 /* MTNIntertrialState.h */; };
+		69E24E3A07A5C2A100DDC096 /* MTNIntertrialState.m in Sources */ = {isa = PBXBuildFile; fileRef = 6983253E0486BE9600FE06D7 /* MTNIntertrialState.m */; };
+		69E24E3B07A5C2A200DDC096 /* MTNStimulate.h in Resources */ = {isa = PBXBuildFile; fileRef = 69E8A05C0486F0A700FE06D7 /* MTNStimulate.h */; };
+		69E24E3C07A5C2A300DDC096 /* MTNStimulate.m in Sources */ = {isa = PBXBuildFile; fileRef = 69E8A05D0486F0A700FE06D7 /* MTNStimulate.m */; };
+		69E24E4507A5C2AD00DDC096 /* MTNSaccadeState.h in Resources */ = {isa = PBXBuildFile; fileRef = 69F443A305DEE56D000705E2 /* MTNSaccadeState.h */; };
+		69E24E4607A5C2AE00DDC096 /* MTNSaccadeState.m in Sources */ = {isa = PBXBuildFile; fileRef = 69F443A405DEE56D000705E2 /* MTNSaccadeState.m */; };
+		69E24E4907A5C2B000DDC096 /* MTNStarttrialState.h in Resources */ = {isa = PBXBuildFile; fileRef = 69E8A0440486D59800FE06D7 /* MTNStarttrialState.h */; };
+		69E24E4A07A5C2B000DDC096 /* MTNStarttrialState.m in Sources */ = {isa = PBXBuildFile; fileRef = 69E8A0450486D59800FE06D7 /* MTNStarttrialState.m */; };
+		69E24E4B07A5C2B100DDC096 /* MTNStopState.h in Resources */ = {isa = PBXBuildFile; fileRef = 694879F90486AF9300FE06D7 /* MTNStopState.h */; };
+		69E24E4C07A5C2B200DDC096 /* MTNStopState.m in Sources */ = {isa = PBXBuildFile; fileRef = 694879FA0486AF9300FE06D7 /* MTNStopState.m */; };
+		69E24E5007A5C2BC00DDC096 /* MTN.h in Resources */ = {isa = PBXBuildFile; fileRef = 69E247A207A5527C00DDC096 /* MTN.h */; };
+		69E24E5107A5C2BD00DDC096 /* main.m in Sources */ = {isa = PBXBuildFile; fileRef = 29B97316FDCFA39411CA2CEA /* main.m */; };
+		69E24E5C07A5C2D100DDC096 /* UserDefaults.plist in Resources */ = {isa = PBXBuildFile; fileRef = 696D8C8A075D683B0057453A /* UserDefaults.plist */; };
+		7CDAE31B172085520051D41E /* MTNUtilities.m in Sources */ = {isa = PBXBuildFile; fileRef = 7CDAE31A172085520051D41E /* MTNUtilities.m */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		29B97316FDCFA39411CA2CEA /* main.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = main.m; sourceTree = "<group>"; };
+		69058D00269228E500AB9C57 /* MTNDiagnosticsController.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = MTNDiagnosticsController.m; sourceTree = "<group>"; };
+		69058D01269228E500AB9C57 /* MTNDiagnosticsController.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = MTNDiagnosticsController.h; sourceTree = "<group>"; };
+		69058D06269232A600AB9C57 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.xib; name = Base; path = Base.lproj/MTNDiagnosticsController.xib; sourceTree = "<group>"; };
+		690B798D047ADA9F00A80164 /* MTNBehaviorController.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = MTNBehaviorController.h; sourceTree = "<group>"; };
+		690B798E047ADA9F00A80164 /* MTNBehaviorController.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = MTNBehaviorController.m; sourceTree = "<group>"; };
+		692B2B0D1FB2AFD200B01E30 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.xib; name = Base; path = Base.lproj/MTNAN.xib; sourceTree = "<group>"; };
+		692B2B0E1FB2AFD200B01E30 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.xib; name = Base; path = Base.lproj/MTNBehaviorController.xib; sourceTree = "<group>"; };
+		692B2B0F1FB2AFD200B01E30 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.xib; name = Base; path = Base.lproj/MTNEyeXYController.xib; sourceTree = "<group>"; };
+		692B2B101FB2AFD200B01E30 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.xib; name = Base; path = Base.lproj/MTNSpikeController.xib; sourceTree = "<group>"; };
+		692B2B121FB2AFD200B01E30 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.xib; name = Base; path = Base.lproj/MTNSummaryController.xib; sourceTree = "<group>"; };
+		6945A5582683B61E00AB1D86 /* Read Me.rtf */ = {isa = PBXFileReference; lastKnownFileType = text.rtf; path = "Read Me.rtf"; sourceTree = "<group>"; };
+		694879F10486AA2000FE06D7 /* MTNStateSystem.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = MTNStateSystem.h; sourceTree = "<group>"; };
+		694879F20486AA2000FE06D7 /* MTNStateSystem.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = MTNStateSystem.m; sourceTree = "<group>"; };
+		694879F90486AF9300FE06D7 /* MTNStopState.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = MTNStopState.h; sourceTree = "<group>"; };
+		694879FA0486AF9300FE06D7 /* MTNStopState.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = MTNStopState.m; sourceTree = "<group>"; };
+		694879FD0486B06A00FE06D7 /* MTNIdleState.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = MTNIdleState.h; sourceTree = "<group>"; };
+		694879FE0486B06A00FE06D7 /* MTNIdleState.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = MTNIdleState.m; sourceTree = "<group>"; };
+		695C12F509B108880021A27D /* MTNFixateState.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = MTNFixateState.h; sourceTree = "<group>"; };
+		695C12F609B108880021A27D /* MTNFixateState.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = MTNFixateState.m; sourceTree = "<group>"; };
+		695CB3532767DAB400D7F097 /* TaskPlugins.xcconfig */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.xcconfig; name = TaskPlugins.xcconfig; path = ../../Configurations/TaskPlugins.xcconfig; sourceTree = "<group>"; };
+		6966866A26987AF700334F74 /* Quest.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; name = Quest.h; path = Quest/Quest.h; sourceTree = "<group>"; };
+		6966866C26987AF700334F74 /* q_get.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; name = q_get.m; path = Quest/q_get.m; sourceTree = "<group>"; };
+		6966866D26987AF700334F74 /* q_plot.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; name = q_plot.m; path = Quest/q_plot.m; sourceTree = "<group>"; };
+		6966866E26987AF700334F74 /* q_response.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; name = q_response.m; path = Quest/q_response.m; sourceTree = "<group>"; };
+		6966866F26987AF700334F74 /* q_variance.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; name = q_variance.m; path = Quest/q_variance.m; sourceTree = "<group>"; };
+		6966867026987AF700334F74 /* q_minECostN.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; name = q_minECostN.m; path = Quest/q_minECostN.m; sourceTree = "<group>"; };
+		6966867126987AF700334F74 /* q_quantile.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; name = q_quantile.m; path = Quest/q_quantile.m; sourceTree = "<group>"; };
+		6966867226987AF700334F74 /* QuestOpen.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; name = QuestOpen.m; path = Quest/QuestOpen.m; sourceTree = "<group>"; };
+		6966867326987AF700334F74 /* IsNan.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; name = IsNan.m; path = Quest/IsNan.m; sourceTree = "<group>"; };
+		6966867426987AF700334F74 /* q_freeCond.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; name = q_freeCond.m; path = Quest/q_freeCond.m; sourceTree = "<group>"; };
+		6966867526987AF700334F74 /* QuestClose.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; name = QuestClose.m; path = Quest/QuestClose.m; sourceTree = "<group>"; };
+		6966867626987AF700334F74 /* q_copyCond.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; name = q_copyCond.m; path = Quest/q_copyCond.m; sourceTree = "<group>"; };
+		6966867726987AF700334F74 /* q_bestQuantileOrder.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; name = q_bestQuantileOrder.m; path = Quest/q_bestQuantileOrder.m; sourceTree = "<group>"; };
+		6966867826987AF700334F74 /* q_E.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; name = q_E.m; path = Quest/q_E.m; sourceTree = "<group>"; };
+		6966867A26987AF700334F74 /* q_psych.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; name = q_psych.m; path = Quest/q_psych.m; sourceTree = "<group>"; };
+		6966867B26987AF700334F74 /* Quest.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; name = Quest.m; path = Quest/Quest.m; sourceTree = "<group>"; };
+		6966867C26987AF700334F74 /* q_makeCond.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; name = q_makeCond.m; path = Quest/q_makeCond.m; sourceTree = "<group>"; };
+		6966867D26987AF700334F74 /* q_InitialGaussian.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; name = q_InitialGaussian.m; path = Quest/q_InitialGaussian.m; sourceTree = "<group>"; };
+		6966867E26987AF700334F74 /* q_minSweatFactor.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; name = q_minSweatFactor.m; path = Quest/q_minSweatFactor.m; sourceTree = "<group>"; };
+		6966867F26987AF700334F74 /* q_print.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; name = q_print.m; path = Quest/q_print.m; sourceTree = "<group>"; };
+		6966868026987AF700334F74 /* q_entropy.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; name = q_entropy.m; path = Quest/q_entropy.m; sourceTree = "<group>"; };
+		6966868126987AF700334F74 /* q_brent.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; name = q_brent.m; path = Quest/q_brent.m; sourceTree = "<group>"; };
+		6966868226987AF700334F74 /* q_mean.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; name = q_mean.m; path = Quest/q_mean.m; sourceTree = "<group>"; };
+		6966868326987AF700334F74 /* q_mode.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; name = q_mode.m; path = Quest/q_mode.m; sourceTree = "<group>"; };
+		6966868426987AF700334F74 /* q_Weibull.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; name = q_Weibull.m; path = Quest/q_Weibull.m; sourceTree = "<group>"; };
+		6966868526987AF700334F74 /* q_include.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; name = q_include.h; path = Quest/q_include.h; sourceTree = "<group>"; };
+		6966868626987AF700334F74 /* q_erralloc.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; name = q_erralloc.m; path = Quest/q_erralloc.m; sourceTree = "<group>"; };
+		6966868726987AF700334F74 /* q_updateCond.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; name = q_updateCond.m; path = Quest/q_updateCond.m; sourceTree = "<group>"; };
+		6966868826987AF700334F74 /* q_error.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; name = q_error.m; path = Quest/q_error.m; sourceTree = "<group>"; };
+		6966868A26987AF700334F74 /* q_findIntensity.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; name = q_findIntensity.m; path = Quest/q_findIntensity.m; sourceTree = "<group>"; };
+		696D8C8A075D683B0057453A /* UserDefaults.plist */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = text.plist.xml; path = UserDefaults.plist; sourceTree = "<group>"; };
+		6983253D0486BE9600FE06D7 /* MTNIntertrialState.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = MTNIntertrialState.h; sourceTree = "<group>"; };
+		6983253E0486BE9600FE06D7 /* MTNIntertrialState.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = MTNIntertrialState.m; sourceTree = "<group>"; };
+		699A24EC1F964137008E0FC9 /* Lablib.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Lablib.framework; path = ../../../../Documents/Lablib/Frameworks/Lablib/build/Development/Lablib.framework; sourceTree = "<group>"; };
+		699A24EE1F964198008E0FC9 /* Cocoa.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Cocoa.framework; path = System/Library/Frameworks/Cocoa.framework; sourceTree = SDKROOT; };
+		69B9AE720482FBDD00F95509 /* MTNSummaryController.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = MTNSummaryController.h; sourceTree = "<group>"; };
+		69B9AE730482FBDD00F95509 /* MTNSummaryController.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = MTNSummaryController.m; sourceTree = "<group>"; };
+		69CF61C728EE2AA100137DDD /* MTNGaborTransformer.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = MTNGaborTransformer.m; sourceTree = "<group>"; };
+		69CF61C828EE2AA100137DDD /* MTNGaborTransformer.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = MTNGaborTransformer.h; sourceTree = "<group>"; };
+		69DC9F3722629EB10084AB1B /* Base */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = Base; path = Base.lproj/InfoPlist.strings; sourceTree = "<group>"; };
+		69E247A207A5527C00DDC096 /* MTN.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = MTN.h; sourceTree = "<group>"; };
+		69E247A907A5529700DDC096 /* Info.plist */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		69E247C907A5562500DDC096 /* MTNAN.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = MTNAN.h; sourceTree = "<group>"; };
+		69E247CA07A5562500DDC096 /* MTNAN.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = MTNAN.m; sourceTree = "<group>"; };
+		69E24E1607A5C21F00DDC096 /* MTNAN.plugin */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = MTNAN.plugin; sourceTree = BUILT_PRODUCTS_DIR; };
+		69E8A0400486D3B700FE06D7 /* MTNEndtrialState.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = MTNEndtrialState.h; sourceTree = "<group>"; };
+		69E8A0410486D3B700FE06D7 /* MTNEndtrialState.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = MTNEndtrialState.m; sourceTree = "<group>"; };
+		69E8A0440486D59800FE06D7 /* MTNStarttrialState.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = MTNStarttrialState.h; sourceTree = "<group>"; };
+		69E8A0450486D59800FE06D7 /* MTNStarttrialState.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = MTNStarttrialState.m; sourceTree = "<group>"; };
+		69E8A04C0486DB1300FE06D7 /* MTNFixonState.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = MTNFixonState.h; sourceTree = "<group>"; };
+		69E8A04D0486DB1300FE06D7 /* MTNFixonState.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = MTNFixonState.m; sourceTree = "<group>"; };
+		69E8A05C0486F0A700FE06D7 /* MTNStimulate.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = MTNStimulate.h; sourceTree = "<group>"; };
+		69E8A05D0486F0A700FE06D7 /* MTNStimulate.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = MTNStimulate.m; sourceTree = "<group>"; };
+		69E96F8D0472CC5C00F95509 /* MTNEyeXYController.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = MTNEyeXYController.h; sourceTree = "<group>"; };
+		69E96F8E0472CC5C00F95509 /* MTNEyeXYController.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = MTNEyeXYController.m; sourceTree = "<group>"; };
+		69EAD86F04352E4F00F95509 /* MTNStimuli.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = MTNStimuli.h; sourceTree = "<group>"; };
+		69EAD87004352E4F00F95509 /* MTNStimuli.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = MTNStimuli.m; sourceTree = "<group>"; };
+		69F443A305DEE56D000705E2 /* MTNSaccadeState.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = MTNSaccadeState.h; sourceTree = "<group>"; };
+		69F443A405DEE56D000705E2 /* MTNSaccadeState.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = MTNSaccadeState.m; sourceTree = "<group>"; };
+		7CDAE319172085520051D41E /* MTNUtilities.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = MTNUtilities.h; sourceTree = "<group>"; };
+		7CDAE31A172085520051D41E /* MTNUtilities.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = MTNUtilities.m; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		69E24E1407A5C21F00DDC096 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				699A24EF1F964198008E0FC9 /* Cocoa.framework in Frameworks */,
+				699A24ED1F964137008E0FC9 /* Lablib.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		080E96DDFE201D6D7F000001 /* Classes */ = {
+			isa = PBXGroup;
+			children = (
+				696D3833059E19DE0018E5D5 /* Controllers */,
+				694879ED0486A83B00FE06D7 /* On-line Display */,
+				694879EE0486A85E00FE06D7 /* State System */,
+			);
+			name = Classes;
+			sourceTree = "<group>";
+		};
+		19C28FACFE9D520D11CA2CBB /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				69E24E1607A5C21F00DDC096 /* MTNAN.plugin */,
+			);
+			name = Products;
+			path = "/Library/Application Support/Knot/Plugins";
+			sourceTree = "<absolute>";
+		};
+		29B97314FDCFA39411CA2CEA /* terstes */ = {
+			isa = PBXGroup;
+			children = (
+				6945A5582683B61E00AB1D86 /* Read Me.rtf */,
+				699A24E21F963EA7008E0FC9 /* xcconfig */,
+				080E96DDFE201D6D7F000001 /* Classes */,
+				29B97315FDCFA39411CA2CEA /* Other Sources */,
+				29B97317FDCFA39411CA2CEA /* Resources */,
+				69C1CC640827E43C00A71FDE /* Plists */,
+				29B97323FDCFA39411CA2CEA /* Frameworks */,
+				19C28FACFE9D520D11CA2CBB /* Products */,
+			);
+			name = terstes;
+			sourceTree = "<group>";
+		};
+		29B97315FDCFA39411CA2CEA /* Other Sources */ = {
+			isa = PBXGroup;
+			children = (
+				69CF61C828EE2AA100137DDD /* MTNGaborTransformer.h */,
+				69CF61C728EE2AA100137DDD /* MTNGaborTransformer.m */,
+				69E247A207A5527C00DDC096 /* MTN.h */,
+				29B97316FDCFA39411CA2CEA /* main.m */,
+				7CDAE319172085520051D41E /* MTNUtilities.h */,
+				7CDAE31A172085520051D41E /* MTNUtilities.m */,
+				6966866926987ADB00334F74 /* Quest */,
+			);
+			name = "Other Sources";
+			sourceTree = "<group>";
+		};
+		29B97317FDCFA39411CA2CEA /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				69DC9F3622629EB10084AB1B /* InfoPlist.strings */,
+				692B2AFA1FB2AFCA00B01E30 /* MTNAN.xib */,
+				692B2B021FB2AFCA00B01E30 /* MTNBehaviorController.xib */,
+				69058D05269232A600AB9C57 /* MTNDiagnosticsController.xib */,
+				692B2B001FB2AFCA00B01E30 /* MTNEyeXYController.xib */,
+				692B2AFE1FB2AFCA00B01E30 /* MTNSpikeController.xib */,
+				692B2AFC1FB2AFCA00B01E30 /* MTNSummaryController.xib */,
+			);
+			name = Resources;
+			sourceTree = "<group>";
+		};
+		29B97323FDCFA39411CA2CEA /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				699A24EE1F964198008E0FC9 /* Cocoa.framework */,
+				699A24EC1F964137008E0FC9 /* Lablib.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		694879ED0486A83B00FE06D7 /* On-line Display */ = {
+			isa = PBXGroup;
+			children = (
+				690B798D047ADA9F00A80164 /* MTNBehaviorController.h */,
+				690B798E047ADA9F00A80164 /* MTNBehaviorController.m */,
+				69058D01269228E500AB9C57 /* MTNDiagnosticsController.h */,
+				69058D00269228E500AB9C57 /* MTNDiagnosticsController.m */,
+				69E96F8D0472CC5C00F95509 /* MTNEyeXYController.h */,
+				69E96F8E0472CC5C00F95509 /* MTNEyeXYController.m */,
+				69B9AE720482FBDD00F95509 /* MTNSummaryController.h */,
+				69B9AE730482FBDD00F95509 /* MTNSummaryController.m */,
+			);
+			name = "On-line Display";
+			sourceTree = "<group>";
+		};
+		694879EE0486A85E00FE06D7 /* State System */ = {
+			isa = PBXGroup;
+			children = (
+				694879F10486AA2000FE06D7 /* MTNStateSystem.h */,
+				694879F20486AA2000FE06D7 /* MTNStateSystem.m */,
+				69E8A0400486D3B700FE06D7 /* MTNEndtrialState.h */,
+				69E8A0410486D3B700FE06D7 /* MTNEndtrialState.m */,
+				695C12F509B108880021A27D /* MTNFixateState.h */,
+				695C12F609B108880021A27D /* MTNFixateState.m */,
+				69E8A04C0486DB1300FE06D7 /* MTNFixonState.h */,
+				69E8A04D0486DB1300FE06D7 /* MTNFixonState.m */,
+				694879FD0486B06A00FE06D7 /* MTNIdleState.h */,
+				694879FE0486B06A00FE06D7 /* MTNIdleState.m */,
+				6983253D0486BE9600FE06D7 /* MTNIntertrialState.h */,
+				6983253E0486BE9600FE06D7 /* MTNIntertrialState.m */,
+				69F443A305DEE56D000705E2 /* MTNSaccadeState.h */,
+				69F443A405DEE56D000705E2 /* MTNSaccadeState.m */,
+				69E8A0440486D59800FE06D7 /* MTNStarttrialState.h */,
+				69E8A0450486D59800FE06D7 /* MTNStarttrialState.m */,
+				69E8A05C0486F0A700FE06D7 /* MTNStimulate.h */,
+				69E8A05D0486F0A700FE06D7 /* MTNStimulate.m */,
+				694879F90486AF9300FE06D7 /* MTNStopState.h */,
+				694879FA0486AF9300FE06D7 /* MTNStopState.m */,
+			);
+			name = "State System";
+			sourceTree = "<group>";
+		};
+		6966866926987ADB00334F74 /* Quest */ = {
+			isa = PBXGroup;
+			children = (
+				6966867326987AF700334F74 /* IsNan.m */,
+				6966867726987AF700334F74 /* q_bestQuantileOrder.m */,
+				6966868126987AF700334F74 /* q_brent.m */,
+				6966867626987AF700334F74 /* q_copyCond.m */,
+				6966867826987AF700334F74 /* q_E.m */,
+				6966868026987AF700334F74 /* q_entropy.m */,
+				6966868626987AF700334F74 /* q_erralloc.m */,
+				6966868826987AF700334F74 /* q_error.m */,
+				6966868A26987AF700334F74 /* q_findIntensity.m */,
+				6966867426987AF700334F74 /* q_freeCond.m */,
+				6966866C26987AF700334F74 /* q_get.m */,
+				6966868526987AF700334F74 /* q_include.h */,
+				6966867D26987AF700334F74 /* q_InitialGaussian.m */,
+				6966867C26987AF700334F74 /* q_makeCond.m */,
+				6966868226987AF700334F74 /* q_mean.m */,
+				6966867026987AF700334F74 /* q_minECostN.m */,
+				6966867E26987AF700334F74 /* q_minSweatFactor.m */,
+				6966868326987AF700334F74 /* q_mode.m */,
+				6966866D26987AF700334F74 /* q_plot.m */,
+				6966867F26987AF700334F74 /* q_print.m */,
+				6966867A26987AF700334F74 /* q_psych.m */,
+				6966867126987AF700334F74 /* q_quantile.m */,
+				6966866E26987AF700334F74 /* q_response.m */,
+				6966868726987AF700334F74 /* q_updateCond.m */,
+				6966866F26987AF700334F74 /* q_variance.m */,
+				6966868426987AF700334F74 /* q_Weibull.m */,
+				6966866A26987AF700334F74 /* Quest.h */,
+				6966867B26987AF700334F74 /* Quest.m */,
+				6966867526987AF700334F74 /* QuestClose.m */,
+				6966867226987AF700334F74 /* QuestOpen.m */,
+			);
+			name = Quest;
+			sourceTree = "<group>";
+		};
+		696D3833059E19DE0018E5D5 /* Controllers */ = {
+			isa = PBXGroup;
+			children = (
+				69E247C907A5562500DDC096 /* MTNAN.h */,
+				69E247CA07A5562500DDC096 /* MTNAN.m */,
+				69EAD86F04352E4F00F95509 /* MTNStimuli.h */,
+				69EAD87004352E4F00F95509 /* MTNStimuli.m */,
+			);
+			name = Controllers;
+			sourceTree = "<group>";
+		};
+		699A24E21F963EA7008E0FC9 /* xcconfig */ = {
+			isa = PBXGroup;
+			children = (
+				695CB3532767DAB400D7F097 /* TaskPlugins.xcconfig */,
+			);
+			name = xcconfig;
+			sourceTree = "<group>";
+		};
+		69C1CC640827E43C00A71FDE /* Plists */ = {
+			isa = PBXGroup;
+			children = (
+				696D8C8A075D683B0057453A /* UserDefaults.plist */,
+				69E247A907A5529700DDC096 /* Info.plist */,
+			);
+			name = Plists;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		69E24E1507A5C21F00DDC096 /* MTNAN */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 69B8D0E9088DAADA002FCFD4 /* Build configuration list for PBXNativeTarget "MTNAN" */;
+			buildPhases = (
+				69E24E1207A5C21F00DDC096 /* Resources */,
+				69E24E1307A5C21F00DDC096 /* Sources */,
+				69E24E1407A5C21F00DDC096 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = MTNAN;
+			productName = OrientationChange;
+			productReference = 69E24E1607A5C21F00DDC096 /* MTNAN.plugin */;
+			productType = "com.apple.product-type.bundle";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		29B97313FDCFA39411CA2CEA /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1540;
+				TargetAttributes = {
+					69E24E1507A5C21F00DDC096 = {
+						ProvisioningStyle = AUTOMATIC;
+					};
+				};
+			};
+			buildConfigurationList = 69B8D0ED088DAADA002FCFD4 /* Build configuration list for PBXProject "MTNAN" */;
+			compatibilityVersion = "Xcode 10.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 1;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 29B97314FDCFA39411CA2CEA /* terstes */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				69E24E1507A5C21F00DDC096 /* MTNAN */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		69E24E1207A5C21F00DDC096 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				69E24E1B07A5C25A00DDC096 /* MTNAN.h in Resources */,
+				69E24E1E07A5C25E00DDC096 /* MTNStimuli.h in Resources */,
+				69E24E2107A5C27000DDC096 /* MTNBehaviorController.h in Resources */,
+				692B2B0A1FB2AFCB00B01E30 /* MTNEyeXYController.xib in Resources */,
+				69E24E2307A5C27200DDC096 /* MTNEyeXYController.h in Resources */,
+				69E24E2707A5C27400DDC096 /* MTNSummaryController.h in Resources */,
+				69E24E2D07A5C29700DDC096 /* MTNStateSystem.h in Resources */,
+				69E24E3107A5C29B00DDC096 /* MTNEndtrialState.h in Resources */,
+				692B2B081FB2AFCB00B01E30 /* MTNSummaryController.xib in Resources */,
+				692B2B071FB2AFCB00B01E30 /* MTNAN.xib in Resources */,
+				69E24E3307A5C29C00DDC096 /* MTNFixonState.h in Resources */,
+				69E24E3707A5C29F00DDC096 /* MTNIdleState.h in Resources */,
+				69E24E3907A5C2A000DDC096 /* MTNIntertrialState.h in Resources */,
+				69E24E3B07A5C2A200DDC096 /* MTNStimulate.h in Resources */,
+				69DC9F3822629EB20084AB1B /* InfoPlist.strings in Resources */,
+				69E24E4507A5C2AD00DDC096 /* MTNSaccadeState.h in Resources */,
+				692B2B091FB2AFCB00B01E30 /* MTNSpikeController.xib in Resources */,
+				69E24E4907A5C2B000DDC096 /* MTNStarttrialState.h in Resources */,
+				69E24E4B07A5C2B100DDC096 /* MTNStopState.h in Resources */,
+				69E24E5007A5C2BC00DDC096 /* MTN.h in Resources */,
+				692B2B0B1FB2AFCB00B01E30 /* MTNBehaviorController.xib in Resources */,
+				69058D07269232A600AB9C57 /* MTNDiagnosticsController.xib in Resources */,
+				6945A5592683B61E00AB1D86 /* Read Me.rtf in Resources */,
+				69E24E5C07A5C2D100DDC096 /* UserDefaults.plist in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		69E24E1307A5C21F00DDC096 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				69E24E1C07A5C25B00DDC096 /* MTNAN.m in Sources */,
+				69E24E2207A5C27100DDC096 /* MTNBehaviorController.m in Sources */,
+				69E24E3407A5C29D00DDC096 /* MTNFixonState.m in Sources */,
+				69E24E3207A5C29B00DDC096 /* MTNEndtrialState.m in Sources */,
+				69E24E1F07A5C25F00DDC096 /* MTNStimuli.m in Sources */,
+				69E24E2E07A5C29800DDC096 /* MTNStateSystem.m in Sources */,
+				69E24E2807A5C27600DDC096 /* MTNSummaryController.m in Sources */,
+				69E24E2407A5C27200DDC096 /* MTNEyeXYController.m in Sources */,
+				696686A626987AF800334F74 /* q_updateCond.m in Sources */,
+				6966869826987AF800334F74 /* q_E.m in Sources */,
+				6966869C26987AF800334F74 /* q_makeCond.m in Sources */,
+				696686A726987AF800334F74 /* q_error.m in Sources */,
+				6966868D26987AF800334F74 /* q_plot.m in Sources */,
+				696686A326987AF800334F74 /* q_mode.m in Sources */,
+				696686A426987AF800334F74 /* q_Weibull.m in Sources */,
+				6966869F26987AF800334F74 /* q_print.m in Sources */,
+				6966869A26987AF800334F74 /* q_psych.m in Sources */,
+				6966869426987AF800334F74 /* q_freeCond.m in Sources */,
+				6966869B26987AF800334F74 /* Quest.m in Sources */,
+				69E24E3807A5C2A000DDC096 /* MTNIdleState.m in Sources */,
+				69E24E3A07A5C2A100DDC096 /* MTNIntertrialState.m in Sources */,
+				696686A526987AF800334F74 /* q_erralloc.m in Sources */,
+				69E24E3C07A5C2A300DDC096 /* MTNStimulate.m in Sources */,
+				6966869726987AF800334F74 /* q_bestQuantileOrder.m in Sources */,
+				6966869E26987AF800334F74 /* q_minSweatFactor.m in Sources */,
+				69CF61C928EE2AA100137DDD /* MTNGaborTransformer.m in Sources */,
+				6966869126987AF800334F74 /* q_quantile.m in Sources */,
+				69E24E4607A5C2AE00DDC096 /* MTNSaccadeState.m in Sources */,
+				6966868C26987AF800334F74 /* q_get.m in Sources */,
+				69E24E4A07A5C2B000DDC096 /* MTNStarttrialState.m in Sources */,
+				6966869D26987AF800334F74 /* q_InitialGaussian.m in Sources */,
+				6966869526987AF800334F74 /* QuestClose.m in Sources */,
+				69058D02269228E500AB9C57 /* MTNDiagnosticsController.m in Sources */,
+				6966869626987AF800334F74 /* q_copyCond.m in Sources */,
+				6966868F26987AF800334F74 /* q_variance.m in Sources */,
+				69E24E4C07A5C2B200DDC096 /* MTNStopState.m in Sources */,
+				69E24E5107A5C2BD00DDC096 /* main.m in Sources */,
+				696686A026987AF800334F74 /* q_entropy.m in Sources */,
+				696686A126987AF800334F74 /* q_brent.m in Sources */,
+				6966869026987AF800334F74 /* q_minECostN.m in Sources */,
+				695C12F709B108880021A27D /* MTNFixateState.m in Sources */,
+				696686A226987AF800334F74 /* q_mean.m in Sources */,
+				6966869326987AF800334F74 /* IsNan.m in Sources */,
+				7CDAE31B172085520051D41E /* MTNUtilities.m in Sources */,
+				6966869226987AF800334F74 /* QuestOpen.m in Sources */,
+				696686A926987AF800334F74 /* q_findIntensity.m in Sources */,
+				6966868E26987AF800334F74 /* q_response.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXVariantGroup section */
+		69058D05269232A600AB9C57 /* MTNDiagnosticsController.xib */ = {
+			isa = PBXVariantGroup;
+			children = (
+				69058D06269232A600AB9C57 /* Base */,
+			);
+			name = MTNDiagnosticsController.xib;
+			sourceTree = "<group>";
+		};
+		692B2AFA1FB2AFCA00B01E30 /* MTNAN.xib */ = {
+			isa = PBXVariantGroup;
+			children = (
+				692B2B0D1FB2AFD200B01E30 /* Base */,
+			);
+			name = MTNAN.xib;
+			sourceTree = "<group>";
+		};
+		692B2AFC1FB2AFCA00B01E30 /* MTNSummaryController.xib */ = {
+			isa = PBXVariantGroup;
+			children = (
+				692B2B121FB2AFD200B01E30 /* Base */,
+			);
+			name = MTNSummaryController.xib;
+			sourceTree = "<group>";
+		};
+		692B2AFE1FB2AFCA00B01E30 /* MTNSpikeController.xib */ = {
+			isa = PBXVariantGroup;
+			children = (
+				692B2B101FB2AFD200B01E30 /* Base */,
+			);
+			name = MTNSpikeController.xib;
+			sourceTree = "<group>";
+		};
+		692B2B001FB2AFCA00B01E30 /* MTNEyeXYController.xib */ = {
+			isa = PBXVariantGroup;
+			children = (
+				692B2B0F1FB2AFD200B01E30 /* Base */,
+			);
+			name = MTNEyeXYController.xib;
+			sourceTree = "<group>";
+		};
+		692B2B021FB2AFCA00B01E30 /* MTNBehaviorController.xib */ = {
+			isa = PBXVariantGroup;
+			children = (
+				692B2B0E1FB2AFD200B01E30 /* Base */,
+			);
+			name = MTNBehaviorController.xib;
+			sourceTree = "<group>";
+		};
+		69DC9F3622629EB10084AB1B /* InfoPlist.strings */ = {
+			isa = PBXVariantGroup;
+			children = (
+				69DC9F3722629EB10084AB1B /* Base */,
+			);
+			name = InfoPlist.strings;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		69B8D0EA088DAADA002FCFD4 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				DEAD_CODE_STRIPPING = YES;
+				DEVELOPMENT_TEAM = W4RPRA3D57;
+				PRODUCT_BUNDLE_IDENTIFIER = org.lablib.MTNAN;
+				PRODUCT_NAME = MTNAN;
+				SECTORDER_FLAGS = "";
+			};
+			name = Debug;
+		};
+		69B8D0EB088DAADA002FCFD4 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				DEAD_CODE_STRIPPING = YES;
+				DEVELOPMENT_TEAM = W4RPRA3D57;
+				PRODUCT_BUNDLE_IDENTIFIER = org.lablib.MTNAN;
+				PRODUCT_NAME = MTNAN;
+				SECTORDER_FLAGS = "";
+			};
+			name = Release;
+		};
+		69B8D0EE088DAADA002FCFD4 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 695CB3532767DAB400D7F097 /* TaskPlugins.xcconfig */;
+			buildSettings = {
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				DEAD_CODE_STRIPPING = YES;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				ONLY_ACTIVE_ARCH = YES;
+			};
+			name = Debug;
+		};
+		69B8D0EF088DAADA002FCFD4 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 695CB3532767DAB400D7F097 /* TaskPlugins.xcconfig */;
+			buildSettings = {
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				DEAD_CODE_STRIPPING = YES;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		69B8D0E9088DAADA002FCFD4 /* Build configuration list for PBXNativeTarget "MTNAN" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				69B8D0EA088DAADA002FCFD4 /* Debug */,
+				69B8D0EB088DAADA002FCFD4 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		69B8D0ED088DAADA002FCFD4 /* Build configuration list for PBXProject "MTNAN" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				69B8D0EE088DAADA002FCFD4 /* Debug */,
+				69B8D0EF088DAADA002FCFD4 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 29B97313FDCFA39411CA2CEA /* Project object */;
+}

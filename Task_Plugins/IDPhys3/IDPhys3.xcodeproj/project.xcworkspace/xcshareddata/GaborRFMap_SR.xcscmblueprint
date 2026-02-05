@@ -1,0 +1,30 @@
+{
+  "DVTSourceControlWorkspaceBlueprintPrimaryRemoteRepositoryKey" : "11C62539ED355B35D92E4F709CEC21E2114E66F2",
+  "DVTSourceControlWorkspaceBlueprintWorkingCopyRepositoryLocationsKey" : {
+
+  },
+  "DVTSourceControlWorkspaceBlueprintWorkingCopyStatesKey" : {
+    "0634CA05CF4383FAD4A0829E44B80D7692DC2E3B" : 0,
+    "11C62539ED355B35D92E4F709CEC21E2114E66F2" : 0
+  },
+  "DVTSourceControlWorkspaceBlueprintIdentifierKey" : "8DA5D9BE-FEE6-472D-9728-1BBE15664251",
+  "DVTSourceControlWorkspaceBlueprintWorkingCopyPathsKey" : {
+    "0634CA05CF4383FAD4A0829E44B80D7692DC2E3B" : "..\/..\/Documents\/Lablib",
+    "11C62539ED355B35D92E4F709CEC21E2114E66F2" : "Lablib-Plugins\/"
+  },
+  "DVTSourceControlWorkspaceBlueprintNameKey" : "GaborRFMap_SR",
+  "DVTSourceControlWorkspaceBlueprintVersion" : 204,
+  "DVTSourceControlWorkspaceBlueprintRelativePathToProjectKey" : "GaborRFMap_SR\/GaborRFMap_SR.xcodeproj",
+  "DVTSourceControlWorkspaceBlueprintRemoteRepositoriesKey" : [
+    {
+      "DVTSourceControlWorkspaceBlueprintRemoteRepositoryURLKey" : "https:\/\/maunsell%2540hms.harvard.edu@github.com\/MaunsellLab\/Lablib.git",
+      "DVTSourceControlWorkspaceBlueprintRemoteRepositorySystemKey" : "com.apple.dt.Xcode.sourcecontrol.Git",
+      "DVTSourceControlWorkspaceBlueprintRemoteRepositoryIdentifierKey" : "0634CA05CF4383FAD4A0829E44B80D7692DC2E3B"
+    },
+    {
+      "DVTSourceControlWorkspaceBlueprintRemoteRepositoryURLKey" : "https:\/\/github.com\/MaunsellLab\/Lablib-Plugins.git",
+      "DVTSourceControlWorkspaceBlueprintRemoteRepositorySystemKey" : "com.apple.dt.Xcode.sourcecontrol.Git",
+      "DVTSourceControlWorkspaceBlueprintRemoteRepositoryIdentifierKey" : "11C62539ED355B35D92E4F709CEC21E2114E66F2"
+    }
+  ]
+}

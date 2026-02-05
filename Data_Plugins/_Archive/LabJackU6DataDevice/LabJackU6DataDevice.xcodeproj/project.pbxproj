@@ -1,0 +1,404 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 54;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		691143AF2494210C001ED02E /* Lablib.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 699DE0781F995AC5000FD3C9 /* Lablib.framework */; };
+		693BAAEA21CE9E2E00368D2A /* LabJackU6MonitorSettings.xib in Resources */ = {isa = PBXBuildFile; fileRef = 693BAAEC21CE9E2E00368D2A /* LabJackU6MonitorSettings.xib */; };
+		696DF5AA0EB8A8F80004FC8E /* LabJackU6DataDevice.m in Sources */ = {isa = PBXBuildFile; fileRef = FC0ED4650CA064BC00BE2453 /* LabJackU6DataDevice.m */; };
+		69AF8ADA1DFB6E9F00488DF2 /* LabJackU6Settings.m in Sources */ = {isa = PBXBuildFile; fileRef = 69AF8AD81DFB6E9F00488DF2 /* LabJackU6Settings.m */; };
+		69AF8AFE1DFB895400488DF2 /* u6.c in Sources */ = {isa = PBXBuildFile; fileRef = 69AF8AFC1DFB895400488DF2 /* u6.c */; };
+		69EDDBC427E52583003B7BF4 /* libusb-1.0.dylib in Frameworks */ = {isa = PBXBuildFile; fileRef = 69EDDBC327E52583003B7BF4 /* libusb-1.0.dylib */; };
+		69EDDBC627E5258E003B7BF4 /* liblabjackusb.dylib in Frameworks */ = {isa = PBXBuildFile; fileRef = 69EDDBC527E5258D003B7BF4 /* liblabjackusb.dylib */; };
+		FC0ED5150CA067EA00BE2453 /* InfoPlist.strings in Resources */ = {isa = PBXBuildFile; fileRef = 089C1666FE841158C02AAC07 /* InfoPlist.strings */; };
+		FC0ED5220CA067EA00BE2453 /* Cocoa.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 1058C7B1FEA5585E11CA2CBB /* Cocoa.framework */; };
+		FC40598E0CD666E300F2E428 /* LabJackU6Monitor.m in Sources */ = {isa = PBXBuildFile; fileRef = FC40598D0CD666E300F2E428 /* LabJackU6Monitor.m */; };
+		FC4059A00CD6687000F2E428 /* LabJackU6MonitorSettings.m in Sources */ = {isa = PBXBuildFile; fileRef = FC40599F0CD6687000F2E428 /* LabJackU6MonitorSettings.m */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		FC0ED5240CA067EA00BE2453 /* CopyFiles */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 10;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		0867D69BFE84028FC02AAC07 /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = /System/Library/Frameworks/Foundation.framework; sourceTree = "<absolute>"; };
+		1058C7B1FEA5585E11CA2CBB /* Cocoa.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Cocoa.framework; path = /System/Library/Frameworks/Cocoa.framework; sourceTree = "<absolute>"; };
+		3FA9CA692ABF9DB0004E4BD8 /* DataPlugins Native.xcconfig */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.xcconfig; name = "DataPlugins Native.xcconfig"; path = "../../Configurations/DataPlugins Native.xcconfig"; sourceTree = "<group>"; };
+		6920D80D2A944375004DCB16 /* DataPlugins Universal.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; name = "DataPlugins Universal.xcconfig"; path = "../../Configurations/DataPlugins Universal.xcconfig"; sourceTree = "<group>"; };
+		693BAAED21CE9E3C00368D2A /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.xib; name = Base; path = Base.lproj/LabJackU6MonitorSettings.xib; sourceTree = "<group>"; };
+		695CB31B2767D84700D7F097 /* DataPlugins Intel.xcconfig */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.xcconfig; name = "DataPlugins Intel.xcconfig"; path = "../../Configurations/DataPlugins Intel.xcconfig"; sourceTree = "<group>"; };
+		697BD6710988415500D9176F /* Info.plist */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		699DE0781F995AC5000FD3C9 /* Lablib.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Lablib.framework; path = ../../Frameworks/Lablib/build/Development/Lablib.framework; sourceTree = "<group>"; };
+		69AF8AD71DFB6E9F00488DF2 /* LabJackU6Settings.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = LabJackU6Settings.h; sourceTree = "<group>"; };
+		69AF8AD81DFB6E9F00488DF2 /* LabJackU6Settings.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = LabJackU6Settings.m; sourceTree = "<group>"; };
+		69AF8AFC1DFB895400488DF2 /* u6.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = u6.c; sourceTree = "<group>"; };
+		69AF8AFD1DFB895400488DF2 /* u6.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = u6.h; sourceTree = "<group>"; };
+		69D7851C17F3C8E800785BA7 /* eyelink_core.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = eyelink_core.framework; path = /Library/Frameworks/eyelink_core.framework; sourceTree = "<absolute>"; };
+		69EDDBC327E52583003B7BF4 /* libusb-1.0.dylib */ = {isa = PBXFileReference; lastKnownFileType = "compiled.mach-o.dylib"; name = "libusb-1.0.dylib"; path = "../../../../../../usr/local/lib/libusb-1.0.dylib"; sourceTree = "<group>"; };
+		69EDDBC527E5258D003B7BF4 /* liblabjackusb.dylib */ = {isa = PBXFileReference; lastKnownFileType = "compiled.mach-o.dylib"; name = liblabjackusb.dylib; path = ../../../../../../usr/local/lib/liblabjackusb.dylib; sourceTree = "<group>"; };
+		69F2BB2F04D31F6300F95507 /* IOKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = IOKit.framework; path = /System/Library/Frameworks/IOKit.framework; sourceTree = "<absolute>"; };
+		69FAF38E22511541003DE3BB /* en */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = en; path = en.lproj/InfoPlist.strings; sourceTree = "<group>"; };
+		FC0ED4640CA064BC00BE2453 /* LabJackU6DataDevice.h */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.h; path = LabJackU6DataDevice.h; sourceTree = "<group>"; };
+		FC0ED4650CA064BC00BE2453 /* LabJackU6DataDevice.m */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.objc; path = LabJackU6DataDevice.m; sourceTree = "<group>"; };
+		FC4059800CD6669100F2E428 /* LabJackU6Monitor.h */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.h; path = LabJackU6Monitor.h; sourceTree = "<group>"; };
+		FC40598D0CD666E300F2E428 /* LabJackU6Monitor.m */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.objc; path = LabJackU6Monitor.m; sourceTree = "<group>"; };
+		FC4059980CD6682F00F2E428 /* LabJackU6MonitorSettings.h */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.h; path = LabJackU6MonitorSettings.h; sourceTree = "<group>"; };
+		FC40599F0CD6687000F2E428 /* LabJackU6MonitorSettings.m */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.objc; path = LabJackU6MonitorSettings.m; sourceTree = "<group>"; };
+		FCDA921E0CC017D4001C4E70 /* LabJackU6DataDevice.plugin */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = LabJackU6DataDevice.plugin; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		FC0ED5210CA067EA00BE2453 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				69EDDBC427E52583003B7BF4 /* libusb-1.0.dylib in Frameworks */,
+				69EDDBC627E5258E003B7BF4 /* liblabjackusb.dylib in Frameworks */,
+				FC0ED5220CA067EA00BE2453 /* Cocoa.framework in Frameworks */,
+				691143AF2494210C001ED02E /* Lablib.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		034768DFFF38A50411DB9C8B /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				FCDA921E0CC017D4001C4E70 /* LabJackU6DataDevice.plugin */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		0867D691FE84028FC02AAC07 /* LablibITC18 */ = {
+			isa = PBXGroup;
+			children = (
+				6970BC391F9523610058CE60 /* xcconfig */,
+				08FB77AEFE84172EC02AAC07 /* Classes */,
+				0867D69AFE84028FC02AAC07 /* Frameworks */,
+				32C88DFF0371C24200C91783 /* Other Sources */,
+				089C1665FE841158C02AAC07 /* Resources */,
+				697BD676098841E600D9176F /* Plists */,
+				034768DFFF38A50411DB9C8B /* Products */,
+			);
+			name = LablibITC18;
+			sourceTree = "<group>";
+		};
+		0867D69AFE84028FC02AAC07 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				69EDDBC327E52583003B7BF4 /* libusb-1.0.dylib */,
+				69EDDBC527E5258D003B7BF4 /* liblabjackusb.dylib */,
+				699DE0781F995AC5000FD3C9 /* Lablib.framework */,
+				0867D69BFE84028FC02AAC07 /* Foundation.framework */,
+				69F2BB2F04D31F6300F95507 /* IOKit.framework */,
+				69D7851C17F3C8E800785BA7 /* eyelink_core.framework */,
+				1058C7B1FEA5585E11CA2CBB /* Cocoa.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		089C1665FE841158C02AAC07 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				693BAAEC21CE9E2E00368D2A /* LabJackU6MonitorSettings.xib */,
+				089C1666FE841158C02AAC07 /* InfoPlist.strings */,
+			);
+			name = Resources;
+			sourceTree = "<group>";
+		};
+		08FB77AEFE84172EC02AAC07 /* Classes */ = {
+			isa = PBXGroup;
+			children = (
+				FC0ED4640CA064BC00BE2453 /* LabJackU6DataDevice.h */,
+				FC0ED4650CA064BC00BE2453 /* LabJackU6DataDevice.m */,
+				FC4059980CD6682F00F2E428 /* LabJackU6MonitorSettings.h */,
+				FC40599F0CD6687000F2E428 /* LabJackU6MonitorSettings.m */,
+				FC4059800CD6669100F2E428 /* LabJackU6Monitor.h */,
+				FC40598D0CD666E300F2E428 /* LabJackU6Monitor.m */,
+				69AF8AD71DFB6E9F00488DF2 /* LabJackU6Settings.h */,
+				69AF8AD81DFB6E9F00488DF2 /* LabJackU6Settings.m */,
+			);
+			name = Classes;
+			sourceTree = "<group>";
+		};
+		32C88DFF0371C24200C91783 /* Other Sources */ = {
+			isa = PBXGroup;
+			children = (
+				69AF8AFD1DFB895400488DF2 /* u6.h */,
+				69AF8AFC1DFB895400488DF2 /* u6.c */,
+			);
+			name = "Other Sources";
+			sourceTree = "<group>";
+		};
+		6970BC391F9523610058CE60 /* xcconfig */ = {
+			isa = PBXGroup;
+			children = (
+				695CB31B2767D84700D7F097 /* DataPlugins Intel.xcconfig */,
+				3FA9CA692ABF9DB0004E4BD8 /* DataPlugins Native.xcconfig */,
+				6920D80D2A944375004DCB16 /* DataPlugins Universal.xcconfig */,
+			);
+			name = xcconfig;
+			sourceTree = "<group>";
+		};
+		697BD676098841E600D9176F /* Plists */ = {
+			isa = PBXGroup;
+			children = (
+				697BD6710988415500D9176F /* Info.plist */,
+			);
+			name = Plists;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		FC0ED5120CA067EA00BE2453 /* LabJackU6 Plugin */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = FC0ED5270CA067EA00BE2453 /* Build configuration list for PBXNativeTarget "LabJackU6 Plugin" */;
+			buildPhases = (
+				FC0ED5130CA067EA00BE2453 /* Resources */,
+				FC0ED51A0CA067EA00BE2453 /* Sources */,
+				FC0ED5210CA067EA00BE2453 /* Frameworks */,
+				FC0ED5240CA067EA00BE2453 /* CopyFiles */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "LabJackU6 Plugin";
+			productName = "LablibITC18 Plugin";
+			productReference = FCDA921E0CC017D4001C4E70 /* LabJackU6DataDevice.plugin */;
+			productType = "com.apple.product-type.bundle";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		0867D690FE84028FC02AAC07 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1610;
+			};
+			buildConfigurationList = 69B8D103088DAB78002FCFD4 /* Build configuration list for PBXProject "LabJackU6DataDevice" */;
+			compatibilityVersion = "Xcode 10.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 1;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 0867D691FE84028FC02AAC07 /* LablibITC18 */;
+			productRefGroup = 034768DFFF38A50411DB9C8B /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				FC0ED5120CA067EA00BE2453 /* LabJackU6 Plugin */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		FC0ED5130CA067EA00BE2453 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				FC0ED5150CA067EA00BE2453 /* InfoPlist.strings in Resources */,
+				693BAAEA21CE9E2E00368D2A /* LabJackU6MonitorSettings.xib in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		FC0ED51A0CA067EA00BE2453 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				FC40598E0CD666E300F2E428 /* LabJackU6Monitor.m in Sources */,
+				69AF8AFE1DFB895400488DF2 /* u6.c in Sources */,
+				FC4059A00CD6687000F2E428 /* LabJackU6MonitorSettings.m in Sources */,
+				69AF8ADA1DFB6E9F00488DF2 /* LabJackU6Settings.m in Sources */,
+				696DF5AA0EB8A8F80004FC8E /* LabJackU6DataDevice.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXVariantGroup section */
+		089C1666FE841158C02AAC07 /* InfoPlist.strings */ = {
+			isa = PBXVariantGroup;
+			children = (
+				69FAF38E22511541003DE3BB /* en */,
+			);
+			name = InfoPlist.strings;
+			sourceTree = "<group>";
+		};
+		693BAAEC21CE9E2E00368D2A /* LabJackU6MonitorSettings.xib */ = {
+			isa = PBXVariantGroup;
+			children = (
+				693BAAED21CE9E3C00368D2A /* Base */,
+			);
+			name = LabJackU6MonitorSettings.xib;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		6920D80E2A944383004DCB16 /* Release Universal */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 6920D80D2A944375004DCB16 /* DataPlugins Universal.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				DEAD_CODE_STRIPPING = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				LIBRARY_SEARCH_PATHS = /usr/local/lib;
+			};
+			name = "Release Universal";
+		};
+		6920D80F2A944383004DCB16 /* Release Universal */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				DEAD_CODE_STRIPPING = YES;
+				DEVELOPMENT_TEAM = E54G4AFC7H;
+				LIBRARY_SEARCH_PATHS = "$(inherited)";
+				MACOSX_DEPLOYMENT_TARGET = 11.0;
+				MARKETING_VERSION = 4.5.0;
+				"OTHER_LDFLAGS[arch=*]" = "-w";
+				PRODUCT_BUNDLE_IDENTIFIER = org.lablib.LabJackU6DataDevice;
+				PRODUCT_NAME = LabJackU6DataDevice;
+				PROVISIONING_PROFILE_SPECIFIER = "";
+			};
+			name = "Release Universal";
+		};
+		697F7EDC2AC0DF5E002C1B5E /* Release Native */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 3FA9CA692ABF9DB0004E4BD8 /* DataPlugins Native.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				DEAD_CODE_STRIPPING = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				LIBRARY_SEARCH_PATHS = /usr/local/lib;
+			};
+			name = "Release Native";
+		};
+		697F7EDD2AC0DF5E002C1B5E /* Release Native */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				DEAD_CODE_STRIPPING = YES;
+				DEVELOPMENT_TEAM = E54G4AFC7H;
+				LIBRARY_SEARCH_PATHS = "$(inherited)";
+				MACOSX_DEPLOYMENT_TARGET = 11.0;
+				MARKETING_VERSION = 4.5.0;
+				"OTHER_LDFLAGS[arch=*]" = "-w";
+				PRODUCT_BUNDLE_IDENTIFIER = org.lablib.LabJackU6DataDevice;
+				PRODUCT_NAME = LabJackU6DataDevice;
+				PROVISIONING_PROFILE_SPECIFIER = "";
+			};
+			name = "Release Native";
+		};
+		69B8D104088DAB78002FCFD4 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 3FA9CA692ABF9DB0004E4BD8 /* DataPlugins Native.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				DEAD_CODE_STRIPPING = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				LIBRARY_SEARCH_PATHS = /usr/local/lib;
+				ONLY_ACTIVE_ARCH = YES;
+			};
+			name = Debug;
+		};
+		69B8D105088DAB78002FCFD4 /* Release Intel */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 695CB31B2767D84700D7F097 /* DataPlugins Intel.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				DEAD_CODE_STRIPPING = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				LIBRARY_SEARCH_PATHS = /usr/local/lib;
+			};
+			name = "Release Intel";
+		};
+		FC0ED5280CA067EA00BE2453 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				DEAD_CODE_STRIPPING = YES;
+				DEVELOPMENT_TEAM = E54G4AFC7H;
+				LIBRARY_SEARCH_PATHS = "$(inherited)";
+				MACOSX_DEPLOYMENT_TARGET = 11.0;
+				MARKETING_VERSION = 4.5.0;
+				"OTHER_LDFLAGS[arch=*]" = "-w";
+				PRODUCT_BUNDLE_IDENTIFIER = org.lablib.LabJackU6DataDevice;
+				PRODUCT_NAME = LabJackU6DataDevice;
+				PROVISIONING_PROFILE_SPECIFIER = "";
+			};
+			name = Debug;
+		};
+		FC0ED5290CA067EA00BE2453 /* Release Intel */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				DEAD_CODE_STRIPPING = YES;
+				DEVELOPMENT_TEAM = E54G4AFC7H;
+				LIBRARY_SEARCH_PATHS = "$(inherited)";
+				MACOSX_DEPLOYMENT_TARGET = 11.0;
+				MARKETING_VERSION = 4.5.0;
+				"OTHER_LDFLAGS[arch=*]" = "-w";
+				PRODUCT_BUNDLE_IDENTIFIER = org.lablib.LabJackU6DataDevice;
+				PRODUCT_NAME = LabJackU6DataDevice;
+				PROVISIONING_PROFILE_SPECIFIER = "";
+			};
+			name = "Release Intel";
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		69B8D103088DAB78002FCFD4 /* Build configuration list for PBXProject "LabJackU6DataDevice" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				69B8D104088DAB78002FCFD4 /* Debug */,
+				69B8D105088DAB78002FCFD4 /* Release Intel */,
+				6920D80E2A944383004DCB16 /* Release Universal */,
+				697F7EDC2AC0DF5E002C1B5E /* Release Native */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		FC0ED5270CA067EA00BE2453 /* Build configuration list for PBXNativeTarget "LabJackU6 Plugin" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				FC0ED5280CA067EA00BE2453 /* Debug */,
+				FC0ED5290CA067EA00BE2453 /* Release Intel */,
+				6920D80F2A944383004DCB16 /* Release Universal */,
+				697F7EDD2AC0DF5E002C1B5E /* Release Native */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 0867D690FE84028FC02AAC07 /* Project object */;
+}

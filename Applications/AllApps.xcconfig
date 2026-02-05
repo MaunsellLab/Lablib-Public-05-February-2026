@@ -1,0 +1,9 @@
+#include "common.xcconfig"
+
+CONFIGURATION_BUILD_DIR = /Applications/$(EFFECTIVE_PLATFORM_NAME)
+INSTALL_PATH = /Applications
+LD_RUNPATH_SEARCH_PATHS = @executable_path/../Frameworks $(LL_MATLAB_PATH)/bin/maci64
+INFOPLIST_FILE = Info.plist
+WRAPPER_EXTENSION = app
+FRAMEWORK_SEARCH_PATHS = $(inherited) /Users/Shared/Lablib/Lablib-Core/Frameworks/LablibMatlab/build/$(CONFIGURATION)
+ENABLE_HARDENED_RUNTIME = NO

@@ -1,0 +1,990 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.Cocoa.XIB" version="3.0" toolsVersion="24412" targetRuntime="MacOSX.Cocoa" propertyAccessControl="none" useAutolayout="YES">
+    <dependencies>
+        <deployment identifier="macosx"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.CocoaPlugin" version="24412"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <customObject id="-2" userLabel="File's Owner" customClass="Staircase">
+            <connections>
+                <outlet property="actionsMenu" destination="DcK-eK-68c" id="N1w-C6-hCf"/>
+                <outlet property="maxPowerOptiText" destination="ooR-OF-uZi" id="fzq-C8-eGy"/>
+                <outlet property="maxPowerQuenchText" destination="otU-Nl-3zh" id="l4k-hZ-xYA"/>
+                <outlet property="probeMenuItem" destination="20X-bl-wJg" id="UCA-Ft-Rxo"/>
+                <outlet property="runStopMenuItem" destination="816" id="yRU-Ur-Xsh"/>
+                <outlet property="settingsMenu" destination="20X-bl-wJg" id="gwc-KI-cMN"/>
+                <outlet property="stimulusDialog" destination="594" id="c5e-r3-qrK"/>
+            </connections>
+        </customObject>
+        <customObject id="-1" userLabel="First Responder" customClass="FirstResponder"/>
+        <customObject id="-3" userLabel="Application" customClass="NSObject"/>
+        <userDefaultsController representsSharedInstance="YES" id="498" userLabel="Shared Defaults"/>
+        <window title="Stimulus Settings" allowsToolTipsWhenApplicationIsInactive="NO" autorecalculatesKeyViewLoop="NO" releasedWhenClosed="NO" visibleAtLaunch="NO" frameAutosaveName="STCStimulusSettingsWindow" animationBehavior="default" id="594" userLabel="Stimulus Settings" customClass="NSPanel">
+            <windowStyleMask key="styleMask" titled="YES" closable="YES"/>
+            <windowPositionMask key="initialPositionMask" leftStrut="YES" rightStrut="YES" topStrut="YES" bottomStrut="YES"/>
+            <rect key="contentRect" x="436" y="223" width="792" height="474"/>
+            <rect key="screenRect" x="0.0" y="0.0" width="2560" height="1409"/>
+            <value key="minSize" type="size" width="792" height="474"/>
+            <value key="maxSize" type="size" width="792" height="474"/>
+            <view key="contentView" id="591">
+                <rect key="frame" x="0.0" y="0.0" width="792" height="474"/>
+                <autoresizingMask key="autoresizingMask"/>
+                <subviews>
+                    <box fixedFrame="YES" title="Opsin LED Stimulus" translatesAutoresizingMaskIntoConstraints="NO" id="BQ7-tE-UvJ">
+                        <rect key="frame" x="287" y="51" width="253" height="370"/>
+                        <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
+                        <view key="contentView" id="oxZ-fO-ubn">
+                            <rect key="frame" x="0.0" y="0.0" width="253" height="358"/>
+                            <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                            <subviews>
+                                <textField toolTip="Time between fixation and first interval" focusRingType="none" verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="Y7n-Bi-iNl">
+                                    <rect key="frame" x="169" y="225" width="60" height="22"/>
+                                    <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
+                                    <textFieldCell key="cell" scrollable="YES" lineBreakMode="clipping" selectable="YES" editable="YES" sendsActionOnEndEditing="YES" state="on" borderStyle="bezel" alignment="left" drawsBackground="YES" id="l6h-pc-ZyF">
+                                        <numberFormatter key="formatter" formatterBehavior="custom10_4" positiveFormat="0.00" negativeFormat="-0.00" localizesFormat="NO" usesGroupingSeparator="NO" groupingSize="0" minimumIntegerDigits="1" maximumIntegerDigits="2000000000" minimumFractionDigits="3" maximumFractionDigits="3" groupingSeparator="," id="dOp-vZ-sL0">
+                                            <real key="minimum" value="0.0"/>
+                                        </numberFormatter>
+                                        <font key="font" metaFont="system"/>
+                                        <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                        <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                    </textFieldCell>
+                                    <connections>
+                                        <binding destination="498" name="value" keyPath="values.STCMaxPowerMW" id="HYm-wn-g0a"/>
+                                    </connections>
+                                </textField>
+                                <textField toolTip="Time between fixation and first interval" focusRingType="none" verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="HaY-rv-yqy">
+                                    <rect key="frame" x="169" y="255" width="60" height="22"/>
+                                    <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
+                                    <textFieldCell key="cell" scrollable="YES" lineBreakMode="clipping" selectable="YES" editable="YES" sendsActionOnEndEditing="YES" state="on" borderStyle="bezel" alignment="left" drawsBackground="YES" id="7vj-TD-fO5">
+                                        <numberFormatter key="formatter" formatterBehavior="custom10_4" positiveFormat="0.00" negativeFormat="-0.00" localizesFormat="NO" usesGroupingSeparator="NO" groupingSize="0" minimumIntegerDigits="1" maximumIntegerDigits="2000000000" minimumFractionDigits="3" maximumFractionDigits="3" groupingSeparator="," id="b6E-1e-515">
+                                            <real key="minimum" value="0.0"/>
+                                        </numberFormatter>
+                                        <font key="font" metaFont="system"/>
+                                        <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                        <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                    </textFieldCell>
+                                    <connections>
+                                        <binding destination="498" name="value" keyPath="values.STCMinPowerMW" id="YDe-Lw-Ykt"/>
+                                    </connections>
+                                </textField>
+                                <textField toolTip="Time between fixation and first interval" focusRingType="none" verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="HZS-t9-G7q">
+                                    <rect key="frame" x="169" y="316" width="60" height="22"/>
+                                    <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
+                                    <textFieldCell key="cell" scrollable="YES" lineBreakMode="clipping" selectable="YES" editable="YES" sendsActionOnEndEditing="YES" state="on" borderStyle="bezel" alignment="left" drawsBackground="YES" id="Scp-5C-gRy">
+                                        <font key="font" metaFont="system"/>
+                                        <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                        <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                    </textFieldCell>
+                                    <connections>
+                                        <binding destination="498" name="value" keyPath="values.STCOptiDurMS" id="uHP-sF-dVl"/>
+                                    </connections>
+                                </textField>
+                                <textField toolTip="Time between fixation and first interval" focusRingType="none" verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="d8a-gw-hym">
+                                    <rect key="frame" x="169" y="284" width="60" height="22"/>
+                                    <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
+                                    <textFieldCell key="cell" scrollable="YES" lineBreakMode="clipping" selectable="YES" editable="YES" sendsActionOnEndEditing="YES" state="on" borderStyle="bezel" alignment="left" drawsBackground="YES" id="jac-Nk-72P">
+                                        <numberFormatter key="formatter" formatterBehavior="custom10_4" usesGroupingSeparator="NO" groupingSize="0" minimumIntegerDigits="1" maximumIntegerDigits="10" id="hhC-e8-VSv">
+                                            <real key="minimum" value="0.0"/>
+                                        </numberFormatter>
+                                        <font key="font" metaFont="system"/>
+                                        <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                        <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                    </textFieldCell>
+                                    <connections>
+                                        <binding destination="498" name="value" keyPath="values.STCOptiDelayMS" id="agc-vJ-m5l"/>
+                                    </connections>
+                                </textField>
+                                <box fixedFrame="YES" title="Top-up Stimuli" translatesAutoresizingMaskIntoConstraints="NO" id="QLQ-Rn-cAW">
+                                    <rect key="frame" x="13" y="62" width="219" height="126"/>
+                                    <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
+                                    <view key="contentView" id="8Gb-Ld-n2X">
+                                        <rect key="frame" x="0.0" y="0.0" width="219" height="114"/>
+                                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                                        <subviews>
+                                            <textField focusRingType="none" verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="bKj-Td-kcm">
+                                                <rect key="frame" x="67" y="82" width="74" height="21"/>
+                                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
+                                                <textFieldCell key="cell" sendsActionOnEndEditing="YES" alignment="right" title="Fraction:" id="khy-ku-wrZ">
+                                                    <numberFormatter key="formatter" formatterBehavior="default10_4" usesGroupingSeparator="NO" groupingSize="0" minimumIntegerDigits="0" maximumIntegerDigits="42" id="EMP-Ed-zcM"/>
+                                                    <font key="font" metaFont="system"/>
+                                                    <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                                    <color key="backgroundColor" name="controlColor" catalog="System" colorSpace="catalog"/>
+                                                </textFieldCell>
+                                            </textField>
+                                            <textField toolTip="Time between fixation and first interval" focusRingType="none" verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="oj5-ya-Uaf">
+                                                <rect key="frame" x="146" y="83" width="60" height="22"/>
+                                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
+                                                <textFieldCell key="cell" scrollable="YES" lineBreakMode="clipping" selectable="YES" editable="YES" sendsActionOnEndEditing="YES" state="on" borderStyle="bezel" alignment="left" drawsBackground="YES" id="X70-hd-bqM">
+                                                    <numberFormatter key="formatter" formatterBehavior="custom10_4" usesGroupingSeparator="NO" groupingSize="0" minimumIntegerDigits="1" maximumIntegerDigits="42" minimumFractionDigits="2" maximumFractionDigits="2" id="NyB-CE-tTi">
+                                                        <real key="minimum" value="0.0"/>
+                                                        <real key="maximum" value="1"/>
+                                                    </numberFormatter>
+                                                    <font key="font" metaFont="system"/>
+                                                    <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                                    <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                                </textFieldCell>
+                                                <connections>
+                                                    <binding destination="498" name="value" keyPath="values.STCLEDTopupProb" id="acO-VX-Th6"/>
+                                                </connections>
+                                            </textField>
+                                            <textField toolTip="Time between fixation and first interval" focusRingType="none" verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="b1B-Bj-PYT">
+                                                <rect key="frame" x="146" y="53" width="60" height="22"/>
+                                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
+                                                <textFieldCell key="cell" scrollable="YES" lineBreakMode="clipping" selectable="YES" editable="YES" sendsActionOnEndEditing="YES" state="on" borderStyle="bezel" alignment="left" drawsBackground="YES" id="KH7-mF-jXC">
+                                                    <numberFormatter key="formatter" formatterBehavior="custom10_4" usesGroupingSeparator="NO" roundingMode="down" groupingSize="0" minimumIntegerDigits="1" maximumIntegerDigits="42" minimumFractionDigits="1" maximumFractionDigits="2" id="ilS-BC-Wbx">
+                                                        <real key="minimum" value="1"/>
+                                                        <real key="maximum" value="10"/>
+                                                    </numberFormatter>
+                                                    <font key="font" metaFont="system"/>
+                                                    <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                                    <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                                </textFieldCell>
+                                                <connections>
+                                                    <binding destination="498" name="value" keyPath="values.STCLEDTopupMulti" id="3e5-Lu-7ds"/>
+                                                </connections>
+                                            </textField>
+                                            <textField focusRingType="none" verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="BRR-pr-hRH">
+                                                <rect key="frame" x="17" y="57" width="124" height="16"/>
+                                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
+                                                <textFieldCell key="cell" sendsActionOnEndEditing="YES" alignment="right" title="Threshold  Factor:" id="4n6-Ym-M0B">
+                                                    <numberFormatter key="formatter" formatterBehavior="default10_4" usesGroupingSeparator="NO" groupingSize="0" minimumIntegerDigits="0" maximumIntegerDigits="42" id="l5x-5b-awK"/>
+                                                    <font key="font" metaFont="system"/>
+                                                    <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                                    <color key="backgroundColor" name="controlColor" catalog="System" colorSpace="catalog"/>
+                                                </textFieldCell>
+                                            </textField>
+                                            <textField toolTip="Time between fixation and first interval" focusRingType="none" verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="AEn-W3-oHe">
+                                                <rect key="frame" x="146" y="21" width="60" height="22"/>
+                                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
+                                                <textFieldCell key="cell" scrollable="YES" lineBreakMode="clipping" selectable="YES" editable="YES" sendsActionOnEndEditing="YES" state="on" borderStyle="bezel" alignment="left" drawsBackground="YES" id="hra-HA-qZP">
+                                                    <numberFormatter key="formatter" formatterBehavior="custom10_4" usesGroupingSeparator="NO" roundingMode="down" groupingSize="0" minimumIntegerDigits="1" maximumIntegerDigits="42" minimumFractionDigits="2" maximumFractionDigits="2" id="BeO-Md-nNl">
+                                                        <real key="minimum" value="0.0"/>
+                                                        <real key="maximum" value="100"/>
+                                                    </numberFormatter>
+                                                    <font key="font" metaFont="system"/>
+                                                    <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                                    <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                                </textFieldCell>
+                                                <connections>
+                                                    <binding destination="498" name="value" keyPath="values.STCMinPowerTopupMW" id="9pF-EA-g5A"/>
+                                                </connections>
+                                            </textField>
+                                            <textField focusRingType="none" verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="V8t-Ze-uXM">
+                                                <rect key="frame" x="16" y="22" width="124" height="20"/>
+                                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
+                                                <textFieldCell key="cell" sendsActionOnEndEditing="YES" alignment="right" title="Min. Power (mW):" id="bpZ-fG-RCb">
+                                                    <numberFormatter key="formatter" formatterBehavior="default10_4" usesGroupingSeparator="NO" groupingSize="0" minimumIntegerDigits="0" maximumIntegerDigits="42" id="Glo-xG-Npy"/>
+                                                    <font key="font" metaFont="system"/>
+                                                    <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                                    <color key="backgroundColor" name="controlColor" catalog="System" colorSpace="catalog"/>
+                                                </textFieldCell>
+                                            </textField>
+                                        </subviews>
+                                    </view>
+                                </box>
+                                <textField focusRingType="none" verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="r5Q-yo-tfW">
+                                    <rect key="frame" x="47" y="228" width="116" height="17"/>
+                                    <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
+                                    <textFieldCell key="cell" sendsActionOnEndEditing="YES" alignment="right" title="Max. Power (mW):" id="5wo-gO-p2f">
+                                        <font key="font" metaFont="system"/>
+                                        <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                        <color key="backgroundColor" name="controlColor" catalog="System" colorSpace="catalog"/>
+                                    </textFieldCell>
+                                </textField>
+                                <textField focusRingType="none" verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="yzk-gO-ref">
+                                    <rect key="frame" x="37" y="258" width="126" height="17"/>
+                                    <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
+                                    <textFieldCell key="cell" sendsActionOnEndEditing="YES" alignment="right" title="Min. Power (mW):" id="nqp-oh-VbX">
+                                        <font key="font" metaFont="system"/>
+                                        <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                        <color key="backgroundColor" name="controlColor" catalog="System" colorSpace="catalog"/>
+                                    </textFieldCell>
+                                </textField>
+                                <textField focusRingType="none" verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="Var-3N-am7">
+                                    <rect key="frame" x="59" y="315" width="104" height="21"/>
+                                    <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
+                                    <textFieldCell key="cell" sendsActionOnEndEditing="YES" alignment="right" title="Duration (ms):" id="mgZ-Us-2Vk">
+                                        <numberFormatter key="formatter" formatterBehavior="default10_4" usesGroupingSeparator="NO" groupingSize="0" minimumIntegerDigits="0" maximumIntegerDigits="42" id="dbL-FK-uP3"/>
+                                        <font key="font" metaFont="system"/>
+                                        <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                        <color key="backgroundColor" name="controlColor" catalog="System" colorSpace="catalog"/>
+                                    </textFieldCell>
+                                </textField>
+                                <textField focusRingType="none" verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="U0H-Uk-fXS">
+                                    <rect key="frame" x="37" y="284" width="126" height="21"/>
+                                    <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
+                                    <textFieldCell key="cell" sendsActionOnEndEditing="YES" alignment="right" title="Delay (ms):" id="lzM-5N-Sw1">
+                                        <numberFormatter key="formatter" formatterBehavior="default10_4" usesGroupingSeparator="NO" groupingSize="0" minimumIntegerDigits="0" maximumIntegerDigits="42" id="uOO-sq-lCa"/>
+                                        <font key="font" metaFont="system"/>
+                                        <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                        <color key="backgroundColor" name="controlColor" catalog="System" colorSpace="catalog"/>
+                                    </textFieldCell>
+                                </textField>
+                                <textField focusRingType="none" horizontalHuggingPriority="251" verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="ooR-OF-uZi">
+                                    <rect key="frame" x="30" y="26" width="199" height="17"/>
+                                    <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
+                                    <textFieldCell key="cell" scrollable="YES" lineBreakMode="clipping" sendsActionOnEndEditing="YES" alignment="right" title="1P: 3.0 mW maximum" id="1Af-7x-Vtt">
+                                        <font key="font" metaFont="menu" size="11"/>
+                                        <color key="textColor" name="labelColor" catalog="System" colorSpace="catalog"/>
+                                        <color key="backgroundColor" name="controlColor" catalog="System" colorSpace="catalog"/>
+                                    </textFieldCell>
+                                </textField>
+                            </subviews>
+                        </view>
+                    </box>
+                    <box fixedFrame="YES" title="Visual Stimulus" translatesAutoresizingMaskIntoConstraints="NO" id="dcB-42-5Hc">
+                        <rect key="frame" x="17" y="16" width="253" height="405"/>
+                        <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
+                        <view key="contentView" id="0JU-F0-vKT">
+                            <rect key="frame" x="0.0" y="0.0" width="253" height="393"/>
+                            <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                            <subviews>
+                                <button verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="4We-d5-PJc">
+                                    <rect key="frame" x="110" y="21" width="126" height="33"/>
+                                    <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
+                                    <buttonCell key="cell" type="push" title="Gabor Settings" bezelStyle="rounded" alignment="center" borderStyle="border" inset="2" id="ygl-4H-IWA">
+                                        <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                                        <font key="font" metaFont="system"/>
+                                    </buttonCell>
+                                    <connections>
+                                        <action selector="doGaborSettings:" target="-2" id="SbQ-s6-KEd"/>
+                                    </connections>
+                                </button>
+                                <box fixedFrame="YES" title="Top-up Stimuli" translatesAutoresizingMaskIntoConstraints="NO" id="iuQ-hh-Ltb">
+                                    <rect key="frame" x="13" y="65" width="219" height="125"/>
+                                    <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
+                                    <view key="contentView" id="Y6K-HY-BbQ">
+                                        <rect key="frame" x="0.0" y="0.0" width="219" height="113"/>
+                                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                                        <subviews>
+                                            <textField focusRingType="none" verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="MBF-Gp-Sng">
+                                                <rect key="frame" x="67" y="81" width="74" height="21"/>
+                                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
+                                                <textFieldCell key="cell" sendsActionOnEndEditing="YES" alignment="right" title="Fraction:" id="kSt-iS-0k9">
+                                                    <numberFormatter key="formatter" formatterBehavior="default10_4" usesGroupingSeparator="NO" groupingSize="0" minimumIntegerDigits="0" maximumIntegerDigits="42" id="sEd-1X-N1k"/>
+                                                    <font key="font" metaFont="system"/>
+                                                    <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                                    <color key="backgroundColor" name="controlColor" catalog="System" colorSpace="catalog"/>
+                                                </textFieldCell>
+                                            </textField>
+                                            <textField toolTip="Time between fixation and first interval" focusRingType="none" verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="1px-ou-pbQ">
+                                                <rect key="frame" x="146" y="82" width="60" height="22"/>
+                                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
+                                                <textFieldCell key="cell" scrollable="YES" lineBreakMode="clipping" selectable="YES" editable="YES" sendsActionOnEndEditing="YES" state="on" borderStyle="bezel" alignment="left" drawsBackground="YES" id="lGY-VG-qpI">
+                                                    <numberFormatter key="formatter" formatterBehavior="custom10_4" usesGroupingSeparator="NO" groupingSize="0" minimumIntegerDigits="1" maximumIntegerDigits="42" minimumFractionDigits="2" maximumFractionDigits="2" id="xdo-Da-FkK">
+                                                        <real key="minimum" value="0.0"/>
+                                                        <real key="maximum" value="1"/>
+                                                    </numberFormatter>
+                                                    <font key="font" metaFont="system"/>
+                                                    <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                                    <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                                </textFieldCell>
+                                                <connections>
+                                                    <binding destination="498" name="value" keyPath="values.STCVisTopupProb" id="XgB-Bc-BCI"/>
+                                                </connections>
+                                            </textField>
+                                            <textField toolTip="Time between fixation and first interval" focusRingType="none" verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="Jod-Rg-AsC">
+                                                <rect key="frame" x="146" y="52" width="60" height="22"/>
+                                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
+                                                <textFieldCell key="cell" scrollable="YES" lineBreakMode="clipping" selectable="YES" editable="YES" sendsActionOnEndEditing="YES" state="on" borderStyle="bezel" alignment="left" drawsBackground="YES" id="5xc-6x-mjO">
+                                                    <numberFormatter key="formatter" formatterBehavior="custom10_4" usesGroupingSeparator="NO" roundingMode="down" groupingSize="0" minimumIntegerDigits="1" maximumIntegerDigits="42" minimumFractionDigits="1" maximumFractionDigits="2" id="JgW-M0-3Rg">
+                                                        <real key="minimum" value="1"/>
+                                                        <real key="maximum" value="10"/>
+                                                    </numberFormatter>
+                                                    <font key="font" metaFont="system"/>
+                                                    <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                                    <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                                </textFieldCell>
+                                                <connections>
+                                                    <binding destination="498" name="value" keyPath="values.STCVisTopupMulti" id="QGs-MV-qqg"/>
+                                                </connections>
+                                            </textField>
+                                            <textField focusRingType="none" verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="1z0-EU-4Fg">
+                                                <rect key="frame" x="17" y="56" width="124" height="16"/>
+                                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
+                                                <textFieldCell key="cell" sendsActionOnEndEditing="YES" alignment="right" title="Threshold  Factor:" id="Rlg-nl-lac">
+                                                    <numberFormatter key="formatter" formatterBehavior="default10_4" usesGroupingSeparator="NO" groupingSize="0" minimumIntegerDigits="0" maximumIntegerDigits="42" id="YmP-Jw-xyt"/>
+                                                    <font key="font" metaFont="system"/>
+                                                    <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                                    <color key="backgroundColor" name="controlColor" catalog="System" colorSpace="catalog"/>
+                                                </textFieldCell>
+                                            </textField>
+                                            <textField toolTip="Time between fixation and first interval" focusRingType="none" verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="CkV-85-A2d">
+                                                <rect key="frame" x="146" y="20" width="60" height="22"/>
+                                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
+                                                <textFieldCell key="cell" scrollable="YES" lineBreakMode="clipping" selectable="YES" editable="YES" sendsActionOnEndEditing="YES" state="on" borderStyle="bezel" alignment="left" drawsBackground="YES" id="fXy-RJ-HeL">
+                                                    <numberFormatter key="formatter" formatterBehavior="custom10_4" usesGroupingSeparator="NO" roundingMode="down" groupingSize="0" minimumIntegerDigits="1" maximumIntegerDigits="42" id="Iof-kc-MWV">
+                                                        <real key="minimum" value="0.0"/>
+                                                        <real key="maximum" value="100"/>
+                                                    </numberFormatter>
+                                                    <font key="font" metaFont="system"/>
+                                                    <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                                    <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                                </textFieldCell>
+                                                <connections>
+                                                    <binding destination="498" name="value" keyPath="values.STCMinContrastTopupPC" id="W9g-NY-PEa"/>
+                                                </connections>
+                                            </textField>
+                                            <textField focusRingType="none" verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="ZvU-9G-uXb">
+                                                <rect key="frame" x="16" y="21" width="124" height="20"/>
+                                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
+                                                <textFieldCell key="cell" sendsActionOnEndEditing="YES" alignment="right" title="Min. Contrast (%):" id="JBD-Ov-TMG">
+                                                    <numberFormatter key="formatter" formatterBehavior="default10_4" usesGroupingSeparator="NO" groupingSize="0" minimumIntegerDigits="0" maximumIntegerDigits="42" id="jtW-RC-kIg"/>
+                                                    <font key="font" metaFont="system"/>
+                                                    <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                                    <color key="backgroundColor" name="controlColor" catalog="System" colorSpace="catalog"/>
+                                                </textFieldCell>
+                                            </textField>
+                                        </subviews>
+                                    </view>
+                                </box>
+                                <textField focusRingType="none" verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="cQk-FT-P23">
+                                    <rect key="frame" x="36" y="203" width="118" height="17"/>
+                                    <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
+                                    <textFieldCell key="cell" sendsActionOnEndEditing="YES" alignment="right" title="Max. Contrast (%):" id="icX-09-Pe2">
+                                        <font key="font" metaFont="system"/>
+                                        <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                        <color key="backgroundColor" name="controlColor" catalog="System" colorSpace="catalog"/>
+                                    </textFieldCell>
+                                </textField>
+                                <textField focusRingType="none" verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="tay-Zp-lSm">
+                                    <rect key="frame" x="37" y="233" width="117" height="17"/>
+                                    <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
+                                    <textFieldCell key="cell" sendsActionOnEndEditing="YES" alignment="right" title="Min. Contrast (%):" id="wKs-jw-Imj">
+                                        <font key="font" metaFont="system"/>
+                                        <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                        <color key="backgroundColor" name="controlColor" catalog="System" colorSpace="catalog"/>
+                                    </textFieldCell>
+                                </textField>
+                                <textField toolTip="Time between fixation and first interval" focusRingType="none" verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="tC7-ZI-d96">
+                                    <rect key="frame" x="160" y="230" width="60" height="22"/>
+                                    <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
+                                    <textFieldCell key="cell" scrollable="YES" lineBreakMode="clipping" selectable="YES" editable="YES" sendsActionOnEndEditing="YES" state="on" borderStyle="bezel" alignment="left" drawsBackground="YES" id="cMg-hN-Rgl">
+                                        <numberFormatter key="formatter" formatterBehavior="default10_4" localizesFormat="NO" usesGroupingSeparator="NO" groupingSize="0" minimumIntegerDigits="0" maximumIntegerDigits="42" id="hYW-nY-dLd">
+                                            <real key="minimum" value="0.0"/>
+                                        </numberFormatter>
+                                        <font key="font" metaFont="system"/>
+                                        <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                        <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                    </textFieldCell>
+                                    <connections>
+                                        <binding destination="498" name="value" keyPath="values.STCMinContrastPC" id="Luj-LG-ESq"/>
+                                    </connections>
+                                </textField>
+                                <textField toolTip="Time between fixation and first interval" focusRingType="none" verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="ZgM-0J-1hJ">
+                                    <rect key="frame" x="160" y="200" width="60" height="22"/>
+                                    <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
+                                    <textFieldCell key="cell" scrollable="YES" lineBreakMode="clipping" selectable="YES" editable="YES" sendsActionOnEndEditing="YES" state="on" borderStyle="bezel" alignment="left" drawsBackground="YES" id="Poq-MC-qEy">
+                                        <numberFormatter key="formatter" formatterBehavior="default10_4" localizesFormat="NO" usesGroupingSeparator="NO" groupingSize="0" minimumIntegerDigits="0" maximumIntegerDigits="42" id="aII-Hl-GjQ">
+                                            <real key="minimum" value="0.0"/>
+                                            <real key="maximum" value="100"/>
+                                        </numberFormatter>
+                                        <font key="font" metaFont="system"/>
+                                        <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                        <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                    </textFieldCell>
+                                    <connections>
+                                        <binding destination="498" name="value" keyPath="values.STCMaxContrastPC" id="EHi-tu-TJS"/>
+                                    </connections>
+                                </textField>
+                                <textField toolTip="Time between fixation and first interval" focusRingType="none" verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="Zy8-Bd-F0Z">
+                                    <rect key="frame" x="160" y="292" width="60" height="22"/>
+                                    <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
+                                    <textFieldCell key="cell" scrollable="YES" lineBreakMode="clipping" selectable="YES" editable="YES" sendsActionOnEndEditing="YES" state="on" borderStyle="bezel" alignment="left" drawsBackground="YES" id="aUX-7i-4do">
+                                        <numberFormatter key="formatter" formatterBehavior="custom10_4" usesGroupingSeparator="NO" formatWidth="-1" groupingSize="0" minimumIntegerDigits="1" maximumIntegerDigits="42" id="6dI-Fg-6e4">
+                                            <real key="minimum" value="0.0"/>
+                                        </numberFormatter>
+                                        <font key="font" metaFont="system"/>
+                                        <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                        <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                    </textFieldCell>
+                                    <connections>
+                                        <binding destination="498" name="value" keyPath="values.STCVisualDurMS" id="vmX-ED-TKC"/>
+                                    </connections>
+                                </textField>
+                                <textField focusRingType="none" verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="SVo-o9-d5k">
+                                    <rect key="frame" x="37" y="291" width="117" height="21"/>
+                                    <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
+                                    <textFieldCell key="cell" sendsActionOnEndEditing="YES" alignment="right" title="Duration (ms):" id="h9b-ka-ehV">
+                                        <numberFormatter key="formatter" formatterBehavior="default10_4" usesGroupingSeparator="NO" groupingSize="0" minimumIntegerDigits="0" maximumIntegerDigits="42" id="JDz-eP-b45"/>
+                                        <font key="font" metaFont="system"/>
+                                        <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                        <color key="backgroundColor" name="controlColor" catalog="System" colorSpace="catalog"/>
+                                    </textFieldCell>
+                                </textField>
+                                <textField toolTip="Time between fixation and first interval" focusRingType="none" verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="wyp-4s-MLP">
+                                    <rect key="frame" x="160" y="260" width="60" height="22"/>
+                                    <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
+                                    <textFieldCell key="cell" scrollable="YES" lineBreakMode="clipping" selectable="YES" editable="YES" sendsActionOnEndEditing="YES" state="on" borderStyle="bezel" alignment="left" drawsBackground="YES" id="hkc-m0-Tgq">
+                                        <numberFormatter key="formatter" formatterBehavior="custom10_4" usesGroupingSeparator="NO" formatWidth="-1" groupingSize="0" minimumIntegerDigits="1" maximumIntegerDigits="42" id="0wb-bO-bEH">
+                                            <real key="minimum" value="0.0"/>
+                                        </numberFormatter>
+                                        <font key="font" metaFont="system"/>
+                                        <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                        <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                    </textFieldCell>
+                                    <connections>
+                                        <binding destination="498" name="value" keyPath="values.STCVisualPeriodMS" id="UNW-Hf-wVb"/>
+                                    </connections>
+                                </textField>
+                                <textField toolTip="Time between fixation and first interval" focusRingType="none" verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="dCw-kO-2Gi">
+                                    <rect key="frame" x="160" y="322" width="60" height="21"/>
+                                    <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
+                                    <textFieldCell key="cell" scrollable="YES" lineBreakMode="clipping" selectable="YES" editable="YES" sendsActionOnEndEditing="YES" state="on" borderStyle="bezel" alignment="left" drawsBackground="YES" id="P9g-uL-Y6M">
+                                        <numberFormatter key="formatter" formatterBehavior="default10_4" usesGroupingSeparator="NO" groupingSize="0" minimumIntegerDigits="0" maximumIntegerDigits="42" id="5k0-Eq-dYk">
+                                            <real key="minimum" value="0.0"/>
+                                        </numberFormatter>
+                                        <font key="font" metaFont="system"/>
+                                        <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                        <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                    </textFieldCell>
+                                    <connections>
+                                        <binding destination="498" name="value" keyPath="values.STCPreStimMaxMS" id="Fr7-mP-y3P"/>
+                                    </connections>
+                                </textField>
+                                <textField focusRingType="none" verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="Qpr-cB-yfu">
+                                    <rect key="frame" x="35" y="325" width="119" height="16"/>
+                                    <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
+                                    <textFieldCell key="cell" sendsActionOnEndEditing="YES" alignment="right" title="Pre Stim Max (ms):" id="c0l-Y1-41b">
+                                        <numberFormatter key="formatter" formatterBehavior="default10_4" usesGroupingSeparator="NO" groupingSize="0" minimumIntegerDigits="0" maximumIntegerDigits="42" id="MVb-4R-aMZ"/>
+                                        <font key="font" metaFont="system"/>
+                                        <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                        <color key="backgroundColor" name="controlColor" catalog="System" colorSpace="catalog"/>
+                                    </textFieldCell>
+                                </textField>
+                                <textField toolTip="Time between fixation and first interval" focusRingType="none" verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="JYg-nA-3r5">
+                                    <rect key="frame" x="160" y="351" width="60" height="22"/>
+                                    <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
+                                    <textFieldCell key="cell" scrollable="YES" lineBreakMode="clipping" selectable="YES" editable="YES" sendsActionOnEndEditing="YES" state="on" borderStyle="bezel" alignment="left" drawsBackground="YES" id="K88-e5-vy3">
+                                        <numberFormatter key="formatter" formatterBehavior="default10_4" usesGroupingSeparator="NO" groupingSize="0" minimumIntegerDigits="0" maximumIntegerDigits="42" id="4nc-Cy-51V">
+                                            <real key="minimum" value="0.0"/>
+                                        </numberFormatter>
+                                        <font key="font" metaFont="system"/>
+                                        <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                        <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                    </textFieldCell>
+                                    <connections>
+                                        <binding destination="498" name="value" keyPath="values.STCPreStimMinMS" id="Npw-Vy-4Hy"/>
+                                    </connections>
+                                </textField>
+                                <textField focusRingType="none" verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="9hM-J2-ZIy">
+                                    <rect key="frame" x="35" y="350" width="119" height="21"/>
+                                    <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
+                                    <textFieldCell key="cell" sendsActionOnEndEditing="YES" alignment="right" title="Pre Stim Min (ms):" id="rod-R0-0el">
+                                        <font key="font" metaFont="system"/>
+                                        <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                        <color key="backgroundColor" name="controlColor" catalog="System" colorSpace="catalog"/>
+                                    </textFieldCell>
+                                </textField>
+                                <textField focusRingType="none" verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="w92-0D-Xl7">
+                                    <rect key="frame" x="8" y="260" width="146" height="21"/>
+                                    <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
+                                    <textFieldCell key="cell" sendsActionOnEndEditing="YES" alignment="right" title="Flash Period (ms):" id="tkL-aY-3lO">
+                                        <numberFormatter key="formatter" formatterBehavior="default10_4" usesGroupingSeparator="NO" groupingSize="0" minimumIntegerDigits="0" maximumIntegerDigits="42" id="zcg-6P-Fae"/>
+                                        <font key="font" metaFont="system"/>
+                                        <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                        <color key="backgroundColor" name="controlColor" catalog="System" colorSpace="catalog"/>
+                                    </textFieldCell>
+                                </textField>
+                            </subviews>
+                        </view>
+                    </box>
+                    <textField focusRingType="none" verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="uwF-rv-BAG">
+                        <rect key="frame" x="18" y="436" width="123" height="17"/>
+                        <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
+                        <textFieldCell key="cell" sendsActionOnEndEditing="YES" alignment="right" title="Staircase Stimulus:" id="Ijn-8r-RpW">
+                            <font key="font" metaFont="system"/>
+                            <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                            <color key="backgroundColor" name="controlColor" catalog="System" colorSpace="catalog"/>
+                        </textFieldCell>
+                    </textField>
+                    <popUpButton verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="4Mp-kq-Tsc">
+                        <rect key="frame" x="144" y="429" width="81" height="26"/>
+                        <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
+                        <popUpButtonCell key="cell" type="push" title="Visual" bezelStyle="rounded" alignment="left" lineBreakMode="truncatingTail" state="on" borderStyle="borderAndBezel" imageScaling="proportionallyDown" inset="2" selectedItem="CUl-3e-ZOU" id="8KN-Eu-RHj">
+                            <behavior key="behavior" lightByBackground="YES" lightByGray="YES"/>
+                            <font key="font" metaFont="message"/>
+                            <menu key="menu" id="9Od-5D-nTt">
+                                <items>
+                                    <menuItem title="Visual" state="on" id="CUl-3e-ZOU"/>
+                                    <menuItem title="Opsin" id="COu-eu-Ml7"/>
+                                </items>
+                            </menu>
+                        </popUpButtonCell>
+                        <connections>
+                            <binding destination="498" name="selectedIndex" keyPath="values.STCStimType" id="y0e-iH-PlT"/>
+                        </connections>
+                    </popUpButton>
+                    <box fixedFrame="YES" title="Quench LED Stimulus" translatesAutoresizingMaskIntoConstraints="NO" id="q1w-4z-EA2">
+                        <rect key="frame" x="556" y="266" width="219" height="155"/>
+                        <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
+                        <view key="contentView" id="xxy-6o-2vS">
+                            <rect key="frame" x="0.0" y="0.0" width="219" height="143"/>
+                            <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                            <subviews>
+                                <textField toolTip="Time between fixation and first interval" focusRingType="none" verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="b8B-ma-a8c">
+                                    <rect key="frame" x="132" y="101" width="60" height="22"/>
+                                    <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
+                                    <textFieldCell key="cell" scrollable="YES" lineBreakMode="clipping" selectable="YES" editable="YES" sendsActionOnEndEditing="YES" state="on" borderStyle="bezel" alignment="left" drawsBackground="YES" id="2Lo-bU-Men">
+                                        <font key="font" metaFont="system"/>
+                                        <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                        <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                    </textFieldCell>
+                                    <connections>
+                                        <binding destination="498" name="value" keyPath="values.STCQuenchDurMS" id="0uK-r2-ekD"/>
+                                    </connections>
+                                </textField>
+                                <textField focusRingType="none" verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="9W6-nc-fND">
+                                    <rect key="frame" x="35" y="100" width="91" height="21"/>
+                                    <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
+                                    <textFieldCell key="cell" sendsActionOnEndEditing="YES" alignment="right" title="Duration (ms):" id="yQD-VT-0Zd">
+                                        <numberFormatter key="formatter" formatterBehavior="default10_4" usesGroupingSeparator="NO" groupingSize="0" minimumIntegerDigits="0" maximumIntegerDigits="42" id="9AJ-qX-snJ"/>
+                                        <font key="font" metaFont="system"/>
+                                        <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                        <color key="backgroundColor" name="controlColor" catalog="System" colorSpace="catalog"/>
+                                    </textFieldCell>
+                                </textField>
+                                <textField toolTip="Time between fixation and first interval" focusRingType="none" verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="VXm-pd-ndT">
+                                    <rect key="frame" x="132" y="44" width="60" height="22"/>
+                                    <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
+                                    <textFieldCell key="cell" scrollable="YES" lineBreakMode="clipping" selectable="YES" editable="YES" sendsActionOnEndEditing="YES" state="on" borderStyle="bezel" alignment="left" drawsBackground="YES" id="Hce-cn-09w">
+                                        <numberFormatter key="formatter" formatterBehavior="custom10_4" usesGroupingSeparator="NO" groupingSize="0" minimumIntegerDigits="1" maximumIntegerDigits="42" minimumFractionDigits="3" maximumFractionDigits="3" id="KoM-fh-lZb">
+                                            <real key="minimum" value="0.0"/>
+                                        </numberFormatter>
+                                        <font key="font" metaFont="system"/>
+                                        <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                        <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                    </textFieldCell>
+                                    <connections>
+                                        <binding destination="498" name="value" keyPath="values.STCQuenchPowerMW" id="p98-gw-yR6"/>
+                                    </connections>
+                                </textField>
+                                <textField toolTip="Time between fixation and first interval" focusRingType="none" verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="aPm-Sa-ecO">
+                                    <rect key="frame" x="132" y="72" width="60" height="22"/>
+                                    <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
+                                    <textFieldCell key="cell" scrollable="YES" lineBreakMode="clipping" selectable="YES" editable="YES" sendsActionOnEndEditing="YES" state="on" borderStyle="bezel" alignment="left" drawsBackground="YES" id="lht-nQ-l7a">
+                                        <numberFormatter key="formatter" formatterBehavior="custom10_4" usesGroupingSeparator="NO" groupingSize="0" minimumIntegerDigits="1" maximumIntegerDigits="10" id="Qr0-2A-3j3">
+                                            <real key="minimum" value="0.0"/>
+                                        </numberFormatter>
+                                        <font key="font" metaFont="system"/>
+                                        <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                        <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                    </textFieldCell>
+                                    <connections>
+                                        <binding destination="498" name="value" keyPath="values.STCQuenchDelayMS" id="VYY-ai-sYf"/>
+                                    </connections>
+                                </textField>
+                                <textField focusRingType="none" verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="OTw-dk-jP0">
+                                    <rect key="frame" x="35" y="71" width="91" height="21"/>
+                                    <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
+                                    <textFieldCell key="cell" sendsActionOnEndEditing="YES" alignment="right" title="Delay (ms):" id="Ro2-bB-d7x">
+                                        <numberFormatter key="formatter" formatterBehavior="default10_4" usesGroupingSeparator="NO" groupingSize="0" minimumIntegerDigits="0" maximumIntegerDigits="42" id="ze0-MO-PED"/>
+                                        <font key="font" metaFont="system"/>
+                                        <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                        <color key="backgroundColor" name="controlColor" catalog="System" colorSpace="catalog"/>
+                                    </textFieldCell>
+                                </textField>
+                                <textField focusRingType="none" verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="Xin-5J-yf5">
+                                    <rect key="frame" x="35" y="47" width="91" height="17"/>
+                                    <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
+                                    <textFieldCell key="cell" sendsActionOnEndEditing="YES" alignment="right" title="Power  (mW):" id="XO5-NB-EGF">
+                                        <numberFormatter key="formatter" formatterBehavior="default10_4" usesGroupingSeparator="NO" groupingSize="0" minimumIntegerDigits="0" maximumIntegerDigits="42" id="A9I-uH-x5X"/>
+                                        <font key="font" metaFont="system"/>
+                                        <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                        <color key="backgroundColor" name="controlColor" catalog="System" colorSpace="catalog"/>
+                                    </textFieldCell>
+                                </textField>
+                                <textField focusRingType="none" horizontalHuggingPriority="251" verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="otU-Nl-3zh">
+                                    <rect key="frame" x="18" y="18" width="179" height="17"/>
+                                    <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
+                                    <textFieldCell key="cell" scrollable="YES" lineBreakMode="clipping" sendsActionOnEndEditing="YES" alignment="right" title="2P: 3.0 mW maximum" id="7Rv-Sr-wQP">
+                                        <font key="font" metaFont="message" size="11"/>
+                                        <color key="textColor" name="labelColor" catalog="System" colorSpace="catalog"/>
+                                        <color key="backgroundColor" name="controlColor" catalog="System" colorSpace="catalog"/>
+                                    </textFieldCell>
+                                </textField>
+                            </subviews>
+                        </view>
+                    </box>
+                </subviews>
+            </view>
+            <connections>
+                <outlet property="delegate" destination="-2" id="JcC-ao-GSe"/>
+            </connections>
+            <point key="canvasLocation" x="-977" y="-2028"/>
+        </window>
+        <window title="Staircase Settings" allowsToolTipsWhenApplicationIsInactive="NO" autorecalculatesKeyViewLoop="NO" releasedWhenClosed="NO" visibleAtLaunch="NO" frameAutosaveName="StaircaseSettingsWindow" animationBehavior="default" id="XkQ-Zx-Ws7" userLabel="Staircase Settings" customClass="NSPanel">
+            <windowStyleMask key="styleMask" titled="YES" closable="YES"/>
+            <windowPositionMask key="initialPositionMask" leftStrut="YES" rightStrut="YES" topStrut="YES" bottomStrut="YES"/>
+            <rect key="contentRect" x="100" y="600" width="260" height="338"/>
+            <rect key="screenRect" x="0.0" y="0.0" width="2560" height="1409"/>
+            <view key="contentView" id="cKz-tg-KZ2">
+                <rect key="frame" x="0.0" y="0.0" width="260" height="338"/>
+                <autoresizingMask key="autoresizingMask"/>
+                <subviews>
+                    <box title="Threshold Guesses" translatesAutoresizingMaskIntoConstraints="NO" id="fnJ-DC-Cu4">
+                        <rect key="frame" x="20" y="179" width="220" height="74"/>
+                        <view key="contentView" id="ltI-wP-615">
+                            <rect key="frame" x="0.0" y="0.0" width="220" height="62"/>
+                            <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                            <subviews>
+                                <textField focusRingType="none" verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" translatesAutoresizingMaskIntoConstraints="NO" id="cHi-Zb-mNf">
+                                    <rect key="frame" x="20" y="31" width="98" height="19"/>
+                                    <textFieldCell key="cell" sendsActionOnEndEditing="YES" alignment="right" title="Contrast  (%):" id="ShJ-hS-wBn">
+                                        <font key="font" metaFont="system"/>
+                                        <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                        <color key="backgroundColor" name="controlColor" catalog="System" colorSpace="catalog"/>
+                                    </textFieldCell>
+                                </textField>
+                                <textField toolTip="Number of tries on each condition in a block before it is skipped" focusRingType="none" verticalHuggingPriority="750" translatesAutoresizingMaskIntoConstraints="NO" id="PlX-Pd-ujN">
+                                    <rect key="frame" x="124" y="30" width="78" height="23"/>
+                                    <constraints>
+                                        <constraint firstAttribute="width" constant="78" id="AqX-kt-uKR"/>
+                                    </constraints>
+                                    <textFieldCell key="cell" scrollable="YES" lineBreakMode="clipping" selectable="YES" editable="YES" sendsActionOnEndEditing="YES" state="on" borderStyle="bezel" alignment="left" drawsBackground="YES" id="b2g-DS-vFi">
+                                        <numberFormatter key="formatter" formatterBehavior="default10_4" localizesFormat="NO" usesGroupingSeparator="NO" groupingSize="0" minimumIntegerDigits="0" maximumIntegerDigits="42" id="HVQ-Z6-JKC">
+                                            <decimal key="minimum" value="0"/>
+                                            <real key="maximum" value="100"/>
+                                        </numberFormatter>
+                                        <font key="font" metaFont="system"/>
+                                        <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                        <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                    </textFieldCell>
+                                    <connections>
+                                        <binding destination="498" name="value" keyPath="values.STCContrastGuess" id="8mb-Hm-bJv"/>
+                                        <outlet property="nextKeyView" destination="LXR-g8-AjR" id="CpX-AL-28M"/>
+                                    </connections>
+                                </textField>
+                                <textField focusRingType="none" verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" translatesAutoresizingMaskIntoConstraints="NO" id="ocv-pf-d8N">
+                                    <rect key="frame" x="32" y="2" width="86" height="16"/>
+                                    <textFieldCell key="cell" sendsActionOnEndEditing="YES" alignment="right" title="Power (mW):" id="sAa-3D-dDQ">
+                                        <font key="font" metaFont="system"/>
+                                        <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                        <color key="backgroundColor" name="controlColor" catalog="System" colorSpace="catalog"/>
+                                    </textFieldCell>
+                                </textField>
+                                <textField toolTip="Number of tries on each condition in a block before it is skipped" focusRingType="none" verticalHuggingPriority="750" translatesAutoresizingMaskIntoConstraints="NO" id="LXR-g8-AjR">
+                                    <rect key="frame" x="124" y="-2" width="78" height="24"/>
+                                    <textFieldCell key="cell" scrollable="YES" lineBreakMode="clipping" selectable="YES" editable="YES" sendsActionOnEndEditing="YES" state="on" borderStyle="bezel" alignment="left" drawsBackground="YES" id="16n-Tp-6x3">
+                                        <numberFormatter key="formatter" formatterBehavior="custom10_4" positiveFormat="0" negativeFormat="-0" localizesFormat="NO" usesGroupingSeparator="NO" groupingSize="0" minimumIntegerDigits="1" maximumIntegerDigits="2000000000" maximumFractionDigits="3" groupingSeparator="," id="ZmZ-Uc-VI5">
+                                            <decimal key="minimum" value="0"/>
+                                        </numberFormatter>
+                                        <font key="font" metaFont="system"/>
+                                        <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                                        <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                    </textFieldCell>
+                                    <connections>
+                                        <binding destination="498" name="value" keyPath="values.STCPowerGuess" id="5ch-JS-A69"/>
+                                        <outlet property="nextKeyView" destination="nh0-Je-s4j" id="0ch-xp-1wS"/>
+                                    </connections>
+                                </textField>
+                            </subviews>
+                            <constraints>
+                                <constraint firstItem="ocv-pf-d8N" firstAttribute="leading" secondItem="ltI-wP-615" secondAttribute="leading" constant="34" id="4CR-lQ-Yj8"/>
+                                <constraint firstItem="PlX-Pd-ujN" firstAttribute="baseline" secondItem="cHi-Zb-mNf" secondAttribute="firstBaseline" id="9Cl-fy-HlU"/>
+                                <constraint firstItem="PlX-Pd-ujN" firstAttribute="trailing" secondItem="LXR-g8-AjR" secondAttribute="trailing" id="Bmp-hY-Agf"/>
+                                <constraint firstItem="ocv-pf-d8N" firstAttribute="centerY" secondItem="LXR-g8-AjR" secondAttribute="centerY" id="DoP-vh-YN0"/>
+                                <constraint firstItem="PlX-Pd-ujN" firstAttribute="top" secondItem="ltI-wP-615" secondAttribute="top" constant="9" id="HZn-Gq-HrW"/>
+                                <constraint firstItem="LXR-g8-AjR" firstAttribute="baseline" secondItem="ocv-pf-d8N" secondAttribute="firstBaseline" id="L1c-Sk-Vmw"/>
+                                <constraint firstItem="PlX-Pd-ujN" firstAttribute="leading" secondItem="LXR-g8-AjR" secondAttribute="leading" id="Lpv-dz-JAl"/>
+                                <constraint firstItem="cHi-Zb-mNf" firstAttribute="leading" secondItem="ltI-wP-615" secondAttribute="leading" constant="22" id="Yh5-LA-0LY"/>
+                                <constraint firstItem="cHi-Zb-mNf" firstAttribute="top" secondItem="ltI-wP-615" secondAttribute="top" constant="12" id="bFA-Rl-Jua"/>
+                                <constraint firstItem="PlX-Pd-ujN" firstAttribute="leading" secondItem="cHi-Zb-mNf" secondAttribute="trailing" constant="8" symbolic="YES" id="c8t-Qd-3rY"/>
+                                <constraint firstItem="ocv-pf-d8N" firstAttribute="top" secondItem="cHi-Zb-mNf" secondAttribute="bottom" constant="13" id="mUY-Oj-SEC"/>
+                                <constraint firstAttribute="trailing" secondItem="PlX-Pd-ujN" secondAttribute="trailing" constant="18" id="q1i-II-gce"/>
+                                <constraint firstItem="LXR-g8-AjR" firstAttribute="top" secondItem="PlX-Pd-ujN" secondAttribute="bottom" constant="8" id="tof-dN-7ik"/>
+                                <constraint firstItem="LXR-g8-AjR" firstAttribute="leading" secondItem="ocv-pf-d8N" secondAttribute="trailing" constant="8" symbolic="YES" id="vDt-nH-7oa"/>
+                            </constraints>
+                        </view>
+                    </box>
+                    <textField focusRingType="none" verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" translatesAutoresizingMaskIntoConstraints="NO" id="hKY-C6-Ey5">
+                        <rect key="frame" x="80" y="297" width="75" height="16"/>
+                        <constraints>
+                            <constraint firstAttribute="width" constant="71" id="Dhh-2d-LCu"/>
+                        </constraints>
+                        <textFieldCell key="cell" sendsActionOnEndEditing="YES" alignment="right" title="Trial Limit:" id="PsC-bo-fjG">
+                            <font key="font" metaFont="system"/>
+                            <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                            <color key="backgroundColor" name="controlColor" catalog="System" colorSpace="catalog"/>
+                        </textFieldCell>
+                    </textField>
+                    <textField toolTip="Number of tries on each condition in a block before it is skipped" focusRingType="none" verticalHuggingPriority="750" translatesAutoresizingMaskIntoConstraints="NO" id="uCe-UN-bGU">
+                        <rect key="frame" x="160" y="293" width="78" height="24"/>
+                        <textFieldCell key="cell" scrollable="YES" lineBreakMode="clipping" selectable="YES" editable="YES" sendsActionOnEndEditing="YES" state="on" borderStyle="bezel" alignment="left" drawsBackground="YES" id="6US-Gs-Q0f">
+                            <numberFormatter key="formatter" formatterBehavior="default10_4" localizesFormat="NO" usesGroupingSeparator="NO" groupingSize="0" minimumIntegerDigits="0" maximumIntegerDigits="42" id="Qeq-be-4AW">
+                                <decimal key="minimum" value="1"/>
+                            </numberFormatter>
+                            <font key="font" metaFont="system"/>
+                            <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                            <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                        </textFieldCell>
+                        <connections>
+                            <binding destination="498" name="value" keyPath="values.STCTrialLimit" id="qRK-XG-FQP"/>
+                            <outlet property="nextKeyView" destination="8u3-t3-gHJ" id="y4o-l3-hu2"/>
+                        </connections>
+                    </textField>
+                    <textField focusRingType="none" verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" translatesAutoresizingMaskIntoConstraints="NO" id="cHy-cZ-lpX">
+                        <rect key="frame" x="34" y="263" width="106" height="18"/>
+                        <textFieldCell key="cell" sendsActionOnEndEditing="YES" alignment="right" title="Test Jitter (%):" id="F81-V6-yiC">
+                            <font key="font" metaFont="system"/>
+                            <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                            <color key="backgroundColor" name="controlColor" catalog="System" colorSpace="catalog"/>
+                        </textFieldCell>
+                    </textField>
+                    <textField toolTip="Number of tries on each condition in a block before it is skipped" focusRingType="none" verticalHuggingPriority="750" translatesAutoresizingMaskIntoConstraints="NO" id="8u3-t3-gHJ">
+                        <rect key="frame" x="160" y="261" width="78" height="24"/>
+                        <textFieldCell key="cell" scrollable="YES" lineBreakMode="clipping" selectable="YES" editable="YES" sendsActionOnEndEditing="YES" state="on" borderStyle="bezel" alignment="left" drawsBackground="YES" id="Qfb-EA-Y7g">
+                            <numberFormatter key="formatter" formatterBehavior="default10_4" localizesFormat="NO" usesGroupingSeparator="NO" groupingSize="0" minimumIntegerDigits="0" maximumIntegerDigits="42" id="vMw-5U-SNr">
+                                <decimal key="minimum" value="0"/>
+                            </numberFormatter>
+                            <font key="font" metaFont="system"/>
+                            <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                            <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                        </textFieldCell>
+                        <connections>
+                            <binding destination="498" name="value" keyPath="values.STCTestJitterPC" id="aHM-bj-0SL"/>
+                            <outlet property="nextKeyView" destination="PlX-Pd-ujN" id="YZ9-3c-L4g"/>
+                        </connections>
+                    </textField>
+                    <textField focusRingType="none" verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" translatesAutoresizingMaskIntoConstraints="NO" id="tgR-Eb-ahM">
+                        <rect key="frame" x="18" y="151" width="135" height="16"/>
+                        <textFieldCell key="cell" sendsActionOnEndEditing="YES" alignment="right" title="False Alarm Rate (%):" id="j6i-wO-3O4">
+                            <font key="font" metaFont="system"/>
+                            <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                            <color key="backgroundColor" name="controlColor" catalog="System" colorSpace="catalog"/>
+                        </textFieldCell>
+                    </textField>
+                    <textField toolTip="Quest performs poorly with zero false alarm rate" focusRingType="none" verticalHuggingPriority="750" translatesAutoresizingMaskIntoConstraints="NO" id="nh0-Je-s4j">
+                        <rect key="frame" x="160" y="147" width="78" height="24"/>
+                        <textFieldCell key="cell" scrollable="YES" lineBreakMode="clipping" selectable="YES" editable="YES" sendsActionOnEndEditing="YES" state="on" borderStyle="bezel" alignment="left" drawsBackground="YES" id="5zC-ht-diw">
+                            <numberFormatter key="formatter" formatterBehavior="default10_4" localizesFormat="NO" usesGroupingSeparator="NO" groupingSize="0" minimumIntegerDigits="0" maximumIntegerDigits="42" id="q86-U2-qmB">
+                                <real key="minimum" value="1"/>
+                                <real key="maximum" value="100"/>
+                            </numberFormatter>
+                            <font key="font" metaFont="system"/>
+                            <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                            <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                        </textFieldCell>
+                        <connections>
+                            <binding destination="498" name="value" keyPath="values.STCFARatePC" id="oTA-S3-eKO"/>
+                            <outlet property="nextKeyView" destination="Aek-z3-wTI" id="LDc-7s-UsX"/>
+                        </connections>
+                    </textField>
+                    <textField focusRingType="none" verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" translatesAutoresizingMaskIntoConstraints="NO" id="k6y-Xu-zKq">
+                        <rect key="frame" x="18" y="118" width="122" height="17"/>
+                        <constraints>
+                            <constraint firstAttribute="height" constant="17" id="iH1-eJ-Fd6"/>
+                        </constraints>
+                        <textFieldCell key="cell" sendsActionOnEndEditing="YES" alignment="right" title="Lapse Rate (%):" id="0Sj-NK-Eg5">
+                            <font key="font" metaFont="system"/>
+                            <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                            <color key="backgroundColor" name="controlColor" catalog="System" colorSpace="catalog"/>
+                        </textFieldCell>
+                    </textField>
+                    <textField toolTip="Number of tries on each condition in a block before it is skipped" focusRingType="none" verticalHuggingPriority="750" translatesAutoresizingMaskIntoConstraints="NO" id="Aek-z3-wTI">
+                        <rect key="frame" x="160" y="114" width="78" height="25"/>
+                        <textFieldCell key="cell" scrollable="YES" lineBreakMode="clipping" selectable="YES" editable="YES" sendsActionOnEndEditing="YES" state="on" borderStyle="bezel" alignment="left" drawsBackground="YES" id="Erw-3n-VDz">
+                            <numberFormatter key="formatter" formatterBehavior="default10_4" localizesFormat="NO" usesGroupingSeparator="NO" groupingSize="0" minimumIntegerDigits="0" maximumIntegerDigits="42" id="Swi-sO-XTM">
+                                <decimal key="minimum" value="0"/>
+                                <real key="maximum" value="100"/>
+                            </numberFormatter>
+                            <font key="font" metaFont="system"/>
+                            <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                            <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                        </textFieldCell>
+                        <connections>
+                            <binding destination="498" name="value" keyPath="values.STCLapseRatePC" id="C0P-Z8-wrY"/>
+                            <outlet property="nextKeyView" destination="p2b-fb-e5h" id="HA5-6B-w3i"/>
+                        </connections>
+                    </textField>
+                    <box verticalHuggingPriority="750" boxType="separator" translatesAutoresizingMaskIntoConstraints="NO" id="mfv-yU-ucx">
+                        <rect key="frame" x="20" y="94" width="218" height="5"/>
+                    </box>
+                    <textField focusRingType="none" verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" translatesAutoresizingMaskIntoConstraints="NO" id="N2N-ho-Nd4">
+                        <rect key="frame" x="18" y="60" width="122" height="17"/>
+                        <constraints>
+                            <constraint firstAttribute="height" constant="17" id="Wde-eE-V5e"/>
+                        </constraints>
+                        <textFieldCell key="cell" sendsActionOnEndEditing="YES" alignment="right" title="Synth. Thresh. (%):" id="X1T-SF-GM3">
+                            <font key="font" metaFont="system"/>
+                            <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                            <color key="backgroundColor" name="controlColor" catalog="System" colorSpace="catalog"/>
+                        </textFieldCell>
+                    </textField>
+                    <textField toolTip="Number of tries on each condition in a block before it is skipped" focusRingType="none" verticalHuggingPriority="750" translatesAutoresizingMaskIntoConstraints="NO" id="p2b-fb-e5h">
+                        <rect key="frame" x="160" y="56" width="78" height="25"/>
+                        <textFieldCell key="cell" scrollable="YES" lineBreakMode="clipping" selectable="YES" editable="YES" sendsActionOnEndEditing="YES" state="on" borderStyle="bezel" alignment="left" drawsBackground="YES" id="Tqo-B3-3L9">
+                            <numberFormatter key="formatter" formatterBehavior="default10_4" localizesFormat="NO" usesGroupingSeparator="NO" groupingSize="0" minimumIntegerDigits="0" maximumIntegerDigits="42" id="zeI-2U-Xne">
+                                <real key="minimum" value="0.0"/>
+                                <real key="maximum" value="100"/>
+                            </numberFormatter>
+                            <font key="font" metaFont="system"/>
+                            <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                            <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                        </textFieldCell>
+                        <connections>
+                            <binding destination="498" name="value" keyPath="values.STCSynthThresholdPC" id="T0T-Gz-A4E"/>
+                            <outlet property="nextKeyView" destination="uCe-UN-bGU" id="vzU-o3-6f6"/>
+                        </connections>
+                    </textField>
+                    <textField focusRingType="none" verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" translatesAutoresizingMaskIntoConstraints="NO" id="st8-oF-u8K">
+                        <rect key="frame" x="18" y="24" width="133" height="18"/>
+                        <constraints>
+                            <constraint firstAttribute="height" constant="18" id="dko-t6-s1u"/>
+                        </constraints>
+                        <textFieldCell key="cell" sendsActionOnEndEditing="YES" alignment="right" title="Synth. Thresh. (mW):" id="wLI-py-M7O">
+                            <font key="font" metaFont="system"/>
+                            <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                            <color key="backgroundColor" name="controlColor" catalog="System" colorSpace="catalog"/>
+                        </textFieldCell>
+                    </textField>
+                    <textField toolTip="Number of tries on each condition in a block before it is skipped" focusRingType="none" verticalHuggingPriority="750" translatesAutoresizingMaskIntoConstraints="NO" id="lAP-ma-kOp">
+                        <rect key="frame" x="160" y="20" width="78" height="26"/>
+                        <textFieldCell key="cell" scrollable="YES" lineBreakMode="clipping" selectable="YES" editable="YES" sendsActionOnEndEditing="YES" state="on" borderStyle="bezel" alignment="left" drawsBackground="YES" id="mnt-w1-TAS">
+                            <numberFormatter key="formatter" formatterBehavior="custom10_4" localizesFormat="NO" usesGroupingSeparator="NO" groupingSize="0" minimumIntegerDigits="1" maximumIntegerDigits="42" minimumFractionDigits="2" maximumFractionDigits="2" id="Yfr-KT-PUc">
+                                <real key="minimum" value="0.0"/>
+                                <real key="maximum" value="100"/>
+                            </numberFormatter>
+                            <font key="font" metaFont="system"/>
+                            <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                            <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                        </textFieldCell>
+                        <connections>
+                            <binding destination="498" name="value" keyPath="values.STCSynthThresholdMW" id="0vj-AE-uMh"/>
+                            <outlet property="nextKeyView" destination="uCe-UN-bGU" id="WuF-7m-feu"/>
+                        </connections>
+                    </textField>
+                </subviews>
+                <constraints>
+                    <constraint firstItem="uCe-UN-bGU" firstAttribute="top" secondItem="cKz-tg-KZ2" secondAttribute="top" constant="21" id="0Yj-hp-bUj"/>
+                    <constraint firstAttribute="bottom" secondItem="lAP-ma-kOp" secondAttribute="bottom" constant="20" symbolic="YES" id="3ba-gf-64z"/>
+                    <constraint firstItem="cHy-cZ-lpX" firstAttribute="trailing" secondItem="tgR-Eb-ahM" secondAttribute="trailing" constant="-13" id="4l3-6G-6UJ"/>
+                    <constraint firstItem="fnJ-DC-Cu4" firstAttribute="leading" secondItem="cKz-tg-KZ2" secondAttribute="leading" constant="20" symbolic="YES" id="6F6-Dv-y0B"/>
+                    <constraint firstItem="k6y-Xu-zKq" firstAttribute="trailing" secondItem="N2N-ho-Nd4" secondAttribute="trailing" id="7cJ-Vm-Q8C"/>
+                    <constraint firstItem="uCe-UN-bGU" firstAttribute="leading" secondItem="8u3-t3-gHJ" secondAttribute="leading" id="CvP-M0-XoK"/>
+                    <constraint firstItem="hKY-C6-Ey5" firstAttribute="trailing" relation="greaterThanOrEqual" secondItem="cHy-cZ-lpX" secondAttribute="trailing" id="ETh-lR-r53"/>
+                    <constraint firstItem="p2b-fb-e5h" firstAttribute="top" secondItem="mfv-yU-ucx" secondAttribute="bottom" constant="15" id="Ekj-by-bRe"/>
+                    <constraint firstItem="Aek-z3-wTI" firstAttribute="top" secondItem="nh0-Je-s4j" secondAttribute="bottom" constant="8" id="H9v-K7-ybI"/>
+                    <constraint firstItem="tgR-Eb-ahM" firstAttribute="leading" secondItem="k6y-Xu-zKq" secondAttribute="leading" id="JAf-35-k9X"/>
+                    <constraint firstItem="8u3-t3-gHJ" firstAttribute="trailing" secondItem="nh0-Je-s4j" secondAttribute="trailing" id="K7Z-f2-qvS"/>
+                    <constraint firstItem="p2b-fb-e5h" firstAttribute="trailing" secondItem="lAP-ma-kOp" secondAttribute="trailing" id="LVi-RB-g1X"/>
+                    <constraint firstItem="k6y-Xu-zKq" firstAttribute="baseline" secondItem="Aek-z3-wTI" secondAttribute="baseline" id="MBq-08-eus"/>
+                    <constraint firstItem="hKY-C6-Ey5" firstAttribute="leading" secondItem="cKz-tg-KZ2" secondAttribute="leading" constant="82" id="MLy-rI-fMB"/>
+                    <constraint firstAttribute="trailing" secondItem="fnJ-DC-Cu4" secondAttribute="trailing" constant="20" symbolic="YES" id="MPN-9i-cu2"/>
+                    <constraint firstItem="fnJ-DC-Cu4" firstAttribute="top" secondItem="8u3-t3-gHJ" secondAttribute="bottom" constant="8" symbolic="YES" id="NRA-7p-7DX"/>
+                    <constraint firstItem="nh0-Je-s4j" firstAttribute="top" secondItem="fnJ-DC-Cu4" secondAttribute="bottom" constant="8" symbolic="YES" id="Obj-m9-Rg2"/>
+                    <constraint firstItem="cHy-cZ-lpX" firstAttribute="leading" secondItem="cKz-tg-KZ2" secondAttribute="leading" constant="36" id="Q0v-mq-v5W"/>
+                    <constraint firstAttribute="trailing" secondItem="uCe-UN-bGU" secondAttribute="trailing" constant="22" id="R0c-9E-Sa2"/>
+                    <constraint firstItem="nh0-Je-s4j" firstAttribute="leading" secondItem="Aek-z3-wTI" secondAttribute="leading" id="R2h-36-0lh"/>
+                    <constraint firstItem="lAP-ma-kOp" firstAttribute="top" secondItem="p2b-fb-e5h" secondAttribute="bottom" constant="10" symbolic="YES" id="U8Y-gK-D4g"/>
+                    <constraint firstItem="nh0-Je-s4j" firstAttribute="trailing" secondItem="Aek-z3-wTI" secondAttribute="trailing" id="UeT-s2-tJU"/>
+                    <constraint firstItem="st8-oF-u8K" firstAttribute="firstBaseline" secondItem="lAP-ma-kOp" secondAttribute="firstBaseline" id="WZW-xw-gWY"/>
+                    <constraint firstItem="Aek-z3-wTI" firstAttribute="leading" secondItem="p2b-fb-e5h" secondAttribute="leading" id="Wtq-UW-xu0"/>
+                    <constraint firstItem="uCe-UN-bGU" firstAttribute="leading" secondItem="hKY-C6-Ey5" secondAttribute="trailing" constant="7" id="Yoe-6S-dVa"/>
+                    <constraint firstItem="8u3-t3-gHJ" firstAttribute="top" secondItem="uCe-UN-bGU" secondAttribute="bottom" constant="8" id="Z4k-7y-hlt"/>
+                    <constraint firstItem="8u3-t3-gHJ" firstAttribute="leading" secondItem="nh0-Je-s4j" secondAttribute="leading" id="aKD-eC-ctj"/>
+                    <constraint firstItem="uCe-UN-bGU" firstAttribute="trailing" secondItem="8u3-t3-gHJ" secondAttribute="trailing" id="d8q-xG-gN5"/>
+                    <constraint firstItem="N2N-ho-Nd4" firstAttribute="baseline" secondItem="p2b-fb-e5h" secondAttribute="baseline" id="ekv-0P-iPx"/>
+                    <constraint firstItem="N2N-ho-Nd4" firstAttribute="trailing" secondItem="st8-oF-u8K" secondAttribute="trailing" constant="-11" id="gBi-JS-Yyg"/>
+                    <constraint firstItem="k6y-Xu-zKq" firstAttribute="firstBaseline" secondItem="Aek-z3-wTI" secondAttribute="firstBaseline" id="gVC-4p-xmV"/>
+                    <constraint firstItem="tgR-Eb-ahM" firstAttribute="trailing" secondItem="k6y-Xu-zKq" secondAttribute="trailing" constant="13" id="gau-lQ-9Cw"/>
+                    <constraint firstItem="tgR-Eb-ahM" firstAttribute="centerY" secondItem="nh0-Je-s4j" secondAttribute="centerY" id="iKS-va-OPz"/>
+                    <constraint firstItem="mfv-yU-ucx" firstAttribute="top" secondItem="Aek-z3-wTI" secondAttribute="bottom" constant="17" id="ioU-2f-R17"/>
+                    <constraint firstItem="mfv-yU-ucx" firstAttribute="trailing" secondItem="p2b-fb-e5h" secondAttribute="trailing" id="jix-1r-wap"/>
+                    <constraint firstItem="N2N-ho-Nd4" firstAttribute="firstBaseline" secondItem="p2b-fb-e5h" secondAttribute="firstBaseline" id="l63-Rn-vLq"/>
+                    <constraint firstItem="p2b-fb-e5h" firstAttribute="leading" secondItem="lAP-ma-kOp" secondAttribute="leading" id="lbO-n3-8b4"/>
+                    <constraint firstItem="st8-oF-u8K" firstAttribute="baseline" secondItem="lAP-ma-kOp" secondAttribute="baseline" id="m1V-Fb-WCQ"/>
+                    <constraint firstItem="fnJ-DC-Cu4" firstAttribute="top" secondItem="cHy-cZ-lpX" secondAttribute="bottom" constant="10" id="miH-7A-wqd"/>
+                    <constraint firstItem="fnJ-DC-Cu4" firstAttribute="leading" secondItem="tgR-Eb-ahM" secondAttribute="leading" id="owh-fv-zB2"/>
+                    <constraint firstItem="nh0-Je-s4j" firstAttribute="baseline" secondItem="tgR-Eb-ahM" secondAttribute="firstBaseline" id="qD4-m4-fx6"/>
+                    <constraint firstItem="Aek-z3-wTI" firstAttribute="trailing" secondItem="mfv-yU-ucx" secondAttribute="trailing" id="rZ5-VF-OuE"/>
+                    <constraint firstItem="k6y-Xu-zKq" firstAttribute="leading" secondItem="mfv-yU-ucx" secondAttribute="leading" id="rnf-OF-NwB"/>
+                    <constraint firstItem="mfv-yU-ucx" firstAttribute="leading" secondItem="N2N-ho-Nd4" secondAttribute="leading" id="tEO-RP-hhr"/>
+                    <constraint firstItem="hKY-C6-Ey5" firstAttribute="centerY" secondItem="uCe-UN-bGU" secondAttribute="centerY" id="vdg-YE-yMG"/>
+                    <constraint firstItem="8u3-t3-gHJ" firstAttribute="baseline" secondItem="cHy-cZ-lpX" secondAttribute="firstBaseline" id="wSx-0L-MpG"/>
+                    <constraint firstItem="hKY-C6-Ey5" firstAttribute="firstBaseline" secondItem="uCe-UN-bGU" secondAttribute="firstBaseline" id="yhc-CA-5Rm"/>
+                    <constraint firstItem="N2N-ho-Nd4" firstAttribute="leading" secondItem="st8-oF-u8K" secondAttribute="leading" id="yjK-qR-5aA"/>
+                </constraints>
+            </view>
+            <connections>
+                <outlet property="initialFirstResponder" destination="uCe-UN-bGU" id="KYA-Yv-lvg"/>
+            </connections>
+            <point key="canvasLocation" x="-826" y="-1453"/>
+        </window>
+        <menuItem title="Item" id="DcK-eK-68c" userLabel="Actions Menu">
+            <modifierMask key="keyEquivalentModifierMask"/>
+            <menu key="submenu" title="Actions" id="813" userLabel="Actions">
+                <items>
+                    <menuItem title="Run" keyEquivalent="r" id="816">
+                        <connections>
+                            <action selector="doRunStop:" target="-2" id="nV3-xE-I9E"/>
+                        </connections>
+                    </menuItem>
+                    <menuItem title="Juice" keyEquivalent="j" id="LXB-jk-fPw">
+                        <connections>
+                            <action selector="doReward:" target="-2" id="dia-SF-egg"/>
+                        </connections>
+                    </menuItem>
+                    <menuItem isSeparatorItem="YES" id="815">
+                        <modifierMask key="keyEquivalentModifierMask" command="YES"/>
+                    </menuItem>
+                    <menuItem title="Switch to RFMap" keyEquivalent="M" id="1129">
+                        <connections>
+                            <action selector="doRFMap:" target="-2" id="1131"/>
+                            <binding destination="498" name="enabled" keyPath="values.STCTaskStatus" id="1887">
+                                <dictionary key="options">
+                                    <string key="NSValueTransformerName">TaskStatusIdleAndNoFileTransformer</string>
+                                </dictionary>
+                            </binding>
+                        </connections>
+                    </menuItem>
+                    <menuItem isSeparatorItem="YES" id="1130">
+                        <modifierMask key="keyEquivalentModifierMask" command="YES"/>
+                    </menuItem>
+                    <menuItem title="Reset" keyEquivalent="-" id="817">
+                        <connections>
+                            <action selector="doReset:" target="-2" id="976"/>
+                            <binding destination="498" name="enabled" keyPath="values.STCTaskStatus" id="1886">
+                                <dictionary key="options">
+                                    <string key="NSValueTransformerName">TaskStatusNoFileTransformer</string>
+                                </dictionary>
+                            </binding>
+                        </connections>
+                    </menuItem>
+                </items>
+                <connections>
+                    <outlet property="delegate" destination="-2" id="mMj-HR-Eu8"/>
+                </connections>
+            </menu>
+        </menuItem>
+        <menuItem title="Settings Menu" id="20X-bl-wJg" userLabel="Settings Menu">
+            <modifierMask key="keyEquivalentModifierMask"/>
+            <menu key="submenu" title="Settings Menu" autoenablesItems="NO" id="818" userLabel="Settings">
+                <items>
+                    <menuItem title="Stimulus Settings…" keyEquivalent="1" id="820">
+                        <connections>
+                            <action selector="makeKeyAndOrderFront:" target="594" id="825"/>
+                        </connections>
+                    </menuItem>
+                    <menuItem title="Staircase Settings…" keyEquivalent="2" id="OId-pI-m1g">
+                        <connections>
+                            <action selector="makeKeyAndOrderFront:" target="XkQ-Zx-Ws7" id="mN4-bL-xKb"/>
+                        </connections>
+                    </menuItem>
+                    <menuItem isSeparatorItem="YES" id="Iy5-n1-35g"/>
+                    <menuItem title="Select Setting File…" keyEquivalent="3" id="erA-eq-Chm">
+                        <connections>
+                            <action selector="doSettings:" target="-2" id="WL4-bZ-b2Q"/>
+                            <binding destination="498" name="enabled" keyPath="values.STCTaskStatus" id="tb2-ld-BYw">
+                                <dictionary key="options">
+                                    <string key="NSValueTransformerName">TaskStatusIdleAndNoFileTransformer</string>
+                                </dictionary>
+                            </binding>
+                        </connections>
+                    </menuItem>
+                </items>
+            </menu>
+        </menuItem>
+    </objects>
+</document>

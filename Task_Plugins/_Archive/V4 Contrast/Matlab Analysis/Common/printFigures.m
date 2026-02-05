@@ -1,0 +1,1 @@
+function printFigures(first, last);% printFigures Print a contiguous group of figuresfor f = first:last;	figure(f);	set(f, 'PaperOrientation', 'portrait',...		'PaperType', 'usletter',...		'PaperUnits', 'inches', ...		'PaperPosition', [0.25 0.25 8.0 10.5]);	print -dpsc2;end

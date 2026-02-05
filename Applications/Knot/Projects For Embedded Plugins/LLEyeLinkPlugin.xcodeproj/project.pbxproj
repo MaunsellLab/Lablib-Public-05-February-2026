@@ -1,0 +1,392 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 54;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		6952D55E27860DD000489182 /* eyelink_core.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 6952D55D27860D7A00489182 /* eyelink_core.framework */; };
+		6952D56227860E5E00489182 /* Lablib.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 696AA39D1F3CD8B700D7549B /* Lablib.framework */; };
+		696DF5AA0EB8A8F80004FC8E /* LLEyeLinkDataDevice.m in Sources */ = {isa = PBXBuildFile; fileRef = FC0ED4650CA064BC00BE2453 /* LLEyeLinkDataDevice.m */; };
+		69FAC4341FD35FF500148EB1 /* LLEyeLinkMonitorSettings.xib in Resources */ = {isa = PBXBuildFile; fileRef = 69FAC4321FD35FF500148EB1 /* LLEyeLinkMonitorSettings.xib */; };
+		69FAC4381FD3603F00148EB1 /* InfoPlist.strings in Resources */ = {isa = PBXBuildFile; fileRef = 69FAC4361FD3603E00148EB1 /* InfoPlist.strings */; };
+		FC0ED5220CA067EA00BE2453 /* Cocoa.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 1058C7B1FEA5585E11CA2CBB /* Cocoa.framework */; };
+		FC40598E0CD666E300F2E428 /* LLEyeLinkMonitor.m in Sources */ = {isa = PBXBuildFile; fileRef = FC40598D0CD666E300F2E428 /* LLEyeLinkMonitor.m */; };
+		FC4059A00CD6687000F2E428 /* LLEyeLinkMonitorSettings.m in Sources */ = {isa = PBXBuildFile; fileRef = FC40599F0CD6687000F2E428 /* LLEyeLinkMonitorSettings.m */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		0867D69BFE84028FC02AAC07 /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = /System/Library/Frameworks/Foundation.framework; sourceTree = "<absolute>"; };
+		0867D6A5FE840307C02AAC07 /* AppKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = AppKit.framework; path = /System/Library/Frameworks/AppKit.framework; sourceTree = "<absolute>"; };
+		1058C7B1FEA5585E11CA2CBB /* Cocoa.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Cocoa.framework; path = /System/Library/Frameworks/Cocoa.framework; sourceTree = "<absolute>"; };
+		3FA9CA632ABF9D85004E4BD8 /* DataPlugins Intel.xcconfig */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.xcconfig; name = "DataPlugins Intel.xcconfig"; path = "../../Configurations/DataPlugins Intel.xcconfig"; sourceTree = "<group>"; };
+		3FA9CA6B2ABF9DB4004E4BD8 /* DataPlugins Native.xcconfig */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.xcconfig; name = "DataPlugins Native.xcconfig"; path = "/Users/Shared/Lablib/Lablib-Core/Configurations/DataPlugins Native.xcconfig"; sourceTree = "<absolute>"; };
+		6920D8102A9444DF004DCB16 /* DataPlugins Universal.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; name = "DataPlugins Universal.xcconfig"; path = "../../Configurations/DataPlugins Universal.xcconfig"; sourceTree = "<group>"; };
+		6952D55D27860D7A00489182 /* eyelink_core.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = eyelink_core.framework; path = ../../../../../../Library/Frameworks/eyelink_core.framework; sourceTree = "<group>"; };
+		696AA39D1F3CD8B700D7549B /* Lablib.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Lablib.framework; path = ../../Frameworks/Lablib/build/Development/Lablib.framework; sourceTree = "<group>"; };
+		697BD6710988415500D9176F /* Info.plist */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		69D31ADC097C5B44001102CA /* LablibEyeLink.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = LablibEyeLink.h; sourceTree = "<group>"; };
+		69F2BB2F04D31F6300F95507 /* IOKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = IOKit.framework; path = /System/Library/Frameworks/IOKit.framework; sourceTree = "<absolute>"; };
+		69FAC4351FD3600500148EB1 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.xib; name = Base; path = Base.lproj/LLEyeLinkMonitorSettings.xib; sourceTree = "<group>"; };
+		69FAC4371FD3603E00148EB1 /* Base */ = {isa = PBXFileReference; fileEncoding = 10; lastKnownFileType = text.plist.strings; name = Base; path = Base.lproj/InfoPlist.strings; sourceTree = "<group>"; };
+		FC0ED4640CA064BC00BE2453 /* LLEyeLinkDataDevice.h */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.h; path = LLEyeLinkDataDevice.h; sourceTree = "<group>"; };
+		FC0ED4650CA064BC00BE2453 /* LLEyeLinkDataDevice.m */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.objc; path = LLEyeLinkDataDevice.m; sourceTree = "<group>"; };
+		FC4059800CD6669100F2E428 /* LLEyeLinkMonitor.h */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.h; path = LLEyeLinkMonitor.h; sourceTree = "<group>"; };
+		FC40598D0CD666E300F2E428 /* LLEyeLinkMonitor.m */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.objc; path = LLEyeLinkMonitor.m; sourceTree = "<group>"; };
+		FC4059980CD6682F00F2E428 /* LLEyeLinkMonitorSettings.h */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.h; path = LLEyeLinkMonitorSettings.h; sourceTree = "<group>"; };
+		FC40599F0CD6687000F2E428 /* LLEyeLinkMonitorSettings.m */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.objc; path = LLEyeLinkMonitorSettings.m; sourceTree = "<group>"; };
+		FCDA921E0CC017D4001C4E70 /* LLEyeLinkDataDevice.plugin */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = LLEyeLinkDataDevice.plugin; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		FC0ED5210CA067EA00BE2453 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				6952D55E27860DD000489182 /* eyelink_core.framework in Frameworks */,
+				FC0ED5220CA067EA00BE2453 /* Cocoa.framework in Frameworks */,
+				6952D56227860E5E00489182 /* Lablib.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		034768DFFF38A50411DB9C8B /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				FCDA921E0CC017D4001C4E70 /* LLEyeLinkDataDevice.plugin */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		0867D691FE84028FC02AAC07 /* LablibITC18 */ = {
+			isa = PBXGroup;
+			children = (
+				6970BC3E1F954A370058CE60 /* xcconfig */,
+				08FB77AEFE84172EC02AAC07 /* Classes */,
+				0867D69AFE84028FC02AAC07 /* Frameworks */,
+				32C88DFF0371C24200C91783 /* Other Sources */,
+				089C1665FE841158C02AAC07 /* Resources */,
+				697BD676098841E600D9176F /* Plists */,
+				034768DFFF38A50411DB9C8B /* Products */,
+			);
+			name = LablibITC18;
+			sourceTree = "<group>";
+		};
+		0867D69AFE84028FC02AAC07 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				6952D55D27860D7A00489182 /* eyelink_core.framework */,
+				696AA39D1F3CD8B700D7549B /* Lablib.framework */,
+				1058C7B1FEA5585E11CA2CBB /* Cocoa.framework */,
+				0867D6A5FE840307C02AAC07 /* AppKit.framework */,
+				0867D69BFE84028FC02AAC07 /* Foundation.framework */,
+				69F2BB2F04D31F6300F95507 /* IOKit.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		089C1665FE841158C02AAC07 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				69FAC4361FD3603E00148EB1 /* InfoPlist.strings */,
+				69FAC4321FD35FF500148EB1 /* LLEyeLinkMonitorSettings.xib */,
+			);
+			name = Resources;
+			sourceTree = "<group>";
+		};
+		08FB77AEFE84172EC02AAC07 /* Classes */ = {
+			isa = PBXGroup;
+			children = (
+				FC0ED4640CA064BC00BE2453 /* LLEyeLinkDataDevice.h */,
+				FC0ED4650CA064BC00BE2453 /* LLEyeLinkDataDevice.m */,
+				FC4059980CD6682F00F2E428 /* LLEyeLinkMonitorSettings.h */,
+				FC40599F0CD6687000F2E428 /* LLEyeLinkMonitorSettings.m */,
+				FC4059800CD6669100F2E428 /* LLEyeLinkMonitor.h */,
+				FC40598D0CD666E300F2E428 /* LLEyeLinkMonitor.m */,
+			);
+			name = Classes;
+			sourceTree = "<group>";
+		};
+		32C88DFF0371C24200C91783 /* Other Sources */ = {
+			isa = PBXGroup;
+			children = (
+				69D31ADC097C5B44001102CA /* LablibEyeLink.h */,
+			);
+			name = "Other Sources";
+			sourceTree = "<group>";
+		};
+		6970BC3E1F954A370058CE60 /* xcconfig */ = {
+			isa = PBXGroup;
+			children = (
+				3FA9CA632ABF9D85004E4BD8 /* DataPlugins Intel.xcconfig */,
+				3FA9CA6B2ABF9DB4004E4BD8 /* DataPlugins Native.xcconfig */,
+				6920D8102A9444DF004DCB16 /* DataPlugins Universal.xcconfig */,
+			);
+			name = xcconfig;
+			sourceTree = "<group>";
+		};
+		697BD676098841E600D9176F /* Plists */ = {
+			isa = PBXGroup;
+			children = (
+				697BD6710988415500D9176F /* Info.plist */,
+			);
+			name = Plists;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		FC0ED5120CA067EA00BE2453 /* LLEyeLink Plugin */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = FC0ED5270CA067EA00BE2453 /* Build configuration list for PBXNativeTarget "LLEyeLink Plugin" */;
+			buildPhases = (
+				FC0ED5130CA067EA00BE2453 /* Resources */,
+				FC0ED51A0CA067EA00BE2453 /* Sources */,
+				FC0ED5210CA067EA00BE2453 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "LLEyeLink Plugin";
+			productName = "LablibITC18 Plugin";
+			productReference = FCDA921E0CC017D4001C4E70 /* LLEyeLinkDataDevice.plugin */;
+			productType = "com.apple.product-type.bundle";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		0867D690FE84028FC02AAC07 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					FC0ED5120CA067EA00BE2453 = {
+						ProvisioningStyle = AUTOMATIC;
+					};
+				};
+			};
+			buildConfigurationList = 69B8D103088DAB78002FCFD4 /* Build configuration list for PBXProject "LLEyeLinkPlugin" */;
+			compatibilityVersion = "Xcode 10.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 1;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 0867D691FE84028FC02AAC07 /* LablibITC18 */;
+			productRefGroup = 034768DFFF38A50411DB9C8B /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				FC0ED5120CA067EA00BE2453 /* LLEyeLink Plugin */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		FC0ED5130CA067EA00BE2453 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				69FAC4341FD35FF500148EB1 /* LLEyeLinkMonitorSettings.xib in Resources */,
+				69FAC4381FD3603F00148EB1 /* InfoPlist.strings in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		FC0ED51A0CA067EA00BE2453 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				FC40598E0CD666E300F2E428 /* LLEyeLinkMonitor.m in Sources */,
+				FC4059A00CD6687000F2E428 /* LLEyeLinkMonitorSettings.m in Sources */,
+				696DF5AA0EB8A8F80004FC8E /* LLEyeLinkDataDevice.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXVariantGroup section */
+		69FAC4321FD35FF500148EB1 /* LLEyeLinkMonitorSettings.xib */ = {
+			isa = PBXVariantGroup;
+			children = (
+				69FAC4351FD3600500148EB1 /* Base */,
+			);
+			name = LLEyeLinkMonitorSettings.xib;
+			sourceTree = "<group>";
+		};
+		69FAC4361FD3603E00148EB1 /* InfoPlist.strings */ = {
+			isa = PBXVariantGroup;
+			children = (
+				69FAC4371FD3603E00148EB1 /* Base */,
+			);
+			name = InfoPlist.strings;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		6920D8112A9444EB004DCB16 /* Release Universal */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 6920D8102A9444DF004DCB16 /* DataPlugins Universal.xcconfig */;
+			buildSettings = {
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				DEAD_CODE_STRIPPING = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+			};
+			name = "Release Universal";
+		};
+		6920D8122A9444EB004DCB16 /* Release Universal */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = NO;
+				DEAD_CODE_STRIPPING = YES;
+				FRAMEWORK_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(LOCAL_LIBRARY_DIR)/Frameworks",
+				);
+				INFOPLIST_FILE = "$(SRCROOT)/Info.plist";
+				MACOSX_DEPLOYMENT_TARGET = 11.0;
+				MARKETING_VERSION = "";
+				OTHER_LDFLAGS = "";
+				PRODUCT_BUNDLE_IDENTIFIER = org.lablib.LLEyeLinkPlugin;
+				PRODUCT_NAME = LLEyeLinkDataDevice;
+			};
+			name = "Release Universal";
+		};
+		697F7EDA2AC0DF4B002C1B5E /* Release Native */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 3FA9CA6B2ABF9DB4004E4BD8 /* DataPlugins Native.xcconfig */;
+			buildSettings = {
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				DEAD_CODE_STRIPPING = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+			};
+			name = "Release Native";
+		};
+		697F7EDB2AC0DF4B002C1B5E /* Release Native */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = NO;
+				DEAD_CODE_STRIPPING = YES;
+				FRAMEWORK_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(LOCAL_LIBRARY_DIR)/Frameworks",
+				);
+				INFOPLIST_FILE = "$(SRCROOT)/Info.plist";
+				MACOSX_DEPLOYMENT_TARGET = 11.0;
+				MARKETING_VERSION = "";
+				OTHER_LDFLAGS = "";
+				PRODUCT_BUNDLE_IDENTIFIER = org.lablib.LLEyeLinkPlugin;
+				PRODUCT_NAME = LLEyeLinkDataDevice;
+			};
+			name = "Release Native";
+		};
+		69B8D104088DAB78002FCFD4 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 3FA9CA6B2ABF9DB4004E4BD8 /* DataPlugins Native.xcconfig */;
+			buildSettings = {
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				DEAD_CODE_STRIPPING = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				ONLY_ACTIVE_ARCH = YES;
+			};
+			name = Debug;
+		};
+		69B8D105088DAB78002FCFD4 /* Release Intel */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 3FA9CA632ABF9D85004E4BD8 /* DataPlugins Intel.xcconfig */;
+			buildSettings = {
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				DEAD_CODE_STRIPPING = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+			};
+			name = "Release Intel";
+		};
+		FC0ED5280CA067EA00BE2453 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = NO;
+				DEAD_CODE_STRIPPING = YES;
+				DEVELOPMENT_TEAM = E54G4AFC7H;
+				FRAMEWORK_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(LOCAL_LIBRARY_DIR)/Frameworks",
+				);
+				INFOPLIST_FILE = "$(SRCROOT)/Info.plist";
+				MACOSX_DEPLOYMENT_TARGET = 11.0;
+				MARKETING_VERSION = "";
+				OTHER_LDFLAGS = "";
+				PRODUCT_BUNDLE_IDENTIFIER = org.lablib.LLEyeLinkPlugin;
+				PRODUCT_NAME = LLEyeLinkDataDevice;
+			};
+			name = Debug;
+		};
+		FC0ED5290CA067EA00BE2453 /* Release Intel */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = NO;
+				DEAD_CODE_STRIPPING = YES;
+				DEVELOPMENT_TEAM = E54G4AFC7H;
+				FRAMEWORK_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(LOCAL_LIBRARY_DIR)/Frameworks",
+				);
+				INFOPLIST_FILE = "$(SRCROOT)/Info.plist";
+				MACOSX_DEPLOYMENT_TARGET = 11.0;
+				MARKETING_VERSION = "";
+				OTHER_LDFLAGS = "";
+				PRODUCT_BUNDLE_IDENTIFIER = org.lablib.LLEyeLinkPlugin;
+				PRODUCT_NAME = LLEyeLinkDataDevice;
+			};
+			name = "Release Intel";
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		69B8D103088DAB78002FCFD4 /* Build configuration list for PBXProject "LLEyeLinkPlugin" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				69B8D104088DAB78002FCFD4 /* Debug */,
+				69B8D105088DAB78002FCFD4 /* Release Intel */,
+				6920D8112A9444EB004DCB16 /* Release Universal */,
+				697F7EDA2AC0DF4B002C1B5E /* Release Native */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = "Release Native";
+		};
+		FC0ED5270CA067EA00BE2453 /* Build configuration list for PBXNativeTarget "LLEyeLink Plugin" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				FC0ED5280CA067EA00BE2453 /* Debug */,
+				FC0ED5290CA067EA00BE2453 /* Release Intel */,
+				6920D8122A9444EB004DCB16 /* Release Universal */,
+				697F7EDB2AC0DF4B002C1B5E /* Release Native */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = "Release Native";
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 0867D690FE84028FC02AAC07 /* Project object */;
+}

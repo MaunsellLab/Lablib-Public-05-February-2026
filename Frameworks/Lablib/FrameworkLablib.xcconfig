@@ -1,0 +1,30 @@
+// Architectures
+// Assets
+// Build Locations
+//  Configuration build must be set to get product in the right place. SYMROOT doesn't do it
+CONFIGURATION_BUILD_DIR = $(PROJECT_DIR)/build/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)
+// Build Options
+// Deployment
+INSTALL_PATH = @executable_path/../Frameworks
+SKIP_INSTALL = YES
+// Headers
+// Kernel Module
+// Linking
+DYLIB_COMPATIBILITY_VERSION = 1
+DYLIB_CURRENT_VERSION = 1
+//OTHER_LDFLAGS = -seg1addr 0xd2000000
+// Packaging
+//INFOPLIST_FILE = LablibITC18_Framework.plist
+FRAMEWORK_VERSION = A
+//PRODUCT_BUNDLE_IDENTIFIER = lablib.lablibMatlab
+//PRODUCT_NAME = LablibMatlab
+//WRAPPER_EXTENSION = framework
+// Search Paths
+//HEADER_SEARCH_PATHS = $(LL_MATLAB_PATH)/extern/include
+//LIBRARY_SEARCH_PATHS = $(LL_MATLAB_PATH)/bin/maci64 $(LL_MATLAB_PATH)/sys/os/maci64
+// Signing
+// Testing
+// Text-Based API
+// Versioning
+
+//CLANG_WARN_DOCUMENTATION_COMMENTS = NO

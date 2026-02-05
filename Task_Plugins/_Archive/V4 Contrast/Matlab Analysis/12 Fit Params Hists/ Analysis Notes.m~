@@ -1,0 +1,9 @@
+For the manuscript:
+
+    Used cellfit to make the fit summaries for valid files.  I set the criterion to 20 repeats for 5
+        orientations (100) or 9 repeats for 12 (because 12 is 11 gabors, * 9 is 100 stim).  This yields
+        134 files, 80 from Porthos and 54 from Athos
+        
+    Used responseParameters to make plot of c50, Rmax and n distributions for the attended condition.
+    
+    

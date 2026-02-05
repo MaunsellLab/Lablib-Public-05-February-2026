@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>IDESourceControlProjectFavoriteDictionaryKey</key>
+	<false/>
+	<key>IDESourceControlProjectIdentifier</key>
+	<string>14DFB89B-1BA8-44DA-A2D5-E7B4223CE9F6</string>
+	<key>IDESourceControlProjectName</key>
+	<string>SignalDetection</string>
+	<key>IDESourceControlProjectOriginsDictionary</key>
+	<dict>
+		<key>CBF5B7DF-25A8-42E9-8CE1-03607AE85333</key>
+		<string>https://github.com/MaunsellLab/Lablib-Plugins.git</string>
+		<key>F232F11A-A8AF-49AC-89C9-26E5F8ABC509</key>
+		<string>https://github.com/MaunsellLab/Lablib.git</string>
+	</dict>
+	<key>IDESourceControlProjectPath</key>
+	<string>SignalDetection/SignalDetection.xcodeproj/project.xcworkspace</string>
+	<key>IDESourceControlProjectRelativeInstallPathDictionary</key>
+	<dict>
+		<key>CBF5B7DF-25A8-42E9-8CE1-03607AE85333</key>
+		<string>../../..</string>
+		<key>F232F11A-A8AF-49AC-89C9-26E5F8ABC509</key>
+		<string>../../../../../../Documents/Lablib</string>
+	</dict>
+	<key>IDESourceControlProjectURL</key>
+	<string>https://github.com/MaunsellLab/Lablib-Plugins.git</string>
+	<key>IDESourceControlProjectVersion</key>
+	<integer>110</integer>
+	<key>IDESourceControlProjectWCCIdentifier</key>
+	<string>CBF5B7DF-25A8-42E9-8CE1-03607AE85333</string>
+	<key>IDESourceControlProjectWCConfigurations</key>
+	<array>
+		<dict>
+			<key>IDESourceControlRepositoryExtensionIdentifierKey</key>
+			<string>public.vcs.git</string>
+			<key>IDESourceControlWCCIdentifierKey</key>
+			<string>F232F11A-A8AF-49AC-89C9-26E5F8ABC509</string>
+			<key>IDESourceControlWCCName</key>
+			<string>Lablib</string>
+		</dict>
+		<dict>
+			<key>IDESourceControlRepositoryExtensionIdentifierKey</key>
+			<string>public.vcs.git</string>
+			<key>IDESourceControlWCCIdentifierKey</key>
+			<string>CBF5B7DF-25A8-42E9-8CE1-03607AE85333</string>
+			<key>IDESourceControlWCCName</key>
+			<string>Lablib-Plugins</string>
+		</dict>
+	</array>
+</dict>
+</plist>

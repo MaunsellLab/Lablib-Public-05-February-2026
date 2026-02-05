@@ -1,0 +1,14 @@
+#include "Common Native.xcconfig"
+
+//CONFIGURATION_BUILD_DIR = /Applications/$(EFFECTIVE_PLATFORM_NAME)
+INSTALL_PATH = /Applications
+WRAPPER_EXTENSION = app
+ENABLE_HARDENED_RUNTIME = NO
+LIBRARY_SEARCH_PATHS = $(inherited) /usr/local/lib
+INFOPLIST_FILE = Info Native.plist
+
+LD_RUNPATH_SEARCH_PATHS[arch=x86_64] =  /Library/Frameworks @executable_path/../Frameworks $(LL_MATLAB_PATH)/bin/maci64
+LD_RUNPATH_SEARCH_PATHS[arch=arm64] =  /Library/Frameworks @executable_path/../Frameworks $(LL_MATLAB_PATH)/bin/maca64
+GENERATE_INFOPLIST_FILE = YES
+
+// Must specify PRODUCT_NAME in Build Settings

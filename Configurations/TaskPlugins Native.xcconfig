@@ -1,0 +1,4 @@
+#include "Common Native.xcconfig"
+
+OTHER_LDFLAGS = -weak_framework LablibMatlab
+WRAPPER_EXTENSION = plugin

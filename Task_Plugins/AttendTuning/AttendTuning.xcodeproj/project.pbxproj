@@ -1,0 +1,622 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 54;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		692B2AD51FB2AB9A00B01E30 /* InfoPlist.strings in Resources */ = {isa = PBXBuildFile; fileRef = 692B2AD31FB2AB9A00B01E30 /* InfoPlist.strings */; };
+		695C12F709B108880021A27D /* ASTFixateState.m in Sources */ = {isa = PBXBuildFile; fileRef = 695C12F609B108880021A27D /* ASTFixateState.m */; };
+		696C8A5A16FA5FCC00347F11 /* ASTBehaviorController.xib in Resources */ = {isa = PBXBuildFile; fileRef = 696C8A4E16FA5FCC00347F11 /* ASTBehaviorController.xib */; };
+		696C8A5C16FA5FCC00347F11 /* AttendTuning.xib in Resources */ = {isa = PBXBuildFile; fileRef = 696C8A5216FA5FCC00347F11 /* AttendTuning.xib */; };
+		696C8A5D16FA5FCC00347F11 /* ASTSpikeController.xib in Resources */ = {isa = PBXBuildFile; fileRef = 696C8A5416FA5FCC00347F11 /* ASTSpikeController.xib */; };
+		697F7DA62AC09E12002C1B5E /* Lablib.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 697F7DA52AC09E12002C1B5E /* Lablib.framework */; };
+		69BDCE44098BD2CA00578E91 /* ASTSpikeController.m in Sources */ = {isa = PBXBuildFile; fileRef = 69F13A6004716CF400F95509 /* ASTSpikeController.m */; };
+		69CDC4FA1702066E003C3C9E /* ASTSignalController.m in Sources */ = {isa = PBXBuildFile; fileRef = 69CDC4F91702066E003C3C9E /* ASTSignalController.m */; };
+		69CDC4FD17020A1B003C3C9E /* ASTSignalController.xib in Resources */ = {isa = PBXBuildFile; fileRef = 69CDC4FB17020A1B003C3C9E /* ASTSignalController.xib */; };
+		69E24E1C07A5C25B00DDC096 /* AttendTuning.m in Sources */ = {isa = PBXBuildFile; fileRef = 69E247CA07A5562500DDC096 /* AttendTuning.m */; };
+		69E24E1F07A5C25F00DDC096 /* ASTStimuli.m in Sources */ = {isa = PBXBuildFile; fileRef = 69EAD87004352E4F00F95509 /* ASTStimuli.m */; };
+		69E24E2807A5C27600DDC096 /* ASTSummaryController.m in Sources */ = {isa = PBXBuildFile; fileRef = 69B9AE730482FBDD00F95509 /* ASTSummaryController.m */; };
+		69E24E2E07A5C29800DDC096 /* ASTStateSystem.m in Sources */ = {isa = PBXBuildFile; fileRef = 694879F20486AA2000FE06D7 /* ASTStateSystem.m */; };
+		69E24E3207A5C29B00DDC096 /* ASTEndtrialState.m in Sources */ = {isa = PBXBuildFile; fileRef = 69E8A0410486D3B700FE06D7 /* ASTEndtrialState.m */; };
+		69E24E3407A5C29D00DDC096 /* ASTFixonState.m in Sources */ = {isa = PBXBuildFile; fileRef = 69E8A04D0486DB1300FE06D7 /* ASTFixonState.m */; };
+		69E24E3807A5C2A000DDC096 /* ASTIdleState.m in Sources */ = {isa = PBXBuildFile; fileRef = 694879FE0486B06A00FE06D7 /* ASTIdleState.m */; };
+		69E24E3A07A5C2A100DDC096 /* ASTIntertrialState.m in Sources */ = {isa = PBXBuildFile; fileRef = 6983253E0486BE9600FE06D7 /* ASTIntertrialState.m */; };
+		69E24E3C07A5C2A300DDC096 /* ASTStartStimState.m in Sources */ = {isa = PBXBuildFile; fileRef = 69E8A05D0486F0A700FE06D7 /* ASTStartStimState.m */; };
+		69E24E4607A5C2AE00DDC096 /* ASTSaccadeState.m in Sources */ = {isa = PBXBuildFile; fileRef = 69F443A405DEE56D000705E2 /* ASTSaccadeState.m */; };
+		69E24E4A07A5C2B000DDC096 /* ASTStarttrialState.m in Sources */ = {isa = PBXBuildFile; fileRef = 69E8A0450486D59800FE06D7 /* ASTStarttrialState.m */; };
+		69E24E4C07A5C2B200DDC096 /* ASTStopState.m in Sources */ = {isa = PBXBuildFile; fileRef = 694879FA0486AF9300FE06D7 /* ASTStopState.m */; };
+		69E24E5107A5C2BD00DDC096 /* main.m in Sources */ = {isa = PBXBuildFile; fileRef = 29B97316FDCFA39411CA2CEA /* main.m */; };
+		69E24E5307A5C2BE00DDC096 /* ASTUtilities.m in Sources */ = {isa = PBXBuildFile; fileRef = 69975550043E645C00F95509 /* ASTUtilities.m */; };
+		69E24E5C07A5C2D100DDC096 /* UserDefaults.plist in Resources */ = {isa = PBXBuildFile; fileRef = 696D8C8A075D683B0057453A /* UserDefaults.plist */; };
+		69E24E5E07A5C2E100DDC096 /* Cocoa.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 1058C7A1FEA54F0111CA2CBB /* Cocoa.framework */; };
+		D205372D2B925CEC000AB64D /* ASTPostSaccadeState.m in Sources */ = {isa = PBXBuildFile; fileRef = D205372C2B925CEC000AB64D /* ASTPostSaccadeState.m */; };
+		E951AAAB20DAA47D008019D7 /* ASTMatlabController.m in Sources */ = {isa = PBXBuildFile; fileRef = E951AAAA20DAA47D008019D7 /* ASTMatlabController.m */; };
+		E951AAAE20DAA970008019D7 /* Matlab in Resources */ = {isa = PBXBuildFile; fileRef = E951AAAD20DAA970008019D7 /* Matlab */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		1058C7A1FEA54F0111CA2CBB /* Cocoa.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Cocoa.framework; path = /System/Library/Frameworks/Cocoa.framework; sourceTree = "<absolute>"; };
+		29B97316FDCFA39411CA2CEA /* main.m */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.objc; path = main.m; sourceTree = "<group>"; };
+		3FA9CAC42ABFA9A7004E4BD8 /* TaskPlugins Intel.xcconfig */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.xcconfig; name = "TaskPlugins Intel.xcconfig"; path = "../../Configurations/TaskPlugins Intel.xcconfig"; sourceTree = "<group>"; };
+		3FA9CAC52ABFA9A7004E4BD8 /* TaskPlugins Native.xcconfig */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.xcconfig; name = "TaskPlugins Native.xcconfig"; path = "../../Configurations/TaskPlugins Native.xcconfig"; sourceTree = "<group>"; };
+		6920D84B2A944928004DCB16 /* TaskPlugins Universal.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; name = "TaskPlugins Universal.xcconfig"; path = "../../Configurations/TaskPlugins Universal.xcconfig"; sourceTree = "<group>"; };
+		692B2ACC1FB2AB7B00B01E30 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.xib; name = Base; path = Base.lproj/AttendTuning.xib; sourceTree = "<group>"; };
+		692B2ACD1FB2AB7B00B01E30 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.xib; name = Base; path = Base.lproj/ASTBehaviorController.xib; sourceTree = "<group>"; };
+		692B2ACF1FB2AB7B00B01E30 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.xib; name = Base; path = Base.lproj/ASTSignalController.xib; sourceTree = "<group>"; };
+		692B2AD01FB2AB7B00B01E30 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.xib; name = Base; path = Base.lproj/ASTSpikeController.xib; sourceTree = "<group>"; };
+		692B2AD41FB2AB9A00B01E30 /* Base */ = {isa = PBXFileReference; fileEncoding = 10; lastKnownFileType = text.plist.strings; name = Base; path = Base.lproj/InfoPlist.strings; sourceTree = "<group>"; };
+		694879F10486AA2000FE06D7 /* ASTStateSystem.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ASTStateSystem.h; sourceTree = "<group>"; };
+		694879F20486AA2000FE06D7 /* ASTStateSystem.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = ASTStateSystem.m; sourceTree = "<group>"; };
+		694879F90486AF9300FE06D7 /* ASTStopState.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ASTStopState.h; sourceTree = "<group>"; };
+		694879FA0486AF9300FE06D7 /* ASTStopState.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = ASTStopState.m; sourceTree = "<group>"; };
+		694879FD0486B06A00FE06D7 /* ASTIdleState.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ASTIdleState.h; sourceTree = "<group>"; };
+		694879FE0486B06A00FE06D7 /* ASTIdleState.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = ASTIdleState.m; sourceTree = "<group>"; };
+		695C12F509B108880021A27D /* ASTFixateState.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ASTFixateState.h; sourceTree = "<group>"; };
+		695C12F609B108880021A27D /* ASTFixateState.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = ASTFixateState.m; sourceTree = "<group>"; };
+		696D8C8A075D683B0057453A /* UserDefaults.plist */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = text.plist.xml; path = UserDefaults.plist; sourceTree = "<group>"; };
+		697F7DA52AC09E12002C1B5E /* Lablib.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Lablib.framework; path = "../../Frameworks/Lablib/build/Release Intel/Lablib.framework"; sourceTree = "<group>"; };
+		6983253D0486BE9600FE06D7 /* ASTIntertrialState.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ASTIntertrialState.h; sourceTree = "<group>"; };
+		6983253E0486BE9600FE06D7 /* ASTIntertrialState.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = ASTIntertrialState.m; sourceTree = "<group>"; };
+		69975550043E645C00F95509 /* ASTUtilities.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = ASTUtilities.m; sourceTree = "<group>"; };
+		69B9AE720482FBDD00F95509 /* ASTSummaryController.h */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.h; path = ASTSummaryController.h; sourceTree = "<group>"; };
+		69B9AE730482FBDD00F95509 /* ASTSummaryController.m */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.objc; path = ASTSummaryController.m; sourceTree = "<group>"; };
+		69CDC4F81702066E003C3C9E /* ASTSignalController.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ASTSignalController.h; sourceTree = "<group>"; };
+		69CDC4F91702066E003C3C9E /* ASTSignalController.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = ASTSignalController.m; sourceTree = "<group>"; };
+		69E247A207A5527C00DDC096 /* AST.h */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.h; path = AST.h; sourceTree = "<group>"; };
+		69E247A907A5529700DDC096 /* Info.plist */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		69E247C907A5562500DDC096 /* AttendTuning.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = AttendTuning.h; sourceTree = "<group>"; };
+		69E247CA07A5562500DDC096 /* AttendTuning.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = AttendTuning.m; sourceTree = "<group>"; };
+		69E24E1607A5C21F00DDC096 /* AttendTuning.bundle */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = AttendTuning.bundle; sourceTree = BUILT_PRODUCTS_DIR; };
+		69E7FC6E04DBE6EF00F95507 /* ASTUtilities.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ASTUtilities.h; sourceTree = "<group>"; };
+		69E8A0400486D3B700FE06D7 /* ASTEndtrialState.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ASTEndtrialState.h; sourceTree = "<group>"; };
+		69E8A0410486D3B700FE06D7 /* ASTEndtrialState.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = ASTEndtrialState.m; sourceTree = "<group>"; };
+		69E8A0440486D59800FE06D7 /* ASTStarttrialState.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ASTStarttrialState.h; sourceTree = "<group>"; };
+		69E8A0450486D59800FE06D7 /* ASTStarttrialState.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = ASTStarttrialState.m; sourceTree = "<group>"; };
+		69E8A04C0486DB1300FE06D7 /* ASTFixonState.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ASTFixonState.h; sourceTree = "<group>"; };
+		69E8A04D0486DB1300FE06D7 /* ASTFixonState.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = ASTFixonState.m; sourceTree = "<group>"; };
+		69E8A05C0486F0A700FE06D7 /* ASTStartStimState.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ASTStartStimState.h; sourceTree = "<group>"; };
+		69E8A05D0486F0A700FE06D7 /* ASTStartStimState.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = ASTStartStimState.m; sourceTree = "<group>"; };
+		69EAD86F04352E4F00F95509 /* ASTStimuli.h */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.h; path = ASTStimuli.h; sourceTree = "<group>"; };
+		69EAD87004352E4F00F95509 /* ASTStimuli.m */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.objc; path = ASTStimuli.m; sourceTree = "<group>"; };
+		69F13A5F04716CF400F95509 /* ASTSpikeController.h */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.h; path = ASTSpikeController.h; sourceTree = "<group>"; };
+		69F13A6004716CF400F95509 /* ASTSpikeController.m */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.objc; path = ASTSpikeController.m; sourceTree = "<group>"; };
+		69F443A305DEE56D000705E2 /* ASTSaccadeState.h */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.h; path = ASTSaccadeState.h; sourceTree = "<group>"; };
+		69F443A405DEE56D000705E2 /* ASTSaccadeState.m */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.objc; path = ASTSaccadeState.m; sourceTree = "<group>"; };
+		D205372C2B925CEC000AB64D /* ASTPostSaccadeState.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = ASTPostSaccadeState.m; sourceTree = "<group>"; };
+		D205372E2B925D81000AB64D /* ASTPostSaccadeState.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = ASTPostSaccadeState.h; sourceTree = "<group>"; };
+		E92187811F0D7DE1000C3457 /* Notes.txt */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text; path = Notes.txt; sourceTree = "<group>"; };
+		E951AAA920DAA44F008019D7 /* ASTMatlabController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = ASTMatlabController.h; sourceTree = "<group>"; };
+		E951AAAA20DAA47D008019D7 /* ASTMatlabController.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = ASTMatlabController.m; sourceTree = "<group>"; };
+		E951AAAD20DAA970008019D7 /* Matlab */ = {isa = PBXFileReference; lastKnownFileType = folder; path = Matlab; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		69E24E1407A5C21F00DDC096 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				69E24E5E07A5C2E100DDC096 /* Cocoa.framework in Frameworks */,
+				697F7DA62AC09E12002C1B5E /* Lablib.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		080E96DDFE201D6D7F000001 /* Classes */ = {
+			isa = PBXGroup;
+			children = (
+				696D3833059E19DE0018E5D5 /* Controllers */,
+				694879ED0486A83B00FE06D7 /* On-line Display */,
+				694879EE0486A85E00FE06D7 /* State System */,
+			);
+			name = Classes;
+			sourceTree = "<group>";
+		};
+		19C28FACFE9D520D11CA2CBB /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				69E24E1607A5C21F00DDC096 /* AttendTuning.bundle */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		29B97314FDCFA39411CA2CEA /* terstes */ = {
+			isa = PBXGroup;
+			children = (
+				E92187811F0D7DE1000C3457 /* Notes.txt */,
+				699A250E1F9645E9008E0FC9 /* External Configurations */,
+				080E96DDFE201D6D7F000001 /* Classes */,
+				29B97315FDCFA39411CA2CEA /* Other Sources */,
+				29B97317FDCFA39411CA2CEA /* Resources */,
+				69C1CC640827E43C00A71FDE /* Plists */,
+				29B97323FDCFA39411CA2CEA /* Frameworks */,
+				19C28FACFE9D520D11CA2CBB /* Products */,
+			);
+			name = terstes;
+			sourceTree = "<group>";
+		};
+		29B97315FDCFA39411CA2CEA /* Other Sources */ = {
+			isa = PBXGroup;
+			children = (
+				69E247A207A5527C00DDC096 /* AST.h */,
+				29B97316FDCFA39411CA2CEA /* main.m */,
+				69E7FC6E04DBE6EF00F95507 /* ASTUtilities.h */,
+				69975550043E645C00F95509 /* ASTUtilities.m */,
+			);
+			name = "Other Sources";
+			sourceTree = "<group>";
+		};
+		29B97317FDCFA39411CA2CEA /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				E951AAAD20DAA970008019D7 /* Matlab */,
+				692B2AD31FB2AB9A00B01E30 /* InfoPlist.strings */,
+				696C8A5216FA5FCC00347F11 /* AttendTuning.xib */,
+				696C8A4E16FA5FCC00347F11 /* ASTBehaviorController.xib */,
+				69CDC4FB17020A1B003C3C9E /* ASTSignalController.xib */,
+				696C8A5416FA5FCC00347F11 /* ASTSpikeController.xib */,
+			);
+			name = Resources;
+			sourceTree = "<group>";
+		};
+		29B97323FDCFA39411CA2CEA /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				697F7DA52AC09E12002C1B5E /* Lablib.framework */,
+				1058C7A1FEA54F0111CA2CBB /* Cocoa.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		694879ED0486A83B00FE06D7 /* On-line Display */ = {
+			isa = PBXGroup;
+			children = (
+				69CDC4F81702066E003C3C9E /* ASTSignalController.h */,
+				69CDC4F91702066E003C3C9E /* ASTSignalController.m */,
+				69F13A5F04716CF400F95509 /* ASTSpikeController.h */,
+				69F13A6004716CF400F95509 /* ASTSpikeController.m */,
+				69B9AE720482FBDD00F95509 /* ASTSummaryController.h */,
+				69B9AE730482FBDD00F95509 /* ASTSummaryController.m */,
+				E951AAA920DAA44F008019D7 /* ASTMatlabController.h */,
+				E951AAAA20DAA47D008019D7 /* ASTMatlabController.m */,
+			);
+			name = "On-line Display";
+			sourceTree = "<group>";
+		};
+		694879EE0486A85E00FE06D7 /* State System */ = {
+			isa = PBXGroup;
+			children = (
+				694879F10486AA2000FE06D7 /* ASTStateSystem.h */,
+				694879F20486AA2000FE06D7 /* ASTStateSystem.m */,
+				69E8A0400486D3B700FE06D7 /* ASTEndtrialState.h */,
+				69E8A0410486D3B700FE06D7 /* ASTEndtrialState.m */,
+				695C12F509B108880021A27D /* ASTFixateState.h */,
+				695C12F609B108880021A27D /* ASTFixateState.m */,
+				69E8A04C0486DB1300FE06D7 /* ASTFixonState.h */,
+				69E8A04D0486DB1300FE06D7 /* ASTFixonState.m */,
+				694879FD0486B06A00FE06D7 /* ASTIdleState.h */,
+				694879FE0486B06A00FE06D7 /* ASTIdleState.m */,
+				6983253D0486BE9600FE06D7 /* ASTIntertrialState.h */,
+				6983253E0486BE9600FE06D7 /* ASTIntertrialState.m */,
+				69F443A305DEE56D000705E2 /* ASTSaccadeState.h */,
+				69F443A405DEE56D000705E2 /* ASTSaccadeState.m */,
+				69E8A05C0486F0A700FE06D7 /* ASTStartStimState.h */,
+				69E8A05D0486F0A700FE06D7 /* ASTStartStimState.m */,
+				69E8A0440486D59800FE06D7 /* ASTStarttrialState.h */,
+				69E8A0450486D59800FE06D7 /* ASTStarttrialState.m */,
+				694879F90486AF9300FE06D7 /* ASTStopState.h */,
+				694879FA0486AF9300FE06D7 /* ASTStopState.m */,
+				D205372E2B925D81000AB64D /* ASTPostSaccadeState.h */,
+				D205372C2B925CEC000AB64D /* ASTPostSaccadeState.m */,
+			);
+			name = "State System";
+			sourceTree = "<group>";
+		};
+		696D3833059E19DE0018E5D5 /* Controllers */ = {
+			isa = PBXGroup;
+			children = (
+				69E247C907A5562500DDC096 /* AttendTuning.h */,
+				69E247CA07A5562500DDC096 /* AttendTuning.m */,
+				69EAD86F04352E4F00F95509 /* ASTStimuli.h */,
+				69EAD87004352E4F00F95509 /* ASTStimuli.m */,
+			);
+			name = Controllers;
+			sourceTree = "<group>";
+		};
+		699A250E1F9645E9008E0FC9 /* External Configurations */ = {
+			isa = PBXGroup;
+			children = (
+				3FA9CAC52ABFA9A7004E4BD8 /* TaskPlugins Native.xcconfig */,
+				6920D84B2A944928004DCB16 /* TaskPlugins Universal.xcconfig */,
+				3FA9CAC42ABFA9A7004E4BD8 /* TaskPlugins Intel.xcconfig */,
+			);
+			name = "External Configurations";
+			sourceTree = "<group>";
+		};
+		69C1CC640827E43C00A71FDE /* Plists */ = {
+			isa = PBXGroup;
+			children = (
+				696D8C8A075D683B0057453A /* UserDefaults.plist */,
+				69E247A907A5529700DDC096 /* Info.plist */,
+			);
+			name = Plists;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		69E24E1507A5C21F00DDC096 /* AttendTuning */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 69B8D0E9088DAADA002FCFD4 /* Build configuration list for PBXNativeTarget "AttendTuning" */;
+			buildPhases = (
+				69E24E1207A5C21F00DDC096 /* Resources */,
+				69E24E1307A5C21F00DDC096 /* Sources */,
+				69E24E1407A5C21F00DDC096 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = AttendTuning;
+			productName = OrientationChange;
+			productReference = 69E24E1607A5C21F00DDC096 /* AttendTuning.bundle */;
+			productType = "com.apple.product-type.bundle";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		29B97313FDCFA39411CA2CEA /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1630;
+			};
+			buildConfigurationList = 69B8D0ED088DAADA002FCFD4 /* Build configuration list for PBXProject "AttendTuning" */;
+			compatibilityVersion = "Xcode 8.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 1;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 29B97314FDCFA39411CA2CEA /* terstes */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				69E24E1507A5C21F00DDC096 /* AttendTuning */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		69E24E1207A5C21F00DDC096 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				69E24E5C07A5C2D100DDC096 /* UserDefaults.plist in Resources */,
+				696C8A5A16FA5FCC00347F11 /* ASTBehaviorController.xib in Resources */,
+				696C8A5C16FA5FCC00347F11 /* AttendTuning.xib in Resources */,
+				696C8A5D16FA5FCC00347F11 /* ASTSpikeController.xib in Resources */,
+				E951AAAE20DAA970008019D7 /* Matlab in Resources */,
+				692B2AD51FB2AB9A00B01E30 /* InfoPlist.strings in Resources */,
+				69CDC4FD17020A1B003C3C9E /* ASTSignalController.xib in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		69E24E1307A5C21F00DDC096 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				69E24E5107A5C2BD00DDC096 /* main.m in Sources */,
+				69E24E1C07A5C25B00DDC096 /* AttendTuning.m in Sources */,
+				69E24E1F07A5C25F00DDC096 /* ASTStimuli.m in Sources */,
+				E951AAAB20DAA47D008019D7 /* ASTMatlabController.m in Sources */,
+				69E24E2807A5C27600DDC096 /* ASTSummaryController.m in Sources */,
+				D205372D2B925CEC000AB64D /* ASTPostSaccadeState.m in Sources */,
+				69E24E2E07A5C29800DDC096 /* ASTStateSystem.m in Sources */,
+				69E24E3207A5C29B00DDC096 /* ASTEndtrialState.m in Sources */,
+				69E24E3407A5C29D00DDC096 /* ASTFixonState.m in Sources */,
+				69E24E3807A5C2A000DDC096 /* ASTIdleState.m in Sources */,
+				69E24E3A07A5C2A100DDC096 /* ASTIntertrialState.m in Sources */,
+				69E24E3C07A5C2A300DDC096 /* ASTStartStimState.m in Sources */,
+				69E24E4607A5C2AE00DDC096 /* ASTSaccadeState.m in Sources */,
+				69E24E4A07A5C2B000DDC096 /* ASTStarttrialState.m in Sources */,
+				69E24E4C07A5C2B200DDC096 /* ASTStopState.m in Sources */,
+				69E24E5307A5C2BE00DDC096 /* ASTUtilities.m in Sources */,
+				69BDCE44098BD2CA00578E91 /* ASTSpikeController.m in Sources */,
+				695C12F709B108880021A27D /* ASTFixateState.m in Sources */,
+				69CDC4FA1702066E003C3C9E /* ASTSignalController.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXVariantGroup section */
+		692B2AD31FB2AB9A00B01E30 /* InfoPlist.strings */ = {
+			isa = PBXVariantGroup;
+			children = (
+				692B2AD41FB2AB9A00B01E30 /* Base */,
+			);
+			name = InfoPlist.strings;
+			sourceTree = "<group>";
+		};
+		696C8A4E16FA5FCC00347F11 /* ASTBehaviorController.xib */ = {
+			isa = PBXVariantGroup;
+			children = (
+				692B2ACD1FB2AB7B00B01E30 /* Base */,
+			);
+			name = ASTBehaviorController.xib;
+			sourceTree = "<group>";
+		};
+		696C8A5216FA5FCC00347F11 /* AttendTuning.xib */ = {
+			isa = PBXVariantGroup;
+			children = (
+				692B2ACC1FB2AB7B00B01E30 /* Base */,
+			);
+			name = AttendTuning.xib;
+			sourceTree = "<group>";
+		};
+		696C8A5416FA5FCC00347F11 /* ASTSpikeController.xib */ = {
+			isa = PBXVariantGroup;
+			children = (
+				692B2AD01FB2AB7B00B01E30 /* Base */,
+			);
+			name = ASTSpikeController.xib;
+			sourceTree = "<group>";
+		};
+		69CDC4FB17020A1B003C3C9E /* ASTSignalController.xib */ = {
+			isa = PBXVariantGroup;
+			children = (
+				692B2ACF1FB2AB7B00B01E30 /* Base */,
+			);
+			name = ASTSignalController.xib;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		6920D84D2A944969004DCB16 /* Release Universal */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 6920D84B2A944928004DCB16 /* TaskPlugins Universal.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				DEAD_CODE_STRIPPING = YES;
+				DEVELOPMENT_TEAM = E54G4AFC7H;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+			};
+			name = "Release Universal";
+		};
+		6920D84E2A944969004DCB16 /* Release Universal */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				DEAD_CODE_STRIPPING = YES;
+				GCC_PREFIX_HEADER = "";
+				INFOPLIST_FILE = "$(SRCROOT)/Info.plist";
+				PRODUCT_BUNDLE_IDENTIFIER = lablib.AttendTuning;
+				PRODUCT_NAME = AttendTuning;
+			};
+			name = "Release Universal";
+		};
+		697F7EC62AC0DCBA002C1B5E /* Release Native */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 3FA9CAC52ABFA9A7004E4BD8 /* TaskPlugins Native.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				DEAD_CODE_STRIPPING = YES;
+				DEVELOPMENT_TEAM = E54G4AFC7H;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+			};
+			name = "Release Native";
+		};
+		697F7EC72AC0DCBA002C1B5E /* Release Native */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CODE_SIGN_STYLE = Manual;
+				DEAD_CODE_STRIPPING = YES;
+				DEVELOPMENT_TEAM = "";
+				GCC_PREFIX_HEADER = "";
+				INFOPLIST_FILE = "$(SRCROOT)/Info.plist";
+				PRODUCT_BUNDLE_IDENTIFIER = lablib.AttendTuning;
+				PRODUCT_NAME = AttendTuning;
+				PROVISIONING_PROFILE_SPECIFIER = "";
+			};
+			name = "Release Native";
+		};
+		69B8D0EA088DAADA002FCFD4 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				DEAD_CODE_STRIPPING = YES;
+				DEVELOPMENT_TEAM = E54G4AFC7H;
+				GCC_PREFIX_HEADER = "";
+				INFOPLIST_FILE = "$(SRCROOT)/Info.plist";
+				PRODUCT_BUNDLE_IDENTIFIER = lablib.AttendTuning;
+				PRODUCT_NAME = AttendTuning;
+				PROVISIONING_PROFILE_SPECIFIER = "";
+			};
+			name = Debug;
+		};
+		69B8D0EB088DAADA002FCFD4 /* Release Intel */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				DEAD_CODE_STRIPPING = YES;
+				DEVELOPMENT_TEAM = E54G4AFC7H;
+				GCC_PREFIX_HEADER = "";
+				INFOPLIST_FILE = "$(SRCROOT)/Info.plist";
+				PRODUCT_BUNDLE_IDENTIFIER = lablib.AttendTuning;
+				PRODUCT_NAME = AttendTuning;
+				PROVISIONING_PROFILE_SPECIFIER = "";
+			};
+			name = "Release Intel";
+		};
+		69B8D0EE088DAADA002FCFD4 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 3FA9CAC52ABFA9A7004E4BD8 /* TaskPlugins Native.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				DEAD_CODE_STRIPPING = YES;
+				DEVELOPMENT_TEAM = E54G4AFC7H;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				ONLY_ACTIVE_ARCH = YES;
+			};
+			name = Debug;
+		};
+		69B8D0EF088DAADA002FCFD4 /* Release Intel */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 3FA9CAC42ABFA9A7004E4BD8 /* TaskPlugins Intel.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				DEAD_CODE_STRIPPING = YES;
+				DEVELOPMENT_TEAM = E54G4AFC7H;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+			};
+			name = "Release Intel";
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		69B8D0E9088DAADA002FCFD4 /* Build configuration list for PBXNativeTarget "AttendTuning" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				69B8D0EA088DAADA002FCFD4 /* Debug */,
+				69B8D0EB088DAADA002FCFD4 /* Release Intel */,
+				6920D84E2A944969004DCB16 /* Release Universal */,
+				697F7EC72AC0DCBA002C1B5E /* Release Native */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = "Release Native";
+		};
+		69B8D0ED088DAADA002FCFD4 /* Build configuration list for PBXProject "AttendTuning" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				69B8D0EE088DAADA002FCFD4 /* Debug */,
+				69B8D0EF088DAADA002FCFD4 /* Release Intel */,
+				6920D84D2A944969004DCB16 /* Release Universal */,
+				697F7EC62AC0DCBA002C1B5E /* Release Native */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = "Release Native";
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 29B97313FDCFA39411CA2CEA /* Project object */;
+}

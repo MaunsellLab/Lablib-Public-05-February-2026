@@ -1,0 +1,604 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 48;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		690F2EBA1F9179B50034150E /* LablibITC18.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 690F2EB91F9179B40034150E /* LablibITC18.framework */; };
+		692B2AD51FB2AB9A00B01E30 /* InfoPlist.strings in Resources */ = {isa = PBXBuildFile; fileRef = 692B2AD31FB2AB9A00B01E30 /* InfoPlist.strings */; };
+		69493B5C24C4EBD10058956C /* Lablib.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 69493B5B24C4EBD10058956C /* Lablib.framework */; };
+		695982D2080209EB0090B9A6 /* SDSFixGraceState.m in Sources */ = {isa = PBXBuildFile; fileRef = 695982D0080209EB0090B9A6 /* SDSFixGraceState.m */; };
+		695C12F709B108880021A27D /* SDSFixateState.m in Sources */ = {isa = PBXBuildFile; fileRef = 695C12F609B108880021A27D /* SDSFixateState.m */; };
+		696C8A5A16FA5FCC00347F11 /* SDSBehaviorController.xib in Resources */ = {isa = PBXBuildFile; fileRef = 696C8A4E16FA5FCC00347F11 /* SDSBehaviorController.xib */; };
+		696C8A5B16FA5FCC00347F11 /* SDSEyeXYController.xib in Resources */ = {isa = PBXBuildFile; fileRef = 696C8A5016FA5FCC00347F11 /* SDSEyeXYController.xib */; };
+		696C8A5C16FA5FCC00347F11 /* SignalDetection4.xib in Resources */ = {isa = PBXBuildFile; fileRef = 696C8A5216FA5FCC00347F11 /* SignalDetection4.xib */; };
+		696C8A5D16FA5FCC00347F11 /* SDSSpikeController.xib in Resources */ = {isa = PBXBuildFile; fileRef = 696C8A5416FA5FCC00347F11 /* SDSSpikeController.xib */; };
+		696C8A5E16FA5FCC00347F11 /* SDSSummaryController.xib in Resources */ = {isa = PBXBuildFile; fileRef = 696C8A5616FA5FCC00347F11 /* SDSSummaryController.xib */; };
+		696C8A5F16FA5FCC00347F11 /* SDSXTController.xib in Resources */ = {isa = PBXBuildFile; fileRef = 696C8A5816FA5FCC00347F11 /* SDSXTController.xib */; };
+		69A8D53117DF8F0D0043DCF4 /* SDSTestState.m in Sources */ = {isa = PBXBuildFile; fileRef = 69A8D53017DF8F0D0043DCF4 /* SDSTestState.m */; };
+		69A8D53717DF901C0043DCF4 /* SDSTargetSpotsState.m in Sources */ = {isa = PBXBuildFile; fileRef = 69A8D53617DF901C0043DCF4 /* SDSTargetSpotsState.m */; };
+		69BDCE44098BD2CA00578E91 /* SDSSpikeController.m in Sources */ = {isa = PBXBuildFile; fileRef = 69F13A6004716CF400F95509 /* SDSSpikeController.m */; };
+		69CDC4FA1702066E003C3C9E /* SDSSignalController.m in Sources */ = {isa = PBXBuildFile; fileRef = 69CDC4F91702066E003C3C9E /* SDSSignalController.m */; };
+		69CDC4FD17020A1B003C3C9E /* SDSSignalController.xib in Resources */ = {isa = PBXBuildFile; fileRef = 69CDC4FB17020A1B003C3C9E /* SDSSignalController.xib */; };
+		69E24E1C07A5C25B00DDC096 /* SignalDetection4.m in Sources */ = {isa = PBXBuildFile; fileRef = 69E247CA07A5562500DDC096 /* SignalDetection4.m */; };
+		69E24E1F07A5C25F00DDC096 /* SDSStimuli.m in Sources */ = {isa = PBXBuildFile; fileRef = 69EAD87004352E4F00F95509 /* SDSStimuli.m */; };
+		69E24E2407A5C27200DDC096 /* SDSEyeXYController.m in Sources */ = {isa = PBXBuildFile; fileRef = 69E96F8E0472CC5C00F95509 /* SDSEyeXYController.m */; };
+		69E24E2807A5C27600DDC096 /* SDSSummaryController.m in Sources */ = {isa = PBXBuildFile; fileRef = 69B9AE730482FBDD00F95509 /* SDSSummaryController.m */; };
+		69E24E2A07A5C27800DDC096 /* SDSXTController.m in Sources */ = {isa = PBXBuildFile; fileRef = 69B5A7CB0471DBA300F95509 /* SDSXTController.m */; };
+		69E24E2E07A5C29800DDC096 /* SDSStateSystem.m in Sources */ = {isa = PBXBuildFile; fileRef = 694879F20486AA2000FE06D7 /* SDSStateSystem.m */; };
+		69E24E3007A5C29A00DDC096 /* SDSBlockedState.m in Sources */ = {isa = PBXBuildFile; fileRef = 69E8A0490486D97300FE06D7 /* SDSBlockedState.m */; };
+		69E24E3207A5C29B00DDC096 /* SDSEndtrialState.m in Sources */ = {isa = PBXBuildFile; fileRef = 69E8A0410486D3B700FE06D7 /* SDSEndtrialState.m */; };
+		69E24E3407A5C29D00DDC096 /* SDSFixonState.m in Sources */ = {isa = PBXBuildFile; fileRef = 69E8A04D0486DB1300FE06D7 /* SDSFixonState.m */; };
+		69E24E3807A5C2A000DDC096 /* SDSIdleState.m in Sources */ = {isa = PBXBuildFile; fileRef = 694879FE0486B06A00FE06D7 /* SDSIdleState.m */; };
+		69E24E3A07A5C2A100DDC096 /* SDSIntertrialState.m in Sources */ = {isa = PBXBuildFile; fileRef = 6983253E0486BE9600FE06D7 /* SDSIntertrialState.m */; };
+		69E24E3C07A5C2A300DDC096 /* SDSSampleState.m in Sources */ = {isa = PBXBuildFile; fileRef = 69E8A05D0486F0A700FE06D7 /* SDSSampleState.m */; };
+		69E24E4407A5C2AC00DDC096 /* SDSReactState.m in Sources */ = {isa = PBXBuildFile; fileRef = 69E8A0650486F23700FE06D7 /* SDSReactState.m */; };
+		69E24E4607A5C2AE00DDC096 /* SDSSaccadeState.m in Sources */ = {isa = PBXBuildFile; fileRef = 69F443A405DEE56D000705E2 /* SDSSaccadeState.m */; };
+		69E24E4A07A5C2B000DDC096 /* SDSStarttrialState.m in Sources */ = {isa = PBXBuildFile; fileRef = 69E8A0450486D59800FE06D7 /* SDSStarttrialState.m */; };
+		69E24E4C07A5C2B200DDC096 /* SDSStopState.m in Sources */ = {isa = PBXBuildFile; fileRef = 694879FA0486AF9300FE06D7 /* SDSStopState.m */; };
+		69E24E5107A5C2BD00DDC096 /* main.m in Sources */ = {isa = PBXBuildFile; fileRef = 29B97316FDCFA39411CA2CEA /* main.m */; };
+		69E24E5307A5C2BE00DDC096 /* SDSUtilities.m in Sources */ = {isa = PBXBuildFile; fileRef = 69975550043E645C00F95509 /* SDSUtilities.m */; };
+		69E24E5C07A5C2D100DDC096 /* UserDefaults.plist in Resources */ = {isa = PBXBuildFile; fileRef = 696D8C8A075D683B0057453A /* UserDefaults.plist */; };
+		69E24E5E07A5C2E100DDC096 /* Cocoa.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 1058C7A1FEA54F0111CA2CBB /* Cocoa.framework */; };
+		69E24E6207A5C2E200DDC096 /* OpenGL.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = E7A443DD0132ED6B0ACA2124 /* OpenGL.framework */; };
+		69E9545017DF424B00F3789A /* SDSPostSampleState.m in Sources */ = {isa = PBXBuildFile; fileRef = 69E9544E17DF424B00F3789A /* SDSPostSampleState.m */; };
+		967B8E5E0D08481200219A02 /* SDSDigitalOut.m in Sources */ = {isa = PBXBuildFile; fileRef = 967B8E5D0D08481200219A02 /* SDSDigitalOut.m */; };
+		E951AAAB20DAA47D008019D7 /* SDSMatlabController.m in Sources */ = {isa = PBXBuildFile; fileRef = E951AAAA20DAA47D008019D7 /* SDSMatlabController.m */; };
+		E951AAAE20DAA970008019D7 /* Matlab in Resources */ = {isa = PBXBuildFile; fileRef = E951AAAD20DAA970008019D7 /* Matlab */; };
+		E994646C1F7939E7009D36AC /* ITC.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = E994646B1F7939E7009D36AC /* ITC.framework */; };
+		E9D4F00F1E69D87400FC61B2 /* SDSFixoffState.m in Sources */ = {isa = PBXBuildFile; fileRef = E9D4F00E1E69D87400FC61B2 /* SDSFixoffState.m */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		1058C7A1FEA54F0111CA2CBB /* Cocoa.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Cocoa.framework; path = /System/Library/Frameworks/Cocoa.framework; sourceTree = "<absolute>"; };
+		29B97316FDCFA39411CA2CEA /* main.m */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.objc; path = main.m; sourceTree = "<group>"; };
+		3FA9CAC02ABFA99A004E4BD8 /* TaskPlugins Native.xcconfig */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.xcconfig; name = "TaskPlugins Native.xcconfig"; path = "../../Configurations/TaskPlugins Native.xcconfig"; sourceTree = "<group>"; };
+		3FA9CAC12ABFA99A004E4BD8 /* TaskPlugins Intel.xcconfig */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.xcconfig; name = "TaskPlugins Intel.xcconfig"; path = "../../Configurations/TaskPlugins Intel.xcconfig"; sourceTree = "<group>"; };
+		690F2EB91F9179B40034150E /* LablibITC18.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = LablibITC18.framework; path = ../../../../Documents/Lablib/Frameworks/LablibITC18/build/Development/LablibITC18.framework; sourceTree = "<group>"; };
+		6920D84A2A944924004DCB16 /* TaskPlugins Universal.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; name = "TaskPlugins Universal.xcconfig"; path = "../../Configurations/TaskPlugins Universal.xcconfig"; sourceTree = "<group>"; };
+		692B2ACC1FB2AB7B00B01E30 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.xib; name = Base; path = Base.lproj/SignalDetection4.xib; sourceTree = "<group>"; };
+		692B2ACD1FB2AB7B00B01E30 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.xib; name = Base; path = Base.lproj/SDSBehaviorController.xib; sourceTree = "<group>"; };
+		692B2ACE1FB2AB7B00B01E30 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.xib; name = Base; path = Base.lproj/SDSEyeXYController.xib; sourceTree = "<group>"; };
+		692B2ACF1FB2AB7B00B01E30 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.xib; name = Base; path = Base.lproj/SDSSignalController.xib; sourceTree = "<group>"; };
+		692B2AD01FB2AB7B00B01E30 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.xib; name = Base; path = Base.lproj/SDSSpikeController.xib; sourceTree = "<group>"; };
+		692B2AD11FB2AB7B00B01E30 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.xib; name = Base; path = Base.lproj/SDSSummaryController.xib; sourceTree = "<group>"; };
+		692B2AD21FB2AB7B00B01E30 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.xib; name = Base; path = Base.lproj/SDSXTController.xib; sourceTree = "<group>"; };
+		692B2AD41FB2AB9A00B01E30 /* Base */ = {isa = PBXFileReference; fileEncoding = 10; lastKnownFileType = text.plist.strings; name = Base; path = Base.lproj/InfoPlist.strings; sourceTree = "<group>"; };
+		694879F10486AA2000FE06D7 /* SDSStateSystem.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = SDSStateSystem.h; sourceTree = "<group>"; };
+		694879F20486AA2000FE06D7 /* SDSStateSystem.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = SDSStateSystem.m; sourceTree = "<group>"; };
+		694879F90486AF9300FE06D7 /* SDSStopState.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = SDSStopState.h; sourceTree = "<group>"; };
+		694879FA0486AF9300FE06D7 /* SDSStopState.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = SDSStopState.m; sourceTree = "<group>"; };
+		694879FD0486B06A00FE06D7 /* SDSIdleState.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = SDSIdleState.h; sourceTree = "<group>"; };
+		694879FE0486B06A00FE06D7 /* SDSIdleState.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = SDSIdleState.m; sourceTree = "<group>"; };
+		69493B5B24C4EBD10058956C /* Lablib.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Lablib.framework; path = "../../Lablib-Core/Frameworks/Lablib/build/Development/Lablib.framework"; sourceTree = "<group>"; };
+		695982CF080209EB0090B9A6 /* SDSFixGraceState.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = SDSFixGraceState.h; sourceTree = "<group>"; };
+		695982D0080209EB0090B9A6 /* SDSFixGraceState.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = SDSFixGraceState.m; sourceTree = "<group>"; };
+		695C12F509B108880021A27D /* SDSFixateState.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = SDSFixateState.h; sourceTree = "<group>"; };
+		695C12F609B108880021A27D /* SDSFixateState.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = SDSFixateState.m; sourceTree = "<group>"; };
+		696D8C8A075D683B0057453A /* UserDefaults.plist */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = text.plist.xml; path = UserDefaults.plist; sourceTree = "<group>"; };
+		6983253D0486BE9600FE06D7 /* SDSIntertrialState.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = SDSIntertrialState.h; sourceTree = "<group>"; };
+		6983253E0486BE9600FE06D7 /* SDSIntertrialState.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = SDSIntertrialState.m; sourceTree = "<group>"; };
+		69975550043E645C00F95509 /* SDSUtilities.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = SDSUtilities.m; sourceTree = "<group>"; };
+		69A8D52F17DF8EF70043DCF4 /* SDSTestState.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = SDSTestState.h; sourceTree = "<group>"; };
+		69A8D53017DF8F0D0043DCF4 /* SDSTestState.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = SDSTestState.m; sourceTree = "<group>"; };
+		69A8D53517DF90060043DCF4 /* SDSTargetSpotsState.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = SDSTargetSpotsState.h; sourceTree = "<group>"; };
+		69A8D53617DF901C0043DCF4 /* SDSTargetSpotsState.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = SDSTargetSpotsState.m; sourceTree = "<group>"; };
+		69B5A7CA0471DBA300F95509 /* SDSXTController.h */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.h; path = SDSXTController.h; sourceTree = "<group>"; };
+		69B5A7CB0471DBA300F95509 /* SDSXTController.m */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.objc; path = SDSXTController.m; sourceTree = "<group>"; };
+		69B9AE720482FBDD00F95509 /* SDSSummaryController.h */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.h; path = SDSSummaryController.h; sourceTree = "<group>"; };
+		69B9AE730482FBDD00F95509 /* SDSSummaryController.m */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.objc; path = SDSSummaryController.m; sourceTree = "<group>"; };
+		69CDC4F81702066E003C3C9E /* SDSSignalController.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = SDSSignalController.h; sourceTree = "<group>"; };
+		69CDC4F91702066E003C3C9E /* SDSSignalController.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = SDSSignalController.m; sourceTree = "<group>"; };
+		69E247A107A5527C00DDC096 /* SignalDetection4_Prefix.h */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.h; path = SignalDetection4_Prefix.h; sourceTree = "<group>"; };
+		69E247A207A5527C00DDC096 /* SDS.h */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.h; path = SDS.h; sourceTree = "<group>"; };
+		69E247A907A5529700DDC096 /* Info.plist */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		69E247C907A5562500DDC096 /* SignalDetection4.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = SignalDetection4.h; sourceTree = "<group>"; };
+		69E247CA07A5562500DDC096 /* SignalDetection4.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = SignalDetection4.m; sourceTree = "<group>"; };
+		69E24E1607A5C21F00DDC096 /* SignalDetection4.plugin */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = SignalDetection4.plugin; sourceTree = BUILT_PRODUCTS_DIR; };
+		69E7FC6E04DBE6EF00F95507 /* SDSUtilities.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = SDSUtilities.h; sourceTree = "<group>"; };
+		69E8A0400486D3B700FE06D7 /* SDSEndtrialState.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = SDSEndtrialState.h; sourceTree = "<group>"; };
+		69E8A0410486D3B700FE06D7 /* SDSEndtrialState.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = SDSEndtrialState.m; sourceTree = "<group>"; };
+		69E8A0440486D59800FE06D7 /* SDSStarttrialState.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = SDSStarttrialState.h; sourceTree = "<group>"; };
+		69E8A0450486D59800FE06D7 /* SDSStarttrialState.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = SDSStarttrialState.m; sourceTree = "<group>"; };
+		69E8A0480486D97300FE06D7 /* SDSBlockedState.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = SDSBlockedState.h; sourceTree = "<group>"; };
+		69E8A0490486D97300FE06D7 /* SDSBlockedState.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = SDSBlockedState.m; sourceTree = "<group>"; };
+		69E8A04C0486DB1300FE06D7 /* SDSFixonState.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = SDSFixonState.h; sourceTree = "<group>"; };
+		69E8A04D0486DB1300FE06D7 /* SDSFixonState.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = SDSFixonState.m; sourceTree = "<group>"; };
+		69E8A05C0486F0A700FE06D7 /* SDSSampleState.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = SDSSampleState.h; sourceTree = "<group>"; };
+		69E8A05D0486F0A700FE06D7 /* SDSSampleState.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = SDSSampleState.m; sourceTree = "<group>"; };
+		69E8A0640486F23700FE06D7 /* SDSReactState.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = SDSReactState.h; sourceTree = "<group>"; };
+		69E8A0650486F23700FE06D7 /* SDSReactState.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = SDSReactState.m; sourceTree = "<group>"; };
+		69E9544E17DF424B00F3789A /* SDSPostSampleState.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = SDSPostSampleState.m; sourceTree = "<group>"; };
+		69E9544F17DF424B00F3789A /* SDSPostSampleState.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = SDSPostSampleState.h; sourceTree = "<group>"; };
+		69E96F8D0472CC5C00F95509 /* SDSEyeXYController.h */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.h; path = SDSEyeXYController.h; sourceTree = "<group>"; };
+		69E96F8E0472CC5C00F95509 /* SDSEyeXYController.m */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.objc; path = SDSEyeXYController.m; sourceTree = "<group>"; };
+		69EAD86F04352E4F00F95509 /* SDSStimuli.h */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.h; path = SDSStimuli.h; sourceTree = "<group>"; };
+		69EAD87004352E4F00F95509 /* SDSStimuli.m */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.objc; path = SDSStimuli.m; sourceTree = "<group>"; };
+		69F13A5F04716CF400F95509 /* SDSSpikeController.h */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.h; path = SDSSpikeController.h; sourceTree = "<group>"; };
+		69F13A6004716CF400F95509 /* SDSSpikeController.m */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.objc; path = SDSSpikeController.m; sourceTree = "<group>"; };
+		69F443A305DEE56D000705E2 /* SDSSaccadeState.h */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.h; path = SDSSaccadeState.h; sourceTree = "<group>"; };
+		69F443A405DEE56D000705E2 /* SDSSaccadeState.m */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.objc; path = SDSSaccadeState.m; sourceTree = "<group>"; };
+		967B8E5C0D08481200219A02 /* SDSDigitalOut.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = SDSDigitalOut.h; sourceTree = "<group>"; };
+		967B8E5D0D08481200219A02 /* SDSDigitalOut.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = SDSDigitalOut.m; sourceTree = "<group>"; };
+		E7A443DD0132ED6B0ACA2124 /* OpenGL.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = OpenGL.framework; path = /System/Library/Frameworks/OpenGL.framework; sourceTree = "<absolute>"; };
+		E92187811F0D7DE1000C3457 /* Notes.txt */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text; path = Notes.txt; sourceTree = "<group>"; };
+		E951AAA920DAA44F008019D7 /* SDSMatlabController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = SDSMatlabController.h; sourceTree = "<group>"; };
+		E951AAAA20DAA47D008019D7 /* SDSMatlabController.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = SDSMatlabController.m; sourceTree = "<group>"; };
+		E951AAAD20DAA970008019D7 /* Matlab */ = {isa = PBXFileReference; lastKnownFileType = folder; path = Matlab; sourceTree = "<group>"; };
+		E994646B1F7939E7009D36AC /* ITC.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = ITC.framework; path = ../../../../Library/Frameworks/ITC.framework; sourceTree = "<group>"; };
+		E9D4F00D1E69D86B00FC61B2 /* SDSFixoffState.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = SDSFixoffState.h; sourceTree = "<group>"; };
+		E9D4F00E1E69D87400FC61B2 /* SDSFixoffState.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = SDSFixoffState.m; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		69E24E1407A5C21F00DDC096 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				690F2EBA1F9179B50034150E /* LablibITC18.framework in Frameworks */,
+				69E24E5E07A5C2E100DDC096 /* Cocoa.framework in Frameworks */,
+				69493B5C24C4EBD10058956C /* Lablib.framework in Frameworks */,
+				69E24E6207A5C2E200DDC096 /* OpenGL.framework in Frameworks */,
+				E994646C1F7939E7009D36AC /* ITC.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		080E96DDFE201D6D7F000001 /* Classes */ = {
+			isa = PBXGroup;
+			children = (
+				696D3833059E19DE0018E5D5 /* Controllers */,
+				694879ED0486A83B00FE06D7 /* On-line Display */,
+				694879EE0486A85E00FE06D7 /* State System */,
+			);
+			name = Classes;
+			sourceTree = "<group>";
+		};
+		19C28FACFE9D520D11CA2CBB /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				69E24E1607A5C21F00DDC096 /* SignalDetection4.plugin */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		29B97314FDCFA39411CA2CEA /* terstes */ = {
+			isa = PBXGroup;
+			children = (
+				E92187811F0D7DE1000C3457 /* Notes.txt */,
+				699A250E1F9645E9008E0FC9 /* External Configurations */,
+				080E96DDFE201D6D7F000001 /* Classes */,
+				29B97315FDCFA39411CA2CEA /* Other Sources */,
+				29B97317FDCFA39411CA2CEA /* Resources */,
+				69C1CC640827E43C00A71FDE /* Plists */,
+				29B97323FDCFA39411CA2CEA /* Frameworks */,
+				19C28FACFE9D520D11CA2CBB /* Products */,
+			);
+			name = terstes;
+			sourceTree = "<group>";
+		};
+		29B97315FDCFA39411CA2CEA /* Other Sources */ = {
+			isa = PBXGroup;
+			children = (
+				69E247A107A5527C00DDC096 /* SignalDetection4_Prefix.h */,
+				69E247A207A5527C00DDC096 /* SDS.h */,
+				29B97316FDCFA39411CA2CEA /* main.m */,
+				69E7FC6E04DBE6EF00F95507 /* SDSUtilities.h */,
+				69975550043E645C00F95509 /* SDSUtilities.m */,
+			);
+			name = "Other Sources";
+			sourceTree = "<group>";
+		};
+		29B97317FDCFA39411CA2CEA /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				E951AAAD20DAA970008019D7 /* Matlab */,
+				692B2AD31FB2AB9A00B01E30 /* InfoPlist.strings */,
+				696C8A5216FA5FCC00347F11 /* SignalDetection4.xib */,
+				696C8A4E16FA5FCC00347F11 /* SDSBehaviorController.xib */,
+				696C8A5016FA5FCC00347F11 /* SDSEyeXYController.xib */,
+				69CDC4FB17020A1B003C3C9E /* SDSSignalController.xib */,
+				696C8A5416FA5FCC00347F11 /* SDSSpikeController.xib */,
+				696C8A5616FA5FCC00347F11 /* SDSSummaryController.xib */,
+				696C8A5816FA5FCC00347F11 /* SDSXTController.xib */,
+			);
+			name = Resources;
+			sourceTree = "<group>";
+		};
+		29B97323FDCFA39411CA2CEA /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				69493B5B24C4EBD10058956C /* Lablib.framework */,
+				690F2EB91F9179B40034150E /* LablibITC18.framework */,
+				E994646B1F7939E7009D36AC /* ITC.framework */,
+				E7A443DD0132ED6B0ACA2124 /* OpenGL.framework */,
+				1058C7A1FEA54F0111CA2CBB /* Cocoa.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		694879ED0486A83B00FE06D7 /* On-line Display */ = {
+			isa = PBXGroup;
+			children = (
+				69E96F8D0472CC5C00F95509 /* SDSEyeXYController.h */,
+				69E96F8E0472CC5C00F95509 /* SDSEyeXYController.m */,
+				69CDC4F81702066E003C3C9E /* SDSSignalController.h */,
+				69CDC4F91702066E003C3C9E /* SDSSignalController.m */,
+				69F13A5F04716CF400F95509 /* SDSSpikeController.h */,
+				69F13A6004716CF400F95509 /* SDSSpikeController.m */,
+				69B9AE720482FBDD00F95509 /* SDSSummaryController.h */,
+				69B9AE730482FBDD00F95509 /* SDSSummaryController.m */,
+				69B5A7CA0471DBA300F95509 /* SDSXTController.h */,
+				69B5A7CB0471DBA300F95509 /* SDSXTController.m */,
+				E951AAA920DAA44F008019D7 /* SDSMatlabController.h */,
+				E951AAAA20DAA47D008019D7 /* SDSMatlabController.m */,
+			);
+			name = "On-line Display";
+			sourceTree = "<group>";
+		};
+		694879EE0486A85E00FE06D7 /* State System */ = {
+			isa = PBXGroup;
+			children = (
+				694879F10486AA2000FE06D7 /* SDSStateSystem.h */,
+				694879F20486AA2000FE06D7 /* SDSStateSystem.m */,
+				69E8A0480486D97300FE06D7 /* SDSBlockedState.h */,
+				69E8A0490486D97300FE06D7 /* SDSBlockedState.m */,
+				69E8A0400486D3B700FE06D7 /* SDSEndtrialState.h */,
+				69E8A0410486D3B700FE06D7 /* SDSEndtrialState.m */,
+				695C12F509B108880021A27D /* SDSFixateState.h */,
+				695C12F609B108880021A27D /* SDSFixateState.m */,
+				695982CF080209EB0090B9A6 /* SDSFixGraceState.h */,
+				695982D0080209EB0090B9A6 /* SDSFixGraceState.m */,
+				69E8A04C0486DB1300FE06D7 /* SDSFixonState.h */,
+				69E8A04D0486DB1300FE06D7 /* SDSFixonState.m */,
+				E9D4F00D1E69D86B00FC61B2 /* SDSFixoffState.h */,
+				E9D4F00E1E69D87400FC61B2 /* SDSFixoffState.m */,
+				694879FD0486B06A00FE06D7 /* SDSIdleState.h */,
+				694879FE0486B06A00FE06D7 /* SDSIdleState.m */,
+				6983253D0486BE9600FE06D7 /* SDSIntertrialState.h */,
+				6983253E0486BE9600FE06D7 /* SDSIntertrialState.m */,
+				69E9544F17DF424B00F3789A /* SDSPostSampleState.h */,
+				69E9544E17DF424B00F3789A /* SDSPostSampleState.m */,
+				69E8A0640486F23700FE06D7 /* SDSReactState.h */,
+				69E8A0650486F23700FE06D7 /* SDSReactState.m */,
+				69F443A305DEE56D000705E2 /* SDSSaccadeState.h */,
+				69F443A405DEE56D000705E2 /* SDSSaccadeState.m */,
+				69E8A05C0486F0A700FE06D7 /* SDSSampleState.h */,
+				69E8A05D0486F0A700FE06D7 /* SDSSampleState.m */,
+				69E8A0440486D59800FE06D7 /* SDSStarttrialState.h */,
+				69E8A0450486D59800FE06D7 /* SDSStarttrialState.m */,
+				694879F90486AF9300FE06D7 /* SDSStopState.h */,
+				694879FA0486AF9300FE06D7 /* SDSStopState.m */,
+				69A8D53517DF90060043DCF4 /* SDSTargetSpotsState.h */,
+				69A8D53617DF901C0043DCF4 /* SDSTargetSpotsState.m */,
+				69A8D52F17DF8EF70043DCF4 /* SDSTestState.h */,
+				69A8D53017DF8F0D0043DCF4 /* SDSTestState.m */,
+			);
+			name = "State System";
+			sourceTree = "<group>";
+		};
+		696D3833059E19DE0018E5D5 /* Controllers */ = {
+			isa = PBXGroup;
+			children = (
+				69E247C907A5562500DDC096 /* SignalDetection4.h */,
+				69E247CA07A5562500DDC096 /* SignalDetection4.m */,
+				69EAD86F04352E4F00F95509 /* SDSStimuli.h */,
+				69EAD87004352E4F00F95509 /* SDSStimuli.m */,
+				967B8E5C0D08481200219A02 /* SDSDigitalOut.h */,
+				967B8E5D0D08481200219A02 /* SDSDigitalOut.m */,
+			);
+			name = Controllers;
+			sourceTree = "<group>";
+		};
+		699A250E1F9645E9008E0FC9 /* External Configurations */ = {
+			isa = PBXGroup;
+			children = (
+				3FA9CAC12ABFA99A004E4BD8 /* TaskPlugins Intel.xcconfig */,
+				3FA9CAC02ABFA99A004E4BD8 /* TaskPlugins Native.xcconfig */,
+				6920D84A2A944924004DCB16 /* TaskPlugins Universal.xcconfig */,
+			);
+			name = "External Configurations";
+			sourceTree = "<group>";
+		};
+		69C1CC640827E43C00A71FDE /* Plists */ = {
+			isa = PBXGroup;
+			children = (
+				696D8C8A075D683B0057453A /* UserDefaults.plist */,
+				69E247A907A5529700DDC096 /* Info.plist */,
+			);
+			name = Plists;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		69E24E1507A5C21F00DDC096 /* SignalDetection4 */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 69B8D0E9088DAADA002FCFD4 /* Build configuration list for PBXNativeTarget "SignalDetection4" */;
+			buildPhases = (
+				693DB6961F41006900E9D035 /* ShellScript */,
+				69E24E1207A5C21F00DDC096 /* Resources */,
+				69E24E1307A5C21F00DDC096 /* Sources */,
+				69E24E1407A5C21F00DDC096 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = SignalDetection4;
+			productName = OrientationChange;
+			productReference = 69E24E1607A5C21F00DDC096 /* SignalDetection4.plugin */;
+			productType = "com.apple.product-type.bundle";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		29B97313FDCFA39411CA2CEA /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					69E24E1507A5C21F00DDC096 = {
+						ProvisioningStyle = AUTOMATIC;
+					};
+				};
+			};
+			buildConfigurationList = 69B8D0ED088DAADA002FCFD4 /* Build configuration list for PBXProject "SignalDetection4" */;
+			compatibilityVersion = "Xcode 8.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 1;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 29B97314FDCFA39411CA2CEA /* terstes */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				69E24E1507A5C21F00DDC096 /* SignalDetection4 */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		69E24E1207A5C21F00DDC096 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				69E24E5C07A5C2D100DDC096 /* UserDefaults.plist in Resources */,
+				696C8A5A16FA5FCC00347F11 /* SDSBehaviorController.xib in Resources */,
+				696C8A5B16FA5FCC00347F11 /* SDSEyeXYController.xib in Resources */,
+				696C8A5C16FA5FCC00347F11 /* SignalDetection4.xib in Resources */,
+				696C8A5D16FA5FCC00347F11 /* SDSSpikeController.xib in Resources */,
+				E951AAAE20DAA970008019D7 /* Matlab in Resources */,
+				696C8A5E16FA5FCC00347F11 /* SDSSummaryController.xib in Resources */,
+				696C8A5F16FA5FCC00347F11 /* SDSXTController.xib in Resources */,
+				692B2AD51FB2AB9A00B01E30 /* InfoPlist.strings in Resources */,
+				69CDC4FD17020A1B003C3C9E /* SDSSignalController.xib in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		693DB6961F41006900E9D035 /* ShellScript */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputPaths = (
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "rm -rf /Library/Application\\ Support/Knot/Plugins/Development/SignalDetection4.plugin";
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		69E24E1307A5C21F00DDC096 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				69E24E5107A5C2BD00DDC096 /* main.m in Sources */,
+				69E24E1C07A5C25B00DDC096 /* SignalDetection4.m in Sources */,
+				69E24E1F07A5C25F00DDC096 /* SDSStimuli.m in Sources */,
+				E951AAAB20DAA47D008019D7 /* SDSMatlabController.m in Sources */,
+				69E24E2407A5C27200DDC096 /* SDSEyeXYController.m in Sources */,
+				69E24E2807A5C27600DDC096 /* SDSSummaryController.m in Sources */,
+				69E24E2A07A5C27800DDC096 /* SDSXTController.m in Sources */,
+				69E24E2E07A5C29800DDC096 /* SDSStateSystem.m in Sources */,
+				69E24E3007A5C29A00DDC096 /* SDSBlockedState.m in Sources */,
+				69E24E3207A5C29B00DDC096 /* SDSEndtrialState.m in Sources */,
+				69E24E3407A5C29D00DDC096 /* SDSFixonState.m in Sources */,
+				69E24E3807A5C2A000DDC096 /* SDSIdleState.m in Sources */,
+				69E24E3A07A5C2A100DDC096 /* SDSIntertrialState.m in Sources */,
+				69E24E3C07A5C2A300DDC096 /* SDSSampleState.m in Sources */,
+				69E24E4407A5C2AC00DDC096 /* SDSReactState.m in Sources */,
+				69E24E4607A5C2AE00DDC096 /* SDSSaccadeState.m in Sources */,
+				69E24E4A07A5C2B000DDC096 /* SDSStarttrialState.m in Sources */,
+				69E24E4C07A5C2B200DDC096 /* SDSStopState.m in Sources */,
+				69E24E5307A5C2BE00DDC096 /* SDSUtilities.m in Sources */,
+				695982D2080209EB0090B9A6 /* SDSFixGraceState.m in Sources */,
+				69BDCE44098BD2CA00578E91 /* SDSSpikeController.m in Sources */,
+				695C12F709B108880021A27D /* SDSFixateState.m in Sources */,
+				967B8E5E0D08481200219A02 /* SDSDigitalOut.m in Sources */,
+				69CDC4FA1702066E003C3C9E /* SDSSignalController.m in Sources */,
+				69E9545017DF424B00F3789A /* SDSPostSampleState.m in Sources */,
+				E9D4F00F1E69D87400FC61B2 /* SDSFixoffState.m in Sources */,
+				69A8D53117DF8F0D0043DCF4 /* SDSTestState.m in Sources */,
+				69A8D53717DF901C0043DCF4 /* SDSTargetSpotsState.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXVariantGroup section */
+		692B2AD31FB2AB9A00B01E30 /* InfoPlist.strings */ = {
+			isa = PBXVariantGroup;
+			children = (
+				692B2AD41FB2AB9A00B01E30 /* Base */,
+			);
+			name = InfoPlist.strings;
+			sourceTree = "<group>";
+		};
+		696C8A4E16FA5FCC00347F11 /* SDSBehaviorController.xib */ = {
+			isa = PBXVariantGroup;
+			children = (
+				692B2ACD1FB2AB7B00B01E30 /* Base */,
+			);
+			name = SDSBehaviorController.xib;
+			sourceTree = "<group>";
+		};
+		696C8A5016FA5FCC00347F11 /* SDSEyeXYController.xib */ = {
+			isa = PBXVariantGroup;
+			children = (
+				692B2ACE1FB2AB7B00B01E30 /* Base */,
+			);
+			name = SDSEyeXYController.xib;
+			sourceTree = "<group>";
+		};
+		696C8A5216FA5FCC00347F11 /* SignalDetection4.xib */ = {
+			isa = PBXVariantGroup;
+			children = (
+				692B2ACC1FB2AB7B00B01E30 /* Base */,
+			);
+			name = SignalDetection4.xib;
+			sourceTree = "<group>";
+		};
+		696C8A5416FA5FCC00347F11 /* SDSSpikeController.xib */ = {
+			isa = PBXVariantGroup;
+			children = (
+				692B2AD01FB2AB7B00B01E30 /* Base */,
+			);
+			name = SDSSpikeController.xib;
+			sourceTree = "<group>";
+		};
+		696C8A5616FA5FCC00347F11 /* SDSSummaryController.xib */ = {
+			isa = PBXVariantGroup;
+			children = (
+				692B2AD11FB2AB7B00B01E30 /* Base */,
+			);
+			name = SDSSummaryController.xib;
+			sourceTree = "<group>";
+		};
+		696C8A5816FA5FCC00347F11 /* SDSXTController.xib */ = {
+			isa = PBXVariantGroup;
+			children = (
+				692B2AD21FB2AB7B00B01E30 /* Base */,
+			);
+			name = SDSXTController.xib;
+			sourceTree = "<group>";
+		};
+		69CDC4FB17020A1B003C3C9E /* SDSSignalController.xib */ = {
+			isa = PBXVariantGroup;
+			children = (
+				692B2ACF1FB2AB7B00B01E30 /* Base */,
+			);
+			name = SDSSignalController.xib;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		69B8D0EA088DAADA002FCFD4 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				DEAD_CODE_STRIPPING = YES;
+				"DEVELOPMENT_TEAM[sdk=macosx*]" = E54G4AFC7H;
+				GCC_PREFIX_HEADER = SignalDetection4_Prefix.h;
+				INFOPLIST_FILE = "$(SRCROOT)/Info.plist";
+				PRODUCT_BUNDLE_IDENTIFIER = lablib.SignalDetection4;
+				PRODUCT_NAME = SignalDetection4;
+			};
+			name = Debug;
+		};
+		69B8D0EB088DAADA002FCFD4 /* Release Intel */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				DEAD_CODE_STRIPPING = YES;
+				"DEVELOPMENT_TEAM[sdk=macosx*]" = E54G4AFC7H;
+				GCC_PREFIX_HEADER = SignalDetection4_Prefix.h;
+				INFOPLIST_FILE = "$(SRCROOT)/Info.plist";
+				PRODUCT_BUNDLE_IDENTIFIER = lablib.SignalDetection4;
+				PRODUCT_NAME = SignalDetection4;
+			};
+			name = "Release Intel";
+		};
+		69B8D0EC088DAADA002FCFD4 /* Release Universal */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				DEAD_CODE_STRIPPING = YES;
+				GCC_PREFIX_HEADER = SignalDetection4_Prefix.h;
+				INFOPLIST_FILE = "$(SRCROOT)/Info.plist";
+				PRODUCT_BUNDLE_IDENTIFIER = lablib.SignalDetection4;
+				PRODUCT_NAME = SignalDetection4;
+			};
+			name = "Release Universal";
+		};
+		69B8D0EE088DAADA002FCFD4 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 3FA9CAC02ABFA99A004E4BD8 /* TaskPlugins Native.xcconfig */;
+			buildSettings = {
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				DEAD_CODE_STRIPPING = YES;
+			};
+			name = Debug;
+		};
+		69B8D0EF088DAADA002FCFD4 /* Release Intel */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 3FA9CAC12ABFA99A004E4BD8 /* TaskPlugins Intel.xcconfig */;
+			buildSettings = {
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				DEAD_CODE_STRIPPING = YES;
+			};
+			name = "Release Intel";
+		};
+		69B8D0F0088DAADA002FCFD4 /* Release Universal */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 6920D84A2A944924004DCB16 /* TaskPlugins Universal.xcconfig */;
+			buildSettings = {
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				DEAD_CODE_STRIPPING = YES;
+			};
+			name = "Release Universal";
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		69B8D0E9088DAADA002FCFD4 /* Build configuration list for PBXNativeTarget "SignalDetection4" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				69B8D0EA088DAADA002FCFD4 /* Debug */,
+				69B8D0EB088DAADA002FCFD4 /* Release Intel */,
+				69B8D0EC088DAADA002FCFD4 /* Release Universal */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = "Release Universal";
+		};
+		69B8D0ED088DAADA002FCFD4 /* Build configuration list for PBXProject "SignalDetection4" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				69B8D0EE088DAADA002FCFD4 /* Debug */,
+				69B8D0EF088DAADA002FCFD4 /* Release Intel */,
+				69B8D0F0088DAADA002FCFD4 /* Release Universal */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = "Release Universal";
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 29B97313FDCFA39411CA2CEA /* Project object */;
+}

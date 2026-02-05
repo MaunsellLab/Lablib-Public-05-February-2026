@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple Computer//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>IBDocumentLocation</key>
+	<string>733 333 403 396 0 0 1280 1002 </string>
+	<key>IBEditorPositions</key>
+	<dict>
+		<key>813</key>
+		<string>1176 736 206 130 0 0 1920 1178 </string>
+		<key>818</key>
+		<string>491 930 211 87 0 0 1920 1178 </string>
+	</dict>
+	<key>IBFramework Version</key>
+	<string>446.1</string>
+	<key>IBLockedTabItems</key>
+	<array>
+		<integer>610</integer>
+	</array>
+	<key>IBOpenObjects</key>
+	<array>
+		<integer>813</integer>
+		<integer>594</integer>
+		<integer>818</integer>
+	</array>
+	<key>IBSystem Version</key>
+	<string>8L127</string>
+</dict>
+</plist>

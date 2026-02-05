@@ -1,0 +1,1943 @@
+// !$*UTF8*$!
+{
+	29B97313FDCFA39411CA2CEA /* Project object */ = {
+		activeBuildConfigurationName = Development;
+		activeExecutable = 91F073260F4C90F3000D2D9A /* Executable */;
+		activeTarget = 69E24E1507A5C21F00DDC096 /* Temporal Order Judgement */;
+		addToTargets = (
+			69E24E1507A5C21F00DDC096 /* Temporal Order Judgement */,
+		);
+		breakpoints = (
+		);
+		codeSenseManager = 91FACF410DC629B100430EE7 /* Code sense */;
+		executables = (
+			91F073260F4C90F3000D2D9A /* Executable */,
+		);
+		perUserDictionary = {
+			PBXConfiguration.PBXFileTableDataSource3.PBXBookmarksDataSource = {
+				PBXFileTableDataSourceColumnSortingDirectionKey = "-1";
+				PBXFileTableDataSourceColumnSortingKey = PBXBookmarksDataSource_NameID;
+				PBXFileTableDataSourceColumnWidthsKey = (
+					200,
+					200,
+					140,
+				);
+				PBXFileTableDataSourceColumnsKey = (
+					PBXBookmarksDataSource_LocationID,
+					PBXBookmarksDataSource_NameID,
+					PBXBookmarksDataSource_CommentsID,
+				);
+			};
+			PBXConfiguration.PBXFileTableDataSource3.PBXErrorsWarningsDataSource = {
+				PBXFileTableDataSourceColumnSortingDirectionKey = "-1";
+				PBXFileTableDataSourceColumnSortingKey = PBXErrorsWarningsDataSource_LocationID;
+				PBXFileTableDataSourceColumnWidthsKey = (
+					20,
+					300,
+					222,
+				);
+				PBXFileTableDataSourceColumnsKey = (
+					PBXErrorsWarningsDataSource_TypeID,
+					PBXErrorsWarningsDataSource_MessageID,
+					PBXErrorsWarningsDataSource_LocationID,
+				);
+			};
+			PBXConfiguration.PBXFileTableDataSource3.PBXExecutablesDataSource = {
+				PBXFileTableDataSourceColumnSortingDirectionKey = "-1";
+				PBXFileTableDataSourceColumnSortingKey = PBXExecutablesDataSource_NameID;
+				PBXFileTableDataSourceColumnWidthsKey = (
+					22,
+					300,
+					227,
+				);
+				PBXFileTableDataSourceColumnsKey = (
+					PBXExecutablesDataSource_ActiveFlagID,
+					PBXExecutablesDataSource_NameID,
+					PBXExecutablesDataSource_CommentsID,
+				);
+			};
+			PBXConfiguration.PBXFileTableDataSource3.PBXFileTableDataSource = {
+				PBXFileTableDataSourceColumnSortingDirectionKey = "-1";
+				PBXFileTableDataSourceColumnSortingKey = PBXFileDataSource_Filename_ColumnID;
+				PBXFileTableDataSourceColumnWidthsKey = (
+					20,
+					561,
+					20,
+					48,
+					43,
+					43,
+					20,
+				);
+				PBXFileTableDataSourceColumnsKey = (
+					PBXFileDataSource_FiletypeID,
+					PBXFileDataSource_Filename_ColumnID,
+					PBXFileDataSource_Built_ColumnID,
+					PBXFileDataSource_ObjectSize_ColumnID,
+					PBXFileDataSource_Errors_ColumnID,
+					PBXFileDataSource_Warnings_ColumnID,
+					PBXFileDataSource_Target_ColumnID,
+				);
+			};
+			PBXConfiguration.PBXFileTableDataSource3.PBXFindDataSource = {
+				PBXFileTableDataSourceColumnSortingDirectionKey = "-1";
+				PBXFileTableDataSourceColumnSortingKey = PBXFindDataSource_LocationID;
+				PBXFileTableDataSourceColumnWidthsKey = (
+					200,
+					120,
+				);
+				PBXFileTableDataSourceColumnsKey = (
+					PBXFindDataSource_MessageID,
+					PBXFindDataSource_LocationID,
+				);
+			};
+			PBXConfiguration.PBXFileTableDataSource3.PBXSymbolsDataSource = {
+				PBXFileTableDataSourceColumnSortingDirectionKey = "-1";
+				PBXFileTableDataSourceColumnSortingKey = PBXSymbolsDataSource_SymbolNameID;
+				PBXFileTableDataSourceColumnWidthsKey = (
+					16,
+					200,
+					50,
+					254.2085,
+				);
+				PBXFileTableDataSourceColumnsKey = (
+					PBXSymbolsDataSource_SymbolTypeIconID,
+					PBXSymbolsDataSource_SymbolNameID,
+					PBXSymbolsDataSource_SymbolTypeID,
+					PBXSymbolsDataSource_ReferenceNameID,
+				);
+			};
+			PBXConfiguration.PBXFileTableDataSource3.XCSCMDataSource = {
+				PBXFileTableDataSourceColumnSortingDirectionKey = "-1";
+				PBXFileTableDataSourceColumnSortingKey = PBXFileDataSource_Filename_ColumnID;
+				PBXFileTableDataSourceColumnWidthsKey = (
+					20,
+					20,
+					317,
+					20,
+					48.1626,
+					43,
+					43,
+					20,
+				);
+				PBXFileTableDataSourceColumnsKey = (
+					PBXFileDataSource_SCM_ColumnID,
+					PBXFileDataSource_FiletypeID,
+					PBXFileDataSource_Filename_ColumnID,
+					PBXFileDataSource_Built_ColumnID,
+					PBXFileDataSource_ObjectSize_ColumnID,
+					PBXFileDataSource_Errors_ColumnID,
+					PBXFileDataSource_Warnings_ColumnID,
+					PBXFileDataSource_Target_ColumnID,
+				);
+			};
+			PBXConfiguration.PBXTargetDataSource.PBXTargetDataSource = {
+				PBXFileTableDataSourceColumnSortingDirectionKey = "-1";
+				PBXFileTableDataSourceColumnSortingKey = PBXFileDataSource_Filename_ColumnID;
+				PBXFileTableDataSourceColumnWidthsKey = (
+					20,
+					200,
+					134,
+					20,
+					48,
+					43,
+					43,
+				);
+				PBXFileTableDataSourceColumnsKey = (
+					PBXFileDataSource_FiletypeID,
+					PBXFileDataSource_Filename_ColumnID,
+					PBXTargetDataSource_PrimaryAttribute,
+					PBXFileDataSource_Built_ColumnID,
+					PBXFileDataSource_ObjectSize_ColumnID,
+					PBXFileDataSource_Errors_ColumnID,
+					PBXFileDataSource_Warnings_ColumnID,
+				);
+			};
+			PBXPerProjectTemplateStateSaveDate = 288912763;
+			PBXWorkspaceStateSaveDate = 288912763;
+		};
+		perUserProjectItems = {
+			9159075E1100266A007B4A60 /* PBXTextBookmark */ = 9159075E1100266A007B4A60 /* PBXTextBookmark */;
+			9159075F1100266A007B4A60 /* PBXTextBookmark */ = 9159075F1100266A007B4A60 /* PBXTextBookmark */;
+			915907641100266A007B4A60 /* PBXTextBookmark */ = 915907641100266A007B4A60 /* PBXTextBookmark */;
+			915907791100266A007B4A60 /* PBXTextBookmark */ = 915907791100266A007B4A60 /* PBXTextBookmark */;
+			915907DA11023FDE007B4A60 /* PBXTextBookmark */ = 915907DA11023FDE007B4A60 /* PBXTextBookmark */;
+			915907DC11023FDE007B4A60 /* PBXTextBookmark */ = 915907DC11023FDE007B4A60 /* PBXTextBookmark */;
+			915907E511023FDE007B4A60 /* PBXTextBookmark */ = 915907E511023FDE007B4A60 /* PBXTextBookmark */;
+			915907E811023FDE007B4A60 /* PBXTextBookmark */ = 915907E811023FDE007B4A60 /* PBXTextBookmark */;
+			915907EB11023FDE007B4A60 /* PBXTextBookmark */ = 915907EB11023FDE007B4A60 /* PBXTextBookmark */;
+			915907EC11023FDE007B4A60 /* PBXTextBookmark */ = 915907EC11023FDE007B4A60 /* PBXTextBookmark */;
+			915907ED11023FDE007B4A60 /* PBXTextBookmark */ = 915907ED11023FDE007B4A60 /* PBXTextBookmark */;
+			915907EE11023FDE007B4A60 /* PBXTextBookmark */ = 915907EE11023FDE007B4A60 /* PBXTextBookmark */;
+			915907F811023FDE007B4A60 /* PBXTextBookmark */ = 915907F811023FDE007B4A60 /* PBXTextBookmark */;
+			915907F911023FDE007B4A60 /* PBXTextBookmark */ = 915907F911023FDE007B4A60 /* PBXTextBookmark */;
+			915907FA11023FDE007B4A60 /* PBXTextBookmark */ = 915907FA11023FDE007B4A60 /* PBXTextBookmark */;
+			915907FF11023FDE007B4A60 /* PBXTextBookmark */ = 915907FF11023FDE007B4A60 /* PBXTextBookmark */;
+			9159080111023FDE007B4A60 /* PBXTextBookmark */ = 9159080111023FDE007B4A60 /* PBXTextBookmark */;
+			9159080511023FDE007B4A60 /* PBXTextBookmark */ = 9159080511023FDE007B4A60 /* PBXTextBookmark */;
+			9159080611023FDE007B4A60 /* PBXTextBookmark */ = 9159080611023FDE007B4A60 /* PBXTextBookmark */;
+			9159080711023FDE007B4A60 /* PBXTextBookmark */ = 9159080711023FDE007B4A60 /* PBXTextBookmark */;
+			91726AF90F4F11D10077C60A /* PBXTextBookmark */ = 91726AF90F4F11D10077C60A /* PBXTextBookmark */;
+			91726AFD0F4F11D10077C60A /* PBXTextBookmark */ = 91726AFD0F4F11D10077C60A /* PBXTextBookmark */;
+			9173E2BB110544620057D14F /* PBXTextBookmark */ = 9173E2BB110544620057D14F /* PBXTextBookmark */;
+			9173E2C1110544620057D14F /* PBXTextBookmark */ = 9173E2C1110544620057D14F /* PBXTextBookmark */;
+			9173E2CD1105451E0057D14F /* PBXTextBookmark */ = 9173E2CD1105451E0057D14F /* PBXTextBookmark */;
+			9173E3531106173E0057D14F /* PBXTextBookmark */ = 9173E3531106173E0057D14F /* PBXTextBookmark */;
+			917E18120DCE372C005D2131 /* PBXTextBookmark */ = 917E18120DCE372C005D2131 /* PBXTextBookmark */;
+			9189821A0DD238E100E7A506 /* PBXTextBookmark */ = 9189821A0DD238E100E7A506 /* PBXTextBookmark */;
+			918982670DD35B8400E7A506 /* PBXTextBookmark */ = 918982670DD35B8400E7A506 /* PBXTextBookmark */;
+			918982680DD35B8400E7A506 /* PBXTextBookmark */ = 918982680DD35B8400E7A506 /* PBXTextBookmark */;
+			918982700DD35B8400E7A506 /* PBXTextBookmark */ = 918982700DD35B8400E7A506 /* PBXTextBookmark */;
+			9189827B0DD35B8400E7A506 /* PBXTextBookmark */ = 9189827B0DD35B8400E7A506 /* PBXTextBookmark */;
+			9189827D0DD35B8400E7A506 /* PBXTextBookmark */ = 9189827D0DD35B8400E7A506 /* PBXTextBookmark */;
+			9189827E0DD35B8400E7A506 /* PBXTextBookmark */ = 9189827E0DD35B8400E7A506 /* PBXTextBookmark */;
+			918982800DD35B8400E7A506 /* PBXTextBookmark */ = 918982800DD35B8400E7A506 /* PBXTextBookmark */;
+			918982880DD35B8400E7A506 /* PBXTextBookmark */ = 918982880DD35B8400E7A506 /* PBXTextBookmark */;
+			918D5CD40DCFBDB300DE5AC5 /* PBXTextBookmark */ = 918D5CD40DCFBDB300DE5AC5 /* PBXTextBookmark */;
+			919463470DD37D0900A90CE5 /* PBXTextBookmark */ = 919463470DD37D0900A90CE5 /* PBXTextBookmark */;
+			919857650F4CA07100E153DD /* PBXTextBookmark */ = 919857650F4CA07100E153DD /* PBXTextBookmark */;
+			919857680F4CA07100E153DD /* PBXTextBookmark */ = 919857680F4CA07100E153DD /* PBXTextBookmark */;
+			91ADE5C0101A01A600CD5792 /* PBXTextBookmark */ = 91ADE5C0101A01A600CD5792 /* PBXTextBookmark */;
+			91ADE5C4101A01A600CD5792 /* PBXTextBookmark */ = 91ADE5C4101A01A600CD5792 /* PBXTextBookmark */;
+			91ADE603101A2FCA00CD5792 /* PBXTextBookmark */ = 91ADE603101A2FCA00CD5792 /* PBXTextBookmark */;
+			91ADE60F101A2FCA00CD5792 /* PBXTextBookmark */ = 91ADE60F101A2FCA00CD5792 /* PBXTextBookmark */;
+			91ADE669101D1E5A00CD5792 /* PBXTextBookmark */ = 91ADE669101D1E5A00CD5792 /* PBXTextBookmark */;
+			91ADE675101D1F6F00CD5792 /* PBXTextBookmark */ = 91ADE675101D1F6F00CD5792 /* PBXTextBookmark */;
+			91ADE676101D1F6F00CD5792 /* PBXTextBookmark */ = 91ADE676101D1F6F00CD5792 /* PBXTextBookmark */;
+			91ADE679101D1F6F00CD5792 /* PBXTextBookmark */ = 91ADE679101D1F6F00CD5792 /* PBXTextBookmark */;
+			91ADE6C4101E3B5700CD5792 /* PBXTextBookmark */ = 91ADE6C4101E3B5700CD5792 /* PBXTextBookmark */;
+			91ADE6C6101E3B5700CD5792 /* PBXTextBookmark */ = 91ADE6C6101E3B5700CD5792 /* PBXTextBookmark */;
+			91ADE6C9101E3B5700CD5792 /* PBXTextBookmark */ = 91ADE6C9101E3B5700CD5792 /* PBXTextBookmark */;
+			91ADE7191023417600CD5792 /* PBXTextBookmark */ = 91ADE7191023417600CD5792 /* PBXTextBookmark */;
+			91ADE71C1023417600CD5792 /* PBXTextBookmark */ = 91ADE71C1023417600CD5792 /* PBXTextBookmark */;
+			91ADE7AF1023689600CD5792 /* PBXTextBookmark */ = 91ADE7AF1023689600CD5792 /* PBXTextBookmark */;
+			91ADE7B21023689600CD5792 /* PBXTextBookmark */ = 91ADE7B21023689600CD5792 /* PBXTextBookmark */;
+			91ADE7B31023689600CD5792 /* PBXTextBookmark */ = 91ADE7B31023689600CD5792 /* PBXTextBookmark */;
+			91ADE8271039F22E00CD5792 /* PBXTextBookmark */ = 91ADE8271039F22E00CD5792 /* PBXTextBookmark */;
+			91ADE8301039F22E00CD5792 /* PBXTextBookmark */ = 91ADE8301039F22E00CD5792 /* PBXTextBookmark */;
+			91ADE84E103AF21B00CD5792 /* PBXTextBookmark */ = 91ADE84E103AF21B00CD5792 /* PBXTextBookmark */;
+			91BAA8520F61AA0F00DFE70E /* PBXTextBookmark */ = 91BAA8520F61AA0F00DFE70E /* PBXTextBookmark */;
+			91BAA8550F61AA0F00DFE70E /* PBXTextBookmark */ = 91BAA8550F61AA0F00DFE70E /* PBXTextBookmark */;
+			91BAA92E0F6817B100DFE70E /* PBXTextBookmark */ = 91BAA92E0F6817B100DFE70E /* PBXTextBookmark */;
+			91BAA92F0F6817B100DFE70E /* PBXTextBookmark */ = 91BAA92F0F6817B100DFE70E /* PBXTextBookmark */;
+			91E56DE41106619A003EF943 /* PBXTextBookmark */ = 91E56DE41106619A003EF943 /* PBXTextBookmark */;
+			91E56DE91106619A003EF943 /* PBXTextBookmark */ = 91E56DE91106619A003EF943 /* PBXTextBookmark */;
+			91E56EBF11067EEA003EF943 /* PBXTextBookmark */ = 91E56EBF11067EEA003EF943 /* PBXTextBookmark */;
+			91E56EC011067EEA003EF943 /* PBXTextBookmark */ = 91E56EC011067EEA003EF943 /* PBXTextBookmark */;
+			91E56EC311067EEA003EF943 /* PBXTextBookmark */ = 91E56EC311067EEA003EF943 /* PBXTextBookmark */;
+			91E56EC511067EEA003EF943 /* PBXTextBookmark */ = 91E56EC511067EEA003EF943 /* PBXTextBookmark */;
+			91E56EC611067EEA003EF943 /* PBXTextBookmark */ = 91E56EC611067EEA003EF943 /* PBXTextBookmark */;
+			91E56ECD11067EEA003EF943 /* PBXTextBookmark */ = 91E56ECD11067EEA003EF943 /* PBXTextBookmark */;
+			91E56ECF11067EEA003EF943 /* PBXTextBookmark */ = 91E56ECF11067EEA003EF943 /* PBXTextBookmark */;
+			91E56EFA11069CF1003EF943 /* PBXTextBookmark */ = 91E56EFA11069CF1003EF943 /* PBXTextBookmark */;
+			91E56EFF11069CF1003EF943 /* PBXTextBookmark */ = 91E56EFF11069CF1003EF943 /* PBXTextBookmark */;
+			91E56FFB11076EDA003EF943 /* PBXTextBookmark */ = 91E56FFB11076EDA003EF943 /* PBXTextBookmark */;
+			91E56FFC11076EDA003EF943 /* PBXTextBookmark */ = 91E56FFC11076EDA003EF943 /* PBXTextBookmark */;
+			91E56FFD11076EDA003EF943 /* PBXTextBookmark */ = 91E56FFD11076EDA003EF943 /* PBXTextBookmark */;
+			91E5700011076EDA003EF943 /* PBXTextBookmark */ = 91E5700011076EDA003EF943 /* PBXTextBookmark */;
+			91E5700111076EDA003EF943 /* PBXTextBookmark */ = 91E5700111076EDA003EF943 /* PBXTextBookmark */;
+			91E5700211076EDA003EF943 /* PBXTextBookmark */ = 91E5700211076EDA003EF943 /* PBXTextBookmark */;
+			91E5700511076EDA003EF943 /* PBXTextBookmark */ = 91E5700511076EDA003EF943 /* PBXTextBookmark */;
+			91E5700F11076EDA003EF943 /* PBXTextBookmark */ = 91E5700F11076EDA003EF943 /* PBXTextBookmark */;
+			91E5701411076EDA003EF943 /* PBXTextBookmark */ = 91E5701411076EDA003EF943 /* PBXTextBookmark */;
+			91E5701511076EDA003EF943 /* PBXTextBookmark */ = 91E5701511076EDA003EF943 /* PBXTextBookmark */;
+			91E570551107733A003EF943 /* PBXTextBookmark */ = 91E570551107733A003EF943 /* PBXTextBookmark */;
+			91E570561107733A003EF943 /* PBXTextBookmark */ = 91E570561107733A003EF943 /* PBXTextBookmark */;
+			91E5706011078177003EF943 /* PBXTextBookmark */ = 91E5706011078177003EF943 /* PBXTextBookmark */;
+			91E570B811079BA2003EF943 /* PBXTextBookmark */ = 91E570B811079BA2003EF943 /* PBXTextBookmark */;
+			91E570B911079BA2003EF943 /* PBXTextBookmark */ = 91E570B911079BA2003EF943 /* PBXTextBookmark */;
+			91E570BA11079BA2003EF943 /* PBXTextBookmark */ = 91E570BA11079BA2003EF943 /* PBXTextBookmark */;
+			91E570BC11079BA2003EF943 /* PBXTextBookmark */ = 91E570BC11079BA2003EF943 /* PBXTextBookmark */;
+			91E570C311079BA2003EF943 /* PBXTextBookmark */ = 91E570C311079BA2003EF943 /* PBXTextBookmark */;
+			91E63285113D8A52005D26B9 /* PBXTextBookmark */ = 91E63285113D8A52005D26B9 /* PBXTextBookmark */;
+			91E63286113D8A52005D26B9 /* PBXTextBookmark */ = 91E63286113D8A52005D26B9 /* PBXTextBookmark */;
+			91E63287113D8A52005D26B9 /* PBXTextBookmark */ = 91E63287113D8A52005D26B9 /* PBXTextBookmark */;
+			91E63288113D8A52005D26B9 /* PBXTextBookmark */ = 91E63288113D8A52005D26B9 /* PBXTextBookmark */;
+			91E63289113D8A52005D26B9 /* PBXTextBookmark */ = 91E63289113D8A52005D26B9 /* PBXTextBookmark */;
+			91EC045F0FFA752F00C82016 /* PBXTextBookmark */ = 91EC045F0FFA752F00C82016 /* PBXTextBookmark */;
+			91EC04630FFA752F00C82016 /* PBXTextBookmark */ = 91EC04630FFA752F00C82016 /* PBXTextBookmark */;
+			91EC049F0FFFF5FE00C82016 /* PBXTextBookmark */ = 91EC049F0FFFF5FE00C82016 /* PBXTextBookmark */;
+			91EC04AC0FFFF5FE00C82016 /* PBXTextBookmark */ = 91EC04AC0FFFF5FE00C82016 /* PBXTextBookmark */;
+			91EC051E1001347200C82016 /* PBXTextBookmark */ = 91EC051E1001347200C82016 /* PBXTextBookmark */;
+			91EC092710027E4F00C82016 /* PBXTextBookmark */ = 91EC092710027E4F00C82016 /* PBXTextBookmark */;
+			91EC092B10027E4F00C82016 /* PBXTextBookmark */ = 91EC092B10027E4F00C82016 /* PBXTextBookmark */;
+			91EC092E10027E4F00C82016 /* PBXTextBookmark */ = 91EC092E10027E4F00C82016 /* PBXTextBookmark */;
+			91EC0953100299AD00C82016 /* PBXTextBookmark */ = 91EC0953100299AD00C82016 /* PBXTextBookmark */;
+			91EC0956100299AD00C82016 /* PBXTextBookmark */ = 91EC0956100299AD00C82016 /* PBXTextBookmark */;
+			91F073780F4C94B9000D2D9A /* PBXTextBookmark */ = 91F073780F4C94B9000D2D9A /* PBXTextBookmark */;
+			91F073800F4C94B9000D2D9A /* PBXTextBookmark */ = 91F073800F4C94B9000D2D9A /* PBXTextBookmark */;
+			91FACF770DC62D5100430EE7 /* PBXTextBookmark */ = 91FACF770DC62D5100430EE7 /* PBXTextBookmark */;
+			91FACF780DC62D5100430EE7 /* PBXTextBookmark */ = 91FACF780DC62D5100430EE7 /* PBXTextBookmark */;
+			91FAD0460DC666FB00430EE7 /* PBXTextBookmark */ = 91FAD0460DC666FB00430EE7 /* PBXTextBookmark */;
+			91FAD04B0DC666FB00430EE7 /* PBXTextBookmark */ = 91FAD04B0DC666FB00430EE7 /* PBXTextBookmark */;
+		};
+		sourceControlManager = 91FACF400DC629B100430EE7 /* Source Control */;
+		userBuildSettings = {
+			OBJROOT = /Users/mehdi/Source/TOJ/Build/Development;
+			SYMROOT = "/Library/Application Support/Knot/Plugins";
+		};
+	};
+	29B97316FDCFA39411CA2CEA /* main.m */ = {
+		uiCtxt = {
+			sepNavIntBoundsRect = "{{0, 0}, {575, 436}}";
+			sepNavSelRange = "{0, 0}";
+			sepNavVisRect = "{{0, 0}, {575, 436}}";
+			sepNavWindowFrame = "{{61, 77}, {699, 478}}";
+		};
+	};
+	690B798D047ADA9F00A80164 /* MSBehaviorController.h */ = {
+		uiCtxt = {
+			sepNavIntBoundsRect = "{{0, 0}, {771, 658}}";
+			sepNavSelRange = "{564, 11}";
+			sepNavVisRange = "{0, 710}";
+			sepNavVisRect = "{{0, 348}, {582, 296}}";
+			sepNavWindowFrame = "{{38, 94}, {628, 482}}";
+		};
+	};
+	690B798E047ADA9F00A80164 /* MSBehaviorController.m */ = {
+		uiCtxt = {
+			sepNavIntBoundsRect = "{{0, 0}, {882, 4676}}";
+			sepNavSelRange = "{10828, 11}";
+			sepNavVisRange = "{10101, 999}";
+			sepNavVisRect = "{{0, 0}, {575, 436}}";
+			sepNavWindowFrame = "{{52, 18}, {832, 569}}";
+		};
+	};
+	692683F805DD4717004EA4A6 /* MSTargetsOnState.m */ = {
+		uiCtxt = {
+			sepNavIntBoundsRect = "{{0, 0}, {900, 700}}";
+			sepNavSelRange = "{1133, 13}";
+			sepNavVisRange = "{344, 806}";
+			sepNavVisRect = "{{0, 0}, {561, 369}}";
+		};
+	};
+	694879F10486AA2000FE06D7 /* MSStateSystem.h */ = {
+		uiCtxt = {
+			sepNavIntBoundsRect = "{{0, 0}, {900, 1232}}";
+			sepNavSelRange = "{2122, 13}";
+			sepNavVisRange = "{1872, 576}";
+			sepNavVisRect = "{{0, 229}, {785, 313}}";
+			sepNavWindowFrame = "{{1096, 83}, {429, 513}}";
+		};
+	};
+	694879F20486AA2000FE06D7 /* MSStateSystem.m */ = {
+		uiCtxt = {
+			sepNavIntBoundsRect = "{{0, 0}, {963, 2870}}";
+			sepNavSelRange = "{951, 12}";
+			sepNavVisRange = "{380, 817}";
+			sepNavVisRect = "{{0, 462}, {524, 298}}";
+			sepNavWindowFrame = "{{297, -28}, {622, 360}}";
+		};
+	};
+	694879F50486AAC100FE06D7 /* MSStartState.h */ = {
+		uiCtxt = {
+			sepNavIntBoundsRect = "{{0, 0}, {593, 366}}";
+			sepNavSelRange = "{181, 0}";
+			sepNavVisRect = "{{0, 0}, {593, 366}}";
+		};
+	};
+	694879F60486AAC100FE06D7 /* MSStartState.m */ = {
+		uiCtxt = {
+			sepNavIntBoundsRect = "{{0, 0}, {739, 518}}";
+			sepNavSelRange = "{267, 0}";
+			sepNavVisRange = "{37, 560}";
+			sepNavVisRect = "{{0, 143}, {575, 375}}";
+		};
+	};
+	694879FA0486AF9300FE06D7 /* MSStopState.m */ = {
+		uiCtxt = {
+			sepNavIntBoundsRect = "{{0, 0}, {739, 471}}";
+			sepNavSelRange = "{0, 0}";
+			sepNavVisRange = "{0, 309}";
+		};
+	};
+	694879FD0486B06A00FE06D7 /* MSIdleState.h */ = {
+		uiCtxt = {
+			sepNavIntBoundsRect = "{{0, 0}, {739, 471}}";
+			sepNavSelRange = "{201, 0}";
+			sepNavVisRange = "{0, 208}";
+			sepNavVisRect = "{{0, 0}, {561, 436}}";
+		};
+	};
+	694879FE0486B06A00FE06D7 /* MSIdleState.m */ = {
+		uiCtxt = {
+			sepNavIntBoundsRect = "{{0, 0}, {739, 546}}";
+			sepNavSelRange = "{0, 0}";
+			sepNavVisRange = "{0, 578}";
+			sepNavVisRect = "{{0, 84}, {537, 366}}";
+		};
+	};
+	695982D0080209EB0090B9A6 /* MSFixGraceState.m */ = {
+		uiCtxt = {
+			sepNavIntBoundsRect = "{{0, 0}, {1080, 686}}";
+			sepNavSelRange = "{188, 0}";
+			sepNavVisRange = "{473, 599}";
+			sepNavVisRect = "{{0, 304}, {537, 366}}";
+		};
+	};
+	6968EA58059DDD1900E33065 /* Notes.txt */ = {
+		uiCtxt = {
+			sepNavIntBoundsRect = "{{0, 0}, {656, 714}}";
+			sepNavSelRange = "{0, 0}";
+			sepNavVisRect = "{{0, 0}, {581, 286}}";
+			sepNavWindowFrame = "{{15, 182}, {620, 415}}";
+		};
+	};
+	696D8C8A075D683B0057453A /* UserDefaults.plist */ = {
+		uiCtxt = {
+			sepNavIntBoundsRect = "{{0, 0}, {785, 4046}}";
+			sepNavSelRange = "{2111, 0}";
+			sepNavVisRect = "{{0, 1091}, {785, 270}}";
+			sepNavWindowFrame = "{{61, 35}, {696, 520}}";
+		};
+	};
+	6983253E0486BE9600FE06D7 /* MSIntertrialState.m */ = {
+		uiCtxt = {
+			sepNavIntBoundsRect = "{{0, 0}, {963, 2408}}";
+			sepNavSelRange = "{6319, 11}";
+			sepNavVisRange = "{5388, 1255}";
+			sepNavVisRect = "{{0, 1141}, {560, 298}}";
+		};
+	};
+	69881BFC059D0391008E90BB /* MSIntervalTwoState.h */ = {
+		uiCtxt = {
+			sepNavIntBoundsRect = "{{0, 0}, {524, 298}}";
+			sepNavSelRange = "{0, 0}";
+			sepNavVisRect = "{{0, 0}, {524, 298}}";
+		};
+	};
+	69881BFD059D0391008E90BB /* MSIntervalTwoState.m */ = {
+		uiCtxt = {
+			sepNavIntBoundsRect = "{{0, 0}, {739, 1232}}";
+			sepNavSelRange = "{2356, 0}";
+			sepNavVisRange = "{834, 967}";
+			sepNavVisRect = "{{0, 326}, {524, 298}}";
+		};
+	};
+	69881C08059D0510008E90BB /* MSGapState.h */ = {
+		uiCtxt = {
+			sepNavIntBoundsRect = "{{0, 0}, {660, 349}}";
+			sepNavSelRange = "{235, 0}";
+			sepNavVisRect = "{{0, 0}, {660, 349}}";
+			sepNavWindowFrame = "{{177, 64}, {699, 478}}";
+		};
+	};
+	69881C09059D0510008E90BB /* MSGapState.m */ = {
+		uiCtxt = {
+			sepNavIntBoundsRect = "{{0, 0}, {785, 644}}";
+			sepNavSelRange = "{246, 23}";
+			sepNavVisRect = "{{0, 0}, {785, 270}}";
+		};
+	};
+	69975550043E645C00F95509 /* UtilityFunctions.m */ = {
+		uiCtxt = {
+			sepNavIntBoundsRect = "{{0, 0}, {834, 4102}}";
+			sepNavSelRange = "{629, 0}";
+			sepNavVisRange = "{157, 1346}";
+			sepNavVisRect = "{{0, 3456}, {575, 436}}";
+			sepNavWindowFrame = "{{6, 26}, {832, 569}}";
+		};
+	};
+	69B5A7CA0471DBA300F95509 /* MSXTController.h */ = {
+		uiCtxt = {
+			sepNavIntBoundsRect = "{{0, 0}, {644, 420}}";
+			sepNavSelRange = "{0, 0}";
+			sepNavVisRect = "{{0, 0}, {620, 375}}";
+		};
+	};
+	69B5A7CB0471DBA300F95509 /* MSXTController.m */ = {
+		uiCtxt = {
+			sepNavIntBoundsRect = "{{0, 0}, {963, 4634}}";
+			sepNavSelRange = "{7638, 11}";
+			sepNavVisRange = "{7443, 978}";
+			sepNavVisRect = "{{0, 598}, {575, 436}}";
+		};
+	};
+	69B9AE720482FBDD00F95509 /* MSSummaryController.h */ = {
+		uiCtxt = {
+			sepNavIntBoundsRect = "{{0, 0}, {787, 826}}";
+			sepNavSelRange = "{1087, 0}";
+			sepNavVisRect = "{{0, 222}, {787, 440}}";
+			sepNavWindowFrame = "{{0, 33}, {832, 569}}";
+		};
+	};
+	69B9AE730482FBDD00F95509 /* MSSummaryController.m */ = {
+		uiCtxt = {
+			sepNavIntBoundsRect = "{{0, 0}, {858, 6580}}";
+			sepNavSelRange = "{11898, 0}";
+			sepNavVisRange = "{7205, 1249}";
+			sepNavVisRect = "{{0, 4158}, {785, 313}}";
+			sepNavWindowFrame = "{{15, 30}, {898, 567}}";
+		};
+	};
+	69C637A50B079E98001FA1D0 /* LLITC18StimTrainDevice.h */ = {
+		uiCtxt = {
+			sepNavIntBoundsRect = "{{0, 0}, {560, 602}}";
+			sepNavSelRange = "{269, 5}";
+			sepNavVisRect = "{{0, 0}, {560, 298}}";
+		};
+	};
+	69C637A60B079E98001FA1D0 /* LLITC18StimTrainDevice.m */ = {
+		uiCtxt = {
+			sepNavIntBoundsRect = "{{0, 0}, {728, 5670}}";
+			sepNavSelRange = "{2240, 0}";
+			sepNavVisRect = "{{90, 1277}, {560, 298}}";
+		};
+	};
+	69E247A107A5527C00DDC096 /* Microstim_Prefix.h */ = {
+		uiCtxt = {
+			sepNavIntBoundsRect = "{{0, 0}, {494, 235}}";
+			sepNavSelRange = "{0, 0}";
+			sepNavVisRect = "{{0, 0}, {494, 235}}";
+		};
+	};
+	69E247A207A5527C00DDC096 /* MS.h */ = {
+		uiCtxt = {
+			sepNavIntBoundsRect = "{{0, 0}, {963, 3976}}";
+			sepNavSelRange = "{3365, 12}";
+			sepNavVisRange = "{2918, 725}";
+			sepNavVisRect = "{{0, 246}, {651, 391}}";
+			sepNavWindowFrame = "{{61, 35}, {696, 520}}";
+		};
+	};
+	69E247A907A5529700DDC096 /* Info.plist */ = {
+		uiCtxt = {
+			sepNavIntBoundsRect = "{{0, 0}, {686, 406}}";
+			sepNavSelRange = "{823, 0}";
+			sepNavVisRect = "{{0, 135}, {531, 263}}";
+			sepNavWindowFrame = "{{15, 63}, {750, 539}}";
+		};
+	};
+	69E247C907A5562500DDC096 /* TOJ.h */ = {
+		uiCtxt = {
+			sepNavIntBoundsRect = "{{0, 0}, {739, 546}}";
+			sepNavSelRange = "{942, 16}";
+			sepNavVisRange = "{0, 909}";
+			sepNavVisRect = "{{0, 177}, {561, 369}}";
+			sepNavWindowFrame = "{{15, 67}, {750, 535}}";
+		};
+	};
+	69E247CA07A5562500DDC096 /* TOJ.m */ = {
+		uiCtxt = {
+			sepNavIntBoundsRect = "{{0, 0}, {966, 14546}}";
+			sepNavSelRange = "{18796, 9}";
+			sepNavVisRange = "{18193, 1343}";
+			sepNavVisRect = "{{0, 8412}, {504, 495}}";
+			sepNavWindowFrame = "{{95, 33}, {549, 569}}";
+		};
+	};
+	69E24E1507A5C21F00DDC096 /* Temporal Order Judgement */ = {
+		activeExec = 0;
+	};
+	69E7FC6E04DBE6EF00F95507 /* UtilityFunctions.h */ = {
+		uiCtxt = {
+			sepNavIntBoundsRect = "{{0, 0}, {785, 280}}";
+			sepNavSelRange = "{209, 14}";
+			sepNavVisRect = "{{0, 0}, {785, 270}}";
+		};
+	};
+	69E8A0400486D3B700FE06D7 /* MSEndtrialState.h */ = {
+		uiCtxt = {
+			sepNavIntBoundsRect = "{{0, 0}, {561, 436}}";
+			sepNavSelRange = "{0, 0}";
+			sepNavVisRect = "{{0, 0}, {561, 436}}";
+		};
+	};
+	69E8A0410486D3B700FE06D7 /* MSEndtrialState.m */ = {
+		uiCtxt = {
+			sepNavIntBoundsRect = "{{0, 0}, {1260, 6860}}";
+			sepNavSelRange = "{2441, 97}";
+			sepNavVisRange = "{2147, 1125}";
+			sepNavVisRect = "{{0, 4046}, {560, 298}}";
+			sepNavWindowFrame = "{{6, 26}, {832, 569}}";
+		};
+	};
+	69E8A0450486D59800FE06D7 /* MSStarttrialState.m */ = {
+		uiCtxt = {
+			sepNavIntBoundsRect = "{{0, 0}, {963, 1386}}";
+			sepNavSelRange = "{3362, 0}";
+			sepNavVisRange = "{2421, 1169}";
+			sepNavVisRect = "{{0, 714}, {785, 313}}";
+		};
+	};
+	69E8A0490486D97300FE06D7 /* MSBlockedState.m */ = {
+		uiCtxt = {
+			sepNavIntBoundsRect = "{{0, 0}, {771, 700}}";
+			sepNavSelRange = "{944, 0}";
+			sepNavVisRange = "{0, 596}";
+			sepNavVisRect = "{{0, 0}, {785, 270}}";
+		};
+	};
+	69E8A04D0486DB1300FE06D7 /* MSFixonState.m */ = {
+		uiCtxt = {
+			sepNavIntBoundsRect = "{{0, 0}, {963, 854}}";
+			sepNavSelRange = "{1311, 11}";
+			sepNavVisRange = "{646, 939}";
+			sepNavVisRect = "{{0, 0}, {560, 298}}";
+		};
+	};
+	69E8A0590486E0EC00FE06D7 /* MSPrestimState.m */ = {
+		uiCtxt = {
+			sepNavIntBoundsRect = "{{0, 0}, {792, 896}}";
+			sepNavSelRange = "{1250, 22}";
+			sepNavVisRange = "{814, 892}";
+			sepNavVisRect = "{{0, 446}, {785, 313}}";
+		};
+	};
+	69E8A05C0486F0A700FE06D7 /* MSIntervalOneState.h */ = {
+		uiCtxt = {
+			sepNavIntBoundsRect = "{{0, 0}, {579, 368}}";
+			sepNavSelRange = "{208, 0}";
+			sepNavVisRect = "{{0, 0}, {579, 368}}";
+		};
+	};
+	69E8A05D0486F0A700FE06D7 /* MSIntervalOneState.m */ = {
+		uiCtxt = {
+			sepNavIntBoundsRect = "{{0, 0}, {936, 2030}}";
+			sepNavSelRange = "{4245, 0}";
+			sepNavVisRange = "{0, 978}";
+			sepNavVisRect = "{{0, 0}, {524, 298}}";
+			sepNavWindowFrame = "{{38, 129}, {697, 591}}";
+		};
+	};
+	69E8A0610486F17800FE06D7 /* MSPoststimState.m */ = {
+		uiCtxt = {
+			sepNavIntBoundsRect = "{{0, 0}, {739, 686}}";
+			sepNavSelRange = "{1128, 9}";
+			sepNavVisRange = "{498, 667}";
+			sepNavVisRect = "{{0, 0}, {785, 270}}";
+		};
+	};
+	69E8A0650486F23700FE06D7 /* MSReactState.m */ = {
+		uiCtxt = {
+			sepNavIntBoundsRect = "{{0, 0}, {870, 924}}";
+			sepNavSelRange = "{164, 0}";
+			sepNavVisRange = "{504, 1067}";
+			sepNavVisRect = "{{0, 448}, {537, 366}}";
+			sepNavWindowFrame = "{{176, 149}, {652, 301}}";
+		};
+	};
+	69E96F8D0472CC5C00F95509 /* MSEyeXYController.h */ = {
+		uiCtxt = {
+			sepNavIntBoundsRect = "{{0, 0}, {575, 658}}";
+			sepNavSelRange = "{0, 0}";
+			sepNavVisRect = "{{0, 0}, {575, 436}}";
+		};
+	};
+	69E96F8E0472CC5C00F95509 /* MSEyeXYController.m */ = {
+		uiCtxt = {
+			sepNavIntBoundsRect = "{{0, 0}, {739, 5054}}";
+			sepNavSelRange = "{2625, 8}";
+			sepNavVisRange = "{2136, 901}";
+			sepNavVisRect = "{{0, 537}, {785, 313}}";
+		};
+	};
+	69EAD86F04352E4F00F95509 /* MSStimuli.h */ = {
+		uiCtxt = {
+			sepNavIntBoundsRect = "{{0, 0}, {771, 672}}";
+			sepNavSelRange = "{222, 9}";
+			sepNavVisRange = "{94, 555}";
+			sepNavVisRect = "{{0, 215}, {785, 313}}";
+			sepNavWindowFrame = "{{1018, 100}, {453, 524}}";
+		};
+	};
+	69EAD87004352E4F00F95509 /* MSStimuli.m */ = {
+		uiCtxt = {
+			sepNavIntBoundsRect = "{{0, 0}, {963, 7588}}";
+			sepNavSelRange = "{12593, 7}";
+			sepNavVisRange = "{12029, 886}";
+			sepNavVisRect = "{{0, 2351}, {582, 296}}";
+			sepNavWindowFrame = "{{72, -144}, {898, 567}}";
+		};
+	};
+	69F13A6004716CF400F95509 /* MSSpikeController.m */ = {
+		uiCtxt = {
+			sepNavIntBoundsRect = "{{0, 0}, {771, 5782}}";
+			sepNavSelRange = "{10685, 10}";
+			sepNavVisRange = "{10294, 772}";
+		};
+	};
+	69F443A305DEE56D000705E2 /* MSSaccadeState.h */ = {
+		uiCtxt = {
+			sepNavIntBoundsRect = "{{0, 0}, {739, 471}}";
+			sepNavSelRange = "{0, 0}";
+			sepNavVisRange = "{0, 242}";
+		};
+	};
+	69F443A405DEE56D000705E2 /* MSSaccadeState.m */ = {
+		uiCtxt = {
+			sepNavIntBoundsRect = "{{0, 0}, {739, 658}}";
+			sepNavSelRange = "{0, 0}";
+			sepNavVisRange = "{0, 733}";
+			sepNavVisRect = "{{0, 0}, {785, 270}}";
+		};
+	};
+	9159075E1100266A007B4A60 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 69E247C907A5562500DDC096 /* TOJ.h */;
+		name = "TOJ.h: 36";
+		rLen = 16;
+		rLoc = 942;
+		rType = 0;
+		vrLen = 909;
+		vrLoc = 0;
+	};
+	9159075F1100266A007B4A60 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 694879FD0486B06A00FE06D7 /* MSIdleState.h */;
+		name = "MSIdleState.h: 13";
+		rLen = 0;
+		rLoc = 201;
+		rType = 0;
+		vrLen = 208;
+		vrLoc = 0;
+	};
+	915907641100266A007B4A60 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 69E8A0450486D59800FE06D7 /* MSStarttrialState.m */;
+		name = "MSStarttrialState.m: 66";
+		rLen = 0;
+		rLoc = 2701;
+		rType = 0;
+		vrLen = 1219;
+		vrLoc = 0;
+	};
+	915907791100266A007B4A60 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 91F073500F4C92EA000D2D9A /* MSAfterLeverResp1State.m */;
+		name = "MSAfterLeverResp1State.m: 92";
+		rLen = 0;
+		rLoc = 4008;
+		rType = 0;
+		vrLen = 1389;
+		vrLoc = 5157;
+	};
+	915907DA11023FDE007B4A60 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 694879FE0486B06A00FE06D7 /* MSIdleState.m */;
+		name = "MSIdleState.m: 1";
+		rLen = 0;
+		rLoc = 0;
+		rType = 0;
+		vrLen = 578;
+		vrLoc = 0;
+	};
+	915907DC11023FDE007B4A60 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 694879F60486AAC100FE06D7 /* MSStartState.m */;
+		name = "MSStartState.m: 18";
+		rLen = 0;
+		rLoc = 267;
+		rType = 0;
+		vrLen = 560;
+		vrLoc = 37;
+	};
+	915907E511023FDE007B4A60 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 69881BFD059D0391008E90BB /* MSIntervalTwoState.m */;
+		name = "MSIntervalTwoState.m: 79";
+		rLen = 0;
+		rLoc = 2356;
+		rType = 0;
+		vrLen = 770;
+		vrLoc = 1618;
+	};
+	915907E811023FDE007B4A60 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 91F073570F4C92EA000D2D9A /* MSLeverResp2State.h */;
+		name = "MSLeverResp2State.h: 1";
+		rLen = 0;
+		rLoc = 0;
+		rType = 0;
+		vrLen = 248;
+		vrLoc = 0;
+	};
+	915907EB11023FDE007B4A60 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 692683F805DD4717004EA4A6 /* MSTargetsOnState.m */;
+		name = "MSTargetsOnState.m: 19";
+		rLen = 23;
+		rLoc = 346;
+		rType = 0;
+		vrLen = 1018;
+		vrLoc = 344;
+	};
+	915907EC11023FDE007B4A60 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 694879FA0486AF9300FE06D7 /* MSStopState.m */;
+		name = "MSStopState.m: 1";
+		rLen = 0;
+		rLoc = 0;
+		rType = 0;
+		vrLen = 309;
+		vrLoc = 0;
+	};
+	915907ED11023FDE007B4A60 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 69F443A405DEE56D000705E2 /* MSSaccadeState.m */;
+		name = "MSSaccadeState.m: 1";
+		rLen = 0;
+		rLoc = 0;
+		rType = 0;
+		vrLen = 733;
+		vrLoc = 0;
+	};
+	915907EE11023FDE007B4A60 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 69F443A305DEE56D000705E2 /* MSSaccadeState.h */;
+		name = "MSSaccadeState.h: 1";
+		rLen = 0;
+		rLoc = 0;
+		rType = 0;
+		vrLen = 242;
+		vrLoc = 0;
+	};
+	915907F811023FDE007B4A60 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 69E8A04D0486DB1300FE06D7 /* MSFixonState.m */;
+		name = "MSFixonState.m: 43";
+		rLen = 53;
+		rLoc = 1362;
+		rType = 0;
+		vrLen = 1046;
+		vrLoc = 436;
+	};
+	915907F911023FDE007B4A60 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 91F0733E0F4C922F000D2D9A /* MSLeverTouchState.m */;
+		name = "MSLeverTouchState.m: 46";
+		rLen = 0;
+		rLoc = 1165;
+		rType = 0;
+		vrLen = 839;
+		vrLoc = 732;
+	};
+	915907FA11023FDE007B4A60 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 69E8A0590486E0EC00FE06D7 /* MSPrestimState.m */;
+		name = "MSPrestimState.m: 44";
+		rLen = 0;
+		rLoc = 1274;
+		rType = 0;
+		vrLen = 934;
+		vrLoc = 837;
+	};
+	915907FF11023FDE007B4A60 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 91F073570F4C92EA000D2D9A /* MSLeverResp2State.h */;
+		name = "MSLeverResp2State.h: 1";
+		rLen = 0;
+		rLoc = 0;
+		rType = 0;
+		vrLen = 248;
+		vrLoc = 0;
+	};
+	9159080111023FDE007B4A60 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 69E8A0610486F17800FE06D7 /* MSPoststimState.m */;
+		name = "MSPoststimState.m: 43";
+		rLen = 9;
+		rLoc = 1128;
+		rType = 0;
+		vrLen = 911;
+		vrLoc = 254;
+	};
+	9159080511023FDE007B4A60 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 694879FA0486AF9300FE06D7 /* MSStopState.m */;
+		name = "MSStopState.m: 1";
+		rLen = 0;
+		rLoc = 0;
+		rType = 0;
+		vrLen = 309;
+		vrLoc = 0;
+	};
+	9159080611023FDE007B4A60 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 69F443A405DEE56D000705E2 /* MSSaccadeState.m */;
+		name = "MSSaccadeState.m: 1";
+		rLen = 0;
+		rLoc = 0;
+		rType = 0;
+		vrLen = 733;
+		vrLoc = 0;
+	};
+	9159080711023FDE007B4A60 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 69F443A305DEE56D000705E2 /* MSSaccadeState.h */;
+		name = "MSSaccadeState.h: 1";
+		rLen = 0;
+		rLoc = 0;
+		rType = 0;
+		vrLen = 242;
+		vrLoc = 0;
+	};
+	91726ADB0F4F04F20077C60A /* LLDataFileReader.h */ = {
+		isa = PBXFileReference;
+		lastKnownFileType = sourcecode.c.h;
+		name = LLDataFileReader.h;
+		path = /Documents/Lablib/Frameworks/Lablib/build/Development/Lablib.framework/Headers/LLDataFileReader.h;
+		sourceTree = "<absolute>";
+	};
+	91726AF90F4F11D10077C60A /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 91726ADB0F4F04F20077C60A /* LLDataFileReader.h */;
+		name = "LLDataFileReader.h: 22";
+		rLen = 0;
+		rLoc = 544;
+		rType = 0;
+		vrLen = 828;
+		vrLoc = 0;
+	};
+	91726AFD0F4F11D10077C60A /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 91726ADB0F4F04F20077C60A /* LLDataFileReader.h */;
+		name = "LLDataFileReader.h: 22";
+		rLen = 0;
+		rLoc = 544;
+		rType = 0;
+		vrLen = 828;
+		vrLoc = 0;
+	};
+	9173E2BB110544620057D14F /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 9173E2BC110544620057D14F /* LLDataEvents.h */;
+		name = "LLDataEvents.h: 19";
+		rLen = 27;
+		rLoc = 457;
+		rType = 0;
+		vrLen = 1014;
+		vrLoc = 0;
+	};
+	9173E2BC110544620057D14F /* LLDataEvents.h */ = {
+		isa = PBXFileReference;
+		lastKnownFileType = sourcecode.c.h;
+		name = LLDataEvents.h;
+		path = /Documents/Lablib/Frameworks/Lablib/build/Development/Lablib.framework/Versions/A/Headers/LLDataEvents.h;
+		sourceTree = "<absolute>";
+	};
+	9173E2C1110544620057D14F /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 69B5A7CB0471DBA300F95509 /* MSXTController.m */;
+		name = "MSXTController.m: 252";
+		rLen = 11;
+		rLoc = 9160;
+		rType = 0;
+		vrLen = 818;
+		vrLoc = 7984;
+	};
+	9173E2CD1105451E0057D14F /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 69E247CA07A5562500DDC096 /* TOJ.m */;
+		name = "TOJ.m: 291";
+		rLen = 0;
+		rLoc = 14466;
+		rType = 0;
+		vrLen = 1537;
+		vrLoc = 13703;
+	};
+	9173E3531106173E0057D14F /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 69975550043E645C00F95509 /* UtilityFunctions.m */;
+		name = "UtilityFunctions.m: 25";
+		rLen = 0;
+		rLoc = 629;
+		rType = 0;
+		vrLen = 1346;
+		vrLoc = 157;
+	};
+	917E18120DCE372C005D2131 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 69C637A60B079E98001FA1D0 /* LLITC18StimTrainDevice.m */;
+		name = "LLITC18StimTrainDevice.m: 1";
+		rLen = 0;
+		rLoc = 0;
+		rType = 0;
+		vrLen = 300;
+		vrLoc = 13695;
+	};
+	9189821A0DD238E100E7A506 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 69E7FC6E04DBE6EF00F95507 /* UtilityFunctions.h */;
+		name = "UtilityFunctions.h: 1";
+		rLen = 0;
+		rLoc = 0;
+		rType = 0;
+		vrLen = 489;
+		vrLoc = 0;
+	};
+	918982470DD2433E00E7A506 /* LLDataDoc.h */ = {
+		isa = PBXFileReference;
+		lastKnownFileType = sourcecode.c.h;
+		name = LLDataDoc.h;
+		path = /Documents/Lablib/Frameworks/Lablib/build/Development/Lablib.framework/Versions/A/Headers/LLDataDoc.h;
+		sourceTree = "<absolute>";
+	};
+	918982670DD35B8400E7A506 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 918982470DD2433E00E7A506 /* LLDataDoc.h */;
+		name = "LLDataDoc.h: 1";
+		rLen = 0;
+		rLoc = 0;
+		rType = 0;
+		vrLen = 957;
+		vrLoc = 0;
+	};
+	918982680DD35B8400E7A506 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 694879F50486AAC100FE06D7 /* MSStartState.h */;
+		name = "MSStartState.h: 11";
+		rLen = 0;
+		rLoc = 181;
+		rType = 0;
+		vrLen = 210;
+		vrLoc = 0;
+	};
+	918982700DD35B8400E7A506 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 69881C09059D0510008E90BB /* MSGapState.m */;
+		name = MSGapState.h;
+		rLen = 12;
+		rLoc = 145;
+		rType = 0;
+		vrLen = 689;
+		vrLoc = 135;
+	};
+	9189827B0DD35B8400E7A506 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 918982470DD2433E00E7A506 /* LLDataDoc.h */;
+		name = "LLDataDoc.h: 1";
+		rLen = 0;
+		rLoc = 0;
+		rType = 0;
+		vrLen = 957;
+		vrLoc = 0;
+	};
+	9189827D0DD35B8400E7A506 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 694879F50486AAC100FE06D7 /* MSStartState.h */;
+		name = "MSStartState.h: 11";
+		rLen = 0;
+		rLoc = 181;
+		rType = 0;
+		vrLen = 210;
+		vrLoc = 0;
+	};
+	9189827E0DD35B8400E7A506 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 694879F60486AAC100FE06D7 /* MSStartState.m */;
+		name = "return [[task stateSystem] stateNamed:@\"Idle\"];";
+		rLen = 49;
+		rLoc = 417;
+		rType = 0;
+		vrLen = 340;
+		vrLoc = 134;
+	};
+	918982800DD35B8400E7A506 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 69E8A0650486F23700FE06D7 /* MSReactState.m */;
+		name = "MSReactState.m: 11";
+		rLen = 0;
+		rLoc = 164;
+		rType = 0;
+		vrLen = 617;
+		vrLoc = 798;
+	};
+	918982880DD35B8400E7A506 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 6983253E0486BE9600FE06D7 /* MSIntertrialState.m */;
+		name = "MSIntertrialState.m: 1";
+		rLen = 0;
+		rLoc = 0;
+		rType = 0;
+		vrLen = 990;
+		vrLoc = 139;
+	};
+	918D5CD40DCFBDB300DE5AC5 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 69E8A05C0486F0A700FE06D7 /* MSIntervalOneState.h */;
+		name = "MSIntervalOneState.h: 1";
+		rLen = 0;
+		rLoc = 0;
+		rType = 0;
+		vrLen = 250;
+		vrLoc = 0;
+	};
+	919463470DD37D0900A90CE5 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 69E8A05C0486F0A700FE06D7 /* MSIntervalOneState.h */;
+		name = "MSIntervalOneState.h: 11";
+		rLen = 0;
+		rLoc = 208;
+		rType = 0;
+		vrLen = 250;
+		vrLoc = 0;
+	};
+	919857650F4CA07100E153DD /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 91F0733D0F4C922F000D2D9A /* MSLeverTouchState.h */;
+		name = "MSLeverTouchState.h: 1";
+		rLen = 0;
+		rLoc = 0;
+		rType = 0;
+		vrLen = 252;
+		vrLoc = 0;
+	};
+	919857680F4CA07100E153DD /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 91F0733D0F4C922F000D2D9A /* MSLeverTouchState.h */;
+		name = "MSLeverTouchState.h: 1";
+		rLen = 0;
+		rLoc = 0;
+		rType = 0;
+		vrLen = 252;
+		vrLoc = 0;
+	};
+	91ADE5C0101A01A600CD5792 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 696D8C8A075D683B0057453A /* UserDefaults.plist */;
+		name = "UserDefaults.plist: 90";
+		rLen = 0;
+		rLoc = 2131;
+		rType = 0;
+		vrLen = 657;
+		vrLoc = 1729;
+	};
+	91ADE5C4101A01A600CD5792 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 696D8C8A075D683B0057453A /* UserDefaults.plist */;
+		name = "UserDefaults.plist: 90";
+		rLen = 0;
+		rLoc = 2131;
+		rType = 0;
+		vrLen = 657;
+		vrLoc = 1729;
+	};
+	91ADE603101A2FCA00CD5792 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 69B5A7CA0471DBA300F95509 /* MSXTController.h */;
+		name = "MSXTController.h: 1";
+		rLen = 0;
+		rLoc = 0;
+		rType = 0;
+		vrLen = 768;
+		vrLoc = 0;
+	};
+	91ADE60F101A2FCA00CD5792 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 69B9AE730482FBDD00F95509 /* MSSummaryController.m */;
+		name = myParameters.totalTrialsDone;
+		rLen = 28;
+		rLoc = 12082;
+		rType = 0;
+		vrLen = 1265;
+		vrLoc = 11440;
+	};
+	91ADE669101D1E5A00CD5792 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 69881BFD059D0391008E90BB /* MSIntervalTwoState.m */;
+		name = "MSIntervalTwoState.m: 21";
+		rLen = 0;
+		rLoc = 459;
+		rType = 0;
+		vrLen = 767;
+		vrLoc = 1597;
+	};
+	91ADE675101D1F6F00CD5792 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 69E96F8D0472CC5C00F95509 /* MSEyeXYController.h */;
+		name = "MSEyeXYController.h: 1";
+		rLen = 0;
+		rLoc = 0;
+		rType = 0;
+		vrLen = 799;
+		vrLoc = 0;
+	};
+	91ADE676101D1F6F00CD5792 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 690B798E047ADA9F00A80164 /* MSBehaviorController.m */;
+		name = "[intervalCorrectPlot setHighlightXRangeFrom:trial.stimulusIndex - 0.25 to:trial.stimulusIndex + 0.25];// comnmented feb11 09";
+		rLen = 126;
+		rLoc = 9404;
+		rType = 0;
+		vrLen = 686;
+		vrLoc = 0;
+	};
+	91ADE679101D1F6F00CD5792 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 69E96F8D0472CC5C00F95509 /* MSEyeXYController.h */;
+		name = "MSEyeXYController.h: 1";
+		rLen = 0;
+		rLoc = 0;
+		rType = 0;
+		vrLen = 799;
+		vrLoc = 0;
+	};
+	91ADE6C4101E3B5700CD5792 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 29B97316FDCFA39411CA2CEA /* main.m */;
+		name = "main.m: 1";
+		rLen = 0;
+		rLoc = 0;
+		rType = 0;
+		vrLen = 119;
+		vrLoc = 0;
+	};
+	91ADE6C6101E3B5700CD5792 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 69E247A207A5527C00DDC096 /* MS.h */;
+		name = "MS.h: 112";
+		rLen = 0;
+		rLoc = 3026;
+		rType = 0;
+		vrLen = 1001;
+		vrLoc = 4768;
+	};
+	91ADE6C9101E3B5700CD5792 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 29B97316FDCFA39411CA2CEA /* main.m */;
+		name = "main.m: 1";
+		rLen = 0;
+		rLoc = 0;
+		rType = 0;
+		vrLen = 119;
+		vrLoc = 0;
+	};
+	91ADE7191023417600CD5792 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 690B798D047ADA9F00A80164 /* MSBehaviorController.h */;
+		name = stimDesc;
+		rLen = 8;
+		rLoc = 1233;
+		rType = 0;
+		vrLen = 666;
+		vrLoc = 743;
+	};
+	91ADE71C1023417600CD5792 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 690B798D047ADA9F00A80164 /* MSBehaviorController.h */;
+		name = stimDesc;
+		rLen = 8;
+		rLoc = 1233;
+		rType = 0;
+		vrLen = 666;
+		vrLoc = 743;
+	};
+	91ADE7AF1023689600CD5792 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 69881BFC059D0391008E90BB /* MSIntervalTwoState.h */;
+		name = "MSIntervalTwoState.h: 1";
+		rLen = 0;
+		rLoc = 0;
+		rType = 0;
+		vrLen = 250;
+		vrLoc = 0;
+	};
+	91ADE7B21023689600CD5792 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 69E8A05D0486F0A700FE06D7 /* MSIntervalOneState.m */;
+		name = "MSIntervalOneState.m: nextState";
+		rLen = 0;
+		rLoc = 4286;
+		rType = 0;
+		vrLen = 259;
+		vrLoc = 4027;
+	};
+	91ADE7B31023689600CD5792 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 69881BFC059D0391008E90BB /* MSIntervalTwoState.h */;
+		name = "MSIntervalTwoState.h: 1";
+		rLen = 0;
+		rLoc = 0;
+		rType = 0;
+		vrLen = 250;
+		vrLoc = 0;
+	};
+	91ADE8271039F22E00CD5792 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 69C637A50B079E98001FA1D0 /* LLITC18StimTrainDevice.h */;
+		name = ITC18;
+		rLen = 5;
+		rLoc = 269;
+		rType = 0;
+		vrLen = 535;
+		vrLoc = 0;
+	};
+	91ADE8301039F22E00CD5792 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 69C637A50B079E98001FA1D0 /* LLITC18StimTrainDevice.h */;
+		name = ITC18;
+		rLen = 5;
+		rLoc = 269;
+		rType = 0;
+		vrLen = 535;
+		vrLoc = 0;
+	};
+	91ADE84E103AF21B00CD5792 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 69C637A60B079E98001FA1D0 /* LLITC18StimTrainDevice.m */;
+		name = "LLITC18StimTrainDevice.m: 102";
+		rLen = 0;
+		rLoc = 2240;
+		rType = 0;
+		vrLen = 791;
+		vrLoc = 1814;
+	};
+	91BAA8520F61AA0F00DFE70E /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 69E7FC6E04DBE6EF00F95507 /* UtilityFunctions.h */;
+		name = "UtilityFunctions.h: 1";
+		rLen = 0;
+		rLoc = 0;
+		rType = 0;
+		vrLen = 490;
+		vrLoc = 0;
+	};
+	91BAA8550F61AA0F00DFE70E /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 69EAD86F04352E4F00F95509 /* MSStimuli.h */;
+		name = "MSStimuli.h: blackScreen";
+		rLen = 0;
+		rLoc = 423;
+		rType = 0;
+		vrLen = 902;
+		vrLoc = 94;
+	};
+	91BAA92E0F6817B100DFE70E /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 69E247A207A5527C00DDC096 /* MS.h */;
+		name = "MS.h: 127";
+		rLen = 0;
+		rLoc = 3357;
+		rType = 0;
+		vrLen = 748;
+		vrLoc = 1170;
+	};
+	91BAA92F0F6817B100DFE70E /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 690B798E047ADA9F00A80164 /* MSBehaviorController.m */;
+		name = This;
+		rLen = 4;
+		rLoc = 7272;
+		rType = 0;
+		vrLen = 625;
+		vrLoc = 0;
+	};
+	91E56DE41106619A003EF943 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 69E96F8E0472CC5C00F95509 /* MSEyeXYController.m */;
+		name = "MSEyeXYController.m: 86";
+		rLen = 8;
+		rLoc = 2625;
+		rType = 0;
+		vrLen = 901;
+		vrLoc = 2136;
+	};
+	91E56DE91106619A003EF943 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 69E96F8E0472CC5C00F95509 /* MSEyeXYController.m */;
+		name = "MSEyeXYController.m: 86";
+		rLen = 8;
+		rLoc = 2625;
+		rType = 0;
+		vrLen = 901;
+		vrLoc = 2136;
+	};
+	91E56EBF11067EEA003EF943 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 91F073500F4C92EA000D2D9A /* MSAfterLeverResp1State.m */;
+		name = "MSAfterLeverResp1State.m: 148";
+		rLen = 40;
+		rLoc = 5788;
+		rType = 0;
+		vrLen = 1224;
+		vrLoc = 4645;
+	};
+	91E56EC011067EEA003EF943 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 69E8A0610486F17800FE06D7 /* MSPoststimState.m */;
+		name = "MSPoststimState.m: 43";
+		rLen = 9;
+		rLoc = 1128;
+		rType = 0;
+		vrLen = 667;
+		vrLoc = 498;
+	};
+	91E56EC311067EEA003EF943 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 91F073560F4C92EA000D2D9A /* MSLeverResp1State.m */;
+		name = "MSLeverResp1State.m: 102";
+		rLen = 0;
+		rLoc = 4364;
+		rType = 0;
+		vrLen = 1184;
+		vrLoc = 4240;
+	};
+	91E56EC511067EEA003EF943 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 694879F10486AA2000FE06D7 /* MSStateSystem.h */;
+		name = "MSStateSystem.h: 51";
+		rLen = 1;
+		rLoc = 1636;
+		rType = 0;
+		vrLen = 905;
+		vrLoc = 0;
+	};
+	91E56EC611067EEA003EF943 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 694879F20486AA2000FE06D7 /* MSStateSystem.m */;
+		name = "MSStateSystem.m: 39";
+		rLen = 7;
+		rLoc = 864;
+		rType = 0;
+		vrLen = 727;
+		vrLoc = 380;
+	};
+	91E56ECD11067EEA003EF943 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 91F073560F4C92EA000D2D9A /* MSLeverResp1State.m */;
+		name = "MSLeverResp1State.m: 102";
+		rLen = 0;
+		rLoc = 4364;
+		rType = 0;
+		vrLen = 1184;
+		vrLoc = 4240;
+	};
+	91E56ECF11067EEA003EF943 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 694879F20486AA2000FE06D7 /* MSStateSystem.m */;
+		name = "MSStateSystem.m: 39";
+		rLen = 7;
+		rLoc = 864;
+		rType = 0;
+		vrLen = 727;
+		vrLoc = 380;
+	};
+	91E56EFA11069CF1003EF943 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 69B9AE730482FBDD00F95509 /* MSSummaryController.m */;
+		name = "MSSummaryController.m: 310";
+		rLen = 0;
+		rLoc = 11898;
+		rType = 0;
+		vrLen = 1249;
+		vrLoc = 7205;
+	};
+	91E56EFF11069CF1003EF943 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 91F073580F4C92EA000D2D9A /* MSLeverResp2State.m */;
+		name = "MSLeverResp2State.m: 90";
+		rLen = 11;
+		rLoc = 3245;
+		rType = 0;
+		vrLen = 1137;
+		vrLoc = 2324;
+	};
+	91E56FFB11076EDA003EF943 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 69E8A0410486D3B700FE06D7 /* MSEndtrialState.m */;
+		name = "MSEndtrialState.m: 83";
+		rLen = 97;
+		rLoc = 2441;
+		rType = 0;
+		vrLen = 1125;
+		vrLoc = 2147;
+	};
+	91E56FFC11076EDA003EF943 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 6983253E0486BE9600FE06D7 /* MSIntertrialState.m */;
+		name = "MSIntertrialState.m: 143";
+		rLen = 0;
+		rLoc = 6188;
+		rType = 0;
+		vrLen = 785;
+		vrLoc = 5809;
+	};
+	91E56FFD11076EDA003EF943 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 91F073580F4C92EA000D2D9A /* MSLeverResp2State.m */;
+		name = "MSLeverResp2State.m: 90";
+		rLen = 24;
+		rLoc = 3233;
+		rType = 0;
+		vrLen = 1236;
+		vrLoc = 2225;
+	};
+	91E5700011076EDA003EF943 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 69E8A04D0486DB1300FE06D7 /* MSFixonState.m */;
+		name = "MSFixonState.m: 48";
+		rLen = 0;
+		rLoc = 1403;
+		rType = 0;
+		vrLen = 876;
+		vrLoc = 647;
+	};
+	91E5700111076EDA003EF943 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 91F0733E0F4C922F000D2D9A /* MSLeverTouchState.m */;
+		name = "MSLeverTouchState.m: 38";
+		rLen = 0;
+		rLoc = 968;
+		rType = 0;
+		vrLen = 704;
+		vrLoc = 867;
+	};
+	91E5700211076EDA003EF943 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 695982D0080209EB0090B9A6 /* MSFixGraceState.m */;
+		name = "MSFixGraceState.m: 12";
+		rLen = 0;
+		rLoc = 188;
+		rType = 0;
+		vrLen = 599;
+		vrLoc = 473;
+	};
+	91E5700511076EDA003EF943 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 69E8A0410486D3B700FE06D7 /* MSEndtrialState.m */;
+		name = "MSEndtrialState.m: 83";
+		rLen = 97;
+		rLoc = 2441;
+		rType = 0;
+		vrLen = 1125;
+		vrLoc = 2147;
+	};
+	91E5700F11076EDA003EF943 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 69E8A0490486D97300FE06D7 /* MSBlockedState.m */;
+		name = "MSBlockedState.m: 31";
+		rLen = 193;
+		rLoc = 829;
+		rType = 0;
+		vrLen = 1031;
+		vrLoc = 200;
+	};
+	91E5701411076EDA003EF943 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 695982D0080209EB0090B9A6 /* MSFixGraceState.m */;
+		name = "MSFixGraceState.m: 12";
+		rLen = 0;
+		rLoc = 188;
+		rType = 0;
+		vrLen = 599;
+		vrLoc = 473;
+	};
+	91E5701511076EDA003EF943 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 91F073520F4C92EA000D2D9A /* MSFixateState.m */;
+		name = "MSFixateState.m: 51";
+		rLen = 0;
+		rLoc = 1270;
+		rType = 0;
+		vrLen = 947;
+		vrLoc = 1411;
+	};
+	91E570551107733A003EF943 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 69E8A0590486E0EC00FE06D7 /* MSPrestimState.m */;
+		name = "MSPrestimState.m: 44";
+		rLen = 22;
+		rLoc = 1250;
+		rType = 0;
+		vrLen = 892;
+		vrLoc = 814;
+	};
+	91E570561107733A003EF943 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 91F073520F4C92EA000D2D9A /* MSFixateState.m */;
+		name = "MSFixateState.m: 51";
+		rLen = 24;
+		rLoc = 1257;
+		rType = 0;
+		vrLen = 1153;
+		vrLoc = 1177;
+	};
+	91E5706011078177003EF943 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 69B5A7CB0471DBA300F95509 /* MSXTController.m */;
+		name = "MSXTController.m: 223";
+		rLen = 0;
+		rLoc = 7628;
+		rType = 0;
+		vrLen = 775;
+		vrLoc = 7567;
+	};
+	91E570B811079BA2003EF943 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 69E8A0450486D59800FE06D7 /* MSStarttrialState.m */;
+		name = "MSStarttrialState.m: 91";
+		rLen = 21;
+		rLoc = 3492;
+		rType = 0;
+		vrLen = 866;
+		vrLoc = 2724;
+	};
+	91E570B911079BA2003EF943 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 69E8A0490486D97300FE06D7 /* MSBlockedState.m */;
+		name = "MSBlockedState.m: 33";
+		rLen = 0;
+		rLoc = 1019;
+		rType = 0;
+		vrLen = 848;
+		vrLoc = 439;
+	};
+	91E570BA11079BA2003EF943 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 69E247CA07A5562500DDC096 /* TOJ.m */;
+		name = "TOJ.m: 378";
+		rLen = 9;
+		rLoc = 18796;
+		rType = 0;
+		vrLen = 1343;
+		vrLoc = 18193;
+	};
+	91E570BC11079BA2003EF943 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 69EAD87004352E4F00F95509 /* MSStimuli.m */;
+		name = "MSStimuli.m: 229";
+		rLen = 0;
+		rLoc = 7091;
+		rType = 0;
+		vrLen = 943;
+		vrLoc = 6418;
+	};
+	91E570C311079BA2003EF943 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 69EAD87004352E4F00F95509 /* MSStimuli.m */;
+		name = "MSStimuli.m: 229";
+		rLen = 0;
+		rLoc = 7091;
+		rType = 0;
+		vrLen = 943;
+		vrLoc = 6418;
+	};
+	91E63285113D8A52005D26B9 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 69E8A0650486F23700FE06D7 /* MSReactState.m */;
+		name = "MSReactState.m: 11";
+		rLen = 0;
+		rLoc = 164;
+		rType = 0;
+		vrLen = 1067;
+		vrLoc = 504;
+	};
+	91E63286113D8A52005D26B9 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 69E8A05D0486F0A700FE06D7 /* MSIntervalOneState.m */;
+		name = "MSIntervalOneState.m: 126";
+		rLen = 0;
+		rLoc = 4245;
+		rType = 0;
+		vrLen = 978;
+		vrLoc = 0;
+	};
+	91E63287113D8A52005D26B9 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 69E8A0650486F23700FE06D7 /* MSReactState.m */;
+		name = "MSReactState.m: 11";
+		rLen = 0;
+		rLoc = 164;
+		rType = 0;
+		vrLen = 1067;
+		vrLoc = 504;
+	};
+	91E63288113D8A52005D26B9 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 69E8A05D0486F0A700FE06D7 /* MSIntervalOneState.m */;
+		name = "MSIntervalOneState.m: 126";
+		rLen = 0;
+		rLoc = 4245;
+		rType = 0;
+		vrLen = 978;
+		vrLoc = 0;
+	};
+	91E63289113D8A52005D26B9 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 69881BFD059D0391008E90BB /* MSIntervalTwoState.m */;
+		name = "MSIntervalTwoState.m: 77";
+		rLen = 0;
+		rLoc = 2356;
+		rType = 0;
+		vrLen = 967;
+		vrLoc = 834;
+	};
+	91EC045F0FFA752F00C82016 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 69E8A0400486D3B700FE06D7 /* MSEndtrialState.h */;
+		name = "MSEndtrialState.h: 1";
+		rLen = 0;
+		rLoc = 0;
+		rType = 0;
+		vrLen = 367;
+		vrLoc = 0;
+	};
+	91EC04630FFA752F00C82016 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 69E8A0400486D3B700FE06D7 /* MSEndtrialState.h */;
+		name = "MSEndtrialState.h: 1";
+		rLen = 0;
+		rLoc = 0;
+		rType = 0;
+		vrLen = 367;
+		vrLoc = 0;
+	};
+	91EC049F0FFFF5FE00C82016 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 69EAD86F04352E4F00F95509 /* MSStimuli.h */;
+		name = "- (void)setStimuli:(long)pairIndex whichTilt:(long)tiltIndex toState:(BOOL)state";
+		rLen = 80;
+		rLoc = 693;
+		rType = 0;
+		vrLen = 790;
+		vrLoc = 212;
+	};
+	91EC04AC0FFFF5FE00C82016 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 69975550043E645C00F95509 /* UtilityFunctions.m */;
+		name = "[task dataDoc] putEvent";
+		rLen = 23;
+		rLoc = 413;
+		rType = 0;
+		vrLen = 1293;
+		vrLoc = 222;
+	};
+	91EC051E1001347200C82016 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 694879F10486AA2000FE06D7 /* MSStateSystem.h */;
+		name = "MSStateSystem.h: 25";
+		rLen = 0;
+		rLoc = 512;
+		rType = 0;
+		vrLen = 867;
+		vrLoc = 38;
+	};
+	91EC092710027E4F00C82016 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 91F0734F0F4C92EA000D2D9A /* MSAfterLeverResp1State.h */;
+		name = "MSAfterLeverResp1State.h: 1";
+		rLen = 0;
+		rLoc = 2;
+		rType = 0;
+		vrLen = 307;
+		vrLoc = 0;
+	};
+	91EC092B10027E4F00C82016 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 692683F805DD4717004EA4A6 /* MSTargetsOnState.m */;
+		name = "[task dataDoc] putEvent";
+		rLen = 23;
+		rLoc = 346;
+		rType = 0;
+		vrLen = 745;
+		vrLoc = 0;
+	};
+	91EC092E10027E4F00C82016 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 91F0734F0F4C92EA000D2D9A /* MSAfterLeverResp1State.h */;
+		name = "MSAfterLeverResp1State.h: 1";
+		rLen = 0;
+		rLoc = 2;
+		rType = 0;
+		vrLen = 307;
+		vrLoc = 0;
+	};
+	91EC0953100299AD00C82016 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 91F073540F4C92EA000D2D9A /* MSLeverRelWindowState.m */;
+		name = "MSLeverRelWindowState.m: 78";
+		rLen = 0;
+		rLoc = 3031;
+		rType = 0;
+		vrLen = 1530;
+		vrLoc = 2110;
+	};
+	91EC0956100299AD00C82016 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 91F073540F4C92EA000D2D9A /* MSLeverRelWindowState.m */;
+		name = "MSLeverRelWindowState.m: 78";
+		rLen = 0;
+		rLoc = 3031;
+		rType = 0;
+		vrLen = 1530;
+		vrLoc = 2110;
+	};
+	91F073260F4C90F3000D2D9A /* Executable */ = {
+		isa = PBXExecutable;
+		activeArgIndices = (
+		);
+		argumentStrings = (
+		);
+		autoAttachOnCrash = 1;
+		breakpointsEnabled = 0;
+		configStateDict = {
+		};
+		customDataFormattersEnabled = 1;
+		debuggerPlugin = GDBDebugging;
+		disassemblyDisplayState = 0;
+		dylibVariantSuffix = "";
+		enableDebugStr = 1;
+		environmentEntries = (
+		);
+		executableSystemSymbolLevel = 0;
+		executableUserSymbolLevel = 0;
+		launchableReference = 91F073270F4C90F3000D2D9A /* Knot.app */;
+		libgmallocEnabled = 0;
+		name = Executable;
+		savedGlobals = {
+		};
+		sourceDirectories = (
+		);
+		variableFormatDictionary = {
+		};
+	};
+	91F073270F4C90F3000D2D9A /* Knot.app */ = {
+		isa = PBXFileReference;
+		explicitFileType = wrapper.application;
+		name = Knot.app;
+		path = /Documents/Lablib/Applications/Knot/build/Development/Knot.app;
+		sourceTree = "<absolute>";
+	};
+	91F0733D0F4C922F000D2D9A /* MSLeverTouchState.h */ = {
+		uiCtxt = {
+			sepNavIntBoundsRect = "{{0, 0}, {506, 367}}";
+			sepNavSelRange = "{0, 0}";
+			sepNavVisRect = "{{0, 0}, {506, 367}}";
+		};
+	};
+	91F0733E0F4C922F000D2D9A /* MSLeverTouchState.m */ = {
+		uiCtxt = {
+			sepNavIntBoundsRect = "{{0, 0}, {963, 924}}";
+			sepNavSelRange = "{346, 11}";
+			sepNavVisRange = "{0, 867}";
+			sepNavVisRect = "{{0, 0}, {573, 369}}";
+			sepNavWindowFrame = "{{84, 79}, {470, 599}}";
+		};
+	};
+	91F0734F0F4C92EA000D2D9A /* MSAfterLeverResp1State.h */ = {
+		uiCtxt = {
+			sepNavIntBoundsRect = "{{0, 0}, {573, 369}}";
+			sepNavSelRange = "{2, 0}";
+			sepNavVisRect = "{{0, 0}, {573, 369}}";
+		};
+	};
+	91F073500F4C92EA000D2D9A /* MSAfterLeverResp1State.m */ = {
+		uiCtxt = {
+			sepNavIntBoundsRect = "{{0, 0}, {1884, 2254}}";
+			sepNavSelRange = "{5815, 11}";
+			sepNavVisRange = "{4671, 1515}";
+			sepNavVisRect = "{{0, 1713}, {785, 313}}";
+		};
+	};
+	91F073520F4C92EA000D2D9A /* MSFixateState.m */ = {
+		uiCtxt = {
+			sepNavIntBoundsRect = "{{0, 0}, {963, 1148}}";
+			sepNavSelRange = "{1269, 11}";
+			sepNavVisRange = "{1064, 1304}";
+			sepNavVisRect = "{{0, 691}, {785, 313}}";
+		};
+	};
+	91F073540F4C92EA000D2D9A /* MSLeverRelWindowState.m */ = {
+		uiCtxt = {
+			sepNavIntBoundsRect = "{{0, 0}, {1884, 2212}}";
+			sepNavSelRange = "{5073, 11}";
+			sepNavVisRange = "{3998, 1341}";
+			sepNavVisRect = "{{0, 1685}, {785, 313}}";
+		};
+	};
+	91F073560F4C92EA000D2D9A /* MSLeverResp1State.m */ = {
+		uiCtxt = {
+			sepNavIntBoundsRect = "{{0, 0}, {1446, 2576}}";
+			sepNavSelRange = "{5867, 13}";
+			sepNavVisRange = "{5423, 810}";
+			sepNavVisRect = "{{0, 1391}, {785, 313}}";
+		};
+	};
+	91F073570F4C92EA000D2D9A /* MSLeverResp2State.h */ = {
+		uiCtxt = {
+			sepNavIntBoundsRect = "{{0, 0}, {739, 471}}";
+			sepNavSelRange = "{0, 0}";
+			sepNavVisRange = "{0, 248}";
+		};
+	};
+	91F073580F4C92EA000D2D9A /* MSLeverResp2State.m */ = {
+		uiCtxt = {
+			sepNavIntBoundsRect = "{{0, 0}, {963, 1386}}";
+			sepNavSelRange = "{3245, 11}";
+			sepNavVisRange = "{2111, 1350}";
+			sepNavVisRect = "{{0, 957}, {785, 313}}";
+		};
+	};
+	91F073780F4C94B9000D2D9A /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 69E247A907A5529700DDC096 /* Info.plist */;
+		name = "Info.plist: 28";
+		rLen = 0;
+		rLoc = 823;
+		rType = 0;
+		vrLen = 498;
+		vrLoc = 326;
+	};
+	91F073800F4C94B9000D2D9A /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 69E247A907A5529700DDC096 /* Info.plist */;
+		name = "Info.plist: 28";
+		rLen = 0;
+		rLoc = 823;
+		rType = 0;
+		vrLen = 498;
+		vrLoc = 326;
+	};
+	91FACF400DC629B100430EE7 /* Source Control */ = {
+		isa = PBXSourceControlManager;
+		fallbackIsa = XCSourceControlManager;
+		isSCMEnabled = 0;
+		scmConfiguration = {
+		};
+		scmType = "";
+	};
+	91FACF410DC629B100430EE7 /* Code sense */ = {
+		isa = PBXCodeSenseManager;
+		indexTemplatePath = "";
+	};
+	91FACF770DC62D5100430EE7 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 694879FE0486B06A00FE06D7 /* MSIdleState.m */;
+		name = "MSIdleState.m: 1";
+		rLen = 0;
+		rLoc = 0;
+		rType = 0;
+		vrLen = 396;
+		vrLoc = 0;
+	};
+	91FACF780DC62D5100430EE7 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 69881C09059D0510008E90BB /* MSGapState.m */;
+		name = MSGapState.h;
+		rLen = 12;
+		rLoc = 145;
+		rType = 0;
+		vrLen = 511;
+		vrLoc = 0;
+	};
+	91FAD0460DC666FB00430EE7 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 69E247A107A5527C00DDC096 /* Microstim_Prefix.h */;
+		name = "Microstim_Prefix.h: 1";
+		rLen = 0;
+		rLoc = 0;
+		rType = 0;
+		vrLen = 199;
+		vrLoc = 0;
+	};
+	91FAD04B0DC666FB00430EE7 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 69E247A107A5527C00DDC096 /* Microstim_Prefix.h */;
+		name = "Microstim_Prefix.h: 1";
+		rLen = 0;
+		rLoc = 0;
+		rType = 0;
+		vrLen = 199;
+		vrLoc = 0;
+	};
+}

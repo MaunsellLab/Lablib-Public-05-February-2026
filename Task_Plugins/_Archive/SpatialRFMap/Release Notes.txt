@@ -1,0 +1,19 @@
+Need to set up requestReset
+------------------------------------------------
+
+REQUESTS:
+
+1) spontaneous activity plotted in the Direction and Speed plots
+
+DONE: 
+
+1) PLEXON timestamps:
+	trialStart.time
+	fixOn.time
+	visualStimOn.time
+	dotsOff.time
+	trialEnd.time
+<<<<<<< .mine
+=======
+	
+>>>>>>> .r80

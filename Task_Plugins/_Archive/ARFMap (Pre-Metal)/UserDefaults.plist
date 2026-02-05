@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>ARFAcquireMS</key>
+	<integer>5000</integer>
+	<key>ARFAzimuthDeg</key>
+	<real>0</real>
+	<key>ARFDoFixate</key>
+	<true/>
+	<key>ARFDoSounds</key>
+	<true/>
+	<key>ARFElevationDeg</key>
+	<real>0</real>
+	<key>ARFEyeXYDoDotFade</key>
+	<true/>
+	<key>ARFEyeXYDoDrawCal</key>
+	<true/>
+	<key>ARFEyeXYDoGrid</key>
+	<true/>
+	<key>ARFEyeXYDoTicks</key>
+	<true/>
+	<key>ARFEyeXYDotSizeDeg</key>
+	<real>0.1</real>
+	<key>ARFEyeXYGridDeg</key>
+	<real>5</real>
+	<key>ARFEyeXYHScroll</key>
+	<integer>0</integer>
+	<key>ARFEyeXYMag</key>
+	<integer>30</integer>
+	<key>ARFEyeXYOneInN</key>
+	<integer>1</integer>
+	<key>ARFEyeXYSamplesToSave</key>
+	<integer>200</integer>
+	<key>ARFEyeXYTickDeg</key>
+	<real>1</real>
+	<key>ARFEyeXYVScroll</key>
+	<integer>0</integer>
+	<key>ARFEyeXYWindowVisible</key>
+	<true/>
+	<key>ARFFixWindowWidthDeg</key>
+	<real>1</real>
+	<key>ARFFixateJitterPC</key>
+	<integer>0</integer>
+	<key>ARFFixateMS</key>
+	<integer>1000</integer>
+	<key>ARFFixInnerRadiusDeg</key>
+	<real>0.05</real>
+	<key>ARFIntertrialMS</key>
+	<integer>1500</integer>
+	<key>ARFFixOuterRadiusDeg</key>
+	<real>0.1</real>
+	<key>ARFRewardMS</key>
+	<integer>150</integer>
+	<key>ARFSummaryWindowVisible</key>
+	<true/>
+	<key>ARFSummaryWindowZoom</key>
+	<integer>100</integer>
+	<key>ARFTaskStatus</key>
+	<integer>0</integer>
+</dict>
+</plist>

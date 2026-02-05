@@ -1,0 +1,1 @@
+function dataPath = getDataFilePath()% Return a cell array containing the names of .mat files for analysisvers = version;if (vers(1) == '6')    divider = '/';else    divider = ':';endtemp = pwd;	limit = findstr(temp, divider);volumeName = temp(1:limit(1));dataPath = [volumeName 'Data' divider 'w' divider 'Matlab' divider];

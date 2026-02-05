@@ -1,0 +1,12 @@
+
+*2017-07-05: Supriya Ghosh
+digitalOuts have been added for react and juiceOn
+event was added for juiceOn
+
+*2017-07-28: Supriya Ghosh
+digitalOuts for targetOn and fixOff are added
+
+attendLoc = 0 corresponds to LowEffort condition
+attendLoc = 1 corresponds to HighEffort condition
+
+Monitor isn't working correctly for SDS on Rig 2.

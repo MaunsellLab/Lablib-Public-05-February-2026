@@ -1,0 +1,18 @@
+
+Instruction trials inserted after xxx trials wrong
+Easy trials should be selected after a series of trouble
+
+BehavioralSettings StimulusSettings structure need to contain everything in the dialogs
+
+Remove events for temporalFreqHz, responseTimeMS, maxTargetTimeMS, minTargetTimeMS (if these get into 
+structures for the dialogs).
+
+Not clear to me when changes to change size, valid number or invalid number make a reset.
+
+Need to plot the performance that occurs on catch trials in the behavior window
+
+
+DEFERRED:
+
+Need to purge -windowDidLoad calls that come from -initWithNib.  "Self" is not defined and instance variables shold not
+be used in this context.

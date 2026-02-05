@@ -1,0 +1,25 @@
+JHRM Notes:
+
+Responses to the wrong stimulus at the time of the change need their own, special EOT.  (WrongSide)
+
+Knot seems to have lost the method switchToTaskWithName:(NSString *)
+
+IN LABLIB: The values in the display calibration dialog don't seem to stick between runs of Knot.  
+Thomas says they are changed if you go into the plist file and change them permanently there.
+
+____________
+Other Notes:
+
+BUGs
+
+- Invalid false alarms colored as valid false alarms in the Summary window.
+- A category for mislocalized trials in the Summary window ('wrong side')
+
+REQUESTs
+
+- Fixed trial length (the trial lasts for a specific time period even if the monkey breaks or false alarms)
+
+
+Stim Lead should be in number of stimuli, and should exclude the target, 
+
+- Gabor directions to be not reset to 45 deg each time Knot starts

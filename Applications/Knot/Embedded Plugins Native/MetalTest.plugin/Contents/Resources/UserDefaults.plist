@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>MTAzimuthDeg</key>
+	<real>0</real>
+	<key>MTAnimalConfig</key>
+	<integer>0</integer>
+	<key>MTInnerRadiusDeg</key>
+	<real>0.05</real>
+	<key>MTMaxPreStimMS</key>
+	<integer>500</integer>
+	<key>MTMinPreStimMS</key>
+	<integer>500</integer>
+	<key>MTOuterRadiusDeg</key>
+	<real>0.1</real>
+	<key>MTTaskStatus</key>
+	<integer>0</integer>
+</dict>
+</plist>

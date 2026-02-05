@@ -1,0 +1,638 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 42;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		6954BE3F0EB271EB00C3126E /* DCTUNDigitalOut.m in Sources */ = {isa = PBXBuildFile; fileRef = 6954BE3E0EB271EB00C3126E /* DCTUNDigitalOut.m */; };
+		6954BEA80EB2725700C3126E /* LablibITC18.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 6954BEA70EB2725700C3126E /* LablibITC18.framework */; };
+		695982D1080209EB0090B9A6 /* DCTUNFixGraceState.h in Resources */ = {isa = PBXBuildFile; fileRef = 695982CF080209EB0090B9A6 /* DCTUNFixGraceState.h */; };
+		695982D2080209EB0090B9A6 /* DCTUNFixGraceState.m in Sources */ = {isa = PBXBuildFile; fileRef = 695982D0080209EB0090B9A6 /* DCTUNFixGraceState.m */; };
+		698D25D10BA4733C00E7DBC9 /* DCTUNWaitFixateState.m in Sources */ = {isa = PBXBuildFile; fileRef = 698D25D00BA4733C00E7DBC9 /* DCTUNWaitFixateState.m */; };
+		69BDCE44098BD2CA00578E91 /* DCTUNSpikeController.m in Sources */ = {isa = PBXBuildFile; fileRef = 69F13A6004716CF400F95509 /* DCTUNSpikeController.m */; };
+		69E24E1B07A5C25A00DDC096 /* DCTUNPlugin.h in Resources */ = {isa = PBXBuildFile; fileRef = 69E247C907A5562500DDC096 /* DCTUNPlugin.h */; };
+		69E24E1C07A5C25B00DDC096 /* DCTUNPlugin.m in Sources */ = {isa = PBXBuildFile; fileRef = 69E247CA07A5562500DDC096 /* DCTUNPlugin.m */; };
+		69E24E1E07A5C25E00DDC096 /* DCTUNStimuli.h in Resources */ = {isa = PBXBuildFile; fileRef = 69EAD86F04352E4F00F95509 /* DCTUNStimuli.h */; };
+		69E24E1F07A5C25F00DDC096 /* DCTUNStimuli.m in Sources */ = {isa = PBXBuildFile; fileRef = 69EAD87004352E4F00F95509 /* DCTUNStimuli.m */; };
+		69E24E2307A5C27200DDC096 /* DCTUNEyeXYController.h in Resources */ = {isa = PBXBuildFile; fileRef = 69E96F8D0472CC5C00F95509 /* DCTUNEyeXYController.h */; };
+		69E24E2407A5C27200DDC096 /* DCTUNEyeXYController.m in Sources */ = {isa = PBXBuildFile; fileRef = 69E96F8E0472CC5C00F95509 /* DCTUNEyeXYController.m */; };
+		69E24E2507A5C27300DDC096 /* DCTUNSpikeController.h in Resources */ = {isa = PBXBuildFile; fileRef = 69F13A5F04716CF400F95509 /* DCTUNSpikeController.h */; };
+		69E24E2707A5C27400DDC096 /* DCTUNSummaryController.h in Resources */ = {isa = PBXBuildFile; fileRef = 69B9AE720482FBDD00F95509 /* DCTUNSummaryController.h */; };
+		69E24E2807A5C27600DDC096 /* DCTUNSummaryController.m in Sources */ = {isa = PBXBuildFile; fileRef = 69B9AE730482FBDD00F95509 /* DCTUNSummaryController.m */; };
+		69E24E2907A5C27700DDC096 /* DCTUNXTController.h in Resources */ = {isa = PBXBuildFile; fileRef = 69B5A7CA0471DBA300F95509 /* DCTUNXTController.h */; };
+		69E24E2A07A5C27800DDC096 /* DCTUNXTController.m in Sources */ = {isa = PBXBuildFile; fileRef = 69B5A7CB0471DBA300F95509 /* DCTUNXTController.m */; };
+		69E24E2D07A5C29700DDC096 /* DCTUNStateSystem.h in Resources */ = {isa = PBXBuildFile; fileRef = 694879F10486AA2000FE06D7 /* DCTUNStateSystem.h */; };
+		69E24E2E07A5C29800DDC096 /* DCTUNStateSystem.m in Sources */ = {isa = PBXBuildFile; fileRef = 694879F20486AA2000FE06D7 /* DCTUNStateSystem.m */; };
+		69E24E2F07A5C29900DDC096 /* DCTUNBlockedState.h in Resources */ = {isa = PBXBuildFile; fileRef = 69E8A0480486D97300FE06D7 /* DCTUNBlockedState.h */; };
+		69E24E3007A5C29A00DDC096 /* DCTUNBlockedState.m in Sources */ = {isa = PBXBuildFile; fileRef = 69E8A0490486D97300FE06D7 /* DCTUNBlockedState.m */; };
+		69E24E3107A5C29B00DDC096 /* DCTUNEndtrialState.h in Resources */ = {isa = PBXBuildFile; fileRef = 69E8A0400486D3B700FE06D7 /* DCTUNEndtrialState.h */; };
+		69E24E3207A5C29B00DDC096 /* DCTUNEndtrialState.m in Sources */ = {isa = PBXBuildFile; fileRef = 69E8A0410486D3B700FE06D7 /* DCTUNEndtrialState.m */; };
+		69E24E3307A5C29C00DDC096 /* DCTUNFixonState.h in Resources */ = {isa = PBXBuildFile; fileRef = 69E8A04C0486DB1300FE06D7 /* DCTUNFixonState.h */; };
+		69E24E3407A5C29D00DDC096 /* DCTUNFixonState.m in Sources */ = {isa = PBXBuildFile; fileRef = 69E8A04D0486DB1300FE06D7 /* DCTUNFixonState.m */; };
+		69E24E3707A5C29F00DDC096 /* DCTUNIdleState.h in Resources */ = {isa = PBXBuildFile; fileRef = 694879FD0486B06A00FE06D7 /* DCTUNIdleState.h */; };
+		69E24E3807A5C2A000DDC096 /* DCTUNIdleState.m in Sources */ = {isa = PBXBuildFile; fileRef = 694879FE0486B06A00FE06D7 /* DCTUNIdleState.m */; };
+		69E24E3907A5C2A000DDC096 /* DCTUNIntertrialState.h in Resources */ = {isa = PBXBuildFile; fileRef = 6983253D0486BE9600FE06D7 /* DCTUNIntertrialState.h */; };
+		69E24E3A07A5C2A100DDC096 /* DCTUNIntertrialState.m in Sources */ = {isa = PBXBuildFile; fileRef = 6983253E0486BE9600FE06D7 /* DCTUNIntertrialState.m */; };
+		69E24E3B07A5C2A200DDC096 /* DCTUNStimulate.h in Resources */ = {isa = PBXBuildFile; fileRef = 69E8A05C0486F0A700FE06D7 /* DCTUNStimulate.h */; };
+		69E24E3C07A5C2A300DDC096 /* DCTUNStimulate.m in Sources */ = {isa = PBXBuildFile; fileRef = 69E8A05D0486F0A700FE06D7 /* DCTUNStimulate.m */; };
+		69E24E4107A5C2AA00DDC096 /* DCTUNPrestimState.h in Resources */ = {isa = PBXBuildFile; fileRef = 69E8A0580486E0EC00FE06D7 /* DCTUNPrestimState.h */; };
+		69E24E4207A5C2AB00DDC096 /* DCTUNPrestimState.m in Sources */ = {isa = PBXBuildFile; fileRef = 69E8A0590486E0EC00FE06D7 /* DCTUNPrestimState.m */; };
+		69E24E4907A5C2B000DDC096 /* DCTUNStarttrialState.h in Resources */ = {isa = PBXBuildFile; fileRef = 69E8A0440486D59800FE06D7 /* DCTUNStarttrialState.h */; };
+		69E24E4A07A5C2B000DDC096 /* DCTUNStarttrialState.m in Sources */ = {isa = PBXBuildFile; fileRef = 69E8A0450486D59800FE06D7 /* DCTUNStarttrialState.m */; };
+		69E24E4B07A5C2B100DDC096 /* DCTUNStopState.h in Resources */ = {isa = PBXBuildFile; fileRef = 694879F90486AF9300FE06D7 /* DCTUNStopState.h */; };
+		69E24E4C07A5C2B200DDC096 /* DCTUNStopState.m in Sources */ = {isa = PBXBuildFile; fileRef = 694879FA0486AF9300FE06D7 /* DCTUNStopState.m */; };
+		69E24E4F07A5C2BB00DDC096 /* DCTuning_Prefix.h in Resources */ = {isa = PBXBuildFile; fileRef = 69E247A107A5527C00DDC096 /* DCTuning_Prefix.h */; };
+		69E24E5007A5C2BC00DDC096 /* DCTUN.h in Resources */ = {isa = PBXBuildFile; fileRef = 69E247A207A5527C00DDC096 /* DCTUN.h */; };
+		69E24E5107A5C2BD00DDC096 /* main.m in Sources */ = {isa = PBXBuildFile; fileRef = 29B97316FDCFA39411CA2CEA /* main.m */; };
+		69E24E5207A5C2BD00DDC096 /* UtilityFunctions.h in Resources */ = {isa = PBXBuildFile; fileRef = 69E7FC6E04DBE6EF00F95507 /* UtilityFunctions.h */; };
+		69E24E5307A5C2BE00DDC096 /* UtilityFunctions.m in Sources */ = {isa = PBXBuildFile; fileRef = 69975550043E645C00F95509 /* UtilityFunctions.m */; };
+		69E24E5407A5C2C300DDC096 /* InfoPlist.strings in Resources */ = {isa = PBXBuildFile; fileRef = 089C165CFE840E0CC02AAC07 /* InfoPlist.strings */; };
+		69E24E5507A5C2C400DDC096 /* DCTuning.nib in Resources */ = {isa = PBXBuildFile; fileRef = 29B97318FDCFA39411CA2CEA /* DCTuning.nib */; };
+		69E24E5607A5C2C500DDC096 /* DCTUNBehaviorController.nib in Resources */ = {isa = PBXBuildFile; fileRef = 69B5A7C70471D9E400F95509 /* DCTUNBehaviorController.nib */; };
+		69E24E5707A5C2C500DDC096 /* DCTUNEyeXYController.nib in Resources */ = {isa = PBXBuildFile; fileRef = 69E96F950472CCC300F95509 /* DCTUNEyeXYController.nib */; };
+		69E24E5807A5C2C700DDC096 /* DCTUNSpikeController.nib in Resources */ = {isa = PBXBuildFile; fileRef = 69F13A6304716D0D00F95509 /* DCTUNSpikeController.nib */; };
+		69E24E5A07A5C2C900DDC096 /* DCTUNSummaryController.nib in Resources */ = {isa = PBXBuildFile; fileRef = 69B9AE6F0482FB9F00F95509 /* DCTUNSummaryController.nib */; };
+		69E24E5B07A5C2C900DDC096 /* DCTUNXTController.nib in Resources */ = {isa = PBXBuildFile; fileRef = 690B7991047ADABA00A80164 /* DCTUNXTController.nib */; };
+		69E24E5C07A5C2D100DDC096 /* UserDefaults.plist in Resources */ = {isa = PBXBuildFile; fileRef = 696D8C8A075D683B0057453A /* UserDefaults.plist */; };
+		69E24E5E07A5C2E100DDC096 /* Cocoa.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 1058C7A1FEA54F0111CA2CBB /* Cocoa.framework */; };
+		69E24E6207A5C2E200DDC096 /* OpenGL.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = E7A443DD0132ED6B0ACA2124 /* OpenGL.framework */; };
+		69E24E7407A5C34300DDC096 /* AppKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 29B97324FDCFA39411CA2CEA /* AppKit.framework */; };
+		69E24F0907A5C34400DDC096 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 29B97325FDCFA39411CA2CEA /* Foundation.framework */; };
+		AFC127D70C1EEB0A00ED8E38 /* Lablib.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = AFC127D60C1EEB0A00ED8E38 /* Lablib.framework */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		089C165DFE840E0CC02AAC07 /* English */ = {isa = PBXFileReference; fileEncoding = 10; lastKnownFileType = text.plist.strings; name = English; path = English.lproj/InfoPlist.strings; sourceTree = "<group>"; };
+		1058C7A1FEA54F0111CA2CBB /* Cocoa.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Cocoa.framework; path = /System/Library/Frameworks/Cocoa.framework; sourceTree = "<absolute>"; };
+		29B97316FDCFA39411CA2CEA /* main.m */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.objc; path = main.m; sourceTree = "<group>"; };
+		29B97319FDCFA39411CA2CEA /* English */ = {isa = PBXFileReference; lastKnownFileType = wrapper.nib; name = English; path = English.lproj/DCTuning.nib; sourceTree = "<group>"; };
+		29B97324FDCFA39411CA2CEA /* AppKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = AppKit.framework; path = /System/Library/Frameworks/AppKit.framework; sourceTree = "<absolute>"; };
+		29B97325FDCFA39411CA2CEA /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = /System/Library/Frameworks/Foundation.framework; sourceTree = "<absolute>"; };
+		690B7992047ADABA00A80164 /* English */ = {isa = PBXFileReference; lastKnownFileType = wrapper.nib; name = English; path = English.lproj/DCTUNXTController.nib; sourceTree = "<group>"; };
+		694879F10486AA2000FE06D7 /* DCTUNStateSystem.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = DCTUNStateSystem.h; sourceTree = "<group>"; };
+		694879F20486AA2000FE06D7 /* DCTUNStateSystem.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = DCTUNStateSystem.m; sourceTree = "<group>"; };
+		694879F90486AF9300FE06D7 /* DCTUNStopState.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = DCTUNStopState.h; sourceTree = "<group>"; };
+		694879FA0486AF9300FE06D7 /* DCTUNStopState.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = DCTUNStopState.m; sourceTree = "<group>"; };
+		694879FD0486B06A00FE06D7 /* DCTUNIdleState.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = DCTUNIdleState.h; sourceTree = "<group>"; };
+		694879FE0486B06A00FE06D7 /* DCTUNIdleState.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = DCTUNIdleState.m; sourceTree = "<group>"; };
+		6954BE3D0EB271EB00C3126E /* DCTUNDigitalOut.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = DCTUNDigitalOut.h; sourceTree = "<group>"; };
+		6954BE3E0EB271EB00C3126E /* DCTUNDigitalOut.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = DCTUNDigitalOut.m; sourceTree = "<group>"; };
+		6954BEA70EB2725700C3126E /* LablibITC18.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = LablibITC18.framework; path = /Documents/Lablib/Frameworks/LablibITC18/build/Development/LablibITC18.framework; sourceTree = "<absolute>"; };
+		695982CF080209EB0090B9A6 /* DCTUNFixGraceState.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = DCTUNFixGraceState.h; sourceTree = "<group>"; };
+		695982D0080209EB0090B9A6 /* DCTUNFixGraceState.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = DCTUNFixGraceState.m; sourceTree = "<group>"; };
+		6968EA58059DDD1900E33065 /* Notes.txt */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text; path = Notes.txt; sourceTree = "<group>"; };
+		696D8C8A075D683B0057453A /* UserDefaults.plist */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = text.plist.xml; path = UserDefaults.plist; sourceTree = "<group>"; };
+		6983253D0486BE9600FE06D7 /* DCTUNIntertrialState.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = DCTUNIntertrialState.h; sourceTree = "<group>"; };
+		6983253E0486BE9600FE06D7 /* DCTUNIntertrialState.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = DCTUNIntertrialState.m; sourceTree = "<group>"; };
+		698D25CF0BA4733C00E7DBC9 /* DCTUNWaitFixateState.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = DCTUNWaitFixateState.h; sourceTree = "<group>"; };
+		698D25D00BA4733C00E7DBC9 /* DCTUNWaitFixateState.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = DCTUNWaitFixateState.m; sourceTree = "<group>"; };
+		69975550043E645C00F95509 /* UtilityFunctions.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = UtilityFunctions.m; sourceTree = "<group>"; };
+		69B5A7C80471D9E400F95509 /* English */ = {isa = PBXFileReference; lastKnownFileType = wrapper.nib; name = English; path = English.lproj/DCTUNBehaviorController.nib; sourceTree = "<group>"; };
+		69B5A7CA0471DBA300F95509 /* DCTUNXTController.h */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.h; path = DCTUNXTController.h; sourceTree = "<group>"; };
+		69B5A7CB0471DBA300F95509 /* DCTUNXTController.m */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.objc; path = DCTUNXTController.m; sourceTree = "<group>"; };
+		69B9AE700482FB9F00F95509 /* English */ = {isa = PBXFileReference; lastKnownFileType = wrapper.nib; name = English; path = English.lproj/DCTUNSummaryController.nib; sourceTree = "<group>"; };
+		69B9AE720482FBDD00F95509 /* DCTUNSummaryController.h */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.h; path = DCTUNSummaryController.h; sourceTree = "<group>"; };
+		69B9AE730482FBDD00F95509 /* DCTUNSummaryController.m */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.objc; path = DCTUNSummaryController.m; sourceTree = "<group>"; };
+		69E247A107A5527C00DDC096 /* DCTuning_Prefix.h */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.h; path = DCTuning_Prefix.h; sourceTree = "<group>"; };
+		69E247A207A5527C00DDC096 /* DCTUN.h */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.h; path = DCTUN.h; sourceTree = "<group>"; };
+		69E247A907A5529700DDC096 /* Info.plist */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		69E247C907A5562500DDC096 /* DCTUNPlugin.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = DCTUNPlugin.h; sourceTree = "<group>"; };
+		69E247CA07A5562500DDC096 /* DCTUNPlugin.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = DCTUNPlugin.m; sourceTree = "<group>"; };
+		69E24E1607A5C21F00DDC096 /* DCTuning.plugin */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = DCTuning.plugin; sourceTree = BUILT_PRODUCTS_DIR; };
+		69E7FC6E04DBE6EF00F95507 /* UtilityFunctions.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = UtilityFunctions.h; sourceTree = "<group>"; };
+		69E8A0400486D3B700FE06D7 /* DCTUNEndtrialState.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = DCTUNEndtrialState.h; sourceTree = "<group>"; };
+		69E8A0410486D3B700FE06D7 /* DCTUNEndtrialState.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = DCTUNEndtrialState.m; sourceTree = "<group>"; };
+		69E8A0440486D59800FE06D7 /* DCTUNStarttrialState.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = DCTUNStarttrialState.h; sourceTree = "<group>"; };
+		69E8A0450486D59800FE06D7 /* DCTUNStarttrialState.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = DCTUNStarttrialState.m; sourceTree = "<group>"; };
+		69E8A0480486D97300FE06D7 /* DCTUNBlockedState.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = DCTUNBlockedState.h; sourceTree = "<group>"; };
+		69E8A0490486D97300FE06D7 /* DCTUNBlockedState.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = DCTUNBlockedState.m; sourceTree = "<group>"; };
+		69E8A04C0486DB1300FE06D7 /* DCTUNFixonState.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = DCTUNFixonState.h; sourceTree = "<group>"; };
+		69E8A04D0486DB1300FE06D7 /* DCTUNFixonState.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = DCTUNFixonState.m; sourceTree = "<group>"; };
+		69E8A0580486E0EC00FE06D7 /* DCTUNPrestimState.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = DCTUNPrestimState.h; sourceTree = "<group>"; };
+		69E8A0590486E0EC00FE06D7 /* DCTUNPrestimState.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = DCTUNPrestimState.m; sourceTree = "<group>"; };
+		69E8A05C0486F0A700FE06D7 /* DCTUNStimulate.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = DCTUNStimulate.h; sourceTree = "<group>"; };
+		69E8A05D0486F0A700FE06D7 /* DCTUNStimulate.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = DCTUNStimulate.m; sourceTree = "<group>"; };
+		69E96F8D0472CC5C00F95509 /* DCTUNEyeXYController.h */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.h; path = DCTUNEyeXYController.h; sourceTree = "<group>"; };
+		69E96F8E0472CC5C00F95509 /* DCTUNEyeXYController.m */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.objc; path = DCTUNEyeXYController.m; sourceTree = "<group>"; };
+		69E96F960472CCC300F95509 /* English */ = {isa = PBXFileReference; lastKnownFileType = wrapper.nib; name = English; path = English.lproj/DCTUNEyeXYController.nib; sourceTree = "<group>"; };
+		69EAD86F04352E4F00F95509 /* DCTUNStimuli.h */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.h; path = DCTUNStimuli.h; sourceTree = "<group>"; };
+		69EAD87004352E4F00F95509 /* DCTUNStimuli.m */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.objc; path = DCTUNStimuli.m; sourceTree = "<group>"; };
+		69F13A5F04716CF400F95509 /* DCTUNSpikeController.h */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.h; path = DCTUNSpikeController.h; sourceTree = "<group>"; };
+		69F13A6004716CF400F95509 /* DCTUNSpikeController.m */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.objc; path = DCTUNSpikeController.m; sourceTree = "<group>"; };
+		69F13A6404716D0D00F95509 /* English */ = {isa = PBXFileReference; lastKnownFileType = wrapper.nib; name = English; path = English.lproj/DCTUNSpikeController.nib; sourceTree = "<group>"; };
+		AFC127D60C1EEB0A00ED8E38 /* Lablib.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Lablib.framework; path = /Documents/Lablib/Frameworks/Lablib/build/Development/Lablib.framework; sourceTree = "<absolute>"; };
+		E7A443DD0132ED6B0ACA2124 /* OpenGL.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = OpenGL.framework; path = /System/Library/Frameworks/OpenGL.framework; sourceTree = "<absolute>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		69E24E1407A5C21F00DDC096 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				69E24E5E07A5C2E100DDC096 /* Cocoa.framework in Frameworks */,
+				69E24E6207A5C2E200DDC096 /* OpenGL.framework in Frameworks */,
+				69E24E7407A5C34300DDC096 /* AppKit.framework in Frameworks */,
+				69E24F0907A5C34400DDC096 /* Foundation.framework in Frameworks */,
+				AFC127D70C1EEB0A00ED8E38 /* Lablib.framework in Frameworks */,
+				6954BEA80EB2725700C3126E /* LablibITC18.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		080E96DDFE201D6D7F000001 /* Classes */ = {
+			isa = PBXGroup;
+			children = (
+				696D3833059E19DE0018E5D5 /* Controllers */,
+				694879ED0486A83B00FE06D7 /* On-line Display */,
+				694879EE0486A85E00FE06D7 /* State System */,
+			);
+			name = Classes;
+			sourceTree = "<group>";
+		};
+		1058C7A0FEA54F0111CA2CBB /* Linked Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				1058C7A1FEA54F0111CA2CBB /* Cocoa.framework */,
+			);
+			name = "Linked Frameworks";
+			sourceTree = "<group>";
+		};
+		1058C7A2FEA54F0111CA2CBB /* Other Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				AFC127D60C1EEB0A00ED8E38 /* Lablib.framework */,
+				6954BEA70EB2725700C3126E /* LablibITC18.framework */,
+				29B97324FDCFA39411CA2CEA /* AppKit.framework */,
+				29B97325FDCFA39411CA2CEA /* Foundation.framework */,
+				E7A443DD0132ED6B0ACA2124 /* OpenGL.framework */,
+			);
+			name = "Other Frameworks";
+			sourceTree = "<group>";
+		};
+		19C28FACFE9D520D11CA2CBB /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				69E24E1607A5C21F00DDC096 /* DCTuning.plugin */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		29B97314FDCFA39411CA2CEA /* terstes */ = {
+			isa = PBXGroup;
+			children = (
+				6968EA58059DDD1900E33065 /* Notes.txt */,
+				080E96DDFE201D6D7F000001 /* Classes */,
+				29B97315FDCFA39411CA2CEA /* Other Sources */,
+				29B97317FDCFA39411CA2CEA /* Resources */,
+				69C1CC640827E43C00A71FDE /* Plists */,
+				29B97323FDCFA39411CA2CEA /* Frameworks */,
+				19C28FACFE9D520D11CA2CBB /* Products */,
+			);
+			name = terstes;
+			sourceTree = "<group>";
+		};
+		29B97315FDCFA39411CA2CEA /* Other Sources */ = {
+			isa = PBXGroup;
+			children = (
+				69E247A107A5527C00DDC096 /* DCTuning_Prefix.h */,
+				69E247A207A5527C00DDC096 /* DCTUN.h */,
+				29B97316FDCFA39411CA2CEA /* main.m */,
+				69E7FC6E04DBE6EF00F95507 /* UtilityFunctions.h */,
+				69975550043E645C00F95509 /* UtilityFunctions.m */,
+			);
+			name = "Other Sources";
+			sourceTree = "<group>";
+		};
+		29B97317FDCFA39411CA2CEA /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				089C165CFE840E0CC02AAC07 /* InfoPlist.strings */,
+				29B97318FDCFA39411CA2CEA /* DCTuning.nib */,
+				69B5A7C70471D9E400F95509 /* DCTUNBehaviorController.nib */,
+				69E96F950472CCC300F95509 /* DCTUNEyeXYController.nib */,
+				69F13A6304716D0D00F95509 /* DCTUNSpikeController.nib */,
+				69B9AE6F0482FB9F00F95509 /* DCTUNSummaryController.nib */,
+				690B7991047ADABA00A80164 /* DCTUNXTController.nib */,
+			);
+			name = Resources;
+			sourceTree = "<group>";
+		};
+		29B97323FDCFA39411CA2CEA /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				1058C7A0FEA54F0111CA2CBB /* Linked Frameworks */,
+				1058C7A2FEA54F0111CA2CBB /* Other Frameworks */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		694879ED0486A83B00FE06D7 /* On-line Display */ = {
+			isa = PBXGroup;
+			children = (
+				69E96F8D0472CC5C00F95509 /* DCTUNEyeXYController.h */,
+				69E96F8E0472CC5C00F95509 /* DCTUNEyeXYController.m */,
+				69F13A5F04716CF400F95509 /* DCTUNSpikeController.h */,
+				69F13A6004716CF400F95509 /* DCTUNSpikeController.m */,
+				69B9AE720482FBDD00F95509 /* DCTUNSummaryController.h */,
+				69B9AE730482FBDD00F95509 /* DCTUNSummaryController.m */,
+				69B5A7CA0471DBA300F95509 /* DCTUNXTController.h */,
+				69B5A7CB0471DBA300F95509 /* DCTUNXTController.m */,
+			);
+			name = "On-line Display";
+			sourceTree = "<group>";
+		};
+		694879EE0486A85E00FE06D7 /* State System */ = {
+			isa = PBXGroup;
+			children = (
+				694879F10486AA2000FE06D7 /* DCTUNStateSystem.h */,
+				694879F20486AA2000FE06D7 /* DCTUNStateSystem.m */,
+				69E8A0480486D97300FE06D7 /* DCTUNBlockedState.h */,
+				69E8A0490486D97300FE06D7 /* DCTUNBlockedState.m */,
+				69E8A0400486D3B700FE06D7 /* DCTUNEndtrialState.h */,
+				69E8A0410486D3B700FE06D7 /* DCTUNEndtrialState.m */,
+				695982CF080209EB0090B9A6 /* DCTUNFixGraceState.h */,
+				695982D0080209EB0090B9A6 /* DCTUNFixGraceState.m */,
+				69E8A04C0486DB1300FE06D7 /* DCTUNFixonState.h */,
+				69E8A04D0486DB1300FE06D7 /* DCTUNFixonState.m */,
+				694879FD0486B06A00FE06D7 /* DCTUNIdleState.h */,
+				694879FE0486B06A00FE06D7 /* DCTUNIdleState.m */,
+				6983253D0486BE9600FE06D7 /* DCTUNIntertrialState.h */,
+				6983253E0486BE9600FE06D7 /* DCTUNIntertrialState.m */,
+				69E8A0580486E0EC00FE06D7 /* DCTUNPrestimState.h */,
+				69E8A0590486E0EC00FE06D7 /* DCTUNPrestimState.m */,
+				69E8A0440486D59800FE06D7 /* DCTUNStarttrialState.h */,
+				69E8A0450486D59800FE06D7 /* DCTUNStarttrialState.m */,
+				69E8A05C0486F0A700FE06D7 /* DCTUNStimulate.h */,
+				69E8A05D0486F0A700FE06D7 /* DCTUNStimulate.m */,
+				694879F90486AF9300FE06D7 /* DCTUNStopState.h */,
+				694879FA0486AF9300FE06D7 /* DCTUNStopState.m */,
+				698D25CF0BA4733C00E7DBC9 /* DCTUNWaitFixateState.h */,
+				698D25D00BA4733C00E7DBC9 /* DCTUNWaitFixateState.m */,
+			);
+			name = "State System";
+			sourceTree = "<group>";
+		};
+		696D3833059E19DE0018E5D5 /* Controllers */ = {
+			isa = PBXGroup;
+			children = (
+				69E247C907A5562500DDC096 /* DCTUNPlugin.h */,
+				69E247CA07A5562500DDC096 /* DCTUNPlugin.m */,
+				69EAD86F04352E4F00F95509 /* DCTUNStimuli.h */,
+				69EAD87004352E4F00F95509 /* DCTUNStimuli.m */,
+				6954BE3D0EB271EB00C3126E /* DCTUNDigitalOut.h */,
+				6954BE3E0EB271EB00C3126E /* DCTUNDigitalOut.m */,
+			);
+			name = Controllers;
+			sourceTree = "<group>";
+		};
+		69C1CC640827E43C00A71FDE /* Plists */ = {
+			isa = PBXGroup;
+			children = (
+				696D8C8A075D683B0057453A /* UserDefaults.plist */,
+				69E247A907A5529700DDC096 /* Info.plist */,
+			);
+			name = Plists;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		69E24E1507A5C21F00DDC096 /* DCTuning */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 69B8D0E9088DAADA002FCFD4 /* Build configuration list for PBXNativeTarget "DCTuning" */;
+			buildPhases = (
+				69E24E1207A5C21F00DDC096 /* Resources */,
+				69E24E1307A5C21F00DDC096 /* Sources */,
+				69E24E1407A5C21F00DDC096 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = DCTuning;
+			productName = DCTuning;
+			productReference = 69E24E1607A5C21F00DDC096 /* DCTuning.plugin */;
+			productType = "com.apple.product-type.bundle";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		29B97313FDCFA39411CA2CEA /* Project object */ = {
+			isa = PBXProject;
+			buildConfigurationList = 69B8D0ED088DAADA002FCFD4 /* Build configuration list for PBXProject "DCTuning" */;
+			compatibilityVersion = "Xcode 2.4";
+			hasScannedForEncodings = 1;
+			mainGroup = 29B97314FDCFA39411CA2CEA /* terstes */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				69E24E1507A5C21F00DDC096 /* DCTuning */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		69E24E1207A5C21F00DDC096 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				69E24E1B07A5C25A00DDC096 /* DCTUNPlugin.h in Resources */,
+				69E24E1E07A5C25E00DDC096 /* DCTUNStimuli.h in Resources */,
+				69E24E2307A5C27200DDC096 /* DCTUNEyeXYController.h in Resources */,
+				69E24E2507A5C27300DDC096 /* DCTUNSpikeController.h in Resources */,
+				69E24E2707A5C27400DDC096 /* DCTUNSummaryController.h in Resources */,
+				69E24E2907A5C27700DDC096 /* DCTUNXTController.h in Resources */,
+				69E24E2D07A5C29700DDC096 /* DCTUNStateSystem.h in Resources */,
+				69E24E2F07A5C29900DDC096 /* DCTUNBlockedState.h in Resources */,
+				69E24E3107A5C29B00DDC096 /* DCTUNEndtrialState.h in Resources */,
+				69E24E3307A5C29C00DDC096 /* DCTUNFixonState.h in Resources */,
+				69E24E3707A5C29F00DDC096 /* DCTUNIdleState.h in Resources */,
+				69E24E3907A5C2A000DDC096 /* DCTUNIntertrialState.h in Resources */,
+				69E24E3B07A5C2A200DDC096 /* DCTUNStimulate.h in Resources */,
+				69E24E4107A5C2AA00DDC096 /* DCTUNPrestimState.h in Resources */,
+				69E24E4907A5C2B000DDC096 /* DCTUNStarttrialState.h in Resources */,
+				69E24E4B07A5C2B100DDC096 /* DCTUNStopState.h in Resources */,
+				69E24E4F07A5C2BB00DDC096 /* DCTuning_Prefix.h in Resources */,
+				69E24E5007A5C2BC00DDC096 /* DCTUN.h in Resources */,
+				69E24E5207A5C2BD00DDC096 /* UtilityFunctions.h in Resources */,
+				69E24E5407A5C2C300DDC096 /* InfoPlist.strings in Resources */,
+				69E24E5507A5C2C400DDC096 /* DCTuning.nib in Resources */,
+				69E24E5607A5C2C500DDC096 /* DCTUNBehaviorController.nib in Resources */,
+				69E24E5707A5C2C500DDC096 /* DCTUNEyeXYController.nib in Resources */,
+				69E24E5807A5C2C700DDC096 /* DCTUNSpikeController.nib in Resources */,
+				69E24E5A07A5C2C900DDC096 /* DCTUNSummaryController.nib in Resources */,
+				69E24E5B07A5C2C900DDC096 /* DCTUNXTController.nib in Resources */,
+				69E24E5C07A5C2D100DDC096 /* UserDefaults.plist in Resources */,
+				695982D1080209EB0090B9A6 /* DCTUNFixGraceState.h in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		69E24E1307A5C21F00DDC096 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				69E24E1C07A5C25B00DDC096 /* DCTUNPlugin.m in Sources */,
+				69E24E1F07A5C25F00DDC096 /* DCTUNStimuli.m in Sources */,
+				69E24E2407A5C27200DDC096 /* DCTUNEyeXYController.m in Sources */,
+				69E24E2807A5C27600DDC096 /* DCTUNSummaryController.m in Sources */,
+				69E24E2A07A5C27800DDC096 /* DCTUNXTController.m in Sources */,
+				69E24E2E07A5C29800DDC096 /* DCTUNStateSystem.m in Sources */,
+				69E24E3007A5C29A00DDC096 /* DCTUNBlockedState.m in Sources */,
+				69E24E3207A5C29B00DDC096 /* DCTUNEndtrialState.m in Sources */,
+				69E24E3407A5C29D00DDC096 /* DCTUNFixonState.m in Sources */,
+				69E24E3807A5C2A000DDC096 /* DCTUNIdleState.m in Sources */,
+				69E24E3A07A5C2A100DDC096 /* DCTUNIntertrialState.m in Sources */,
+				69E24E3C07A5C2A300DDC096 /* DCTUNStimulate.m in Sources */,
+				69E24E4207A5C2AB00DDC096 /* DCTUNPrestimState.m in Sources */,
+				69E24E4A07A5C2B000DDC096 /* DCTUNStarttrialState.m in Sources */,
+				69E24E4C07A5C2B200DDC096 /* DCTUNStopState.m in Sources */,
+				69E24E5107A5C2BD00DDC096 /* main.m in Sources */,
+				69E24E5307A5C2BE00DDC096 /* UtilityFunctions.m in Sources */,
+				695982D2080209EB0090B9A6 /* DCTUNFixGraceState.m in Sources */,
+				69BDCE44098BD2CA00578E91 /* DCTUNSpikeController.m in Sources */,
+				698D25D10BA4733C00E7DBC9 /* DCTUNWaitFixateState.m in Sources */,
+				6954BE3F0EB271EB00C3126E /* DCTUNDigitalOut.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXVariantGroup section */
+		089C165CFE840E0CC02AAC07 /* InfoPlist.strings */ = {
+			isa = PBXVariantGroup;
+			children = (
+				089C165DFE840E0CC02AAC07 /* English */,
+			);
+			name = InfoPlist.strings;
+			sourceTree = "<group>";
+		};
+		29B97318FDCFA39411CA2CEA /* DCTuning.nib */ = {
+			isa = PBXVariantGroup;
+			children = (
+				29B97319FDCFA39411CA2CEA /* English */,
+			);
+			name = DCTuning.nib;
+			sourceTree = "<group>";
+		};
+		690B7991047ADABA00A80164 /* DCTUNXTController.nib */ = {
+			isa = PBXVariantGroup;
+			children = (
+				690B7992047ADABA00A80164 /* English */,
+			);
+			name = DCTUNXTController.nib;
+			sourceTree = "<group>";
+		};
+		69B5A7C70471D9E400F95509 /* DCTUNBehaviorController.nib */ = {
+			isa = PBXVariantGroup;
+			children = (
+				69B5A7C80471D9E400F95509 /* English */,
+			);
+			name = DCTUNBehaviorController.nib;
+			sourceTree = "<group>";
+		};
+		69B9AE6F0482FB9F00F95509 /* DCTUNSummaryController.nib */ = {
+			isa = PBXVariantGroup;
+			children = (
+				69B9AE700482FB9F00F95509 /* English */,
+			);
+			name = DCTUNSummaryController.nib;
+			sourceTree = "<group>";
+		};
+		69E96F950472CCC300F95509 /* DCTUNEyeXYController.nib */ = {
+			isa = PBXVariantGroup;
+			children = (
+				69E96F960472CCC300F95509 /* English */,
+			);
+			name = DCTUNEyeXYController.nib;
+			sourceTree = "<group>";
+		};
+		69F13A6304716D0D00F95509 /* DCTUNSpikeController.nib */ = {
+			isa = PBXVariantGroup;
+			children = (
+				69F13A6404716D0D00F95509 /* English */,
+			);
+			name = DCTUNSpikeController.nib;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		69B8D0EA088DAADA002FCFD4 /* Development */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				COPY_PHASE_STRIP = NO;
+				FRAMEWORK_SEARCH_PATHS = (
+					"$(inherited)",
+					/Documents/Lablib/Frameworks/Lablib/build/Development,
+					/Documents/Lablib/Frameworks/LablibITC18/build/Development,
+				);
+				FRAMEWORK_SEARCH_PATHS_QUOTED_1 = "\"$(SRCROOT)/../../Frameworks/Lablib/build/Development\"";
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_ENABLE_FIX_AND_CONTINUE = YES;
+				GCC_GENERATE_DEBUGGING_SYMBOLS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PRECOMPILE_PREFIX_HEADER = YES;
+				GCC_PREFIX_HEADER = DCTuning_Prefix.h;
+				GCC_TREAT_WARNINGS_AS_ERRORS = YES;
+				GCC_WARN_ABOUT_MISSING_PROTOTYPES = YES;
+				GCC_WARN_CHECK_SWITCH_STATEMENTS = YES;
+				GCC_WARN_TYPECHECK_CALLS_TO_PRINTF = YES;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_LABEL = YES;
+				GCC_WARN_UNUSED_VALUE = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				INFOPLIST_FILE = Info.plist;
+				INSTALL_PATH = "$(USER_LIBRARY_DIR)/Bundles";
+				OTHER_CFLAGS = "";
+				OTHER_LDFLAGS = (
+					"-framework",
+					Foundation,
+					"-framework",
+					AppKit,
+				);
+				OTHER_REZFLAGS = "";
+				PRODUCT_NAME = DCTuning;
+				SECTORDER_FLAGS = "";
+				SKIP_INSTALL = NO;
+				UNSTRIPPED_PRODUCT = YES;
+				WARNING_CFLAGS = (
+					"-Wmost",
+					"-Wno-four-char-constants",
+					"-Wno-unknown-pragmas",
+				);
+				WRAPPER_EXTENSION = plugin;
+				ZERO_LINK = NO;
+			};
+			name = Development;
+		};
+		69B8D0EB088DAADA002FCFD4 /* Deployment */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				FRAMEWORK_SEARCH_PATHS = (
+					/Documents/Lablib/Frameworks/Lablib/build,
+					/Documents/Lablib/Frameworks/LablibITC18/build,
+					"$(SRCROOT)/../../Frameworks/Lablib/build/Development",
+					"$(SRCROOT)/../../Frameworks/LablibITC18/build/Development",
+					/Documents/Lablib/Frameworks/Lablib/build/Development,
+					/Documents/Lablib/Frameworks/LablibITC18/build/Development,
+				);
+				GCC_GENERATE_DEBUGGING_SYMBOLS = NO;
+				GCC_PRECOMPILE_PREFIX_HEADER = YES;
+				GCC_PREFIX_HEADER = DCTuning_Prefix.h;
+				INFOPLIST_FILE = Info.plist;
+				INSTALL_PATH = "$(USER_LIBRARY_DIR)/Bundles";
+				OTHER_CFLAGS = "";
+				OTHER_LDFLAGS = (
+					"-framework",
+					Foundation,
+					"-framework",
+					AppKit,
+				);
+				OTHER_REZFLAGS = "";
+				PRODUCT_NAME = DCTuning;
+				SECTORDER_FLAGS = "";
+				WARNING_CFLAGS = (
+					"-Wmost",
+					"-Wno-four-char-constants",
+					"-Wno-unknown-pragmas",
+				);
+				WRAPPER_EXTENSION = plugin;
+			};
+			name = Deployment;
+		};
+		69B8D0EC088DAADA002FCFD4 /* Default */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				FRAMEWORK_SEARCH_PATHS = (
+					/Documents/Lablib/Frameworks/Lablib/build,
+					/Documents/Lablib/Frameworks/LablibITC18/build,
+					"$(SRCROOT)/../../Frameworks/Lablib/build/Development",
+					"$(SRCROOT)/../../Frameworks/LablibITC18/build/Development",
+					/Documents/Lablib/Frameworks/Lablib/build/Development,
+					/Documents/Lablib/Frameworks/LablibITC18/build/Development,
+				);
+				GCC_PRECOMPILE_PREFIX_HEADER = YES;
+				GCC_PREFIX_HEADER = DCTuning_Prefix.h;
+				INFOPLIST_FILE = Info.plist;
+				INSTALL_PATH = "$(USER_LIBRARY_DIR)/Bundles";
+				OTHER_CFLAGS = "";
+				OTHER_LDFLAGS = (
+					"-framework",
+					Foundation,
+					"-framework",
+					AppKit,
+				);
+				OTHER_REZFLAGS = "";
+				PRODUCT_NAME = DCTuning;
+				SECTORDER_FLAGS = "";
+				WARNING_CFLAGS = (
+					"-Wmost",
+					"-Wno-four-char-constants",
+					"-Wno-unknown-pragmas",
+				);
+				WRAPPER_EXTENSION = plugin;
+			};
+			name = Default;
+		};
+		69B8D0EE088DAADA002FCFD4 /* Development */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ARCHS = (
+					ppc,
+					i386,
+				);
+				FRAMEWORK_SEARCH_PATHS = "";
+				MACOSX_DEPLOYMENT_TARGET = 10.4;
+				SDKROOT = /Developer/SDKs/MacOSX10.4u.sdk;
+			};
+			name = Development;
+		};
+		69B8D0EF088DAADA002FCFD4 /* Deployment */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				SDKROOT = /Developer/SDKs/MacOSX10.4u.sdk;
+			};
+			name = Deployment;
+		};
+		69B8D0F0088DAADA002FCFD4 /* Default */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				SDKROOT = /Developer/SDKs/MacOSX10.4u.sdk;
+			};
+			name = Default;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		69B8D0E9088DAADA002FCFD4 /* Build configuration list for PBXNativeTarget "DCTuning" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				69B8D0EA088DAADA002FCFD4 /* Development */,
+				69B8D0EB088DAADA002FCFD4 /* Deployment */,
+				69B8D0EC088DAADA002FCFD4 /* Default */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Default;
+		};
+		69B8D0ED088DAADA002FCFD4 /* Build configuration list for PBXProject "DCTuning" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				69B8D0EE088DAADA002FCFD4 /* Development */,
+				69B8D0EF088DAADA002FCFD4 /* Deployment */,
+				69B8D0F0088DAADA002FCFD4 /* Default */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Default;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 29B97313FDCFA39411CA2CEA /* Project object */;
+}

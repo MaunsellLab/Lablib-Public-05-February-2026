@@ -1,0 +1,40 @@
+{
+    IBClasses = (
+        {
+            ACTIONS = {showPreferencePanel = id; }; 
+            CLASS = AppController; 
+            LANGUAGE = ObjC; 
+            SUPERCLASS = NSObject; 
+        }, 
+        {CLASS = FirstResponder; LANGUAGE = ObjC; SUPERCLASS = NSObject; }, 
+        {CLASS = LLEOTHistoryView; LANGUAGE = ObjC; SUPERCLASS = NSView; }, 
+        {CLASS = LLEOTView; LANGUAGE = ObjC; SUPERCLASS = NSView; }, 
+        {
+            ACTIONS = {changeZoom = id; }; 
+            CLASS = LLScrollZoomWindow; 
+            LANGUAGE = ObjC; 
+            OUTLETS = {scrollView = NSScrollView; zoomButton = NSPopUpButton; }; 
+            SUPERCLASS = NSWindowController; 
+        }, 
+        {
+            CLASS = OCSummaryController; 
+            LANGUAGE = ObjC; 
+            OUTLETS = {
+                dayPlot = LLEOTView; 
+                eotHistory = LLEOTHistoryView; 
+                percentTable = NSTableView; 
+                recentPlot = LLEOTView; 
+                trialTable = NSTableView; 
+            }; 
+            SUPERCLASS = LLScrollZoomWindow; 
+        }, 
+        {
+            ACTIONS = {changeZoom = id; }; 
+            CLASS = SummaryView; 
+            LANGUAGE = ObjC; 
+            OUTLETS = {scrollView = NSScrollView; zoomButton = NSPopUpButton; }; 
+            SUPERCLASS = NSView; 
+        }
+    ); 
+    IBVersion = 1; 
+}

@@ -1,0 +1,64 @@
+How to convert mouse LLTaskPlugins to using NIDAQ for lever:
+
+Globally:
+    a) Eliminate references to diodeTimeMS, leverDownTimeS, reactTimeMS, responseTimeMS, stimulusOnTimeS
+        (outside of on-line display controllers).
+1) In LLTaskPlugIn:
+    a) Make sure initializationDidFinish() allocates an LLBehaveMonitorController:
+            self.behaveMonitor = [[LLBehaveMonitorController alloc] initWithOwner:self];
+    b) DataAssignments:
+        i) Add DataAssignments for leverDown, Up and photodiode
+        ii) Remove DataAssignment for VBL
+        III) Give those data assignments to self.dataDoc in -activate
+    c) Make new EventDefinitions for leverUp and photodiode (leverDown is standard)
+    d) Make -dataCollect handle the new assignments (leverUp, photodiode) by posting those events
+    e) Delete VBL event handling from -dataCollect if it’s there.
+2) In Stimuli:
+    a) frameRendered: [task.behaveMonitor.RT markTargetOn] for visual stimulus on (and diode stim rendered???)
+    b)startStimulus: If there is an opto-only mode with no visual stimulations, do [task.RT markTargetOn] for that as well
+2.5) IntertrialState:
+    a) Make sure digitalTrigger and autoStart are not specified (forced).
+3) startTrialState:
+    a) [task.behaveMonitor.RT startTrial:STCTrial.preStimMS];
+4) leverDownState:
+       a) [task.behaveMonitor.RT markLeverDown];
+5) If there is a "tooFastState", that should be eliminated and startStimulusState should go immediately to a
+    waitResponseState once the stimulus has been started
+Using startStimulusState transition list:
+    a) if (task.behaveMonitor.RT.targetOnDayTimeS > 0) {                           // stimulus on?
+           return [task.stateSystem stateNamed:@"STCWaitResponse"];
+           }
+6) waitReponseState:
+    a) expireTime should no longer include tooFastTime
+    b) if ([LLSystemUtil timeIsPast:expireTime]) {
+        return [task.stateSystem stateNamed:@"STCEndtrial"];
+           }
+7) If there is a responseState, it should be eliminated.
+8) endTrialState:
+        a) If it's not kEOTQuit, then eotCode = [task.RT.eotCode];
+        b) eliminate reactTimeMS and use task.RT.reactTimeMS
+        c)   post event using
+            long reactTimeMS = task.behaveMonitor.RT.reactTimeMS;
+             [task.dataDoc putEvent:@"reactTimeMS" withData:(void *)&reactTimeMS];
+
+How to convert mouse LLTaskPlugins to using LLBehaveMonitorController:
+
+1) In LLTaskPlugIn:
+
+  a) in (void)initializationDidFinish:
+    self.behaveMonitor = [[LLBehaveMonitorController alloc] initWithOwner:self];
+
+2) All references to task.RT become task.behaveMonitor.RT
+
+3) All references to task.rewardCompute become task.behaveMonitor.rewardCompute
+
+4) References should be made through task.behaveMonitor for:
+	acquireMS, intertrialMS, intertrialJitterPC, reactMS, playSounds, settleMS, doFreeRun, 
+         waitIfBlocked, subjectNumber, tooFastMS, errorTimeoutMS, etc.
+5 In endTrialState, after calling [task.behaveMonitor.RT processResponse], handle the freeRun condition:
+    if (task.behaveMonitor.doFreeRun) {
+        task.behaveMonitor.RT.reactTimeMS = 250;
+        eotCode = kEOTCorrect;
+    }
+
+

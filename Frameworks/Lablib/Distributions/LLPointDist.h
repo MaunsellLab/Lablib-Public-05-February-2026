@@ -1,0 +1,25 @@
+//
+// LLPointDist.h
+// Lablib
+//
+// Copyright 2007-2026 All rights reserved.
+//
+
+#import <Lablib/LLDistribution.h>
+
+@interface LLPointDist : NSObject <LLDistribution> {
+
+	double	value;
+	double	sum;
+	double	sumsq;
+}
+
+@property double lowerError;
+@property (readonly) double mean;
+@property (readonly) double n;
+@property (readonly) double se;
+@property (readonly) double std;
+@property double upperError;
+@property (readonly) double var;
+
+@end

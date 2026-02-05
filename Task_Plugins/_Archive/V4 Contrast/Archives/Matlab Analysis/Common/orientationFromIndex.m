@@ -1,0 +1,1 @@
+function oriDeg = orientationFromIndex(index, orientations, baseOrientation);oriDeg = baseOrientation + (index - 1) * 180.0 / orientations;while (oriDeg >= 180.0)	oriDeg = oriDeg - 180.0;end

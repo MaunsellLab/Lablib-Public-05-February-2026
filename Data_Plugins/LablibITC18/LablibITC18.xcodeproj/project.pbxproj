@@ -1,0 +1,437 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 54;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		69240FA22485F7550085BC8C /* Lablib.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 69240FA12485F7550085BC8C /* Lablib.framework */; };
+		696A9CDC1F9562AB00C6527B /* main.m in Sources */ = {isa = PBXBuildFile; fileRef = 696A9CDA1F95620300C6527B /* main.m */; };
+		69A4A15F1FCA1502002F6F8C /* LLITCMonitorSettings.xib in Resources */ = {isa = PBXBuildFile; fileRef = 69A4A1581FCA1502002F6F8C /* LLITCMonitorSettings.xib */; };
+		69A4A1611FCA1502002F6F8C /* LLITC18DataSettings.xib in Resources */ = {isa = PBXBuildFile; fileRef = 69A4A15A1FCA1502002F6F8C /* LLITC18DataSettings.xib */; };
+		69A4A1681FCA1560002F6F8C /* InfoPlist.strings in Resources */ = {isa = PBXBuildFile; fileRef = 69A4A1651FCA155F002F6F8C /* InfoPlist.strings */; };
+		69A8E8962ABA7EB7003A2973 /* ITC.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 69A8E8952ABA7EB7003A2973 /* ITC.framework */; };
+		69ABB3FB1F941C0C0081A601 /* Cocoa.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 69ABB3F91F941BF30081A601 /* Cocoa.framework */; };
+		69ABB4011F941C1E0081A601 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 0867D69BFE84028FC02AAC07 /* Foundation.framework */; };
+		69ABB4031F941C230081A601 /* IOKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 69F2BB2F04D31F6300F95507 /* IOKit.framework */; };
+		69D82D1D0B06A1FB00E8C369 /* LLITC18DataDevice.plist in Resources */ = {isa = PBXBuildFile; fileRef = 69FBCE84097C1CD6008D9A0E /* LLITC18DataDevice.plist */; };
+		69FD8932248F0B6500D9E58E /* LLITC18DataDevice.m in Sources */ = {isa = PBXBuildFile; fileRef = 6917B196091EFCC40082A1F4 /* LLITC18DataDevice.m */; };
+		69FD8933248F0B6900D9E58E /* LLITC18PulseTrainDevice.m in Sources */ = {isa = PBXBuildFile; fileRef = 69EF10BC0E68AA0700BF48C7 /* LLITC18PulseTrainDevice.m */; };
+		69FD8934248F0B9B00D9E58E /* LLITCMonitor.m in Sources */ = {isa = PBXBuildFile; fileRef = 69080C6904FCF4AF00F95530 /* LLITCMonitor.m */; };
+		69FD8935248F0B9F00D9E58E /* LLITCMonitorSettings.m in Sources */ = {isa = PBXBuildFile; fileRef = 697139600506215500F95523 /* LLITCMonitorSettings.m */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		69D82DE40B06A75900E8C369 /* CopyFiles */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 10;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		0867D69BFE84028FC02AAC07 /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = /System/Library/Frameworks/Foundation.framework; sourceTree = "<absolute>"; };
+		3FA9CA672ABF9DA2004E4BD8 /* DataPlugins Native.xcconfig */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.xcconfig; name = "DataPlugins Native.xcconfig"; path = "../../Configurations/DataPlugins Native.xcconfig"; sourceTree = "<group>"; };
+		69080C6804FCF4AF00F95530 /* LLITCMonitor.h */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.h; path = LLITCMonitor.h; sourceTree = "<group>"; };
+		69080C6904FCF4AF00F95530 /* LLITCMonitor.m */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.objc; path = LLITCMonitor.m; sourceTree = "<group>"; };
+		690869E714AEB20900347B8F /* LablibITC18_Plugin.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; path = LablibITC18_Plugin.plist; sourceTree = "<group>"; };
+		6917B195091EFCC40082A1F4 /* LLITC18DataDevice.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = LLITC18DataDevice.h; sourceTree = "<group>"; };
+		6917B196091EFCC40082A1F4 /* LLITC18DataDevice.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = LLITC18DataDevice.m; sourceTree = "<group>"; };
+		6920D80A2A944336004DCB16 /* DataPlugins Universal.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; name = "DataPlugins Universal.xcconfig"; path = "../../Configurations/DataPlugins Universal.xcconfig"; sourceTree = "<group>"; };
+		69240FA12485F7550085BC8C /* Lablib.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Lablib.framework; path = ../Lablib/build/Development/Lablib.framework; sourceTree = "<group>"; };
+		6939D7D9274ED6BA00A71852 /* Info.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		693E22FD08227B2D006BD680 /* Notes.txt */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text; path = Notes.txt; sourceTree = "<group>"; };
+		695CB3162767D83900D7F097 /* DataPlugins Intel.xcconfig */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.xcconfig; name = "DataPlugins Intel.xcconfig"; path = "../../Configurations/DataPlugins Intel.xcconfig"; sourceTree = "<group>"; };
+		696A9CDA1F95620300C6527B /* main.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = main.m; sourceTree = "<group>"; };
+		6971395F0506215500F95523 /* LLITCMonitorSettings.h */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.h; path = LLITCMonitorSettings.h; sourceTree = "<group>"; };
+		697139600506215500F95523 /* LLITCMonitorSettings.m */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.objc; path = LLITCMonitorSettings.m; sourceTree = "<group>"; };
+		69941F73097C5E1900FD57B5 /* LablibITC18.h */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.h; path = LablibITC18.h; sourceTree = "<group>"; };
+		69A4A1621FCA150C002F6F8C /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.xib; name = Base; path = Base.lproj/LLITC18DataSettings.xib; sourceTree = "<group>"; };
+		69A4A1631FCA150D002F6F8C /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.xib; name = Base; path = Base.lproj/LLITCMonitorSettings.xib; sourceTree = "<group>"; };
+		69A4A1661FCA155F002F6F8C /* Base */ = {isa = PBXFileReference; fileEncoding = 10; lastKnownFileType = text.plist.strings; name = Base; path = Base.lproj/InfoPlist.strings; sourceTree = "<group>"; };
+		69A8E8952ABA7EB7003A2973 /* ITC.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = ITC.framework; path = ../../../../../../Library/Frameworks/ITC.framework; sourceTree = "<group>"; };
+		69ABB3F91F941BF30081A601 /* Cocoa.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Cocoa.framework; path = System/Library/Frameworks/Cocoa.framework; sourceTree = SDKROOT; };
+		69D31ADC097C5B44001102CA /* LLITC18_Defines.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = LLITC18_Defines.h; sourceTree = "<group>"; };
+		69D82C9E0B069FF500E8C369 /* LablibITC18.plugin */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = LablibITC18.plugin; sourceTree = BUILT_PRODUCTS_DIR; };
+		69EF10BB0E68AA0700BF48C7 /* LLITC18PulseTrainDevice.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = LLITC18PulseTrainDevice.h; sourceTree = "<group>"; };
+		69EF10BC0E68AA0700BF48C7 /* LLITC18PulseTrainDevice.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = LLITC18PulseTrainDevice.m; sourceTree = "<group>"; };
+		69F2BB2F04D31F6300F95507 /* IOKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = IOKit.framework; path = /System/Library/Frameworks/IOKit.framework; sourceTree = "<absolute>"; };
+		69F368C4056705B9009AED51 /* LablibITC18_Framework.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = LablibITC18_Framework.plist; sourceTree = "<group>"; };
+		69FBCE84097C1CD6008D9A0E /* LLITC18DataDevice.plist */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = text.plist.xml; path = LLITC18DataDevice.plist; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		69D82C9C0B069FF500E8C369 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				69240FA22485F7550085BC8C /* Lablib.framework in Frameworks */,
+				69ABB4011F941C1E0081A601 /* Foundation.framework in Frameworks */,
+				69ABB3FB1F941C0C0081A601 /* Cocoa.framework in Frameworks */,
+				69A8E8962ABA7EB7003A2973 /* ITC.framework in Frameworks */,
+				69ABB4031F941C230081A601 /* IOKit.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		034768DFFF38A50411DB9C8B /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				69D82C9E0B069FF500E8C369 /* LablibITC18.plugin */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		0867D691FE84028FC02AAC07 /* LablibITC18 */ = {
+			isa = PBXGroup;
+			children = (
+				693E22FD08227B2D006BD680 /* Notes.txt */,
+				6970BC2E1F951C2D0058CE60 /* xcconfig */,
+				08FB77AEFE84172EC02AAC07 /* Classes */,
+				32C88DFF0371C24200C91783 /* Other Sources */,
+				089C1665FE841158C02AAC07 /* Resources */,
+				0867D69AFE84028FC02AAC07 /* Frameworks */,
+				697BD676098841E600D9176F /* Plists */,
+				034768DFFF38A50411DB9C8B /* Products */,
+			);
+			name = LablibITC18;
+			sourceTree = "<group>";
+		};
+		0867D69AFE84028FC02AAC07 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				69A8E8952ABA7EB7003A2973 /* ITC.framework */,
+				69240FA12485F7550085BC8C /* Lablib.framework */,
+				69ABB3F91F941BF30081A601 /* Cocoa.framework */,
+				0867D69BFE84028FC02AAC07 /* Foundation.framework */,
+				69F2BB2F04D31F6300F95507 /* IOKit.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		089C1665FE841158C02AAC07 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				69A4A1651FCA155F002F6F8C /* InfoPlist.strings */,
+				6939D7D9274ED6BA00A71852 /* Info.plist */,
+				69A4A15A1FCA1502002F6F8C /* LLITC18DataSettings.xib */,
+				69A4A1581FCA1502002F6F8C /* LLITCMonitorSettings.xib */,
+			);
+			name = Resources;
+			sourceTree = "<group>";
+		};
+		08FB77AEFE84172EC02AAC07 /* Classes */ = {
+			isa = PBXGroup;
+			children = (
+				6917B195091EFCC40082A1F4 /* LLITC18DataDevice.h */,
+				6917B196091EFCC40082A1F4 /* LLITC18DataDevice.m */,
+				69EF10BB0E68AA0700BF48C7 /* LLITC18PulseTrainDevice.h */,
+				69EF10BC0E68AA0700BF48C7 /* LLITC18PulseTrainDevice.m */,
+				69080C6804FCF4AF00F95530 /* LLITCMonitor.h */,
+				69080C6904FCF4AF00F95530 /* LLITCMonitor.m */,
+				6971395F0506215500F95523 /* LLITCMonitorSettings.h */,
+				697139600506215500F95523 /* LLITCMonitorSettings.m */,
+			);
+			name = Classes;
+			sourceTree = "<group>";
+		};
+		32C88DFF0371C24200C91783 /* Other Sources */ = {
+			isa = PBXGroup;
+			children = (
+				696A9CDA1F95620300C6527B /* main.m */,
+				69D31ADC097C5B44001102CA /* LLITC18_Defines.h */,
+				69941F73097C5E1900FD57B5 /* LablibITC18.h */,
+			);
+			name = "Other Sources";
+			sourceTree = "<group>";
+		};
+		6970BC2E1F951C2D0058CE60 /* xcconfig */ = {
+			isa = PBXGroup;
+			children = (
+				695CB3162767D83900D7F097 /* DataPlugins Intel.xcconfig */,
+				3FA9CA672ABF9DA2004E4BD8 /* DataPlugins Native.xcconfig */,
+				6920D80A2A944336004DCB16 /* DataPlugins Universal.xcconfig */,
+			);
+			name = xcconfig;
+			sourceTree = "<group>";
+		};
+		697BD676098841E600D9176F /* Plists */ = {
+			isa = PBXGroup;
+			children = (
+				69F368C4056705B9009AED51 /* LablibITC18_Framework.plist */,
+				690869E714AEB20900347B8F /* LablibITC18_Plugin.plist */,
+				69FBCE84097C1CD6008D9A0E /* LLITC18DataDevice.plist */,
+			);
+			name = Plists;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		69D82C9D0B069FF500E8C369 /* LablibITC18 Plugin */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 69D82CA00B069FF700E8C369 /* Build configuration list for PBXNativeTarget "LablibITC18 Plugin" */;
+			buildPhases = (
+				69D82C9A0B069FF500E8C369 /* Resources */,
+				69D82C9B0B069FF500E8C369 /* Sources */,
+				69D82C9C0B069FF500E8C369 /* Frameworks */,
+				69D82DE40B06A75900E8C369 /* CopyFiles */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "LablibITC18 Plugin";
+			productName = "LablibITC18 Plugin";
+			productReference = 69D82C9E0B069FF500E8C369 /* LablibITC18.plugin */;
+			productType = "com.apple.product-type.bundle";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		0867D690FE84028FC02AAC07 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1610;
+			};
+			buildConfigurationList = 69B8D103088DAB78002FCFD4 /* Build configuration list for PBXProject "LablibITC18" */;
+			compatibilityVersion = "Xcode 10.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 1;
+			knownRegions = (
+				Base,
+				en,
+				fr,
+				ja,
+				de,
+			);
+			mainGroup = 0867D691FE84028FC02AAC07 /* LablibITC18 */;
+			productRefGroup = 034768DFFF38A50411DB9C8B /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				69D82C9D0B069FF500E8C369 /* LablibITC18 Plugin */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		69D82C9A0B069FF500E8C369 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				69A4A15F1FCA1502002F6F8C /* LLITCMonitorSettings.xib in Resources */,
+				69A4A1681FCA1560002F6F8C /* InfoPlist.strings in Resources */,
+				69A4A1611FCA1502002F6F8C /* LLITC18DataSettings.xib in Resources */,
+				69D82D1D0B06A1FB00E8C369 /* LLITC18DataDevice.plist in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		69D82C9B0B069FF500E8C369 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				696A9CDC1F9562AB00C6527B /* main.m in Sources */,
+				69FD8934248F0B9B00D9E58E /* LLITCMonitor.m in Sources */,
+				69FD8935248F0B9F00D9E58E /* LLITCMonitorSettings.m in Sources */,
+				69FD8933248F0B6900D9E58E /* LLITC18PulseTrainDevice.m in Sources */,
+				69FD8932248F0B6500D9E58E /* LLITC18DataDevice.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXVariantGroup section */
+		69A4A1581FCA1502002F6F8C /* LLITCMonitorSettings.xib */ = {
+			isa = PBXVariantGroup;
+			children = (
+				69A4A1631FCA150D002F6F8C /* Base */,
+			);
+			name = LLITCMonitorSettings.xib;
+			sourceTree = "<group>";
+		};
+		69A4A15A1FCA1502002F6F8C /* LLITC18DataSettings.xib */ = {
+			isa = PBXVariantGroup;
+			children = (
+				69A4A1621FCA150C002F6F8C /* Base */,
+			);
+			name = LLITC18DataSettings.xib;
+			sourceTree = "<group>";
+		};
+		69A4A1651FCA155F002F6F8C /* InfoPlist.strings */ = {
+			isa = PBXVariantGroup;
+			children = (
+				69A4A1661FCA155F002F6F8C /* Base */,
+			);
+			name = InfoPlist.strings;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		6920D80B2A944347004DCB16 /* Release Universal */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 6920D80A2A944336004DCB16 /* DataPlugins Universal.xcconfig */;
+			buildSettings = {
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = NO;
+				DEAD_CODE_STRIPPING = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+			};
+			name = "Release Universal";
+		};
+		6920D80C2A944347004DCB16 /* Release Universal */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CODE_SIGN_IDENTITY = "Mac Developer";
+				CODE_SIGN_STYLE = Automatic;
+				DEAD_CODE_STRIPPING = YES;
+				DEVELOPMENT_TEAM = E54G4AFC7H;
+				FRAMEWORK_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(LOCAL_LIBRARY_DIR)/Frameworks",
+				);
+				MARKETING_VERSION = "";
+				PRODUCT_BUNDLE_IDENTIFIER = org.lablib.lablibITC18;
+				PRODUCT_NAME = LablibITC18;
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				SKIP_INSTALL = NO;
+				WRAPPER_EXTENSION = plugin;
+			};
+			name = "Release Universal";
+		};
+		697F7EDE2AC0DF70002C1B5E /* Release Native */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 3FA9CA672ABF9DA2004E4BD8 /* DataPlugins Native.xcconfig */;
+			buildSettings = {
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = NO;
+				DEAD_CODE_STRIPPING = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+			};
+			name = "Release Native";
+		};
+		697F7EDF2AC0DF70002C1B5E /* Release Native */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CODE_SIGN_IDENTITY = "Mac Developer";
+				CODE_SIGN_STYLE = Automatic;
+				DEAD_CODE_STRIPPING = YES;
+				DEVELOPMENT_TEAM = E54G4AFC7H;
+				FRAMEWORK_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(LOCAL_LIBRARY_DIR)/Frameworks",
+				);
+				MARKETING_VERSION = "";
+				PRODUCT_BUNDLE_IDENTIFIER = org.lablib.lablibITC18;
+				PRODUCT_NAME = LablibITC18;
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				SKIP_INSTALL = NO;
+				WRAPPER_EXTENSION = plugin;
+			};
+			name = "Release Native";
+		};
+		69B8D104088DAB78002FCFD4 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 3FA9CA672ABF9DA2004E4BD8 /* DataPlugins Native.xcconfig */;
+			buildSettings = {
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = NO;
+				DEAD_CODE_STRIPPING = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				ONLY_ACTIVE_ARCH = YES;
+			};
+			name = Debug;
+		};
+		69B8D105088DAB78002FCFD4 /* Release Intel */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 695CB3162767D83900D7F097 /* DataPlugins Intel.xcconfig */;
+			buildSettings = {
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = NO;
+				DEAD_CODE_STRIPPING = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+			};
+			name = "Release Intel";
+		};
+		69D82CA10B069FF700E8C369 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				DEAD_CODE_STRIPPING = YES;
+				DEVELOPMENT_TEAM = E54G4AFC7H;
+				FRAMEWORK_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(LOCAL_LIBRARY_DIR)/Frameworks",
+				);
+				MARKETING_VERSION = "";
+				PRODUCT_BUNDLE_IDENTIFIER = org.lablib.lablibITC18;
+				PRODUCT_NAME = LablibITC18;
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				SKIP_INSTALL = NO;
+				WRAPPER_EXTENSION = plugin;
+			};
+			name = Debug;
+		};
+		69D82CA20B069FF700E8C369 /* Release Intel */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CODE_SIGN_IDENTITY = "Mac Developer";
+				CODE_SIGN_STYLE = Automatic;
+				DEAD_CODE_STRIPPING = YES;
+				DEVELOPMENT_TEAM = E54G4AFC7H;
+				FRAMEWORK_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(LOCAL_LIBRARY_DIR)/Frameworks",
+				);
+				MARKETING_VERSION = "";
+				PRODUCT_BUNDLE_IDENTIFIER = org.lablib.lablibITC18;
+				PRODUCT_NAME = LablibITC18;
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				SKIP_INSTALL = NO;
+				WRAPPER_EXTENSION = plugin;
+			};
+			name = "Release Intel";
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		69B8D103088DAB78002FCFD4 /* Build configuration list for PBXProject "LablibITC18" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				69B8D104088DAB78002FCFD4 /* Debug */,
+				69B8D105088DAB78002FCFD4 /* Release Intel */,
+				6920D80B2A944347004DCB16 /* Release Universal */,
+				697F7EDE2AC0DF70002C1B5E /* Release Native */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		69D82CA00B069FF700E8C369 /* Build configuration list for PBXNativeTarget "LablibITC18 Plugin" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				69D82CA10B069FF700E8C369 /* Debug */,
+				69D82CA20B069FF700E8C369 /* Release Intel */,
+				6920D80C2A944347004DCB16 /* Release Universal */,
+				697F7EDF2AC0DF70002C1B5E /* Release Native */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 0867D690FE84028FC02AAC07 /* Project object */;
+}

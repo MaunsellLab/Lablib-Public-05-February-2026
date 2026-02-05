@@ -1,0 +1,12 @@
+JHRM Notes:
+
+NEED TO SELECT SAMPLE ORIENTATION CORRECTLY
+
+Spike window is not working
+XT Window is not work
+
+Knot seems to have lost the method switchToTaskWithName:(NSString *)
+
+IN LABLIB: The values in the display calibration dialog don't seem to stick between runs of Knot.  
+Thomas says they are changed if you go into the plist file and change them permanently there.
+

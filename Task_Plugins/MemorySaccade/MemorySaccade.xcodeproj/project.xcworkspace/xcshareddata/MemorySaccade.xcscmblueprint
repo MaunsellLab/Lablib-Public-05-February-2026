@@ -1,0 +1,30 @@
+{
+  "DVTSourceControlWorkspaceBlueprintPrimaryRemoteRepositoryKey" : "11C62539ED355B35D92E4F709CEC21E2114E66F2",
+  "DVTSourceControlWorkspaceBlueprintWorkingCopyRepositoryLocationsKey" : {
+
+  },
+  "DVTSourceControlWorkspaceBlueprintWorkingCopyStatesKey" : {
+    "0634CA05CF4383FAD4A0829E44B80D7692DC2E3B" : 9223372036854775807,
+    "11C62539ED355B35D92E4F709CEC21E2114E66F2" : 9223372036854775807
+  },
+  "DVTSourceControlWorkspaceBlueprintIdentifierKey" : "057E5828-E107-43FE-A7D1-D4D5E0DDAB9D",
+  "DVTSourceControlWorkspaceBlueprintWorkingCopyPathsKey" : {
+    "0634CA05CF4383FAD4A0829E44B80D7692DC2E3B" : "..\/..\/Documents\/Lablib",
+    "11C62539ED355B35D92E4F709CEC21E2114E66F2" : "Lablib-Plugins\/"
+  },
+  "DVTSourceControlWorkspaceBlueprintNameKey" : "MemorySaccade",
+  "DVTSourceControlWorkspaceBlueprintVersion" : 204,
+  "DVTSourceControlWorkspaceBlueprintRelativePathToProjectKey" : "MemorySaccade\/MemorySaccade.xcodeproj",
+  "DVTSourceControlWorkspaceBlueprintRemoteRepositoriesKey" : [
+    {
+      "DVTSourceControlWorkspaceBlueprintRemoteRepositoryURLKey" : "https:\/\/github.com\/MaunsellLab\/Lablib.git",
+      "DVTSourceControlWorkspaceBlueprintRemoteRepositorySystemKey" : "com.apple.dt.Xcode.sourcecontrol.Git",
+      "DVTSourceControlWorkspaceBlueprintRemoteRepositoryIdentifierKey" : "0634CA05CF4383FAD4A0829E44B80D7692DC2E3B"
+    },
+    {
+      "DVTSourceControlWorkspaceBlueprintRemoteRepositoryURLKey" : "https:\/\/github.com\/MaunsellLab\/Lablib-Plugins.git",
+      "DVTSourceControlWorkspaceBlueprintRemoteRepositorySystemKey" : "com.apple.dt.Xcode.sourcecontrol.Git",
+      "DVTSourceControlWorkspaceBlueprintRemoteRepositoryIdentifierKey" : "11C62539ED355B35D92E4F709CEC21E2114E66F2"
+    }
+  ]
+}

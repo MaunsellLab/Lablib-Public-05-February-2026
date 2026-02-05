@@ -1,0 +1,54 @@
+function plotROCs(file, n, attFit, ignROC, ignFit);
+
+
+global plotSpecs;
+plotSpecs.rowGap = 0.050;
+plotSpecs.colGap = 0.050;
+plotSpecs.leftMargin = 0.15;
+plotSpecs.topMargin = 0.15;
+plotSpecs.rightMargin = 0.05;
+plotSpecs.bottomMargin = 0.05;
+
+plotSpecs.rows = 2;
+plotSpecs.cols = 1;
+
+setUpCellFigure(2, file, n);
+doROCPlot(1, file, attROC, attFit);
+doROCPlot(2, file, ignROC, ignFit);
+
+function doROCPlot(index, file, rocValues, rocFit);
+
+plotColors = {'r', 'b'};
+conts = length(rocValues);
+for c = 1:conts
+    contrast(c) = contrastFromIndex(c, conts, file.contrastFactor, false);
+    contrastLabels{c} = contrastLabelFromIndex(c, conts, file.contrastFactor, false);
+end
+
+setLocation(index, 1);
+hold on;
+plot(1:conts, rocValues, 'o', 'Color', plotColors{index}, 'LineWidth', 1);
+x = 1.50:0.1:file.conts;
+plot(x, fittedValue(file, [x], rocFit), 'Color', plotColors{a});
+set(gca, 'TickDir', 'out');
+set(gca, 'XTick', [0:conts + 1]);
+set(gca, 'YTick', [0 1]);
+set(gca, 'XTickLabel', [' ']);
+for x = 1:conts
+    text(x, -0.05, contrastLabels{x}, 'HorizontalAlignment', 'center');
+end
+% set(gca, 'YTickLabel', []);
+text(0.5, 0.5, 'Percent Correct', 'FontSize', 12, 'Rotation', 90, ...
+                    'HorizontalAlignment', 'center','VerticalAlignment', 'bottom');
+xlabel('Contrast');
+axis([0.5 conts + 0.5 0.0 1.1]);
+line([0.5 (conts + 0.5)], [0.5 0.5], 'LineStyle', ':');
+line([0.5 (conts + 0.5)], [1 1], 'LineStyle', ':');
+
+
+function y = fittedValue(file, cValues, fit)
+
+x = 100.0 ./ exp(log(file.contrastFactor) * (file.conts - cValues));
+y = (1.0 - 0.5 * exp(-(x * xCoef(3))) ./ ...
+           (exp(log(xCoef(4)) * xCoef(3)) + exp(log(x) * xCoef(3)))...
+           + xCoef(1);

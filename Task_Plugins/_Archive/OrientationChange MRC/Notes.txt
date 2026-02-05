@@ -1,0 +1,11 @@
+JHRM To Do:
+
+Orientation change needs to be contrast change
+
+    Change to structures and support
+    Change to stimulus generation
+    Change to online windows
+
+Need support for EyeLink Binocular window
+
+OTHER To Do:

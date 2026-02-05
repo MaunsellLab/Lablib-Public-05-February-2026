@@ -1,0 +1,255 @@
+========================================================================================================================
+RDKMixture IDReadout
+    ¥ Settings window and runtime check disagree about coherence range violations
+    ¥ W/O reset: Trouble with stimulus when change n trials on the fly
+    ¥ Create GitHub repository for Matlab analysis code
+    ¥ Could deprecate LLRandomDots if we convert IDP, DRF, RF and LLVisualStimController to using RKDCoh
+        Might be a global substituion.
+========================================================================================================================
+Knot:
+    ¥ List in Data Assignments devices that have been disabled in Settings
+    ¥ Overall summary counts should change between settings files.
+    ¥ Throw up alert when Knot is transferring to GitHub
+    ¥ Photodiode test might have been broken by the switch to new DIScan on MCC
+    ¥ LLStateSystem needs to initialize LLStateSystemController in init, and set start and stop later
+        Don't operate unless start and stop are both set up
+========================================================================================================================
+LLBinocCalibrator et al:
+    We should have an option for LE, RE, Both, Either, and Average
+    Then plot the relevant one (fade other?)
+    Average might be good for getting better signal to noise.
+========================================================================================================================
+All LLTaskPlugins:
+    Move the postFileEvents Name and version to Knot activation method
+========================================================================================================================
+IDPhys3  -- IDM:
+        New 0% change histogram?
+        Take blockStatus local in IDMBehaviorController
+========================================================================================================================
+Attention Spatial Tuning  -- AST:
+        Need to get new fields into the dialogs
+            Last step is to get Azi/Ele Ecc/Pol display.  Half way through creating a transformer in Lablib to
+            handle the display. Then these values need to get into the stim dialog
+        Need to get stimuli following the trial settings
+========================================================================================================================
+Blink -- AB:
+    Stimuli doesn't sync well with abTask.pBS  Leads to needless repeats of trial owing to the buffering of trials.
+    Could fix this by coordinating and having different trial types ready to go.
+    
+    It might be better to use delays for all TrialTypes (even singletons), then every repsRemaining would have the
+    same value.  This would allow Stimuli to scan abTask.pBS to pick a stimulus to run.  We could then just prepare
+    delays * TrialTypes trials and have Stimuli pick one that is needed. If it avoided the previous trial, that would
+    likely avoid repeats (but might sometimes be needed).
+========================================================================================================================
+GaborRFMap:
+    Need to update axes on spike plots to reflect selected stim side
+    Need user defaults to handle the settings
+    Need pop-up menus to tie spikes to one side or the other
+    Need regulation of pop-up menus and assignments to deal with disabled stimuli
+
+    file.mappingBlockStatus --> data
+    type.info text into data file?
+    frameRateHz --> file?
+    trial.numStim --> numTaskStim so we don't have to dig them out.
+========================================================================================================================
+LLVisualStimuli:
+    ¥ Should all LLVisualStimuli use renderingComplete?  In root object?
+    ¥ atomicEnable offsets the onFrame and offFrame, but this won't work with stimulus sequences.
+========================================================================================================================
+RFMap
+    Random dots broken
+    Need to get random dot stimulation working properly for testing with IDPhys
+        Seems like the radius or clear stencils aren't getting moved. OK when you makeMovie, but not when you
+        just change azimuth and elevation.  Those are changed for prep and render, but they don't seem to have an
+        effect.
+========================================================================================================================
+SDT: SignalDetection5
+    Pulse/StimTrainDevice calls
+        Laser synchronization
+    ¥ Put absolute Gabor base/target and target locations into a line on the summary window
+
+========================================================================================================================
+VFMap
+    MWorks is currently a stimulus generator being triggered by the camera PC
+        Not worth dumbing dowm VF to make it work with this.
+        Produces one big 800 frame movie that needs to be broken down
+        5 stimulus 20 reps 8 frames for each
+        
+    Arbitrary stimulus locations
+    iMac tells PC when to start and stop each stimulus sequence
+        Which file to add to
+
+    Add MatlabController to create a .mat file with all the trial stimulus data
+    Build in a Python bridged to the camera PC
+        Communicate:
+            Open file in a particular location
+            Set up video parameters
+            Collect a sequence of n frames on triggering command
+            Close data file
+            Add mechanism to select camera like the NIDAQ control
+    Collect the data file at the end of the series
+        Perhaps both sides could push to GitHub
+========================================================================================================================
+KNOT DISTRIBUTION:
+    When sandboxing is turned on, we lose access to /Users/Shared.  We need Knot
+        to check for this, ask user for permission to use /Users/Shared (read/write) and save
+        a security URL so that the permission persists.
+========================================================================================================================
+KDL aspects of Gabor (plaid?) not working
+Summary Window(s): Should save/reset-restore day counts when the subject changes.  This might be complicated.
+Perhaps just provide a mechanism for resetting the daycount?
+
+========================================================================================================================
+
+Overall
+¥ I made a half-hearted attempt to get anti-aliasing working, but ran into problems with the stencil layer, which
+needs a sample count of 1.  Otherwise it seems to be simply a matter of setting the MTKView.sampleCount and the
+renderpipeline sampleCount to 4.
+¥ Do I need to create more memory for dots in LLRandomDots -- seems to be set to 100 for now.
+¥ Dispatch mechanism seems totally redundant because the wait is effectively immediately after the signal.
+==========================================================================
+LLVisualStimController
+
+¥ Needs to implement direct-to-display in full screen mode
+    This only happens when certain conditions are met:
+    the layer is opaque
+    there is no masking or rounded corners
+    full screen, or with opaque black bars and background
+    the rendered size is at most as large as the display size
+    color space and pixel format is compatible with display
+    The colorspace requirements makes it easier to know when Direct to Display mode will work. For example,
+            it is easy to detect if you are using a P3 display and disable the P3 mode when trying to use the
+            Direct to Display mode.
+    Does gamma-correction still work in this mode?
+
+    // Fullscreen
+    [self.Window setCollectionBehavior:NSWindowCollectionBehaviorFullScreenPrimary];
+    [self.Window toggleFullScreen:nil];
+    [self.Window makeFirstResponder:self.View];
+
+==========================================================================
+
+0. Matlab -- is there a way to redirect stderr output to Xcode console?
+
+1. ARC: The Matlab data path had to be implemented without performSelector when I moved to ARC. I haven't tested this
+because Fixate and RFMap don't use Matlab.
+
+2. SynthDataDevice is using a lot of CPU accessing defaults on every collectData call.  It would be better to have
+these set by notifications.
+
+4. Git support: Each Plugin maintains a folder in /Users/Shared/Data; Currently pushing every deactivate.
+Might be too often.
+
+6. The things associated with activating and deactivating plugins are so touchy about thier ordering, that it might
+make sense to hand time all to Lablib to let Lablib make sure they're done in the correct order, and save them to
+remove them in the correct order.
+
+        Register Settings
+        Load Settings
+        Define Events
+        Add observers
+
+7. NE500 pump can run at 2.953 ml/min at 8.585 mm diameter.  The code should adjust the units to send the correct
+number of digits for what is specified in the dialog. Also, need to work out the timing when multiple rewards are given.
+
+¥ Sometime I need to clean up all the the NSTimers and reduce the number of wakeups.
+
+============================================
+170403 Knot
+
+Knot should disable entries in the File Menu when those are disabled in its preferences.
+
+170305 Visual Stimuli
+
+It's a pain that new stimuli get all their defaults set to zero when you use bindValues...WithPrefix.  This happens
+because the VisualStimulus object has no idea what parameters are inherited (I think).  But it means every stimulus has
+to be tuned up on every device.
+
+161211
+¥ All LLDataDevices should behave gracefully if their hardware is absent
+¥ After Knot loads LLDataDevices, the data assignments should be checked and the user warned if any of the
+assignments involve missing hardware.
+______________________________________
+
+LLRandomDots needs a makeFrame function to complement the makeMovie function so RFMap can call for the next
+frame and be sure that it will be up to date with settings if they change.
+
+Need to document VisualStimuli and check that all values are being set and recorded
+
+LLGabor need to work on different backgrounds
+
+LDataController control needs to:
+    Read all available data
+    Stop adding to local buffers
+    Allow the read from all buffers
+    Re-enable adding to local buffers
+
+¥ RESCALING has broken.  It looks like the OS clears everyone's needsDisplay at the end of a pass through
+the subview list, rather than after each subview is drawn, and this clears some flags without drawing.
+______________________________
+
+¥ LLStimView has been set up to allow switching between a window and different monitors on the fly
+It would be good to make a dialog to handle this.
+
+¥ Should be able to change monitor framerate and resolution from the display calibration settings.
+
+¥ Erik notes that XT plot has a long dead time after reset
+
+¥ Need a circular drawing mask for RandomDots, if possible.
+
+¥ Need to put labels above the various columns in the trial window.  This is a bit of a challenge, because the
+LLXTView is the only thing that knows about its composition, and yet the drawing clearly wants to be done outside
+the LLXTView (above it).  Furthermore, the LLXTView would need to work out it current scaling, and it is not clear where
+to find that.
+
+---------------
+
+¥ Need to get the random routines into some sort of utility object, so that each instance of a
+LLRandomDot, etc can have its own random number and be a little immune to the order in which different
+objects do their drawing.
+
+¥ STATISTICS:
+
+Need to make LLNormDist and LLBinomDist work with 95% confidence intervals
+
+=================
+
+Notes:
+
+To update the copyright text, use regular expressions in the global find and replace. The "$1" varibale captures
+the wildcard text and lets you replace it in the replacement.
+
+Find: Copyright 20(.*)-2026
+Replace: Copyright 20$1-2027
+
+
+__clang_analyzer__ for turning off warnings
+__autoreleasing for some purpose
+
+Cursor wants to be visible on the stimWindow when the mouse is the IODevice
+
+¥CodeSign error.
+
+I fixed this once it by going to my Apple Developer account, and downloading the latest certificate and re-installing
+it in KeyChain.
+
+That failed after a day.  I then went into Keychain Access and changed the Developer certificate to alway trust
+on code signing.  That seemed to work.
+
+Another time, I fixed this by deleting all the build folders in the individual projects
+To remove all "build" subdirectories and their contents, go to the Lablib-Core directory and execute:
+
+    find . -name build -type d -prune -exec rm -rf {} \;
+
+MAYBE try deleting Knot.app
+
+¥ MINIMUM OS REQUIRED
+
+Was causing a lot of porblems.  Xcode 16 apparently put entries into the Target->General settings that override the
+xcconfig files for the Deployment Sometimes setting this pop-up menu blank will allow the config file to specify the
+value, but sometimes I needed to fill it in with the correct value (overriding the config).
+
+251025 Lost preferences after upgrading to Xcode 25.0.1.  Turned out that the upgrade turned on sandboxing, which
+defaulted to a different location for the plist. I turned it off by deleting the (empty) sandbox entitlement in Knot's
+configuration.  That fixed it.  Probably would just involve a file move from ~/Library/Preferences to
+~/Library/Preferences/Containers

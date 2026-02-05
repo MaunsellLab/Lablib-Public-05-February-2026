@@ -1,0 +1,5 @@
+Signing a package: https://help.apple.com/xcode/mac/current/#/deve51ce7c3d
+
+Test the Mac Installer Package: https://help.apple.com/xcode/mac/current/#/dev16fb2b911
+
+Export a macOS app: https://help.apple.com/xcode/mac/current/#/dev920940b13

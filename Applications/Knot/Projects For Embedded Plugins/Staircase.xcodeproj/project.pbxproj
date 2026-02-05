@@ -1,0 +1,647 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 54;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		692B2AAE1FB2A50300B01E30 /* STCSummaryController.xib in Resources */ = {isa = PBXBuildFile; fileRef = 692B2AA81FB2A50000B01E30 /* STCSummaryController.xib */; };
+		692B2AAF1FB2A50300B01E30 /* InfoPlist.strings in Resources */ = {isa = PBXBuildFile; fileRef = 692B2AAA1FB2A50100B01E30 /* InfoPlist.strings */; };
+		692B2AB01FB2A50300B01E30 /* STCBehaviorController.xib in Resources */ = {isa = PBXBuildFile; fileRef = 692B2AAC1FB2A50200B01E30 /* STCBehaviorController.xib */; };
+		692B2AB31FB2A6B500B01E30 /* Staircase.xib in Resources */ = {isa = PBXBuildFile; fileRef = 692B2AB51FB2A6B500B01E30 /* Staircase.xib */; };
+		69438F6E25E9645E00BB9F68 /* STCCloseTrialState.m in Sources */ = {isa = PBXBuildFile; fileRef = 69438F6D25E9645E00BB9F68 /* STCCloseTrialState.m */; };
+		694630A72033D6150097835C /* main.m in Sources */ = {isa = PBXBuildFile; fileRef = 694630A62033D6150097835C /* main.m */; };
+		694630AA2033D6240097835C /* STCUtilities.m in Sources */ = {isa = PBXBuildFile; fileRef = 694630A92033D6240097835C /* STCUtilities.m */; };
+		694630CD2033D6530097835C /* q_entropy.m in Sources */ = {isa = PBXBuildFile; fileRef = 694630AC2033D6520097835C /* q_entropy.m */; };
+		694630CE2033D6530097835C /* q_get.m in Sources */ = {isa = PBXBuildFile; fileRef = 694630AD2033D6520097835C /* q_get.m */; };
+		694630CF2033D6530097835C /* q_bestQuantileOrder.m in Sources */ = {isa = PBXBuildFile; fileRef = 694630AE2033D6520097835C /* q_bestQuantileOrder.m */; };
+		694630D02033D6530097835C /* q_response.m in Sources */ = {isa = PBXBuildFile; fileRef = 694630AF2033D6520097835C /* q_response.m */; };
+		694630D12033D6530097835C /* q_InitialGaussian.m in Sources */ = {isa = PBXBuildFile; fileRef = 694630B02033D6520097835C /* q_InitialGaussian.m */; };
+		694630D22033D6530097835C /* q_Weibull.m in Sources */ = {isa = PBXBuildFile; fileRef = 694630B12033D6520097835C /* q_Weibull.m */; };
+		694630D32033D6530097835C /* q_updateCond.m in Sources */ = {isa = PBXBuildFile; fileRef = 694630B22033D6520097835C /* q_updateCond.m */; };
+		694630D42033D6530097835C /* q_copyCond.m in Sources */ = {isa = PBXBuildFile; fileRef = 694630B32033D6520097835C /* q_copyCond.m */; };
+		694630D52033D6530097835C /* q_psych.m in Sources */ = {isa = PBXBuildFile; fileRef = 694630B42033D6520097835C /* q_psych.m */; };
+		694630D62033D6530097835C /* q_quantile.m in Sources */ = {isa = PBXBuildFile; fileRef = 694630B52033D6520097835C /* q_quantile.m */; };
+		694630D72033D6530097835C /* q_freeCond.m in Sources */ = {isa = PBXBuildFile; fileRef = 694630B62033D6520097835C /* q_freeCond.m */; };
+		694630D82033D6530097835C /* q_mean.m in Sources */ = {isa = PBXBuildFile; fileRef = 694630B72033D6520097835C /* q_mean.m */; };
+		694630D92033D6530097835C /* q_mode.m in Sources */ = {isa = PBXBuildFile; fileRef = 694630B92033D6520097835C /* q_mode.m */; };
+		694630DA2033D6530097835C /* q_error.m in Sources */ = {isa = PBXBuildFile; fileRef = 694630BA2033D6520097835C /* q_error.m */; };
+		694630DC2033D6530097835C /* q_minSweatFactor.m in Sources */ = {isa = PBXBuildFile; fileRef = 694630BC2033D6520097835C /* q_minSweatFactor.m */; };
+		694630DD2033D6530097835C /* QuestClose.m in Sources */ = {isa = PBXBuildFile; fileRef = 694630BD2033D6520097835C /* QuestClose.m */; };
+		694630DE2033D6530097835C /* QuestOpen.m in Sources */ = {isa = PBXBuildFile; fileRef = 694630BE2033D6520097835C /* QuestOpen.m */; };
+		694630DF2033D6530097835C /* q_brent.m in Sources */ = {isa = PBXBuildFile; fileRef = 694630C02033D6520097835C /* q_brent.m */; };
+		694630E02033D6530097835C /* q_minECostN.m in Sources */ = {isa = PBXBuildFile; fileRef = 694630C12033D6520097835C /* q_minECostN.m */; };
+		694630E22033D6530097835C /* q_findIntensity.m in Sources */ = {isa = PBXBuildFile; fileRef = 694630C32033D6520097835C /* q_findIntensity.m */; };
+		694630E42033D6530097835C /* Quest.m in Sources */ = {isa = PBXBuildFile; fileRef = 694630C52033D6520097835C /* Quest.m */; };
+		694630E52033D6530097835C /* q_print.m in Sources */ = {isa = PBXBuildFile; fileRef = 694630C62033D6520097835C /* q_print.m */; };
+		694630E62033D6530097835C /* q_makeCond.m in Sources */ = {isa = PBXBuildFile; fileRef = 694630C72033D6520097835C /* q_makeCond.m */; };
+		694630E72033D6530097835C /* IsNan.m in Sources */ = {isa = PBXBuildFile; fileRef = 694630C82033D6520097835C /* IsNan.m */; };
+		694630E82033D6530097835C /* q_plot.m in Sources */ = {isa = PBXBuildFile; fileRef = 694630C92033D6520097835C /* q_plot.m */; };
+		694630E92033D6530097835C /* q_erralloc.m in Sources */ = {isa = PBXBuildFile; fileRef = 694630CA2033D6520097835C /* q_erralloc.m */; };
+		694630EA2033D6530097835C /* q_variance.m in Sources */ = {isa = PBXBuildFile; fileRef = 694630CB2033D6520097835C /* q_variance.m */; };
+		694630EB2033D6530097835C /* q_E.m in Sources */ = {isa = PBXBuildFile; fileRef = 694630CC2033D6520097835C /* q_E.m */; };
+		697F7DA42AC09DA0002C1B5E /* Lablib.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 697F7DA32AC09DA0002C1B5E /* Lablib.framework */; };
+		699A25001F9642F5008E0FC9 /* Cocoa.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 699A24FF1F9642F5008E0FC9 /* Cocoa.framework */; };
+		69E24E5C07A5C2D100DDC096 /* UserDefaults.plist in Resources */ = {isa = PBXBuildFile; fileRef = 696D8C8A075D683B0057453A /* UserDefaults.plist */; };
+		69F407C91EA6F675009C42EE /* Staircase.m in Sources */ = {isa = PBXBuildFile; fileRef = 69F407C81EA6F675009C42EE /* Staircase.m */; };
+		69F407CC1EA6F683009C42EE /* STCStimuli.m in Sources */ = {isa = PBXBuildFile; fileRef = 69F407CB1EA6F683009C42EE /* STCStimuli.m */; };
+		69F407D51EA6F6A6009C42EE /* STCBehaviorController.m in Sources */ = {isa = PBXBuildFile; fileRef = 69F407CE1EA6F6A6009C42EE /* STCBehaviorController.m */; };
+		69F407D61EA6F6A6009C42EE /* STCMatlabController.m in Sources */ = {isa = PBXBuildFile; fileRef = 69F407D01EA6F6A6009C42EE /* STCMatlabController.m */; };
+		69F407D71EA6F6A6009C42EE /* STCSummaryController.m in Sources */ = {isa = PBXBuildFile; fileRef = 69F407D21EA6F6A6009C42EE /* STCSummaryController.m */; };
+		69F407DE1EA6F6CB009C42EE /* STCWaitResponseState.m in Sources */ = {isa = PBXBuildFile; fileRef = 69F407DC1EA6F6CB009C42EE /* STCWaitResponseState.m */; };
+		69F407E11EA6F6E1009C42EE /* STCStopState.m in Sources */ = {isa = PBXBuildFile; fileRef = 69F407E01EA6F6E1009C42EE /* STCStopState.m */; };
+		69F407E41EA6F6ED009C42EE /* STCStateSystem.m in Sources */ = {isa = PBXBuildFile; fileRef = 69F407E31EA6F6ED009C42EE /* STCStateSystem.m */; };
+		69F407E91EA6F701009C42EE /* STCStartStimulusState.m in Sources */ = {isa = PBXBuildFile; fileRef = 69F407E61EA6F701009C42EE /* STCStartStimulusState.m */; };
+		69F407EA1EA6F701009C42EE /* STCStarttrialState.m in Sources */ = {isa = PBXBuildFile; fileRef = 69F407E81EA6F701009C42EE /* STCStarttrialState.m */; };
+		69F407ED1EA6F71E009C42EE /* STCReadyState.m in Sources */ = {isa = PBXBuildFile; fileRef = 69F407EC1EA6F71E009C42EE /* STCReadyState.m */; };
+		69F407F41EA6F735009C42EE /* STCEndtrialState.m in Sources */ = {isa = PBXBuildFile; fileRef = 69F407EF1EA6F735009C42EE /* STCEndtrialState.m */; };
+		69F407F51EA6F735009C42EE /* STCIdleState.m in Sources */ = {isa = PBXBuildFile; fileRef = 69F407F11EA6F735009C42EE /* STCIdleState.m */; };
+		69F407F61EA6F735009C42EE /* STCIntertrialState.m in Sources */ = {isa = PBXBuildFile; fileRef = 69F407F31EA6F735009C42EE /* STCIntertrialState.m */; };
+		69F7A6841EAFD9CC004573A2 /* Matlab in Resources */ = {isa = PBXBuildFile; fileRef = 69EB7AEF1E21B40000B3CF7C /* Matlab */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		3FA9CAC82ABFA9B7004E4BD8 /* TaskPlugins Intel.xcconfig */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.xcconfig; name = "TaskPlugins Intel.xcconfig"; path = "../../Configurations/TaskPlugins Intel.xcconfig"; sourceTree = "<group>"; };
+		3FA9CAC92ABFA9B7004E4BD8 /* TaskPlugins Native.xcconfig */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.xcconfig; name = "TaskPlugins Native.xcconfig"; path = "../../Configurations/TaskPlugins Native.xcconfig"; sourceTree = "<group>"; };
+		6920D84F2A944982004DCB16 /* TaskPlugins Universal.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; name = "TaskPlugins Universal.xcconfig"; path = "../../Configurations/TaskPlugins Universal.xcconfig"; sourceTree = "<group>"; };
+		692B2AB11FB2A69400B01E30 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.xib; name = Base; path = Base.lproj/STCBehaviorController.xib; sourceTree = "<group>"; };
+		692B2AB21FB2A69400B01E30 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.xib; name = Base; path = Base.lproj/STCSummaryController.xib; sourceTree = "<group>"; };
+		692B2AB41FB2A6B500B01E30 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.xib; name = Base; path = Base.lproj/Staircase.xib; sourceTree = "<group>"; };
+		692B2AB61FB2A6CD00B01E30 /* Base */ = {isa = PBXFileReference; fileEncoding = 10; lastKnownFileType = text.plist.strings; name = Base; path = Base.lproj/InfoPlist.strings; sourceTree = "<group>"; };
+		69438F6D25E9645E00BB9F68 /* STCCloseTrialState.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = STCCloseTrialState.m; sourceTree = "<group>"; };
+		69438F7025E9647000BB9F68 /* STCCloseTrialState.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = STCCloseTrialState.h; sourceTree = "<group>"; };
+		694630A42033D5EC0097835C /* STC.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = STC.h; sourceTree = SOURCE_ROOT; };
+		694630A62033D6150097835C /* main.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = main.m; sourceTree = SOURCE_ROOT; };
+		694630A82033D6230097835C /* STCUtilities.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = STCUtilities.h; sourceTree = SOURCE_ROOT; };
+		694630A92033D6240097835C /* STCUtilities.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = STCUtilities.m; sourceTree = SOURCE_ROOT; };
+		694630AC2033D6520097835C /* q_entropy.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = q_entropy.m; sourceTree = "<group>"; };
+		694630AD2033D6520097835C /* q_get.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = q_get.m; sourceTree = "<group>"; };
+		694630AE2033D6520097835C /* q_bestQuantileOrder.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = q_bestQuantileOrder.m; sourceTree = "<group>"; };
+		694630AF2033D6520097835C /* q_response.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = q_response.m; sourceTree = "<group>"; };
+		694630B02033D6520097835C /* q_InitialGaussian.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = q_InitialGaussian.m; sourceTree = "<group>"; };
+		694630B12033D6520097835C /* q_Weibull.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = q_Weibull.m; sourceTree = "<group>"; };
+		694630B22033D6520097835C /* q_updateCond.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = q_updateCond.m; sourceTree = "<group>"; };
+		694630B32033D6520097835C /* q_copyCond.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = q_copyCond.m; sourceTree = "<group>"; };
+		694630B42033D6520097835C /* q_psych.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = q_psych.m; sourceTree = "<group>"; };
+		694630B52033D6520097835C /* q_quantile.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = q_quantile.m; sourceTree = "<group>"; };
+		694630B62033D6520097835C /* q_freeCond.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = q_freeCond.m; sourceTree = "<group>"; };
+		694630B72033D6520097835C /* q_mean.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = q_mean.m; sourceTree = "<group>"; };
+		694630B82033D6520097835C /* Quest.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = Quest.h; sourceTree = "<group>"; };
+		694630B92033D6520097835C /* q_mode.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = q_mode.m; sourceTree = "<group>"; };
+		694630BA2033D6520097835C /* q_error.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = q_error.m; sourceTree = "<group>"; };
+		694630BC2033D6520097835C /* q_minSweatFactor.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = q_minSweatFactor.m; sourceTree = "<group>"; };
+		694630BD2033D6520097835C /* QuestClose.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = QuestClose.m; sourceTree = "<group>"; };
+		694630BE2033D6520097835C /* QuestOpen.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = QuestOpen.m; sourceTree = "<group>"; };
+		694630BF2033D6520097835C /* q_include.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = q_include.h; sourceTree = "<group>"; };
+		694630C02033D6520097835C /* q_brent.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = q_brent.m; sourceTree = "<group>"; };
+		694630C12033D6520097835C /* q_minECostN.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = q_minECostN.m; sourceTree = "<group>"; };
+		694630C32033D6520097835C /* q_findIntensity.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = q_findIntensity.m; sourceTree = "<group>"; };
+		694630C52033D6520097835C /* Quest.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = Quest.m; sourceTree = "<group>"; };
+		694630C62033D6520097835C /* q_print.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = q_print.m; sourceTree = "<group>"; };
+		694630C72033D6520097835C /* q_makeCond.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = q_makeCond.m; sourceTree = "<group>"; };
+		694630C82033D6520097835C /* IsNan.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = IsNan.m; sourceTree = "<group>"; };
+		694630C92033D6520097835C /* q_plot.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = q_plot.m; sourceTree = "<group>"; };
+		694630CA2033D6520097835C /* q_erralloc.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = q_erralloc.m; sourceTree = "<group>"; };
+		694630CB2033D6520097835C /* q_variance.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = q_variance.m; sourceTree = "<group>"; };
+		694630CC2033D6520097835C /* q_E.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = q_E.m; sourceTree = "<group>"; };
+		696D8C8A075D683B0057453A /* UserDefaults.plist */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = text.plist.xml; path = UserDefaults.plist; sourceTree = "<group>"; };
+		697F7DA32AC09DA0002C1B5E /* Lablib.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Lablib.framework; path = "../../Frameworks/Lablib/build/Release Intel/Lablib.framework"; sourceTree = "<group>"; };
+		699A24FF1F9642F5008E0FC9 /* Cocoa.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Cocoa.framework; path = System/Library/Frameworks/Cocoa.framework; sourceTree = SDKROOT; };
+		69E247A907A5529700DDC096 /* Info.plist */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		69E24E1607A5C21F00DDC096 /* Staircase.plugin */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = Staircase.plugin; sourceTree = BUILT_PRODUCTS_DIR; };
+		69EB7AEF1E21B40000B3CF7C /* Matlab */ = {isa = PBXFileReference; lastKnownFileType = folder; path = Matlab; sourceTree = "<group>"; };
+		69F407C31EA6F62B009C42EE /* Staircase.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = Staircase.h; sourceTree = "<group>"; };
+		69F407C81EA6F675009C42EE /* Staircase.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = Staircase.m; sourceTree = "<group>"; };
+		69F407CA1EA6F683009C42EE /* STCStimuli.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = STCStimuli.h; sourceTree = "<group>"; };
+		69F407CB1EA6F683009C42EE /* STCStimuli.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = STCStimuli.m; sourceTree = "<group>"; };
+		69F407CD1EA6F6A6009C42EE /* STCBehaviorController.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = STCBehaviorController.h; sourceTree = "<group>"; };
+		69F407CE1EA6F6A6009C42EE /* STCBehaviorController.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = STCBehaviorController.m; sourceTree = "<group>"; };
+		69F407CF1EA6F6A6009C42EE /* STCMatlabController.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = STCMatlabController.h; sourceTree = "<group>"; };
+		69F407D01EA6F6A6009C42EE /* STCMatlabController.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = STCMatlabController.m; sourceTree = "<group>"; };
+		69F407D11EA6F6A6009C42EE /* STCSummaryController.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = STCSummaryController.h; sourceTree = "<group>"; };
+		69F407D21EA6F6A6009C42EE /* STCSummaryController.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = STCSummaryController.m; sourceTree = "<group>"; };
+		69F407DB1EA6F6CB009C42EE /* STCWaitResponseState.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = STCWaitResponseState.h; sourceTree = "<group>"; };
+		69F407DC1EA6F6CB009C42EE /* STCWaitResponseState.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = STCWaitResponseState.m; sourceTree = "<group>"; };
+		69F407DF1EA6F6E1009C42EE /* STCStopState.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = STCStopState.h; sourceTree = "<group>"; };
+		69F407E01EA6F6E1009C42EE /* STCStopState.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = STCStopState.m; sourceTree = "<group>"; };
+		69F407E21EA6F6ED009C42EE /* STCStateSystem.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = STCStateSystem.h; sourceTree = "<group>"; };
+		69F407E31EA6F6ED009C42EE /* STCStateSystem.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = STCStateSystem.m; sourceTree = "<group>"; };
+		69F407E51EA6F701009C42EE /* STCStartStimulusState.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = STCStartStimulusState.h; sourceTree = "<group>"; };
+		69F407E61EA6F701009C42EE /* STCStartStimulusState.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = STCStartStimulusState.m; sourceTree = "<group>"; };
+		69F407E71EA6F701009C42EE /* STCStarttrialState.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = STCStarttrialState.h; sourceTree = "<group>"; };
+		69F407E81EA6F701009C42EE /* STCStarttrialState.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = STCStarttrialState.m; sourceTree = "<group>"; };
+		69F407EB1EA6F71E009C42EE /* STCReadyState.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = STCReadyState.h; sourceTree = "<group>"; };
+		69F407EC1EA6F71E009C42EE /* STCReadyState.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = STCReadyState.m; sourceTree = "<group>"; };
+		69F407EE1EA6F735009C42EE /* STCEndtrialState.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = STCEndtrialState.h; sourceTree = "<group>"; };
+		69F407EF1EA6F735009C42EE /* STCEndtrialState.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = STCEndtrialState.m; sourceTree = "<group>"; };
+		69F407F01EA6F735009C42EE /* STCIdleState.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = STCIdleState.h; sourceTree = "<group>"; };
+		69F407F11EA6F735009C42EE /* STCIdleState.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = STCIdleState.m; sourceTree = "<group>"; };
+		69F407F21EA6F735009C42EE /* STCIntertrialState.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = STCIntertrialState.h; sourceTree = "<group>"; };
+		69F407F31EA6F735009C42EE /* STCIntertrialState.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = STCIntertrialState.m; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		69E24E1407A5C21F00DDC096 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				699A25001F9642F5008E0FC9 /* Cocoa.framework in Frameworks */,
+				697F7DA42AC09DA0002C1B5E /* Lablib.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		080E96DDFE201D6D7F000001 /* Classes */ = {
+			isa = PBXGroup;
+			children = (
+				696D3833059E19DE0018E5D5 /* Controllers */,
+				694879ED0486A83B00FE06D7 /* On-line Display */,
+				694879EE0486A85E00FE06D7 /* State System */,
+			);
+			name = Classes;
+			sourceTree = "<group>";
+		};
+		19C28FACFE9D520D11CA2CBB /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				69E24E1607A5C21F00DDC096 /* Staircase.plugin */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		29B97314FDCFA39411CA2CEA /* terstes */ = {
+			isa = PBXGroup;
+			children = (
+				6938C2B41F95994600BCE5DD /* xcconfig */,
+				080E96DDFE201D6D7F000001 /* Classes */,
+				699A24F71F9642C0008E0FC9 /* Frameworks */,
+				694630A32033D5C70097835C /* Other Sources */,
+				29B97317FDCFA39411CA2CEA /* Resources */,
+				69C1CC640827E43C00A71FDE /* Plists */,
+				19C28FACFE9D520D11CA2CBB /* Products */,
+			);
+			name = terstes;
+			sourceTree = "<group>";
+		};
+		29B97317FDCFA39411CA2CEA /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				692B2AAA1FB2A50100B01E30 /* InfoPlist.strings */,
+				69EB7AEF1E21B40000B3CF7C /* Matlab */,
+				692B2AB51FB2A6B500B01E30 /* Staircase.xib */,
+				692B2AAC1FB2A50200B01E30 /* STCBehaviorController.xib */,
+				692B2AA81FB2A50000B01E30 /* STCSummaryController.xib */,
+			);
+			name = Resources;
+			sourceTree = "<group>";
+		};
+		6938C2B41F95994600BCE5DD /* xcconfig */ = {
+			isa = PBXGroup;
+			children = (
+				6920D84F2A944982004DCB16 /* TaskPlugins Universal.xcconfig */,
+				3FA9CAC92ABFA9B7004E4BD8 /* TaskPlugins Native.xcconfig */,
+				3FA9CAC82ABFA9B7004E4BD8 /* TaskPlugins Intel.xcconfig */,
+			);
+			name = xcconfig;
+			sourceTree = "<group>";
+		};
+		694630A32033D5C70097835C /* Other Sources */ = {
+			isa = PBXGroup;
+			children = (
+				694630A42033D5EC0097835C /* STC.h */,
+				694630A62033D6150097835C /* main.m */,
+				694630A82033D6230097835C /* STCUtilities.h */,
+				694630A92033D6240097835C /* STCUtilities.m */,
+				694630AB2033D6520097835C /* Quest */,
+			);
+			path = "Other Sources";
+			sourceTree = "<group>";
+		};
+		694630AB2033D6520097835C /* Quest */ = {
+			isa = PBXGroup;
+			children = (
+				694630C82033D6520097835C /* IsNan.m */,
+				694630B82033D6520097835C /* Quest.h */,
+				694630C52033D6520097835C /* Quest.m */,
+				694630BE2033D6520097835C /* QuestOpen.m */,
+				694630BD2033D6520097835C /* QuestClose.m */,
+				694630AE2033D6520097835C /* q_bestQuantileOrder.m */,
+				694630C02033D6520097835C /* q_brent.m */,
+				694630B32033D6520097835C /* q_copyCond.m */,
+				694630CC2033D6520097835C /* q_E.m */,
+				694630AC2033D6520097835C /* q_entropy.m */,
+				694630CA2033D6520097835C /* q_erralloc.m */,
+				694630BA2033D6520097835C /* q_error.m */,
+				694630C32033D6520097835C /* q_findIntensity.m */,
+				694630B62033D6520097835C /* q_freeCond.m */,
+				694630AD2033D6520097835C /* q_get.m */,
+				694630BF2033D6520097835C /* q_include.h */,
+				694630B02033D6520097835C /* q_InitialGaussian.m */,
+				694630C72033D6520097835C /* q_makeCond.m */,
+				694630B72033D6520097835C /* q_mean.m */,
+				694630C12033D6520097835C /* q_minECostN.m */,
+				694630BC2033D6520097835C /* q_minSweatFactor.m */,
+				694630B92033D6520097835C /* q_mode.m */,
+				694630C92033D6520097835C /* q_plot.m */,
+				694630C62033D6520097835C /* q_print.m */,
+				694630B42033D6520097835C /* q_psych.m */,
+				694630B52033D6520097835C /* q_quantile.m */,
+				694630AF2033D6520097835C /* q_response.m */,
+				694630B22033D6520097835C /* q_updateCond.m */,
+				694630B12033D6520097835C /* q_Weibull.m */,
+				694630CB2033D6520097835C /* q_variance.m */,
+			);
+			path = Quest;
+			sourceTree = SOURCE_ROOT;
+		};
+		694879ED0486A83B00FE06D7 /* On-line Display */ = {
+			isa = PBXGroup;
+			children = (
+				69F407CD1EA6F6A6009C42EE /* STCBehaviorController.h */,
+				69F407CE1EA6F6A6009C42EE /* STCBehaviorController.m */,
+				69F407CF1EA6F6A6009C42EE /* STCMatlabController.h */,
+				69F407D01EA6F6A6009C42EE /* STCMatlabController.m */,
+				69F407D11EA6F6A6009C42EE /* STCSummaryController.h */,
+				69F407D21EA6F6A6009C42EE /* STCSummaryController.m */,
+			);
+			name = "On-line Display";
+			sourceTree = "<group>";
+		};
+		694879EE0486A85E00FE06D7 /* State System */ = {
+			isa = PBXGroup;
+			children = (
+				69F407E21EA6F6ED009C42EE /* STCStateSystem.h */,
+				69F407E31EA6F6ED009C42EE /* STCStateSystem.m */,
+				69438F7025E9647000BB9F68 /* STCCloseTrialState.h */,
+				69438F6D25E9645E00BB9F68 /* STCCloseTrialState.m */,
+				69F407EE1EA6F735009C42EE /* STCEndtrialState.h */,
+				69F407EF1EA6F735009C42EE /* STCEndtrialState.m */,
+				69F407F01EA6F735009C42EE /* STCIdleState.h */,
+				69F407F11EA6F735009C42EE /* STCIdleState.m */,
+				69F407F21EA6F735009C42EE /* STCIntertrialState.h */,
+				69F407F31EA6F735009C42EE /* STCIntertrialState.m */,
+				69F407EB1EA6F71E009C42EE /* STCReadyState.h */,
+				69F407EC1EA6F71E009C42EE /* STCReadyState.m */,
+				69F407E51EA6F701009C42EE /* STCStartStimulusState.h */,
+				69F407E61EA6F701009C42EE /* STCStartStimulusState.m */,
+				69F407E71EA6F701009C42EE /* STCStarttrialState.h */,
+				69F407E81EA6F701009C42EE /* STCStarttrialState.m */,
+				69F407DF1EA6F6E1009C42EE /* STCStopState.h */,
+				69F407E01EA6F6E1009C42EE /* STCStopState.m */,
+				69F407DB1EA6F6CB009C42EE /* STCWaitResponseState.h */,
+				69F407DC1EA6F6CB009C42EE /* STCWaitResponseState.m */,
+			);
+			name = "State System";
+			sourceTree = "<group>";
+		};
+		696D3833059E19DE0018E5D5 /* Controllers */ = {
+			isa = PBXGroup;
+			children = (
+				69F407C31EA6F62B009C42EE /* Staircase.h */,
+				69F407C81EA6F675009C42EE /* Staircase.m */,
+				69F407CA1EA6F683009C42EE /* STCStimuli.h */,
+				69F407CB1EA6F683009C42EE /* STCStimuli.m */,
+			);
+			name = Controllers;
+			sourceTree = "<group>";
+		};
+		699A24F71F9642C0008E0FC9 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				697F7DA32AC09DA0002C1B5E /* Lablib.framework */,
+				699A24FF1F9642F5008E0FC9 /* Cocoa.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		69C1CC640827E43C00A71FDE /* Plists */ = {
+			isa = PBXGroup;
+			children = (
+				696D8C8A075D683B0057453A /* UserDefaults.plist */,
+				69E247A907A5529700DDC096 /* Info.plist */,
+			);
+			name = Plists;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		69E24E1507A5C21F00DDC096 /* Staircase */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 69B8D0E9088DAADA002FCFD4 /* Build configuration list for PBXNativeTarget "Staircase" */;
+			buildPhases = (
+				69E24E1207A5C21F00DDC096 /* Resources */,
+				69E24E1307A5C21F00DDC096 /* Sources */,
+				69E24E1407A5C21F00DDC096 /* Frameworks */,
+				692020222C8256D8006E31A4 /* CodeSign Error Fix */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Staircase;
+			productName = OrientationChange;
+			productReference = 69E24E1607A5C21F00DDC096 /* Staircase.plugin */;
+			productType = "com.apple.product-type.bundle";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		29B97313FDCFA39411CA2CEA /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1610;
+			};
+			buildConfigurationList = 69B8D0ED088DAADA002FCFD4 /* Build configuration list for PBXProject "Staircase" */;
+			compatibilityVersion = "Xcode 10.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 1;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 29B97314FDCFA39411CA2CEA /* terstes */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				69E24E1507A5C21F00DDC096 /* Staircase */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		69E24E1207A5C21F00DDC096 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				692B2AAF1FB2A50300B01E30 /* InfoPlist.strings in Resources */,
+				692B2AB31FB2A6B500B01E30 /* Staircase.xib in Resources */,
+				69F7A6841EAFD9CC004573A2 /* Matlab in Resources */,
+				692B2AB01FB2A50300B01E30 /* STCBehaviorController.xib in Resources */,
+				692B2AAE1FB2A50300B01E30 /* STCSummaryController.xib in Resources */,
+				69E24E5C07A5C2D100DDC096 /* UserDefaults.plist in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		692020222C8256D8006E31A4 /* CodeSign Error Fix */ = {
+			isa = PBXShellScriptBuildPhase;
+			alwaysOutOfDate = 1;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+			);
+			name = "CodeSign Error Fix";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "xattr -cr ~/Library/Developer/Xcode/DerivedData || echo Clear\n";
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		69E24E1307A5C21F00DDC096 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				694630D02033D6530097835C /* q_response.m in Sources */,
+				69F407E41EA6F6ED009C42EE /* STCStateSystem.m in Sources */,
+				694630DD2033D6530097835C /* QuestClose.m in Sources */,
+				694630E62033D6530097835C /* q_makeCond.m in Sources */,
+				69F407C91EA6F675009C42EE /* Staircase.m in Sources */,
+				694630CF2033D6530097835C /* q_bestQuantileOrder.m in Sources */,
+				694630CE2033D6530097835C /* q_get.m in Sources */,
+				694630EA2033D6530097835C /* q_variance.m in Sources */,
+				69F407CC1EA6F683009C42EE /* STCStimuli.m in Sources */,
+				694630E42033D6530097835C /* Quest.m in Sources */,
+				69F407ED1EA6F71E009C42EE /* STCReadyState.m in Sources */,
+				69F407F41EA6F735009C42EE /* STCEndtrialState.m in Sources */,
+				694630D72033D6530097835C /* q_freeCond.m in Sources */,
+				694630E02033D6530097835C /* q_minECostN.m in Sources */,
+				69F407F51EA6F735009C42EE /* STCIdleState.m in Sources */,
+				694630E72033D6530097835C /* IsNan.m in Sources */,
+				69438F6E25E9645E00BB9F68 /* STCCloseTrialState.m in Sources */,
+				69F407E91EA6F701009C42EE /* STCStartStimulusState.m in Sources */,
+				694630D82033D6530097835C /* q_mean.m in Sources */,
+				69F407E11EA6F6E1009C42EE /* STCStopState.m in Sources */,
+				694630EB2033D6530097835C /* q_E.m in Sources */,
+				694630D52033D6530097835C /* q_psych.m in Sources */,
+				69F407D51EA6F6A6009C42EE /* STCBehaviorController.m in Sources */,
+				694630D92033D6530097835C /* q_mode.m in Sources */,
+				694630E52033D6530097835C /* q_print.m in Sources */,
+				694630DF2033D6530097835C /* q_brent.m in Sources */,
+				694630D62033D6530097835C /* q_quantile.m in Sources */,
+				694630AA2033D6240097835C /* STCUtilities.m in Sources */,
+				69F407DE1EA6F6CB009C42EE /* STCWaitResponseState.m in Sources */,
+				694630E82033D6530097835C /* q_plot.m in Sources */,
+				694630A72033D6150097835C /* main.m in Sources */,
+				694630D12033D6530097835C /* q_InitialGaussian.m in Sources */,
+				694630D22033D6530097835C /* q_Weibull.m in Sources */,
+				694630E22033D6530097835C /* q_findIntensity.m in Sources */,
+				69F407D71EA6F6A6009C42EE /* STCSummaryController.m in Sources */,
+				694630E92033D6530097835C /* q_erralloc.m in Sources */,
+				694630D42033D6530097835C /* q_copyCond.m in Sources */,
+				69F407D61EA6F6A6009C42EE /* STCMatlabController.m in Sources */,
+				694630DC2033D6530097835C /* q_minSweatFactor.m in Sources */,
+				69F407EA1EA6F701009C42EE /* STCStarttrialState.m in Sources */,
+				69F407F61EA6F735009C42EE /* STCIntertrialState.m in Sources */,
+				694630D32033D6530097835C /* q_updateCond.m in Sources */,
+				694630DA2033D6530097835C /* q_error.m in Sources */,
+				694630DE2033D6530097835C /* QuestOpen.m in Sources */,
+				694630CD2033D6530097835C /* q_entropy.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXVariantGroup section */
+		692B2AA81FB2A50000B01E30 /* STCSummaryController.xib */ = {
+			isa = PBXVariantGroup;
+			children = (
+				692B2AB21FB2A69400B01E30 /* Base */,
+			);
+			name = STCSummaryController.xib;
+			sourceTree = "<group>";
+		};
+		692B2AAA1FB2A50100B01E30 /* InfoPlist.strings */ = {
+			isa = PBXVariantGroup;
+			children = (
+				692B2AB61FB2A6CD00B01E30 /* Base */,
+			);
+			name = InfoPlist.strings;
+			sourceTree = "<group>";
+		};
+		692B2AAC1FB2A50200B01E30 /* STCBehaviorController.xib */ = {
+			isa = PBXVariantGroup;
+			children = (
+				692B2AB11FB2A69400B01E30 /* Base */,
+			);
+			name = STCBehaviorController.xib;
+			sourceTree = "<group>";
+		};
+		692B2AB51FB2A6B500B01E30 /* Staircase.xib */ = {
+			isa = PBXVariantGroup;
+			children = (
+				692B2AB41FB2A6B500B01E30 /* Base */,
+			);
+			name = Staircase.xib;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		6920D8512A94498B004DCB16 /* Release Universal */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 6920D84F2A944982004DCB16 /* TaskPlugins Universal.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				DEAD_CODE_STRIPPING = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+			};
+			name = "Release Universal";
+		};
+		6920D8522A94498B004DCB16 /* Release Universal */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				DEAD_CODE_STRIPPING = YES;
+				DEVELOPMENT_TEAM = E54G4AFC7H;
+				FRAMEWORK_SEARCH_PATHS = "$(inherited)";
+				HEADER_SEARCH_PATHS = "$(inherited)";
+				INFOPLIST_FILE = Info.plist;
+				PRODUCT_BUNDLE_IDENTIFIER = "";
+				PRODUCT_NAME = Staircase;
+				PROVISIONING_PROFILE_SPECIFIER = "";
+			};
+			name = "Release Universal";
+		};
+		697F7EC82AC0DCE8002C1B5E /* Release Native */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 3FA9CAC92ABFA9B7004E4BD8 /* TaskPlugins Native.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				DEAD_CODE_STRIPPING = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+			};
+			name = "Release Native";
+		};
+		697F7EC92AC0DCE8002C1B5E /* Release Native */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				DEAD_CODE_STRIPPING = YES;
+				DEVELOPMENT_TEAM = E54G4AFC7H;
+				FRAMEWORK_SEARCH_PATHS = "$(inherited)";
+				HEADER_SEARCH_PATHS = "$(inherited)";
+				INFOPLIST_FILE = Info.plist;
+				PRODUCT_BUNDLE_IDENTIFIER = "";
+				PRODUCT_NAME = Staircase;
+				PROVISIONING_PROFILE_SPECIFIER = "";
+			};
+			name = "Release Native";
+		};
+		69B8D0EA088DAADA002FCFD4 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				DEAD_CODE_STRIPPING = YES;
+				DEVELOPMENT_TEAM = E54G4AFC7H;
+				FRAMEWORK_SEARCH_PATHS = "$(inherited)";
+				HEADER_SEARCH_PATHS = "$(inherited)";
+				INFOPLIST_FILE = Info.plist;
+				PRODUCT_BUNDLE_IDENTIFIER = "";
+				PRODUCT_NAME = Staircase;
+				PROVISIONING_PROFILE_SPECIFIER = "";
+			};
+			name = Debug;
+		};
+		69B8D0EB088DAADA002FCFD4 /* Release Intel */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				DEAD_CODE_STRIPPING = YES;
+				DEVELOPMENT_TEAM = E54G4AFC7H;
+				FRAMEWORK_SEARCH_PATHS = "$(inherited)";
+				HEADER_SEARCH_PATHS = "$(inherited)";
+				INFOPLIST_FILE = Info.plist;
+				PRODUCT_BUNDLE_IDENTIFIER = "";
+				PRODUCT_NAME = Staircase;
+				PROVISIONING_PROFILE_SPECIFIER = "";
+			};
+			name = "Release Intel";
+		};
+		69B8D0EE088DAADA002FCFD4 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 3FA9CAC92ABFA9B7004E4BD8 /* TaskPlugins Native.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				DEAD_CODE_STRIPPING = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				ONLY_ACTIVE_ARCH = YES;
+			};
+			name = Debug;
+		};
+		69B8D0EF088DAADA002FCFD4 /* Release Intel */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 3FA9CAC82ABFA9B7004E4BD8 /* TaskPlugins Intel.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				DEAD_CODE_STRIPPING = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+			};
+			name = "Release Intel";
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		69B8D0E9088DAADA002FCFD4 /* Build configuration list for PBXNativeTarget "Staircase" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				69B8D0EA088DAADA002FCFD4 /* Debug */,
+				69B8D0EB088DAADA002FCFD4 /* Release Intel */,
+				6920D8522A94498B004DCB16 /* Release Universal */,
+				697F7EC92AC0DCE8002C1B5E /* Release Native */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		69B8D0ED088DAADA002FCFD4 /* Build configuration list for PBXProject "Staircase" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				69B8D0EE088DAADA002FCFD4 /* Debug */,
+				69B8D0EF088DAADA002FCFD4 /* Release Intel */,
+				6920D8512A94498B004DCB16 /* Release Universal */,
+				697F7EC82AC0DCE8002C1B5E /* Release Native */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 29B97313FDCFA39411CA2CEA /* Project object */;
+}

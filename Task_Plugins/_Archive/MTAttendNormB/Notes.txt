@@ -1,0 +1,6 @@
+
+-----Amy's Requests----------------
+
+2) in "Spikes" window, Feature and Spatial Attention summary plots don't match histograms below 
+(possibly sample size error -sometimes way too high, in the thousands, even after resetting)
+

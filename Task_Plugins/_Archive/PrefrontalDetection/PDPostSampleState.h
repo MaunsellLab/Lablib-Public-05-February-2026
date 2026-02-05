@@ -1,0 +1,15 @@
+//
+//  PDPostSampleState
+//  PrefrontalDetection
+//
+//  Copyright 2006. All rights reserved.
+//
+
+#import "PDStateSystem.h"
+
+@interface PDPostSampleState : LLState {
+
+	NSTimeInterval	expireTime;
+}
+
+@end

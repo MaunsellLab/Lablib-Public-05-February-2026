@@ -1,0 +1,24 @@
+<<<<<<< HEAD
+CPBehaviorController:
+Why are we doing this as a MTS task?  Couldn't we teach the animal to go to two targets, one for more vertical, one
+for more horizontal, and then just show the stimuli (once), followed by the probe?
+
+Currently 1 plot on top, two on the bottom.  Make a 2x2 array of LLPlotViews
+The animal won't attend to the first stimulus if it is always the same orientation and it never changes.  We need to 
+change it on at least half the trials.  Could use that half as well, but separately.
+
+Label them correctly
+Need to make behavior window
+
+Assign each of them two lines, one for left responses and one for the right
+    Each line should have 2 LLPointDist objects as points (2 points)
+    
+Need to set up proper cues for different conditions
+=======
+Behavior window:
+>>>>>>> 2beece0fb1f20ddb9c0d974a65bb094582a25271
+
+    
+
+
+Sometimes there are short stimulus durations on my laptop.  This is visible on the display, and in the XY window

@@ -1,0 +1,347 @@
+// !$*UTF8*$!
+{
+	29B97313FDCFA39411CA2CEA /* Project object */ = {
+		activeBuildConfigurationName = Development;
+		activeExecutable = 6986A0C711D55A57007D553C /* Executable */;
+		activeTarget = 69E24E1507A5C21F00DDC096 /* MicrostimPair */;
+		breakpoints = (
+		);
+		codeSenseManager = 6986A0B311D54FF1007D553C /* Code sense */;
+		executables = (
+			6986A0C711D55A57007D553C /* Executable */,
+		);
+		perUserDictionary = {
+			"PBXConfiguration.PBXBreakpointsDataSource.v1:1CA1AED706398EBD00589147" = {
+				PBXFileTableDataSourceColumnSortingDirectionKey = "-1";
+				PBXFileTableDataSourceColumnSortingKey = PBXBreakpointsDataSource_BreakpointID;
+				PBXFileTableDataSourceColumnWidthsKey = (
+					20,
+					20,
+					318,
+					20,
+					218,
+					218,
+					146,
+					20,
+				);
+				PBXFileTableDataSourceColumnsKey = (
+					PBXBreakpointsDataSource_ActionID,
+					PBXBreakpointsDataSource_TypeID,
+					PBXBreakpointsDataSource_BreakpointID,
+					PBXBreakpointsDataSource_UseID,
+					PBXBreakpointsDataSource_LocationID,
+					PBXBreakpointsDataSource_ConditionID,
+					PBXBreakpointsDataSource_IgnoreCountID,
+					PBXBreakpointsDataSource_ContinueID,
+				);
+			};
+			PBXConfiguration.PBXFileTableDataSource3.PBXExecutablesDataSource = {
+				PBXFileTableDataSourceColumnSortingDirectionKey = "-1";
+				PBXFileTableDataSourceColumnSortingKey = PBXExecutablesDataSource_NameID;
+				PBXFileTableDataSourceColumnWidthsKey = (
+					22,
+					300,
+					577,
+				);
+				PBXFileTableDataSourceColumnsKey = (
+					PBXExecutablesDataSource_ActiveFlagID,
+					PBXExecutablesDataSource_NameID,
+					PBXExecutablesDataSource_CommentsID,
+				);
+			};
+			PBXConfiguration.PBXFileTableDataSource3.PBXFileTableDataSource = {
+				PBXFileTableDataSourceColumnSortingDirectionKey = "-1";
+				PBXFileTableDataSourceColumnSortingKey = PBXFileDataSource_Filename_ColumnID;
+				PBXFileTableDataSourceColumnWidthsKey = (
+					20,
+					689,
+					20,
+					48,
+					43,
+					43,
+					20,
+				);
+				PBXFileTableDataSourceColumnsKey = (
+					PBXFileDataSource_FiletypeID,
+					PBXFileDataSource_Filename_ColumnID,
+					PBXFileDataSource_Built_ColumnID,
+					PBXFileDataSource_ObjectSize_ColumnID,
+					PBXFileDataSource_Errors_ColumnID,
+					PBXFileDataSource_Warnings_ColumnID,
+					PBXFileDataSource_Target_ColumnID,
+				);
+			};
+			PBXConfiguration.PBXFileTableDataSource3.PBXFindDataSource = {
+				PBXFileTableDataSourceColumnSortingDirectionKey = "-1";
+				PBXFileTableDataSourceColumnSortingKey = PBXFindDataSource_LocationID;
+				PBXFileTableDataSourceColumnWidthsKey = (
+					200,
+					703.20849609375,
+				);
+				PBXFileTableDataSourceColumnsKey = (
+					PBXFindDataSource_MessageID,
+					PBXFindDataSource_LocationID,
+				);
+			};
+			PBXConfiguration.PBXTargetDataSource.PBXTargetDataSource = {
+				PBXFileTableDataSourceColumnSortingDirectionKey = "-1";
+				PBXFileTableDataSourceColumnSortingKey = PBXFileDataSource_Filename_ColumnID;
+				PBXFileTableDataSourceColumnWidthsKey = (
+					20,
+					649,
+					60,
+					20,
+					48,
+					43,
+					43,
+				);
+				PBXFileTableDataSourceColumnsKey = (
+					PBXFileDataSource_FiletypeID,
+					PBXFileDataSource_Filename_ColumnID,
+					PBXTargetDataSource_PrimaryAttribute,
+					PBXFileDataSource_Built_ColumnID,
+					PBXFileDataSource_ObjectSize_ColumnID,
+					PBXFileDataSource_Errors_ColumnID,
+					PBXFileDataSource_Warnings_ColumnID,
+				);
+			};
+			PBXPerProjectTemplateStateSaveDate = 300218389;
+			PBXWorkspaceStateSaveDate = 300218389;
+		};
+		perUserProjectItems = {
+			6942F73B11D568550085BDF2 /* PlistBookmark */ = 6942F73B11D568550085BDF2 /* PlistBookmark */;
+			695A599711E4F838009D80B7 /* PBXTextBookmark */ = 695A599711E4F838009D80B7 /* PBXTextBookmark */;
+			695ECBAE11E3CF34002FF2BF /* PBXTextBookmark */ = 695ECBAE11E3CF34002FF2BF /* PBXTextBookmark */;
+			695ECBBC11E3DFCE002FF2BF /* PBXTextBookmark */ = 695ECBBC11E3DFCE002FF2BF /* PBXTextBookmark */;
+			6980431511D599C70077AD19 /* PBXTextBookmark */ = 6980431511D599C70077AD19 /* PBXTextBookmark */;
+			6980431711D599C70077AD19 /* PBXTextBookmark */ = 6980431711D599C70077AD19 /* PBXTextBookmark */;
+			6986A10A11D566ED007D553C /* PBXTextBookmark */ = 6986A10A11D566ED007D553C /* PBXTextBookmark */;
+			6986A10B11D566ED007D553C /* PBXTextBookmark */ = 6986A10B11D566ED007D553C /* PBXTextBookmark */;
+			6986A10C11D566ED007D553C /* PBXTextBookmark */ = 6986A10C11D566ED007D553C /* PBXTextBookmark */;
+		};
+		sourceControlManager = 6986A0B211D54FF1007D553C /* Source Control */;
+		userBuildSettings = {
+			OBJROOT = /Users/maunsell/Documents/Development/MicrostimPair/build;
+			SYMROOT = "/Library/Application Support/Knot/Plugins";
+		};
+	};
+	6942F73B11D568550085BDF2 /* PlistBookmark */ = {
+		isa = PlistBookmark;
+		fRef = 696D8C8A075D683B0057453A /* UserDefaults.plist */;
+		fallbackIsa = PBXBookmark;
+		isK = 0;
+		kPath = (
+			MSP2SpatialFreqCPD,
+		);
+		name = /Users/maunsell/Documents/Development/MicrostimPair/UserDefaults.plist;
+		rLen = 0;
+		rLoc = 9223372036854775808;
+	};
+	695A599711E4F838009D80B7 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 69EAD87004352E4F00F95509 /* MSPStimuli.m */;
+		name = "MSPStimuli.m: 206";
+		rLen = 0;
+		rLoc = 6166;
+		rType = 0;
+		vrLen = 2789;
+		vrLoc = 3878;
+	};
+	695ECBAE11E3CF34002FF2BF /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 69E247A107A5527C00DDC096 /* MicrostimPair_Prefix.h */;
+		name = "MicrostimPair_Prefix.h: 1";
+		rLen = 0;
+		rLoc = 0;
+		rType = 0;
+		vrLen = 203;
+		vrLoc = 0;
+	};
+	695ECBBC11E3DFCE002FF2BF /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 69EAD87004352E4F00F95509 /* MSPStimuli.m */;
+		name = "MSPStimuli.m: 206";
+		rLen = 0;
+		rLoc = 6166;
+		rType = 0;
+		vrLen = 3544;
+		vrLoc = 6035;
+	};
+	696D8C8A075D683B0057453A /* UserDefaults.plist */ = {
+		uiCtxt = {
+			sepNavWindowFrame = "{{1304, 87}, {1099, 1405}}";
+		};
+	};
+	6980431511D599C70077AD19 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 6980431611D599C70077AD19 /* LLFilterExp.m */;
+		name = "LLFilterExp.m: 48";
+		rLen = 0;
+		rLoc = 1082;
+		rType = 0;
+		vrLen = 1753;
+		vrLoc = 0;
+	};
+	6980431611D599C70077AD19 /* LLFilterExp.m */ = {
+		isa = PBXFileReference;
+		lastKnownFileType = sourcecode.c.objc;
+		name = LLFilterExp.m;
+		path = /Documents/Lablib/Frameworks/Lablib/LLFilterExp.m;
+		sourceTree = "<absolute>";
+	};
+	6980431711D599C70077AD19 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 6980431811D599C70077AD19 /* LLPlaid.m */;
+		name = "LLPlaid.m: 404";
+		rLen = 0;
+		rLoc = 13070;
+		rType = 0;
+		vrLen = 3227;
+		vrLoc = 11260;
+	};
+	6980431811D599C70077AD19 /* LLPlaid.m */ = {
+		isa = PBXFileReference;
+		lastKnownFileType = sourcecode.c.objc;
+		name = LLPlaid.m;
+		path = /Documents/Lablib/Frameworks/Lablib/LLPlaid.m;
+		sourceTree = "<absolute>";
+	};
+	6986A0B211D54FF1007D553C /* Source Control */ = {
+		isa = PBXSourceControlManager;
+		fallbackIsa = XCSourceControlManager;
+		isSCMEnabled = 0;
+		scmConfiguration = {
+			repositoryNamesForRoots = {
+				"" = "Lablib Plugins";
+			};
+		};
+	};
+	6986A0B311D54FF1007D553C /* Code sense */ = {
+		isa = PBXCodeSenseManager;
+		indexTemplatePath = "";
+	};
+	6986A0C711D55A57007D553C /* Executable */ = {
+		isa = PBXExecutable;
+		activeArgIndices = (
+		);
+		argumentStrings = (
+		);
+		autoAttachOnCrash = 1;
+		breakpointsEnabled = 0;
+		configStateDict = {
+			"PBXLSLaunchAction-0" = {
+				PBXLSLaunchAction = 0;
+				PBXLSLaunchStartAction = 1;
+				PBXLSLaunchStdioStyle = 2;
+				PBXLSLaunchStyle = 0;
+				class = PBXLSRunLaunchConfig;
+				commandLineArgs = (
+				);
+				displayName = "Executable Runner";
+				environment = {
+				};
+				identifier = com.apple.Xcode.launch.runConfig;
+				remoteHostInfo = "";
+				startActionInfo = "";
+			};
+		};
+		customDataFormattersEnabled = 1;
+		dataTipCustomDataFormattersEnabled = 1;
+		dataTipShowTypeColumn = 1;
+		dataTipSortType = 0;
+		debuggerPlugin = GDBDebugging;
+		disassemblyDisplayState = 0;
+		dylibVariantSuffix = "";
+		enableDebugStr = 1;
+		environmentEntries = (
+		);
+		executableSystemSymbolLevel = 0;
+		executableUserSymbolLevel = 0;
+		launchableReference = 6986A0C811D55A58007D553C /* Knot.app */;
+		libgmallocEnabled = 0;
+		name = Executable;
+		savedGlobals = {
+		};
+		showTypeColumn = 0;
+		sourceDirectories = (
+		);
+		variableFormatDictionary = {
+		};
+	};
+	6986A0C811D55A58007D553C /* Knot.app */ = {
+		isa = PBXFileReference;
+		lastKnownFileType = wrapper.application;
+		name = Knot.app;
+		path = /Documents/Lablib/Applications/Knot/build/Knot.app;
+		sourceTree = "<absolute>";
+	};
+	6986A10A11D566ED007D553C /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 69E247CA07A5562500DDC096 /* MicrostimPair.m */;
+		name = "MicrostimPair.m: 92";
+		rLen = 0;
+		rLoc = 3674;
+		rType = 0;
+		vrLen = 3712;
+		vrLoc = 155;
+	};
+	6986A10B11D566ED007D553C /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 69E247A207A5527C00DDC096 /* MSP.h */;
+		name = "MSP.h: 113";
+		rLen = 0;
+		rLoc = 3403;
+		rType = 0;
+		vrLen = 2670;
+		vrLoc = 1747;
+	};
+	6986A10C11D566ED007D553C /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 69EAD86F04352E4F00F95509 /* MSPStimuli.h */;
+		name = "MSPStimuli.h: 33";
+		rLen = 0;
+		rLoc = 662;
+		rType = 0;
+		vrLen = 973;
+		vrLoc = 0;
+	};
+	69E247A107A5527C00DDC096 /* MicrostimPair_Prefix.h */ = {
+		uiCtxt = {
+			sepNavIntBoundsRect = "{{0, 0}, {867, 1228}}";
+			sepNavSelRange = "{0, 0}";
+			sepNavVisRange = "{0, 203}";
+		};
+	};
+	69E247A207A5527C00DDC096 /* MSP.h */ = {
+		uiCtxt = {
+			sepNavIntBoundsRect = "{{0, 0}, {867, 2142}}";
+			sepNavSelRange = "{3403, 0}";
+			sepNavVisRange = "{1747, 2670}";
+		};
+	};
+	69E247CA07A5562500DDC096 /* MicrostimPair.m */ = {
+		uiCtxt = {
+			sepNavIntBoundsRect = "{{0, 0}, {867, 10654}}";
+			sepNavSelRange = "{3674, 0}";
+			sepNavVisRange = "{155, 3712}";
+		};
+	};
+	69E24E1507A5C21F00DDC096 /* MicrostimPair */ = {
+		activeExec = 0;
+	};
+	69EAD86F04352E4F00F95509 /* MSPStimuli.h */ = {
+		uiCtxt = {
+			sepNavIntBoundsRect = "{{0, 0}, {867, 1254}}";
+			sepNavSelRange = "{662, 0}";
+			sepNavVisRange = "{0, 973}";
+		};
+	};
+	69EAD87004352E4F00F95509 /* MSPStimuli.m */ = {
+		uiCtxt = {
+			sepNavIntBoundsRect = "{{0, 0}, {867, 5362}}";
+			sepNavSelRange = "{6166, 0}";
+			sepNavVisRange = "{3878, 2789}";
+			sepNavWindowFrame = "{{38, 147}, {1099, 1405}}";
+		};
+	};
+}

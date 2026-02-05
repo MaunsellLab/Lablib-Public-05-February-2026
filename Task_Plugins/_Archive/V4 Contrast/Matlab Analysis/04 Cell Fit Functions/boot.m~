@@ -1,0 +1,5 @@
+function bootResults = boot(reps, trialResp)
+
+[bootstat, bootsam] = bootstrp(reps, 'fitOneBoot', trialResp)
+return
+

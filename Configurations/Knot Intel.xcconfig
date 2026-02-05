@@ -1,0 +1,11 @@
+#include "Common Intel.xcconfig"
+
+//CONFIGURATION_BUILD_DIR = /Applications/$(EFFECTIVE_PLATFORM_NAME)
+//CONFIGURATION_BUILD_DIR = $(PROJECT_DIR)/build/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)
+INSTALL_PATH = /Applications
+WRAPPER_EXTENSION = app
+ENABLE_HARDENED_RUNTIME = NO
+LIBRARY_SEARCH_PATHS = $(inherited) /usr/local/lib
+INFOPLIST_FILE = Info Intel.plist
+
+LD_RUNPATH_SEARCH_PATHS =  /Library/Frameworks @executable_path/../Frameworks $(LL_MATLAB_INTEL_PATH)/bin/maci64

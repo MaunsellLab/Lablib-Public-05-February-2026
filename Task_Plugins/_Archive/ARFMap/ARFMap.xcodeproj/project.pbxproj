@@ -1,0 +1,574 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 54;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		694D127E077B8EC50025BAA4 /* ARFBlockedState.m in Sources */ = {isa = PBXBuildFile; fileRef = 694D125C077B8EC50025BAA4 /* ARFBlockedState.m */; };
+		694D1280077B8EC50025BAA4 /* ARFEndtrialState.m in Sources */ = {isa = PBXBuildFile; fileRef = 694D125E077B8EC50025BAA4 /* ARFEndtrialState.m */; };
+		694D1282077B8EC50025BAA4 /* ARFFixonState.m in Sources */ = {isa = PBXBuildFile; fileRef = 694D1260077B8EC50025BAA4 /* ARFFixonState.m */; };
+		694D1286077B8EC50025BAA4 /* ARFIdleState.m in Sources */ = {isa = PBXBuildFile; fileRef = 694D1264077B8EC50025BAA4 /* ARFIdleState.m */; };
+		694D1287077B8EC50025BAA4 /* ARFIntertrialState.h in Resources */ = {isa = PBXBuildFile; fileRef = 694D1265077B8EC50025BAA4 /* ARFIntertrialState.h */; };
+		694D1288077B8EC50025BAA4 /* ARFIntertrialState.m in Sources */ = {isa = PBXBuildFile; fileRef = 694D1266077B8EC50025BAA4 /* ARFIntertrialState.m */; };
+		694D1295077B8EC50025BAA4 /* ARFStartState.h in Resources */ = {isa = PBXBuildFile; fileRef = 694D1273077B8EC50025BAA4 /* ARFStartState.h */; };
+		694D1296077B8EC50025BAA4 /* ARFStartState.m in Sources */ = {isa = PBXBuildFile; fileRef = 694D1274077B8EC50025BAA4 /* ARFStartState.m */; };
+		694D1297077B8EC50025BAA4 /* ARFStarttrialState.h in Resources */ = {isa = PBXBuildFile; fileRef = 694D1275077B8EC50025BAA4 /* ARFStarttrialState.h */; };
+		694D1298077B8EC50025BAA4 /* ARFStarttrialState.m in Sources */ = {isa = PBXBuildFile; fileRef = 694D1276077B8EC50025BAA4 /* ARFStarttrialState.m */; };
+		694D1299077B8EC50025BAA4 /* ARFStateSystem.h in Resources */ = {isa = PBXBuildFile; fileRef = 694D1277077B8EC50025BAA4 /* ARFStateSystem.h */; };
+		694D129A077B8EC50025BAA4 /* ARFStateSystem.m in Sources */ = {isa = PBXBuildFile; fileRef = 694D1278077B8EC50025BAA4 /* ARFStateSystem.m */; };
+		694D129B077B8EC50025BAA4 /* ARFStopState.h in Resources */ = {isa = PBXBuildFile; fileRef = 694D1279077B8EC50025BAA4 /* ARFStopState.h */; };
+		694D129C077B8EC50025BAA4 /* ARFStopState.m in Sources */ = {isa = PBXBuildFile; fileRef = 694D127A077B8EC50025BAA4 /* ARFStopState.m */; };
+		694D19B5077C76B70025BAA4 /* ARFXTController.h in Resources */ = {isa = PBXBuildFile; fileRef = 694D19B3077C76B70025BAA4 /* ARFXTController.h */; };
+		694D19B6077C76B70025BAA4 /* ARFXTController.m in Sources */ = {isa = PBXBuildFile; fileRef = 694D19B4077C76B70025BAA4 /* ARFXTController.m */; };
+		694D215C077D34A10025BAA4 /* UserDefaults.plist in Resources */ = {isa = PBXBuildFile; fileRef = 694D215B077D34A10025BAA4 /* UserDefaults.plist */; };
+		694E0E6E07C2B90400A965E0 /* ARF_Prefix.h in Resources */ = {isa = PBXBuildFile; fileRef = 694E0E6D07C2B90400A965E0 /* ARF_Prefix.h */; };
+		697CC50F077DD6F10025E7D2 /* ARF.h in Resources */ = {isa = PBXBuildFile; fileRef = 697CC50E077DD6F10025E7D2 /* ARF.h */; };
+		697CC99D077E01CA0025E7D2 /* ARFStimuli.h in Resources */ = {isa = PBXBuildFile; fileRef = 697CC99C077E01CA0025E7D2 /* ARFStimuli.h */; };
+		697CC9A1077E01E00025E7D2 /* ARFStimuli.m in Sources */ = {isa = PBXBuildFile; fileRef = 697CC9A0077E01E00025E7D2 /* ARFStimuli.m */; };
+		697CD04B077F6B510025E7D2 /* OpenGL.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 697CD04A077F6B510025E7D2 /* OpenGL.framework */; };
+		69952B7415A247C0002CD226 /* ARFUtilities.m in Sources */ = {isa = PBXBuildFile; fileRef = 69952B7315A247C0002CD226 /* ARFUtilities.m */; };
+		69C19D6007834E7B00D2B044 /* ARFSummaryController.h in Resources */ = {isa = PBXBuildFile; fileRef = 69C19D5F07834E7B00D2B044 /* ARFSummaryController.h */; };
+		69C19D6407834E8C00D2B044 /* ARFSummaryController.m in Sources */ = {isa = PBXBuildFile; fileRef = 69C19D6307834E8C00D2B044 /* ARFSummaryController.m */; };
+		8D5B49B4048680CD000E48DA /* Cocoa.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 1058C7ADFEA557BF11CA2CBB /* Cocoa.framework */; };
+		E92FA318201F80A5002819DE /* ARFMap.xib in Resources */ = {isa = PBXBuildFile; fileRef = E92FA311201F80A5002819DE /* ARFMap.xib */; };
+		E92FA319201F80A5002819DE /* ARFSummaryController.xib in Resources */ = {isa = PBXBuildFile; fileRef = E92FA313201F80A5002819DE /* ARFSummaryController.xib */; };
+		E92FA31A201F80A5002819DE /* ARFXTController.xib in Resources */ = {isa = PBXBuildFile; fileRef = E92FA315201F80A5002819DE /* ARFXTController.xib */; };
+		E92FA32E201F82FE002819DE /* InfoPlist.strings in Resources */ = {isa = PBXBuildFile; fileRef = E92FA32C201F82FE002819DE /* InfoPlist.strings */; };
+		E951AAA320D07CCC008019D7 /* LablibITC18.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = E951AAA220D07CCC008019D7 /* LablibITC18.framework */; };
+		E951AAA620D43073008019D7 /* ARFFixoffState.m in Sources */ = {isa = PBXBuildFile; fileRef = E951AAA520D43073008019D7 /* ARFFixoffState.m */; };
+		E9874F2D1F7595DE0012A667 /* Lablib.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = E9874F2B1F7595390012A667 /* Lablib.framework */; };
+		E9874F301F7597AC0012A667 /* ARFFixateState.m in Sources */ = {isa = PBXBuildFile; fileRef = E9874F2F1F7597AC0012A667 /* ARFFixateState.m */; };
+		E9A2CEDD1FFD4A3D0055C849 /* ARFMap.m in Sources */ = {isa = PBXBuildFile; fileRef = E9A2CEDB1FFD4A3D0055C849 /* ARFMap.m */; };
+		E9A2CEDF1FFD52D70055C849 /* main.m in Sources */ = {isa = PBXBuildFile; fileRef = E9A2CEDE1FFD52D70055C849 /* main.m */; };
+		E9A2CF04200006180055C849 /* ARFDigitalOut.m in Sources */ = {isa = PBXBuildFile; fileRef = E9A2CF03200006180055C849 /* ARFDigitalOut.m */; };
+		E9A2CF08200025080055C849 /* ARFStimulateState.m in Sources */ = {isa = PBXBuildFile; fileRef = E9A2CF07200025080055C849 /* ARFStimulateState.m */; };
+		E9A2CF112000448A0055C849 /* ARFMatlabController.m in Sources */ = {isa = PBXBuildFile; fileRef = E9A2CF102000448A0055C849 /* ARFMatlabController.m */; };
+		E9A2CF13200044AC0055C849 /* Matlab in Resources */ = {isa = PBXBuildFile; fileRef = E9A2CF12200044AC0055C849 /* Matlab */; };
+		E9A2CF15200077990055C849 /* Note.rtf in Resources */ = {isa = PBXBuildFile; fileRef = E9A2CF14200077990055C849 /* Note.rtf */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		1058C7ADFEA557BF11CA2CBB /* Cocoa.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Cocoa.framework; path = /System/Library/Frameworks/Cocoa.framework; sourceTree = "<absolute>"; };
+		3F14A2722AC3C4D2009F73ED /* TaskPlugins Native.xcconfig */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.xcconfig; name = "TaskPlugins Native.xcconfig"; path = "../../Configurations/TaskPlugins Native.xcconfig"; sourceTree = "<group>"; };
+		6920D81F2A944721004DCB16 /* TaskPlugins Universal.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; name = "TaskPlugins Universal.xcconfig"; path = "../../Configurations/TaskPlugins Universal.xcconfig"; sourceTree = "<group>"; };
+		6920D8202A944721004DCB16 /* TaskPlugins Intel.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; name = "TaskPlugins Intel.xcconfig"; path = "../../Configurations/TaskPlugins Intel.xcconfig"; sourceTree = "<group>"; };
+		694D0C80077B65400025BAA4 /* ARFMap.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ARFMap.h; sourceTree = "<group>"; };
+		694D125B077B8EC50025BAA4 /* ARFBlockedState.h */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.h; path = ARFBlockedState.h; sourceTree = "<group>"; };
+		694D125C077B8EC50025BAA4 /* ARFBlockedState.m */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.objc; path = ARFBlockedState.m; sourceTree = "<group>"; };
+		694D125D077B8EC50025BAA4 /* ARFEndtrialState.h */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.h; path = ARFEndtrialState.h; sourceTree = "<group>"; };
+		694D125E077B8EC50025BAA4 /* ARFEndtrialState.m */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.objc; path = ARFEndtrialState.m; sourceTree = "<group>"; };
+		694D125F077B8EC50025BAA4 /* ARFFixonState.h */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.h; path = ARFFixonState.h; sourceTree = "<group>"; };
+		694D1260077B8EC50025BAA4 /* ARFFixonState.m */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.objc; path = ARFFixonState.m; sourceTree = "<group>"; };
+		694D1263077B8EC50025BAA4 /* ARFIdleState.h */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.h; path = ARFIdleState.h; sourceTree = "<group>"; };
+		694D1264077B8EC50025BAA4 /* ARFIdleState.m */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.objc; path = ARFIdleState.m; sourceTree = "<group>"; };
+		694D1265077B8EC50025BAA4 /* ARFIntertrialState.h */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.h; path = ARFIntertrialState.h; sourceTree = "<group>"; };
+		694D1266077B8EC50025BAA4 /* ARFIntertrialState.m */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.objc; path = ARFIntertrialState.m; sourceTree = "<group>"; };
+		694D1273077B8EC50025BAA4 /* ARFStartState.h */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.h; path = ARFStartState.h; sourceTree = "<group>"; };
+		694D1274077B8EC50025BAA4 /* ARFStartState.m */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.objc; path = ARFStartState.m; sourceTree = "<group>"; };
+		694D1275077B8EC50025BAA4 /* ARFStarttrialState.h */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.h; path = ARFStarttrialState.h; sourceTree = "<group>"; };
+		694D1276077B8EC50025BAA4 /* ARFStarttrialState.m */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.objc; path = ARFStarttrialState.m; sourceTree = "<group>"; };
+		694D1277077B8EC50025BAA4 /* ARFStateSystem.h */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.h; path = ARFStateSystem.h; sourceTree = "<group>"; };
+		694D1278077B8EC50025BAA4 /* ARFStateSystem.m */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.objc; path = ARFStateSystem.m; sourceTree = "<group>"; };
+		694D1279077B8EC50025BAA4 /* ARFStopState.h */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.h; path = ARFStopState.h; sourceTree = "<group>"; };
+		694D127A077B8EC50025BAA4 /* ARFStopState.m */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.objc; path = ARFStopState.m; sourceTree = "<group>"; };
+		694D19B3077C76B70025BAA4 /* ARFXTController.h */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.h; path = ARFXTController.h; sourceTree = "<group>"; };
+		694D19B4077C76B70025BAA4 /* ARFXTController.m */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.objc; path = ARFXTController.m; sourceTree = "<group>"; };
+		694D215B077D34A10025BAA4 /* UserDefaults.plist */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = text.plist.xml; path = UserDefaults.plist; sourceTree = "<group>"; };
+		694E0E6D07C2B90400A965E0 /* ARF_Prefix.h */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.h; path = ARF_Prefix.h; sourceTree = "<group>"; };
+		697CC50E077DD6F10025E7D2 /* ARF.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ARF.h; sourceTree = "<group>"; };
+		697CC99C077E01CA0025E7D2 /* ARFStimuli.h */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.h; path = ARFStimuli.h; sourceTree = "<group>"; };
+		697CC9A0077E01E00025E7D2 /* ARFStimuli.m */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.objc; path = ARFStimuli.m; sourceTree = "<group>"; };
+		697CD04A077F6B510025E7D2 /* OpenGL.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = OpenGL.framework; path = /System/Library/Frameworks/OpenGL.framework; sourceTree = "<absolute>"; };
+		69952B7215A247C0002CD226 /* ARFUtilities.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ARFUtilities.h; sourceTree = "<group>"; };
+		69952B7315A247C0002CD226 /* ARFUtilities.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = ARFUtilities.m; sourceTree = "<group>"; };
+		69C19D5F07834E7B00D2B044 /* ARFSummaryController.h */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.h; path = ARFSummaryController.h; sourceTree = "<group>"; };
+		69C19D6307834E8C00D2B044 /* ARFSummaryController.m */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.objc; path = ARFSummaryController.m; sourceTree = "<group>"; };
+		8D5B49B6048680CD000E48DA /* ARFMap.plugin */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = ARFMap.plugin; sourceTree = BUILT_PRODUCTS_DIR; };
+		8D5B49B7048680CD000E48DA /* Info.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		E92FA328201F8217002819DE /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.xib; name = Base; path = Base.lproj/ARFMap.xib; sourceTree = "<group>"; };
+		E92FA329201F8218002819DE /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.xib; name = Base; path = Base.lproj/ARFSummaryController.xib; sourceTree = "<group>"; };
+		E92FA32A201F8218002819DE /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.xib; name = Base; path = Base.lproj/ARFXTController.xib; sourceTree = "<group>"; };
+		E92FA32D201F82FE002819DE /* Base */ = {isa = PBXFileReference; fileEncoding = 10; lastKnownFileType = text.plist.strings; name = Base; path = Base.lproj/InfoPlist.strings; sourceTree = "<group>"; };
+		E951AAA220D07CCC008019D7 /* LablibITC18.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = LablibITC18.framework; path = ../../../../Documents/Lablib/Frameworks/LablibITC18/build/Development/LablibITC18.framework; sourceTree = "<group>"; };
+		E951AAA420D4304E008019D7 /* ARFFixoffState.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = ARFFixoffState.h; sourceTree = "<group>"; };
+		E951AAA520D43073008019D7 /* ARFFixoffState.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = ARFFixoffState.m; sourceTree = "<group>"; };
+		E9874F2B1F7595390012A667 /* Lablib.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Lablib.framework; path = ../../../../Documents/Lablib/Frameworks/Lablib/build/Development/Lablib.framework; sourceTree = "<group>"; };
+		E9874F2E1F7597AC0012A667 /* ARFFixateState.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ARFFixateState.h; sourceTree = "<group>"; };
+		E9874F2F1F7597AC0012A667 /* ARFFixateState.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = ARFFixateState.m; sourceTree = "<group>"; };
+		E9A2CEDB1FFD4A3D0055C849 /* ARFMap.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = ARFMap.m; sourceTree = "<group>"; };
+		E9A2CEDE1FFD52D70055C849 /* main.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = main.m; sourceTree = "<group>"; };
+		E9A2CEE01FFD533A0055C849 /* LablibITC18.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = LablibITC18.h; sourceTree = "<group>"; };
+		E9A2CEE41FFECA260055C849 /* ARFStimulateState.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ARFStimulateState.h; sourceTree = "<group>"; };
+		E9A2CF021FFFFD520055C849 /* ARFDigitalOut.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ARFDigitalOut.h; sourceTree = "<group>"; };
+		E9A2CF03200006180055C849 /* ARFDigitalOut.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = ARFDigitalOut.m; sourceTree = "<group>"; };
+		E9A2CF07200025080055C849 /* ARFStimulateState.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = ARFStimulateState.m; sourceTree = "<group>"; };
+		E9A2CF0F2000448A0055C849 /* ARFMatlabController.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ARFMatlabController.h; sourceTree = "<group>"; };
+		E9A2CF102000448A0055C849 /* ARFMatlabController.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = ARFMatlabController.m; sourceTree = "<group>"; };
+		E9A2CF12200044AC0055C849 /* Matlab */ = {isa = PBXFileReference; lastKnownFileType = folder; path = Matlab; sourceTree = "<group>"; };
+		E9A2CF14200077990055C849 /* Note.rtf */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.rtf; path = Note.rtf; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		8D5B49B3048680CD000E48DA /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E951AAA320D07CCC008019D7 /* LablibITC18.framework in Frameworks */,
+				E9874F2D1F7595DE0012A667 /* Lablib.framework in Frameworks */,
+				8D5B49B4048680CD000E48DA /* Cocoa.framework in Frameworks */,
+				697CD04B077F6B510025E7D2 /* OpenGL.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		089C166AFE841209C02AAC07 /* ARFMapTask */ = {
+			isa = PBXGroup;
+			children = (
+				E92FA32C201F82FE002819DE /* InfoPlist.strings */,
+				E9A2CF14200077990055C849 /* Note.rtf */,
+				699A25081F9644B6008E0FC9 /* External Configurations */,
+				08FB77AFFE84173DC02AAC07 /* Classes */,
+				32C88E010371C26100C91783 /* Other Sources */,
+				694D215F077D34C00025BAA4 /* Plists */,
+				089C167CFE841241C02AAC07 /* Resources */,
+				089C1671FE841209C02AAC07 /* Frameworks and Libraries */,
+				19C28FB8FE9D52D311CA2CBB /* Products */,
+				E951AAA120D07CCB008019D7 /* Frameworks */,
+			);
+			name = ARFMapTask;
+			sourceTree = "<group>";
+		};
+		089C1671FE841209C02AAC07 /* Frameworks and Libraries */ = {
+			isa = PBXGroup;
+			children = (
+				1058C7ADFEA557BF11CA2CBB /* Cocoa.framework */,
+				697CD04A077F6B510025E7D2 /* OpenGL.framework */,
+				E9874F2B1F7595390012A667 /* Lablib.framework */,
+			);
+			name = "Frameworks and Libraries";
+			sourceTree = "<group>";
+		};
+		089C167CFE841241C02AAC07 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				E92FA311201F80A5002819DE /* ARFMap.xib */,
+				E92FA313201F80A5002819DE /* ARFSummaryController.xib */,
+				E92FA315201F80A5002819DE /* ARFXTController.xib */,
+				E9A2CF12200044AC0055C849 /* Matlab */,
+			);
+			name = Resources;
+			sourceTree = "<group>";
+		};
+		08FB77AFFE84173DC02AAC07 /* Classes */ = {
+			isa = PBXGroup;
+			children = (
+				E9A2CECD1FFD47B70055C849 /* Controllers */,
+				E9A2CECE1FFD47F30055C849 /* On-line  Display */,
+				694D1258077B8E9D0025BAA4 /* State System */,
+			);
+			name = Classes;
+			sourceTree = "<group>";
+		};
+		19C28FB8FE9D52D311CA2CBB /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				8D5B49B6048680CD000E48DA /* ARFMap.plugin */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		32C88E010371C26100C91783 /* Other Sources */ = {
+			isa = PBXGroup;
+			children = (
+				E9A2CEDE1FFD52D70055C849 /* main.m */,
+				697CC50E077DD6F10025E7D2 /* ARF.h */,
+				694E0E6D07C2B90400A965E0 /* ARF_Prefix.h */,
+				69952B7215A247C0002CD226 /* ARFUtilities.h */,
+				69952B7315A247C0002CD226 /* ARFUtilities.m */,
+				E9A2CEE01FFD533A0055C849 /* LablibITC18.h */,
+			);
+			name = "Other Sources";
+			sourceTree = "<group>";
+		};
+		694D1258077B8E9D0025BAA4 /* State System */ = {
+			isa = PBXGroup;
+			children = (
+				694D1277077B8EC50025BAA4 /* ARFStateSystem.h */,
+				694D1278077B8EC50025BAA4 /* ARFStateSystem.m */,
+				694D125B077B8EC50025BAA4 /* ARFBlockedState.h */,
+				694D125C077B8EC50025BAA4 /* ARFBlockedState.m */,
+				694D125D077B8EC50025BAA4 /* ARFEndtrialState.h */,
+				694D125E077B8EC50025BAA4 /* ARFEndtrialState.m */,
+				E9874F2E1F7597AC0012A667 /* ARFFixateState.h */,
+				E9874F2F1F7597AC0012A667 /* ARFFixateState.m */,
+				694D125F077B8EC50025BAA4 /* ARFFixonState.h */,
+				694D1260077B8EC50025BAA4 /* ARFFixonState.m */,
+				E951AAA420D4304E008019D7 /* ARFFixoffState.h */,
+				E951AAA520D43073008019D7 /* ARFFixoffState.m */,
+				694D1263077B8EC50025BAA4 /* ARFIdleState.h */,
+				694D1264077B8EC50025BAA4 /* ARFIdleState.m */,
+				694D1265077B8EC50025BAA4 /* ARFIntertrialState.h */,
+				694D1266077B8EC50025BAA4 /* ARFIntertrialState.m */,
+				694D1273077B8EC50025BAA4 /* ARFStartState.h */,
+				694D1274077B8EC50025BAA4 /* ARFStartState.m */,
+				694D1275077B8EC50025BAA4 /* ARFStarttrialState.h */,
+				694D1276077B8EC50025BAA4 /* ARFStarttrialState.m */,
+				694D1279077B8EC50025BAA4 /* ARFStopState.h */,
+				694D127A077B8EC50025BAA4 /* ARFStopState.m */,
+				E9A2CEE41FFECA260055C849 /* ARFStimulateState.h */,
+				E9A2CF07200025080055C849 /* ARFStimulateState.m */,
+			);
+			name = "State System";
+			sourceTree = "<group>";
+		};
+		694D215F077D34C00025BAA4 /* Plists */ = {
+			isa = PBXGroup;
+			children = (
+				8D5B49B7048680CD000E48DA /* Info.plist */,
+				694D215B077D34A10025BAA4 /* UserDefaults.plist */,
+			);
+			name = Plists;
+			sourceTree = "<group>";
+		};
+		699A25081F9644B6008E0FC9 /* External Configurations */ = {
+			isa = PBXGroup;
+			children = (
+				6920D8202A944721004DCB16 /* TaskPlugins Intel.xcconfig */,
+				3F14A2722AC3C4D2009F73ED /* TaskPlugins Native.xcconfig */,
+				6920D81F2A944721004DCB16 /* TaskPlugins Universal.xcconfig */,
+			);
+			name = "External Configurations";
+			sourceTree = "<group>";
+		};
+		E951AAA120D07CCB008019D7 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				E951AAA220D07CCC008019D7 /* LablibITC18.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		E9A2CECD1FFD47B70055C849 /* Controllers */ = {
+			isa = PBXGroup;
+			children = (
+				694D0C80077B65400025BAA4 /* ARFMap.h */,
+				E9A2CEDB1FFD4A3D0055C849 /* ARFMap.m */,
+				E9A2CF021FFFFD520055C849 /* ARFDigitalOut.h */,
+				E9A2CF03200006180055C849 /* ARFDigitalOut.m */,
+				697CC99C077E01CA0025E7D2 /* ARFStimuli.h */,
+				697CC9A0077E01E00025E7D2 /* ARFStimuli.m */,
+			);
+			name = Controllers;
+			sourceTree = "<group>";
+		};
+		E9A2CECE1FFD47F30055C849 /* On-line  Display */ = {
+			isa = PBXGroup;
+			children = (
+				69C19D5F07834E7B00D2B044 /* ARFSummaryController.h */,
+				69C19D6307834E8C00D2B044 /* ARFSummaryController.m */,
+				694D19B3077C76B70025BAA4 /* ARFXTController.h */,
+				694D19B4077C76B70025BAA4 /* ARFXTController.m */,
+				E9A2CF0F2000448A0055C849 /* ARFMatlabController.h */,
+				E9A2CF102000448A0055C849 /* ARFMatlabController.m */,
+			);
+			name = "On-line  Display";
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		8D5B49AC048680CD000E48DA /* ARFMap */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 69B8D10F088DABA8002FCFD4 /* Build configuration list for PBXNativeTarget "ARFMap" */;
+			buildPhases = (
+				690A22BC2030F3CC00E87D8B /* ShellScript */,
+				8D5B49AF048680CD000E48DA /* Resources */,
+				8D5B49B1048680CD000E48DA /* Sources */,
+				8D5B49B3048680CD000E48DA /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = ARFMap;
+			productInstallPath = "$(HOME)/Library/Bundles";
+			productName = ARFMapTask;
+			productReference = 8D5B49B6048680CD000E48DA /* ARFMap.plugin */;
+			productType = "com.apple.product-type.bundle";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		089C1669FE841209C02AAC07 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1630;
+				TargetAttributes = {
+					8D5B49AC048680CD000E48DA = {
+						ProvisioningStyle = AUTOMATIC;
+					};
+				};
+			};
+			buildConfigurationList = 69B8D113088DABA8002FCFD4 /* Build configuration list for PBXProject "ARFMap" */;
+			compatibilityVersion = "Xcode 8.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 1;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 089C166AFE841209C02AAC07 /* ARFMapTask */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				8D5B49AC048680CD000E48DA /* ARFMap */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		8D5B49AF048680CD000E48DA /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E92FA32E201F82FE002819DE /* InfoPlist.strings in Resources */,
+				E9A2CF13200044AC0055C849 /* Matlab in Resources */,
+				694D1287077B8EC50025BAA4 /* ARFIntertrialState.h in Resources */,
+				694D1295077B8EC50025BAA4 /* ARFStartState.h in Resources */,
+				E92FA319201F80A5002819DE /* ARFSummaryController.xib in Resources */,
+				E92FA31A201F80A5002819DE /* ARFXTController.xib in Resources */,
+				694D1297077B8EC50025BAA4 /* ARFStarttrialState.h in Resources */,
+				694D1299077B8EC50025BAA4 /* ARFStateSystem.h in Resources */,
+				694D129B077B8EC50025BAA4 /* ARFStopState.h in Resources */,
+				694D19B5077C76B70025BAA4 /* ARFXTController.h in Resources */,
+				694D215C077D34A10025BAA4 /* UserDefaults.plist in Resources */,
+				697CC50F077DD6F10025E7D2 /* ARF.h in Resources */,
+				697CC99D077E01CA0025E7D2 /* ARFStimuli.h in Resources */,
+				E92FA318201F80A5002819DE /* ARFMap.xib in Resources */,
+				E9A2CF15200077990055C849 /* Note.rtf in Resources */,
+				69C19D6007834E7B00D2B044 /* ARFSummaryController.h in Resources */,
+				694E0E6E07C2B90400A965E0 /* ARF_Prefix.h in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		690A22BC2030F3CC00E87D8B /* ShellScript */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputPaths = (
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "rm -rf /Library/Application\\ Support/Knot/Plugins/Development/AFRMap.plugin";
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		8D5B49B1048680CD000E48DA /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				694D127E077B8EC50025BAA4 /* ARFBlockedState.m in Sources */,
+				E9A2CF08200025080055C849 /* ARFStimulateState.m in Sources */,
+				694D1280077B8EC50025BAA4 /* ARFEndtrialState.m in Sources */,
+				694D1282077B8EC50025BAA4 /* ARFFixonState.m in Sources */,
+				E951AAA620D43073008019D7 /* ARFFixoffState.m in Sources */,
+				694D1286077B8EC50025BAA4 /* ARFIdleState.m in Sources */,
+				694D1288077B8EC50025BAA4 /* ARFIntertrialState.m in Sources */,
+				E9874F301F7597AC0012A667 /* ARFFixateState.m in Sources */,
+				694D1296077B8EC50025BAA4 /* ARFStartState.m in Sources */,
+				694D1298077B8EC50025BAA4 /* ARFStarttrialState.m in Sources */,
+				694D129A077B8EC50025BAA4 /* ARFStateSystem.m in Sources */,
+				694D129C077B8EC50025BAA4 /* ARFStopState.m in Sources */,
+				694D19B6077C76B70025BAA4 /* ARFXTController.m in Sources */,
+				697CC9A1077E01E00025E7D2 /* ARFStimuli.m in Sources */,
+				E9A2CF04200006180055C849 /* ARFDigitalOut.m in Sources */,
+				69C19D6407834E8C00D2B044 /* ARFSummaryController.m in Sources */,
+				69952B7415A247C0002CD226 /* ARFUtilities.m in Sources */,
+				E9A2CEDF1FFD52D70055C849 /* main.m in Sources */,
+				E9A2CF112000448A0055C849 /* ARFMatlabController.m in Sources */,
+				E9A2CEDD1FFD4A3D0055C849 /* ARFMap.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXVariantGroup section */
+		E92FA311201F80A5002819DE /* ARFMap.xib */ = {
+			isa = PBXVariantGroup;
+			children = (
+				E92FA328201F8217002819DE /* Base */,
+			);
+			name = ARFMap.xib;
+			sourceTree = "<group>";
+		};
+		E92FA313201F80A5002819DE /* ARFSummaryController.xib */ = {
+			isa = PBXVariantGroup;
+			children = (
+				E92FA329201F8218002819DE /* Base */,
+			);
+			name = ARFSummaryController.xib;
+			sourceTree = "<group>";
+		};
+		E92FA315201F80A5002819DE /* ARFXTController.xib */ = {
+			isa = PBXVariantGroup;
+			children = (
+				E92FA32A201F8218002819DE /* Base */,
+			);
+			name = ARFXTController.xib;
+			sourceTree = "<group>";
+		};
+		E92FA32C201F82FE002819DE /* InfoPlist.strings */ = {
+			isa = PBXVariantGroup;
+			children = (
+				E92FA32D201F82FE002819DE /* Base */,
+			);
+			name = InfoPlist.strings;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		69B8D110088DABA8002FCFD4 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				DEAD_CODE_STRIPPING = YES;
+				GCC_PREFIX_HEADER = ARF_Prefix.h;
+				PRODUCT_BUNDLE_IDENTIFIER = lablib.ARFMap;
+				PRODUCT_NAME = ARFMap;
+			};
+			name = Debug;
+		};
+		69B8D111088DABA8002FCFD4 /* Release Intel */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				DEAD_CODE_STRIPPING = YES;
+				GCC_PREFIX_HEADER = ARF_Prefix.h;
+				PRODUCT_BUNDLE_IDENTIFIER = lablib.ARFMap;
+				PRODUCT_NAME = ARFMap;
+			};
+			name = "Release Intel";
+		};
+		69B8D112088DABA8002FCFD4 /* Release Universal */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				DEAD_CODE_STRIPPING = YES;
+				GCC_PREFIX_HEADER = ARF_Prefix.h;
+				PRODUCT_BUNDLE_IDENTIFIER = lablib.ARFMap;
+				PRODUCT_NAME = ARFMap;
+			};
+			name = "Release Universal";
+		};
+		69B8D114088DABA8002FCFD4 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 3F14A2722AC3C4D2009F73ED /* TaskPlugins Native.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CODE_SIGN_IDENTITY = "Mac Developer";
+				DEAD_CODE_STRIPPING = YES;
+				DEVELOPMENT_TEAM = E54G4AFC7H;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				ONLY_ACTIVE_ARCH = YES;
+			};
+			name = Debug;
+		};
+		69B8D115088DABA8002FCFD4 /* Release Intel */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 6920D8202A944721004DCB16 /* TaskPlugins Intel.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				DEAD_CODE_STRIPPING = YES;
+				DEVELOPMENT_TEAM = E54G4AFC7H;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+			};
+			name = "Release Intel";
+		};
+		69B8D116088DABA8002FCFD4 /* Release Universal */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 6920D81F2A944721004DCB16 /* TaskPlugins Universal.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				DEAD_CODE_STRIPPING = YES;
+				DEVELOPMENT_TEAM = E54G4AFC7H;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+			};
+			name = "Release Universal";
+		};
+		69F397042DE21C880031BC9D /* Release Native */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 3F14A2722AC3C4D2009F73ED /* TaskPlugins Native.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				DEAD_CODE_STRIPPING = YES;
+				DEVELOPMENT_TEAM = E54G4AFC7H;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+			};
+			name = "Release Native";
+		};
+		69F397052DE21C880031BC9D /* Release Native */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				DEAD_CODE_STRIPPING = YES;
+				GCC_PREFIX_HEADER = ARF_Prefix.h;
+				PRODUCT_BUNDLE_IDENTIFIER = lablib.ARFMap;
+				PRODUCT_NAME = ARFMap;
+			};
+			name = "Release Native";
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		69B8D10F088DABA8002FCFD4 /* Build configuration list for PBXNativeTarget "ARFMap" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				69B8D110088DABA8002FCFD4 /* Debug */,
+				69B8D111088DABA8002FCFD4 /* Release Intel */,
+				69B8D112088DABA8002FCFD4 /* Release Universal */,
+				69F397052DE21C880031BC9D /* Release Native */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = "Release Native";
+		};
+		69B8D113088DABA8002FCFD4 /* Build configuration list for PBXProject "ARFMap" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				69B8D114088DABA8002FCFD4 /* Debug */,
+				69B8D115088DABA8002FCFD4 /* Release Intel */,
+				69B8D116088DABA8002FCFD4 /* Release Universal */,
+				69F397042DE21C880031BC9D /* Release Native */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = "Release Native";
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 089C1669FE841209C02AAC07 /* Project object */;
+}

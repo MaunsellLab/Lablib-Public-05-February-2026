@@ -1,0 +1,15 @@
+configFile=/Users/Shared/Lablib/Lablib-Core/Configurations/Common\ Native.xcconfig
+versionLine=$(grep CURRENT_PROJECT_VERSION "$configFile")
+version=$(echo $versionLine | sed 's/.* = //')
+countLine=$(grep CURRENT_BUILD_COUNT "$configFile")
+count=$(echo $countLine | sed 's/.* = //')
+newBuildNum="$(($count + 1))"
+sed -e "s/^CURRENT_BUILD_COUNT = .*$/CURRENT_BUILD_COUNT = $newBuildNum/"  -e "s/^CURRENT_BUILD_NUMBER = .*$/CURRENT_BUILD_NUMBER = $version.$newBuildNum/" "$configFile" > "$configFile".temp
+mv "$configFile".temp "$configFile"
+configFile=/Users/Shared/Lablib/Lablib-Core/Configurations/Common\ Universal.xcconfig
+sed -e "s/^CURRENT_PROJECT_VERSION = .*$/CURRENT_PROJECT_VERSION = $version/" -e "s/^CURRENT_BUILD_COUNT = .*$/CURRENT_BUILD_COUNT = $newBuildNum/"  -e "s/^CURRENT_BUILD_NUMBER = .*$/CURRENT_BUILD_NUMBER = $version.$newBuildNum/" "$configFile" > "$configFile".temp
+mv "$configFile".temp "$configFile"
+configFile=/Users/Shared/Lablib/Lablib-Core/Configurations/Common\ Intel.xcconfig
+sed -e "s/^CURRENT_PROJECT_VERSION = .*$/CURRENT_PROJECT_VERSION = $version/" -e "s/^CURRENT_BUILD_COUNT = .*$/CURRENT_BUILD_COUNT = $newBuildNum/"  -e "s/^CURRENT_BUILD_NUMBER = .*$/CURRENT_BUILD_NUMBER = $version.$newBuildNum/" "$configFile" > "$configFile".temp
+mv "$configFile".temp "$configFile"
+echo Build count $count, advanced to $newBuildNum for next build

@@ -1,0 +1,339 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<document type="com.apple.InterfaceBuilder3.Cocoa.XIB" version="3.0" toolsVersion="7531" systemVersion="14D131" targetRuntime="MacOSX.Cocoa" propertyAccessControl="none">
+    <dependencies>
+        <plugIn identifier="com.apple.InterfaceBuilder.CocoaPlugin" version="7531"/>
+    </dependencies>
+    <objects>
+        <customObject id="-2" userLabel="File's Owner" customClass="SRFMSpikeController">
+            <connections>
+                <outlet property="dirPlot" destination="145" id="193"/>
+                <outlet property="hist0Button" destination="225" id="247"/>
+                <outlet property="hist1Button" destination="235" id="248"/>
+                <outlet property="histButton0" destination="253" id="318"/>
+                <outlet property="histButton1" destination="280" id="319"/>
+                <outlet property="histButton2" destination="287" id="320"/>
+                <outlet property="histButton3" destination="294" id="321"/>
+                <outlet property="histButton4" destination="301" id="322"/>
+                <outlet property="histButton5" destination="308" id="375"/>
+                <outlet property="histView0" destination="137" id="150"/>
+                <outlet property="histView1" destination="184" id="199"/>
+                <outlet property="histView2" destination="185" id="200"/>
+                <outlet property="histView3" destination="186" id="201"/>
+                <outlet property="histView4" destination="187" id="202"/>
+                <outlet property="histView5" destination="188" id="373"/>
+                <outlet property="scrollView" destination="315" id="317"/>
+                <outlet property="sfPlot" destination="182" id="251"/>
+                <outlet property="speedHistButton" destination="346" id="376"/>
+                <outlet property="speedHistView" destination="345" id="374"/>
+                <outlet property="speedPlot" destination="344" id="354"/>
+                <outlet property="srfPlot0" destination="189" id="196"/>
+                <outlet property="srfPlot1" destination="190" id="197"/>
+                <outlet property="srfPlot2" destination="191" id="198"/>
+                <outlet property="tfPlot" destination="183" id="252"/>
+                <outlet property="window" destination="76" id="167"/>
+                <outlet property="zoomButton" destination="101" id="135"/>
+            </connections>
+        </customObject>
+        <customObject id="-1" userLabel="First Responder" customClass="FirstResponder"/>
+        <customObject id="-3" userLabel="Application" customClass="NSObject"/>
+        <window title="Spike" allowsToolTipsWhenApplicationIsInactive="NO" autorecalculatesKeyViewLoop="NO" releasedWhenClosed="NO" visibleAtLaunch="NO" frameAutosaveName="SpikeWindow" animationBehavior="default" id="76" userLabel="Window">
+            <windowStyleMask key="styleMask" titled="YES" closable="YES" miniaturizable="YES" resizable="YES"/>
+            <windowPositionMask key="initialPositionMask" leftStrut="YES" rightStrut="YES" topStrut="YES" bottomStrut="YES"/>
+            <rect key="contentRect" x="369" y="3" width="1172" height="807"/>
+            <rect key="screenRect" x="0.0" y="0.0" width="2560" height="1578"/>
+            <view key="contentView" id="77">
+                <rect key="frame" x="0.0" y="0.0" width="1172" height="807"/>
+                <autoresizingMask key="autoresizingMask"/>
+                <subviews>
+                    <scrollView horizontalLineScroll="10" horizontalPageScroll="10" verticalLineScroll="10" verticalPageScroll="10" usesPredominantAxisScrolling="NO" id="315">
+                        <rect key="frame" x="0.0" y="0.0" width="1173" height="809"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <clipView key="contentView" autoresizesSubviews="NO" id="HSI-Td-Ti5">
+                            <rect key="frame" x="1" y="1" width="1171" height="807"/>
+                            <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                            <subviews>
+                                <view id="316">
+                                    <rect key="frame" x="0.0" y="0.0" width="1156" height="792"/>
+                                    <autoresizingMask key="autoresizingMask"/>
+                                    <subviews>
+                                        <customView id="175">
+                                            <rect key="frame" x="0.0" y="0.0" width="1156" height="792"/>
+                                            <autoresizingMask key="autoresizingMask"/>
+                                            <subviews>
+                                                <customView id="345" customClass="LLHistView">
+                                                    <rect key="frame" x="869" y="331" width="133" height="130"/>
+                                                    <autoresizingMask key="autoresizingMask"/>
+                                                </customView>
+                                                <customView id="344" customClass="LLPlotView">
+                                                    <rect key="frame" x="869" y="491" width="275" height="277"/>
+                                                    <autoresizingMask key="autoresizingMask"/>
+                                                </customView>
+                                                <customView id="183" customClass="LLPlotView">
+                                                    <rect key="frame" x="586" y="491" width="275" height="277"/>
+                                                    <autoresizingMask key="autoresizingMask"/>
+                                                </customView>
+                                                <popUpButton id="346">
+                                                    <rect key="frame" x="908" y="309" width="78" height="22"/>
+                                                    <autoresizingMask key="autoresizingMask"/>
+                                                    <popUpButtonCell key="cell" type="bevel" title="4" bezelStyle="rounded" alignment="left" controlSize="small" lineBreakMode="truncatingTail" state="on" borderStyle="bezel" inset="2" arrowPosition="arrowAtCenter" preferredEdge="maxY" selectedItem="350" id="388">
+                                                        <behavior key="behavior" lightByBackground="YES" lightByGray="YES"/>
+                                                        <font key="font" metaFont="smallSystem"/>
+                                                        <menu key="menu" title="OtherViews" id="348">
+                                                            <items>
+                                                                <menuItem title="4" id="352"/>
+                                                                <menuItem title="1" id="349"/>
+                                                                <menuItem title="2" id="351"/>
+                                                                <menuItem title="3" id="353"/>
+                                                                <menuItem title="4" state="on" id="350"/>
+                                                            </items>
+                                                        </menu>
+                                                    </popUpButtonCell>
+                                                    <connections>
+                                                        <action selector="selectHist6:" target="-2" id="358"/>
+                                                    </connections>
+                                                </popUpButton>
+                                                <popUpButton id="308">
+                                                    <rect key="frame" x="757" y="309" width="78" height="22"/>
+                                                    <autoresizingMask key="autoresizingMask"/>
+                                                    <popUpButtonCell key="cell" type="bevel" title="4" bezelStyle="rounded" alignment="left" controlSize="small" lineBreakMode="truncatingTail" state="on" borderStyle="bezel" inset="2" arrowPosition="arrowAtCenter" preferredEdge="maxY" selectedItem="311" id="387">
+                                                        <behavior key="behavior" lightByBackground="YES" lightByGray="YES"/>
+                                                        <font key="font" metaFont="smallSystem"/>
+                                                        <menu key="menu" title="OtherViews" id="309">
+                                                            <items>
+                                                                <menuItem title="4" id="313"/>
+                                                                <menuItem title="1" id="310"/>
+                                                                <menuItem title="2" id="312"/>
+                                                                <menuItem title="3" id="314"/>
+                                                                <menuItem title="4" state="on" id="311"/>
+                                                            </items>
+                                                        </menu>
+                                                    </popUpButtonCell>
+                                                    <connections>
+                                                        <action selector="selectHist5:" target="-2" id="329"/>
+                                                    </connections>
+                                                </popUpButton>
+                                                <popUpButton id="301">
+                                                    <rect key="frame" x="619" y="309" width="78" height="22"/>
+                                                    <autoresizingMask key="autoresizingMask"/>
+                                                    <popUpButtonCell key="cell" type="bevel" title="4" bezelStyle="rounded" alignment="left" controlSize="small" lineBreakMode="truncatingTail" state="on" borderStyle="bezel" inset="2" arrowPosition="arrowAtCenter" preferredEdge="maxY" selectedItem="303" id="386">
+                                                        <behavior key="behavior" lightByBackground="YES" lightByGray="YES"/>
+                                                        <font key="font" metaFont="smallSystem"/>
+                                                        <menu key="menu" title="OtherViews" id="302">
+                                                            <items>
+                                                                <menuItem title="4" id="304"/>
+                                                                <menuItem title="1" id="305"/>
+                                                                <menuItem title="2" id="307"/>
+                                                                <menuItem title="3" id="306"/>
+                                                                <menuItem title="4" state="on" id="303"/>
+                                                            </items>
+                                                        </menu>
+                                                    </popUpButtonCell>
+                                                    <connections>
+                                                        <action selector="selectHist4:" target="-2" id="328"/>
+                                                    </connections>
+                                                </popUpButton>
+                                                <popUpButton id="294">
+                                                    <rect key="frame" x="475" y="309" width="78" height="22"/>
+                                                    <autoresizingMask key="autoresizingMask"/>
+                                                    <popUpButtonCell key="cell" type="bevel" title="4" bezelStyle="rounded" alignment="left" controlSize="small" lineBreakMode="truncatingTail" state="on" borderStyle="bezel" inset="2" arrowPosition="arrowAtCenter" preferredEdge="maxY" selectedItem="296" id="385">
+                                                        <behavior key="behavior" lightByBackground="YES" lightByGray="YES"/>
+                                                        <font key="font" metaFont="smallSystem"/>
+                                                        <menu key="menu" title="OtherViews" id="295">
+                                                            <items>
+                                                                <menuItem title="4" id="298"/>
+                                                                <menuItem title="1" id="299"/>
+                                                                <menuItem title="2" id="300"/>
+                                                                <menuItem title="3" id="297"/>
+                                                                <menuItem title="4" state="on" id="296"/>
+                                                            </items>
+                                                        </menu>
+                                                    </popUpButtonCell>
+                                                    <connections>
+                                                        <action selector="selectHist3:" target="-2" id="327"/>
+                                                    </connections>
+                                                </popUpButton>
+                                                <popUpButton id="287">
+                                                    <rect key="frame" x="335" y="309" width="78" height="22"/>
+                                                    <autoresizingMask key="autoresizingMask"/>
+                                                    <popUpButtonCell key="cell" type="bevel" title="4" bezelStyle="rounded" alignment="left" controlSize="small" lineBreakMode="truncatingTail" state="on" borderStyle="bezel" inset="2" arrowPosition="arrowAtCenter" preferredEdge="maxY" selectedItem="293" id="384">
+                                                        <behavior key="behavior" lightByBackground="YES" lightByGray="YES"/>
+                                                        <font key="font" metaFont="smallSystem"/>
+                                                        <menu key="menu" title="OtherViews" id="288">
+                                                            <items>
+                                                                <menuItem title="4" id="292"/>
+                                                                <menuItem title="1" id="290"/>
+                                                                <menuItem title="2" id="289"/>
+                                                                <menuItem title="3" id="291"/>
+                                                                <menuItem title="4" state="on" id="293"/>
+                                                            </items>
+                                                        </menu>
+                                                    </popUpButtonCell>
+                                                    <connections>
+                                                        <action selector="selectHist2:" target="-2" id="326"/>
+                                                    </connections>
+                                                </popUpButton>
+                                                <popUpButton id="280">
+                                                    <rect key="frame" x="192" y="309" width="78" height="22"/>
+                                                    <autoresizingMask key="autoresizingMask"/>
+                                                    <popUpButtonCell key="cell" type="bevel" title="4" bezelStyle="rounded" alignment="left" controlSize="small" lineBreakMode="truncatingTail" state="on" borderStyle="bezel" inset="2" arrowPosition="arrowAtCenter" preferredEdge="maxY" selectedItem="282" id="383">
+                                                        <behavior key="behavior" lightByBackground="YES" lightByGray="YES"/>
+                                                        <font key="font" metaFont="smallSystem"/>
+                                                        <menu key="menu" title="OtherViews" id="281">
+                                                            <items>
+                                                                <menuItem title="4" id="285"/>
+                                                                <menuItem title="1" id="284"/>
+                                                                <menuItem title="2" id="286"/>
+                                                                <menuItem title="3" id="283"/>
+                                                                <menuItem title="4" state="on" id="282"/>
+                                                            </items>
+                                                        </menu>
+                                                    </popUpButtonCell>
+                                                    <connections>
+                                                        <action selector="selectHist1:" target="-2" id="325"/>
+                                                    </connections>
+                                                </popUpButton>
+                                                <popUpButton id="253">
+                                                    <rect key="frame" x="45" y="309" width="78" height="22"/>
+                                                    <autoresizingMask key="autoresizingMask"/>
+                                                    <popUpButtonCell key="cell" type="bevel" title="4" bezelStyle="rounded" alignment="left" controlSize="small" lineBreakMode="truncatingTail" state="on" borderStyle="bezel" inset="2" arrowPosition="arrowAtCenter" preferredEdge="maxY" selectedItem="279" id="382">
+                                                        <behavior key="behavior" lightByBackground="YES" lightByGray="YES"/>
+                                                        <font key="font" metaFont="smallSystem"/>
+                                                        <menu key="menu" title="OtherViews" id="254">
+                                                            <items>
+                                                                <menuItem title="0" id="255"/>
+                                                                <menuItem title="1" id="256"/>
+                                                                <menuItem title="2" id="277"/>
+                                                                <menuItem title="3" id="278"/>
+                                                                <menuItem title="4" state="on" id="279"/>
+                                                            </items>
+                                                        </menu>
+                                                    </popUpButtonCell>
+                                                    <connections>
+                                                        <action selector="selectHist0:" target="-2" id="324"/>
+                                                    </connections>
+                                                </popUpButton>
+                                                <popUpButton id="235">
+                                                    <rect key="frame" x="757" y="462" width="70" height="22"/>
+                                                    <autoresizingMask key="autoresizingMask"/>
+                                                    <popUpButtonCell key="cell" type="bevel" title="Inner" bezelStyle="rounded" alignment="left" controlSize="small" lineBreakMode="truncatingTail" state="on" borderStyle="bezel" inset="2" arrowPosition="arrowAtCenter" preferredEdge="maxY" selectedItem="237" id="381">
+                                                        <behavior key="behavior" lightByBackground="YES" lightByGray="YES"/>
+                                                        <font key="font" metaFont="smallSystem"/>
+                                                        <menu key="menu" title="OtherViews" id="236">
+                                                            <items>
+                                                                <menuItem title="Inner" state="on" id="237"/>
+                                                                <menuItem title="Outer" id="238"/>
+                                                            </items>
+                                                        </menu>
+                                                    </popUpButtonCell>
+                                                    <connections>
+                                                        <action selector="changeHist1:" target="-2" id="250"/>
+                                                    </connections>
+                                                </popUpButton>
+                                                <popUpButton id="225">
+                                                    <rect key="frame" x="475" y="462" width="78" height="22"/>
+                                                    <autoresizingMask key="autoresizingMask"/>
+                                                    <popUpButtonCell key="cell" type="bevel" title="Inner" bezelStyle="rounded" alignment="left" controlSize="small" lineBreakMode="truncatingTail" state="on" borderStyle="bezel" inset="2" arrowPosition="arrowAtCenter" preferredEdge="maxY" selectedItem="229" id="380">
+                                                        <behavior key="behavior" lightByBackground="YES" lightByGray="YES"/>
+                                                        <font key="font" metaFont="smallSystem"/>
+                                                        <menu key="menu" title="OtherViews" id="226">
+                                                            <items>
+                                                                <menuItem title="Inner" state="on" id="229"/>
+                                                                <menuItem title="Outer" id="227"/>
+                                                            </items>
+                                                        </menu>
+                                                    </popUpButtonCell>
+                                                    <connections>
+                                                        <action selector="changeHist0:" target="-2" id="330"/>
+                                                    </connections>
+                                                </popUpButton>
+                                            </subviews>
+                                        </customView>
+                                        <customView id="137" customClass="LLHistView">
+                                            <rect key="frame" x="21" y="331" width="133" height="130"/>
+                                            <autoresizingMask key="autoresizingMask"/>
+                                        </customView>
+                                        <customView id="145" customClass="LLPlotView">
+                                            <rect key="frame" x="21" y="492" width="275" height="277"/>
+                                            <autoresizingMask key="autoresizingMask"/>
+                                        </customView>
+                                        <customView id="182" customClass="LLPlotView">
+                                            <rect key="frame" x="304" y="492" width="275" height="277"/>
+                                            <autoresizingMask key="autoresizingMask"/>
+                                        </customView>
+                                        <customView id="184" customClass="LLHistView">
+                                            <rect key="frame" x="163" y="331" width="133" height="130"/>
+                                            <autoresizingMask key="autoresizingMask"/>
+                                        </customView>
+                                        <customView id="185" customClass="LLHistView">
+                                            <rect key="frame" x="304" y="331" width="133" height="130"/>
+                                            <autoresizingMask key="autoresizingMask"/>
+                                        </customView>
+                                        <customView id="186" customClass="LLHistView">
+                                            <rect key="frame" x="446" y="331" width="133" height="130"/>
+                                            <autoresizingMask key="autoresizingMask"/>
+                                        </customView>
+                                        <customView id="187" customClass="LLHistView">
+                                            <rect key="frame" x="587" y="331" width="133" height="130"/>
+                                            <autoresizingMask key="autoresizingMask"/>
+                                        </customView>
+                                        <customView id="188" customClass="LLHistView">
+                                            <rect key="frame" x="729" y="331" width="133" height="130"/>
+                                            <autoresizingMask key="autoresizingMask"/>
+                                        </customView>
+                                        <customView id="189" customClass="LLPlotView">
+                                            <rect key="frame" x="21" y="24" width="275" height="277"/>
+                                            <autoresizingMask key="autoresizingMask"/>
+                                        </customView>
+                                        <customView id="190" customClass="LLPlotView">
+                                            <rect key="frame" x="304" y="24" width="275" height="277"/>
+                                            <autoresizingMask key="autoresizingMask"/>
+                                        </customView>
+                                        <customView id="191" customClass="LLPlotView">
+                                            <rect key="frame" x="587" y="24" width="275" height="277"/>
+                                            <autoresizingMask key="autoresizingMask"/>
+                                        </customView>
+                                    </subviews>
+                                </view>
+                            </subviews>
+                            <color key="backgroundColor" red="1" green="1" blue="1" alpha="1" colorSpace="calibratedRGB"/>
+                        </clipView>
+                        <scroller key="horizontalScroller" verticalHuggingPriority="750" horizontal="YES" id="389">
+                            <rect key="frame" x="1" y="793" width="1156" height="15"/>
+                            <autoresizingMask key="autoresizingMask"/>
+                        </scroller>
+                        <scroller key="verticalScroller" verticalHuggingPriority="750" doubleValue="1" horizontal="NO" id="390">
+                            <rect key="frame" x="1157" y="1" width="15" height="792"/>
+                            <autoresizingMask key="autoresizingMask"/>
+                        </scroller>
+                    </scrollView>
+                    <popUpButton id="101">
+                        <rect key="frame" x="1065" y="-4" width="74" height="22"/>
+                        <autoresizingMask key="autoresizingMask"/>
+                        <popUpButtonCell key="cell" type="bevel" title="100%" bezelStyle="rounded" alignment="left" controlSize="small" lineBreakMode="clipping" state="on" borderStyle="bezel" tag="100" inset="2" arrowPosition="arrowAtCenter" preferredEdge="maxY" selectedItem="106" id="379">
+                            <behavior key="behavior" lightByBackground="YES" lightByGray="YES"/>
+                            <font key="font" metaFont="smallSystem"/>
+                            <menu key="menu" title="OtherViews" id="104">
+                                <items>
+                                    <menuItem title="25%" tag="25" id="103"/>
+                                    <menuItem title="50%" tag="50" id="102"/>
+                                    <menuItem title="75%" tag="75" id="100"/>
+                                    <menuItem title="100%" state="on" tag="100" id="106"/>
+                                    <menuItem title="125%" tag="125" id="105"/>
+                                    <menuItem title="150%" tag="150" id="108"/>
+                                    <menuItem title="200%" tag="200" id="109"/>
+                                    <menuItem title="400%" tag="400" id="107"/>
+                                </items>
+                            </menu>
+                        </popUpButtonCell>
+                        <connections>
+                            <action selector="changeZoom:" target="-2" id="331"/>
+                        </connections>
+                    </popUpButton>
+                </subviews>
+            </view>
+            <connections>
+                <outlet property="delegate" destination="-2" id="168"/>
+            </connections>
+        </window>
+    </objects>
+</document>

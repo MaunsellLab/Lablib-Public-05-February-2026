@@ -1,0 +1,1 @@
+function fileList = getDataFileList(fake)% Return a cell array containing the names of .mat files for analysisfileList = dir([getDataFilePath(fake) '*.mat']);

@@ -1,0 +1,18 @@
+//
+//  Knot Deploy.xcconfig
+//  Knot
+//
+//  Created by John Maunsell on 11/25/21.
+//
+// Configuration settings file format documentation can be found at:
+// https://help.apple.com/xcode/#/dev745c5c974
+
+CONFIGURATION_BUILD_DIR = /Applications/$(EFFECTIVE_PLATFORM_NAME)
+INSTALL_PATH = /Applications
+LD_RUNPATH_SEARCH_PATHS = @executable_path/../Frameworks $(LL_MATLAB_PATH)/bin/maci64
+WRAPPER_EXTENSION = app
+FRAMEWORK_SEARCH_PATHS = $(inherited) /Users/Shared/Lablib/Lablib-Core/Frameworks/LablibMatlab/build/$(CONFIGURATION)
+ENABLE_HARDENED_RUNTIME = NO
+PRODUCT_NAME = Knot
+INFOPLIST_FILE = Info Deploy.plist
+//DYLIB_INSTALL_NAME_BASE = @rpath/../Frameworks

@@ -1,0 +1,16 @@
+function explained = twoVarianceExplained(conts, contrastFactor, yObs, coef, funcName)
+
+residual = 0.0;
+yPred = zeros(2, conts);                    % predicted y values
+for (a = 1:2)
+	for index = 1:conts                     
+        c = contrastFromIndex(index, conts, contrastFactor);
+        yPred(a, index) = eval([funcName '(c, a, coef)']);
+        residual = residual + (yObs(a, index) - yPred(a, index))^2;
+	end
+end
+var = residual / (conts * 2 - 1);      % equate to variance (n - 1)
+varObs = max(var(reshape(yObs, 1, 2 * conts)), 0.0000001);
+explained = 1.0 - residual / varObs;
+return
+
